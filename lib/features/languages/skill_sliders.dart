@@ -49,12 +49,11 @@ String skillSliderName(
   };
 }
 
-/// The name of stop [stop] on the track of a [course], or of a language only
+/// The name of level [stop] on the track of a [course], or of a language only
 /// known.
 String stopName(AppLocalizations l10n, int stop, {required bool course}) {
   final names = <String>[
     if (course) ...<String>[
-      l10n.levelSkip,
       l10n.levelNew,
       l10n.levelLittle,
       l10n.levelGetBy,
@@ -73,12 +72,17 @@ String stopName(AppLocalizations l10n, int stop, {required bool course}) {
 String levelName(AppLocalizations l10n, int level) =>
     stopName(l10n, level, course: false);
 
-/// What an end stop of a course's track says of the skill, or ''.
-String _offText(AppLocalizations l10n, int stop, {required bool course}) {
-  if (!course) return '';
-  if (stop == skipStop) return l10n.levelOffHint;
-  if (stop == knowItStop) return l10n.levelKnownOff;
-  return '';
+/// What a course's track says of a skill lessons do not practise, or ''.
+String _offText(
+  AppLocalizations l10n,
+  LanguageStanding standing,
+  SkillKey key, {
+  required bool course,
+}) {
+  if (!course || standing.practises(key)) return '';
+  return standing.level(key) == SkillLevel.well
+      ? l10n.levelKnownOff
+      : l10n.levelOffHint;
 }
 
 /// The sliders of [standing], one card per track. [onSet] is called with a
@@ -94,13 +98,12 @@ class SkillSliders extends StatelessWidget {
     this.notation = false,
     this.inCard = false,
     this.locked = const <SkillKey>{},
-    this.noSkip = const <SkillKey>{},
   });
 
   final LanguageStanding standing;
   final List<SkillKey> shape;
 
-  /// A language learned, whose track has Skip and Know it at its ends.
+  /// A language learned, whose track says which skills lessons practise.
   final bool course;
 
   /// The language's name, for a script with none.
@@ -114,9 +117,6 @@ class SkillSliders extends StatelessWidget {
   /// The skills drawn greyed at Know it, with no way to move them, and a line
   /// that says why ([lockedSkills]). Whole tracks: a skill and its partner.
   final Set<SkillKey> locked;
-
-  /// The skills whose knob does not go to Skip on a course's track.
-  final Set<SkillKey> noSkip;
 
   final void Function(SkillKey key, int stop) onSet;
 
@@ -158,7 +158,6 @@ class SkillSliders extends StatelessWidget {
                   ],
                   language: language,
                   locked: locked,
-                  noSkip: noSkip,
                   onSet: onSet,
                 ),
               ),
@@ -245,7 +244,6 @@ class _Track extends StatefulWidget {
     required this.scripts,
     required this.language,
     required this.locked,
-    required this.noSkip,
     required this.onSet,
   });
 
@@ -259,7 +257,6 @@ class _Track extends StatefulWidget {
   final List<String?> scripts;
   final String language;
   final Set<SkillKey> locked;
-  final Set<SkillKey> noSkip;
   final void Function(SkillKey key, int stop) onSet;
 
   @override
@@ -273,26 +270,21 @@ class _TrackState extends State<_Track> {
   /// The knob under the finger and where it is, while it is dragged.
   (SkillKey, int)? _drag;
 
-  int get _stops => widget.course ? courseStops : knownStops;
+  static const int _stops = levelStops;
 
   bool _locked(SkillKey key) => widget.locked.contains(key);
 
   /// Whether the whole track is locked, and so drawn with no colour.
   bool get _greyed => widget.pair.every(_locked);
 
-  /// The furthest down [key]'s knob goes.
-  int _lowest(SkillKey key) =>
-      widget.course && widget.noSkip.contains(key) ? skipStop + 1 : 0;
-
   /// What the track shows: the standing, or what it would be with the dragged
   /// knob let go, so that its partner is pushed or pulled before the
   /// learner's eyes.
   LanguageStanding get _shown => switch (_drag) {
-    (final key, final stop) => widget.standing.atStop(
+    (final key, final stop) => widget.standing.withLevel(
       key,
       stop,
       shape: widget.shape,
-      course: widget.course,
     ),
     null => widget.standing,
   };
@@ -303,7 +295,7 @@ class _TrackState extends State<_Track> {
       ? _stops - 1
       : _drag?.$1 == key
       ? _drag!.$2
-      : _shown.stopOf(key, course: widget.course);
+      : _shown.level(key);
 
   /// The stop of [key]'s knob at [x].
   int _stopAt(SkillKey key, double x, double width) {
@@ -311,12 +303,12 @@ class _TrackState extends State<_Track> {
     final from = Directionality.of(context) == TextDirection.rtl
         ? _stops - 1 - stop
         : stop;
-    return math.max(from, _lowest(key));
+    return from;
   }
 
   void _set(SkillKey key, int stop) {
     setState(() => _drag = null);
-    widget.onSet(key, stop.clamp(_lowest(key), _stops - 1));
+    widget.onSet(key, stop.clamp(0, _stops - 1));
   }
 
   @override
@@ -383,8 +375,11 @@ class _TrackState extends State<_Track> {
     final l10n = AppLocalizations.of(context)!;
     final stop = _stopOf(key);
     String value(int at) {
-      final off = _offText(l10n, at, course: widget.course);
       final name = stopName(l10n, at, course: widget.course);
+      // What lessons make of it, as it is now.
+      final off = at == stop
+          ? _offText(l10n, _shown, key, course: widget.course)
+          : '';
       return off.isEmpty ? name : '$name, $off';
     }
 
@@ -400,7 +395,7 @@ class _TrackState extends State<_Track> {
       );
     }
 
-    final less = stop > _lowest(key) ? () => _set(key, stop - 1) : null;
+    final less = stop > 0 ? () => _set(key, stop - 1) : null;
     final more = stop < _stops - 1 ? () => _set(key, stop + 1) : null;
     final rtl = Directionality.of(context) == TextDirection.rtl;
     return Semantics(
@@ -471,11 +466,12 @@ class _TrackState extends State<_Track> {
     final scheme = theme.colorScheme;
     final modes = ModeColors.of(context);
     final key = widget.pair[i];
-    final stop = _stopOf(key);
     final locked = _locked(key);
-    final skipped = widget.course && stop == skipStop;
-    final known = widget.course && stop == knowItStop;
-    final off = locked ? '' : _offText(l10n, stop, course: widget.course);
+    final off = locked
+        ? ''
+        : _offText(l10n, _shown, key, course: widget.course);
+    final known = off.isNotEmpty && _shown.level(key) == SkillLevel.well;
+    final skipped = off.isNotEmpty && !known;
     final ink = skipped
         ? modes.pillLeave.onContainer
         : locked
@@ -594,8 +590,6 @@ class _TrackState extends State<_Track> {
     final l10n = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     final modes = ModeColors.of(context);
-    final end = widget.course && (i == skipStop || i == knowItStop);
-    final skip = widget.course && i == skipStop;
     final look = LevelLook.of(i, course: widget.course);
     final colors = look?.colours(modes);
     final (Color fill, Color ink) = switch (colors) {
@@ -612,21 +606,15 @@ class _TrackState extends State<_Track> {
         level.container.withValues(alpha: _tint),
         scheme.onSurface,
       ),
-      null when selected && skip => (scheme.error, scheme.onError),
       null when selected => (scheme.primary, scheme.onPrimary),
-      null when skip => (Colors.transparent, scheme.onSurfaceVariant),
       null => (scheme.secondaryContainer, scheme.onSecondaryContainer),
     };
     const round = Radius.circular(AppRadii.control);
-    final first = widget.course ? 1 : 0;
-    final last = widget.course ? knowItStop - 1 : _stops - 1;
-    final radius = end
-        ? const BorderRadius.all(round)
-        : BorderRadiusDirectional.horizontal(
-            start: i == first ? round : Radius.zero,
-            end: i == last ? round : Radius.zero,
-          ).resolve(Directionality.of(context));
-    final box = Container(
+    final radius = BorderRadiusDirectional.horizontal(
+      start: i == 0 ? round : Radius.zero,
+      end: i == _stops - 1 ? round : Radius.zero,
+    ).resolve(Directionality.of(context));
+    return Container(
       key: ValueKey<String>('stop-${widget.pair.first.id}-$i'),
       alignment: Alignment.center,
       decoration: BoxDecoration(color: fill, borderRadius: radius),
@@ -642,16 +630,6 @@ class _TrackState extends State<_Track> {
             style: style.copyWith(color: ink),
           ),
         ],
-      ),
-    );
-    if (!end) return box;
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 2),
-      child: CustomPaint(
-        foregroundPainter: selected
-            ? null
-            : DashedOutline(scheme.outline, AppRadii.control),
-        child: box,
       ),
     );
   }
@@ -688,7 +666,6 @@ class _Pin extends StatelessWidget {
     final (Color fill, Color ink) = switch (colors) {
       _ when locked => (_lockedFill(scheme), scheme.onSurface),
       final level? => (level.container, level.onContainer),
-      null when course => (scheme.error, scheme.onError),
       null => (scheme.primary, scheme.onPrimary),
     };
     // The icon sits in the drop's circle, which is as deep as it is wide.
@@ -759,7 +736,7 @@ void announceLinked(
       <String>[
         for (final key in moved)
           '${skillSliderName(l10n, key, shape: shape, language: language, notation: notation)}: '
-              '${stopName(l10n, standing.stopOf(key, course: course), course: course)}',
+              '${stopName(l10n, standing.level(key), course: course)}',
       ].join(' · '),
     ),
     Directionality.of(context),

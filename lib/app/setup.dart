@@ -220,7 +220,15 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     final language = _byCode[code];
     final key = language == null ? null : state.readKeyOf(language);
     final held = draft.known[code];
-    if (held != null) return key == null ? null : held[key.id];
+    if (held != null) {
+      final read = key == null ? null : held[key.id];
+      // One said to be barely understood cannot explain lessons.
+      final understood =
+          code == appLanguageCode ||
+          (held[const SkillKey(SkillKind.hear).id] ?? SkillLevel.little) >=
+              SkillLevel.little;
+      return read == null || understood ? read : ReadLevel.notYet;
+    }
     if (draft.removed.contains(code)) return null;
     // A course learned keeps what was saved of it; anything else unsaid.
     return state.settings.languageLevelsOf(code) == null
@@ -543,12 +551,14 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
   LanguageStanding _standing(
     Map<String, int> levels, [
     Iterable<String> practised = const <String>[],
+    Iterable<String> auto = const <String>[],
   ]) => LanguageStanding(
     levels: <SkillKey, int>{
       for (final MapEntry(:key, :value) in levels.entries)
         ?SkillKey.parse(key): value,
     },
     practised: <SkillKey>{for (final id in practised) ?SkillKey.parse(id)},
+    auto: <SkillKey>{for (final id in auto) ?SkillKey.parse(id)},
   );
 
   void setKnown(String code, LanguageStanding next) {
@@ -692,26 +702,30 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     final code = language.code;
     final added = !before.learn.contains(code);
     final locked = lockedKeys(language);
+    final untaught = state.untaughtKeys(language, app: appLanguageCode);
     if (draft.skills[code] case final set?) {
-      final said = _standing(set.levels, set.practised);
+      final said = _standing(set.levels, set.practised, set.auto);
       // The app's language may have changed since this was set.
-      return added ? said.knowing(locked) : said;
+      return added ? said.knowing(locked, untaught: untaught) : said;
     }
     if (!added) return state.standingOf(language, app: appLanguageCode);
     final shape = state.skillShape(language);
     final base = knownStanding(language);
+    final off = state.handOffKeys(language);
     final stopped = <SkillKey>[
       for (final key in shape)
         if (state.settings.stoppedSkillsOf(code).contains(key.id) &&
-            !locked.contains(key) &&
-            base.level(key) < SkillLevel.well)
+            !untaught.contains(key) &&
+            !off.contains(key))
           key,
     ];
-    if (stopped.isNotEmpty) return base.practising(stopped).knowing(locked);
+    if (stopped.isNotEmpty) {
+      return base.practising(stopped).knowing(locked, untaught: untaught);
+    }
     final scripts = state.startingScripts(
       language,
       draft.scripts[code]?.toSet(),
-      locked,
+      untaught,
     );
     final app = appLanguageCode;
     final others = <String, LanguageSkills>{
@@ -732,8 +746,14 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
       others: others,
     ).keys.toSet();
     return base
-        .learning(shape: shape, scripts: scripts, known: known, locked: locked)
-        .knowing(locked);
+        .learning(
+          shape: shape,
+          scripts: scripts,
+          known: known,
+          locked: untaught,
+          off: off,
+        )
+        .knowing(locked, untaught: untaught);
   }
 
   /// The skills of [language] shown as known and not to be changed, with the
@@ -744,12 +764,16 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
   /// What is shown of [language] as one known: what is said of it, the locked
   /// skills known whatever that is.
   LanguageStanding shownKnown(SpokenLanguage language) =>
-      knownStanding(language).knowing(lockedKeys(language));
+      knownStanding(language).knowing(
+        lockedKeys(language),
+        untaught: state.untaughtKeys(language, app: appLanguageCode),
+      );
 
   void setCourseSkills(String code, LanguageStanding next) {
     draft.skills[code] = (
       levels: next.toLevels(),
       practised: <String>[for (final key in next.practised) key.id],
+      auto: <String>[for (final key in next.auto) key.id],
     );
     _changed();
   }

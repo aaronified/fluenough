@@ -158,14 +158,10 @@ mixin _SkillMoves<T extends StatefulWidget> on State<T> {
     if (state.lockedKeys(language).contains(key)) return;
     final standing = state.standingOf(language);
     final course = standing.practised.isNotEmpty;
-    final next = standing.atStop(key, stop, shape: shape, course: course);
+    final result = standing.moved(key, stop, shape: shape);
+    final next = result.standing;
     final moved = next.changedFrom(standing);
     if (moved.isEmpty) return;
-    if (course && next.practised.isEmpty) {
-      state.haptics.error();
-      setState(() => needOne = true);
-      return;
-    }
     final turnedOn = next.practised.difference(standing.practised);
     if (!await saveStanding(next) || !mounted) return;
     // A level said by hand answers what a check found.
@@ -183,8 +179,10 @@ mixin _SkillMoves<T extends StatefulWidget> on State<T> {
       language: view.nameIn(AppLocalizations.of(context)!),
       notation: language.isNotation,
     );
+    if (result.keptOn) state.haptics.error();
     setState(() {
-      needOne = false;
+      // "Know it" left the only skill of lessons in them.
+      needOne = result.keptOn;
       pending.removeWhere((k) => !next.practises(k));
       pending.addAll(turnedOn.where((k) => skillNeedsCheck(state, view, k)));
     });
@@ -276,7 +274,6 @@ mixin _SkillMoves<T extends StatefulWidget> on State<T> {
           notation: language.isNotation,
           inCard: inCard,
           locked: state.lockedKeys(language),
-          noSkip: state.noSkipKeys(language),
           onSet: moveSkill,
         ),
         if (needOne)

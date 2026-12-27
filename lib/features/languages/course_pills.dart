@@ -1,6 +1,6 @@
 /// The skills of a course card (owner, 2026-12-26): a pill for each skill
-/// lessons practise or the learner knows, in its level's colour with its
-/// icon, a script's Read and Write each on its own. A skipped skill has none.
+/// lessons practise or the learner knows well, in its level's colour with its
+/// icon, a script's Read and Write each on its own. Any other has none.
 library;
 
 import 'package:flutter/material.dart';
@@ -30,7 +30,7 @@ class CoursePill {
   /// "Understand", "Read", "Write Devanagari".
   final String name;
 
-  /// Where the skill's knob is on the course's track, never [skipStop].
+  /// The skill's level, on the course's track.
   final int stop;
 
   /// The script whose letter the pill shows, where the language has several.
@@ -68,9 +68,8 @@ List<CoursePill> coursePills(
 
   return <CoursePill>[
     for (final key in skillPairs(shape).expand((pair) => pair))
-      if (standing.stopOf(key, course: true) case final stop
-          when stop != skipStop)
-        pill(key, stop),
+      if (standing.practises(key) || standing.level(key) == SkillLevel.well)
+        pill(key, standing.level(key)),
   ];
 }
 

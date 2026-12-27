@@ -8,6 +8,7 @@ import 'dart:ui' show PlatformDispatcher;
 import '../core/decks/deck_index.dart';
 import '../core/decks/language_summary.dart' show SummaryCourse;
 import '../core/languages/explaining.dart';
+import '../core/languages/language_levels.dart';
 import '../core/languages/language_skills.dart';
 import '../core/models/deck.dart';
 import '../core/review/review_pairs.dart';
@@ -28,8 +29,24 @@ extension CourseExplaining on AppState {
   /// never asked: the Read level of its first script where one is kept. Else
   /// the app's language is known, and English where it is assumed
   /// ([assumedSkills]); a language they speak or a script they read is known
-  /// well, and a script they said they do not read is not yet.
+  /// well, and a script they said they do not read is not yet. One barely
+  /// understood ([_understood]) reads as not yet.
   int? readLevelOf(String code) {
+    final read = _readLevel(code);
+    return read == null || _understood(code) ? read : ReadLevel.notYet;
+  }
+
+  /// False for a language only known whose Understand was said to be less
+  /// than "A little": however well it is read, it cannot explain lessons.
+  bool _understood(String code) {
+    if (code == appLanguageCode || learningCodes.contains(code)) return true;
+    final said = settings.languageLevelsOf(code)?[_hear];
+    return said == null || said >= SkillLevel.little;
+  }
+
+  static const String _hear = 'hear';
+
+  int? _readLevel(String code) {
     final kept = _keptReadLevel(code);
     if (kept != null) return kept;
     if (assumedSkills(code, appLanguageCode) != null) {

@@ -139,7 +139,7 @@ class _KnownCard extends StatelessWidget {
 
     void move(SkillKey key, int stop) {
       if (locked.contains(key)) return;
-      final next = standing.atStop(key, stop, shape: shape, course: false);
+      final next = standing.withLevel(key, stop, shape: shape);
       final moved = next.changedFrom(standing);
       if (moved.isEmpty) return;
       state.haptics.select();

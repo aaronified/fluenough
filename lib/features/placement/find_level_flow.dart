@@ -530,7 +530,7 @@ Future<FindLevelEnd> _checkLevel(
             native: native,
             recheck: unconfirmed || lower,
           );
-          _noteLowerResult(state, code, plan, result, overrides, shape);
+          _noteLowerResult(state, code, plan, result, overrides);
           if (unconfirmed || lower) toast = l10n.findLevelToastNewSet(name);
         },
         recheck: unconfirmed
@@ -585,7 +585,6 @@ void _noteLowerResult(
   PlacementRunPlan plan,
   V3Result result,
   Map<PlacementSkill, int> overrides,
-  List<SkillKey> shape,
 ) {
   try {
     final kept = state.settings.languageLevelsOf(code);
@@ -599,21 +598,15 @@ void _noteLowerResult(
       };
       a1 = plan.decks.where((e) => ids.contains(e.id)).length;
     }
-    final own = state.ownScriptOf(code);
-    SkillKey? script(SkillKind kind) {
-      final of = shape.where((k) => k.kind == kind);
-      return of.where((k) => k.script == own).firstOrNull ?? of.firstOrNull;
-    }
-
     for (final found in result.skills) {
       final reached =
           overrides[found.skill] ?? (found.placed ? found.startUnit : null);
       if (reached == null) continue;
+      // Read's and Write's levels say how well the letters are known, which
+      // the check of the language's words does not find.
       final key = switch (found.skill) {
         PlacementSkill.hear => const SkillKey(SkillKind.hear),
         PlacementSkill.say => const SkillKey(SkillKind.speak),
-        PlacementSkill.read => script(SkillKind.read),
-        PlacementSkill.write => script(SkillKind.write),
         _ => null,
       };
       final said = key == null ? null : kept[key.id];

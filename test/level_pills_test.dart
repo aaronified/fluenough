@@ -150,7 +150,11 @@ Future<void> _pumpSummary(
         ..settledApp = 'en'
         ..known['en'] = <String, int>{'speak': 2, 'hear': 2, 'read:latin': 2}
         ..learn.add('hi')
-        ..skills['hi'] = (levels: levels, practised: practised),
+        ..skills['hi'] = (
+          levels: levels,
+          practised: practised,
+          auto: const <String>[],
+        ),
     ),
   );
   await scrollListTo(

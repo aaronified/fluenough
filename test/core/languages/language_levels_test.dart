@@ -1,7 +1,7 @@
 /// The levels of a language's skills and the knobs on their tracks
-/// (wiki/Plan-Language-Selection.md, Skill sliders): what each stop saves,
-/// how the two knobs of a track push each other, and what starting and
-/// stopping lessons keeps.
+/// (wiki/Plan-Language-Selection.md, Skill sliders): how the two knobs of a
+/// track push each other, what "Know it" does to lessons, what a switch does,
+/// and what starting and stopping lessons keeps.
 library;
 
 import 'package:fluenough/core/languages/language_levels.dart';
@@ -21,12 +21,14 @@ final _shape = skillsOfLanguage(const <String>['telugu']);
 (int, bool) _of(LanguageStanding standing, SkillKey key) =>
     (standing.level(key), standing.practises(key));
 
-LanguageStanding _move(
-  LanguageStanding from,
-  SkillKey key,
-  int stop, {
-  bool course = true,
-}) => from.atStop(key, stop, shape: _shape, course: course);
+LanguageStanding _move(LanguageStanding from, SkillKey key, int level) =>
+    from.withLevel(key, level, shape: _shape);
+
+LanguageStanding _flip(LanguageStanding from, SkillKey key) =>
+    from.flipped(key).standing;
+
+/// A course added with nothing said: every skill practised from "New".
+LanguageStanding _course() => LanguageStanding().learning(shape: _shape);
 
 void main() {
   test('Understand shares a track with Speak, and Read with Write', () {
@@ -49,73 +51,99 @@ void main() {
     );
   });
 
-  test('each stop of a course saves its level and whether it is practised', () {
-    const expected = <int, (int, bool)>{
-      0: (SkillLevel.notYet, false),
-      1: (SkillLevel.notYet, true),
-      2: (SkillLevel.little, true),
-      3: (SkillLevel.getBy, true),
-      4: (SkillLevel.well, false),
-    };
-    for (final MapEntry(key: stop, value: want) in expected.entries) {
-      final standing = _move(LanguageStanding(), _hear, stop);
-      expect(_of(standing, _hear), want, reason: 'stop $stop');
-      expect(standing.stopOf(_hear, course: true), stop, reason: 'stop $stop');
-    }
+  test('a skill can be known well and still be practised', () {
+    var standing = _move(_course(), _hear, SkillLevel.well);
+    standing = _flip(standing, _hear);
+    expect(_of(standing, _hear), (SkillLevel.well, true));
   });
 
-  test('each stop of a language only known is its level', () {
-    for (var stop = 0; stop < knownStops; stop++) {
-      final standing = _move(LanguageStanding(), _hear, stop, course: false);
-      expect(_of(standing, _hear), (stop, false), reason: 'stop $stop');
-      expect(standing.stopOf(_hear, course: false), stop);
-      expect(standing.levels[_hear], stop, reason: '"Not yet" is kept');
-    }
-  });
-
-  test('Skip keeps the level, and drops "Know it" to "Not yet"', () {
-    final some = _move(LanguageStanding(), _hear, 3);
-    expect(_of(_move(some, _hear, 0), _hear), (SkillLevel.getBy, false));
-    final all = _move(LanguageStanding(), _hear, 4);
-    expect(_of(_move(all, _hear, 0), _hear), (SkillLevel.notYet, false));
+  test('a level moved in lessons never takes a skill out, short of "Know '
+      'it"', () {
+    var standing = _move(_course(), _speak, SkillLevel.getBy);
+    expect(_of(standing, _speak), (SkillLevel.getBy, true));
+    expect(_of(standing, _hear), (SkillLevel.getBy, true));
+    standing = _move(standing, _hear, SkillLevel.notYet);
+    expect(standing.practised, _course().practised);
   });
 
   test('dragging the second knob forward pushes the first', () {
-    final standing = _move(LanguageStanding(), _write, 3);
-    expect(_of(standing, _write), (SkillLevel.getBy, true));
-    expect(_of(standing, _read), (SkillLevel.getBy, true));
-
-    final known = _move(LanguageStanding(), _speak, 4);
-    expect(_of(known, _speak), (SkillLevel.well, false));
-    expect(_of(known, _hear), (SkillLevel.well, false));
+    final standing = _move(_course(), _write, SkillLevel.getBy);
+    expect(standing.level(_write), SkillLevel.getBy);
+    expect(standing.level(_read), SkillLevel.getBy);
   });
 
   test('dragging the first knob back pulls the second', () {
-    var standing = _move(LanguageStanding(), _write, 3);
-    standing = _move(standing, _read, 0);
-    expect(standing.practises(_read), isFalse);
-    expect(standing.practises(_write), isFalse);
-
-    var spoken = _move(LanguageStanding(), _speak, 3, course: false);
-    spoken = _move(spoken, _hear, 1, course: false);
-    expect(spoken.level(_speak), SkillLevel.little);
-    expect(spoken.level(_hear), SkillLevel.little);
+    var standing = _move(LanguageStanding(), _speak, SkillLevel.getBy);
+    standing = _move(standing, _hear, SkillLevel.little);
+    expect(standing.level(_speak), SkillLevel.little);
+    expect(standing.level(_hear), SkillLevel.little);
   });
 
   test('a first knob moved further leaves the second where it was', () {
-    var standing = _move(LanguageStanding(), _speak, 1, course: false);
-    standing = _move(standing, _hear, 3, course: false);
+    var standing = _move(LanguageStanding(), _speak, SkillLevel.little);
+    standing = _move(standing, _hear, SkillLevel.well);
     expect(standing.level(_speak), SkillLevel.little);
     expect(standing.level(_hear), SkillLevel.well);
   });
 
-  test('what changed along with a knob is told', () {
-    final before = _move(LanguageStanding(), _write, 3);
-    final after = _move(before, _read, 0);
-    expect(after.changedFrom(before), containsAll(<SkillKey>[_read, _write]));
+  test('"Know it" takes Understand and Speak out of lessons, and saying less '
+      'brings them back', () {
+    final known = _move(_course(), _speak, SkillLevel.well);
+    expect(known.practised, <SkillKey>{_read, _write});
+    final less = _move(known, _hear, SkillLevel.getBy);
+    expect(less.practised, _course().practised);
+    expect(less.auto, isEmpty);
   });
 
-  test('a course practises what is not known, in the scripts chosen', () {
+  test('a switch turned off by hand stays off whatever is said after', () {
+    var standing = _flip(_course(), _speak);
+    standing = _move(standing, _speak, SkillLevel.well);
+    standing = _move(standing, _speak, SkillLevel.little);
+    expect(standing.practises(_speak), isFalse);
+  });
+
+  test('"Know it" on the only skill in lessons leaves it there, and says '
+      'so', () {
+    var standing = _course();
+    for (final key in <SkillKey>[_speak, _read, _write]) {
+      standing = _flip(standing, key);
+    }
+    final moved = standing.moved(_hear, SkillLevel.well, shape: _shape);
+    expect(moved.keptOn, isTrue);
+    expect(_of(moved.standing, _hear), (SkillLevel.well, true));
+  });
+
+  test('a Read or Write level never changes what lessons practise', () {
+    final standing = _move(_course(), _write, SkillLevel.well);
+    expect(standing.practised, _course().practised);
+    expect(standing.level(_read), SkillLevel.well);
+  });
+
+  test('the last skill in lessons cannot be switched off', () {
+    var standing = _course();
+    for (final key in <SkillKey>[_speak, _hear, _read]) {
+      standing = _flip(standing, key);
+    }
+    final last = standing.flipped(_write);
+    expect(last.refused, isTrue);
+    expect(last.standing.practised, <SkillKey>{_write});
+  });
+
+  test('a language only known keeps its levels and practises nothing', () {
+    var standing = _move(LanguageStanding(), _speak, SkillLevel.well);
+    standing = _move(standing, _speak, SkillLevel.little);
+    expect(standing.practised, isEmpty);
+    expect(standing.level(_hear), SkillLevel.well);
+  });
+
+  test('what changed along with a knob is told', () {
+    final before = _move(_course(), _speak, SkillLevel.getBy);
+    final after = _move(before, _hear, SkillLevel.well);
+    expect(after.changedFrom(before), contains(_hear));
+  });
+
+  test('a course practises the scripts chosen, and not Understand or Speak '
+      'already known well', () {
     final shape = skillsOfLanguage(const <String>[
       'devanagari',
       'perso_arabic',
@@ -133,37 +161,35 @@ void main() {
     );
   });
 
-  test('the Latin letters are known in a course added where they are read', () {
+  test('a script already read starts at "Know it", and stays in lessons', () {
     final shape = skillsOfLanguage(const <String>['latin']);
     const read = SkillKey(SkillKind.read, 'latin');
+    const write = SkillKey(SkillKind.write, 'latin');
     final standing = LanguageStanding().learning(
       shape: shape,
-      known: <SkillKey>{read, const SkillKey(SkillKind.write, 'latin')},
+      known: <SkillKey>{read, write},
     );
-    expect(standing.practised, <SkillKey>{_speak, _hear});
+    expect(standing.practised, <SkillKey>{_speak, _hear, read, write});
     expect(standing.level(read), SkillLevel.well);
-
-    final unread = LanguageStanding().learning(shape: shape);
-    expect(unread.practised, contains(read));
-    expect(unread.level(read), SkillLevel.notYet);
   });
 
   test('a course of a language all known still practises something', () {
     final standing = LanguageStanding(
-      levels: <SkillKey, int>{_speak: 3, _hear: 3, _read: 3, _write: 3},
-    ).learning(shape: _shape);
-    expect(standing.practised, hasLength(4));
-    expect(standing.level(_speak), SkillLevel.getBy);
+      levels: <SkillKey, int>{_speak: 3, _hear: 3},
+    ).learning(shape: skillsOfLanguage(const <String>[]));
+    expect(standing.practised, <SkillKey>{_hear, _speak});
+    expect(standing.level(_speak), SkillLevel.well);
   });
 
   test('stopping keeps the levels, and learning again the practice', () {
-    final learned = _move(_move(LanguageStanding(), _speak, 2), _write, 3);
+    var learned = _move(_course(), _speak, SkillLevel.little);
+    learned = _flip(learned, _read);
     final stopped = learned.stopped();
     expect(stopped.practised, isEmpty);
-    expect(stopped.level(_write), SkillLevel.getBy);
+    expect(stopped.level(_speak), SkillLevel.little);
     final again = stopped.practising(learned.practised);
     expect(again.practised, learned.practised);
-    expect(again.level(_write), SkillLevel.getBy);
+    expect(again.level(_speak), SkillLevel.little);
   });
 
   test('what is saved: practised is Learn, "I get by" or better is Know', () {

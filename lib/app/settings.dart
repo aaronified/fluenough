@@ -201,6 +201,8 @@ class SettingsNotifier extends ChangeNotifier {
   Map<String, Map<String, int>> _languageLevels =
       const <String, Map<String, int>>{};
   Map<String, Set<String>> _stoppedCourses = const <String, Set<String>>{};
+  Map<String, Set<String>> _switchedOff = const <String, Set<String>>{};
+  Map<String, Set<String>> _autoOff = const <String, Set<String>>{};
   Map<String, LevelClash> _levelClashes = const <String, LevelClash>{};
   bool _latinKnownDone = false;
   List<String> _placementOffers = const <String>[];
@@ -286,6 +288,57 @@ class SettingsNotifier extends ChangeNotifier {
     _stoppedCourses = Map<String, Set<String>>.unmodifiable(next);
     notifyListeners();
   }
+
+  /// The Read, Write and Sign skills, by id, the learner switched off in
+  /// [language]'s lessons (`switched_off`). Understand and Speak are kept in
+  /// [offFor], as Settings keeps them.
+  Set<String> switchedOffOf(String language) =>
+      _switchedOff[language] ?? const <String>{};
+
+  void setSwitchedOff(String language, Set<String> skills) {
+    final next = _withSkills(_switchedOff, language, skills);
+    if (next == null) return;
+    _switchedOff = next;
+    notifyListeners();
+  }
+
+  /// The Understand and Speak, by id, that "Know it" switched off in
+  /// [language] (`auto_off`): saying less switches them on again.
+  Set<String> autoOffOf(String language) =>
+      _autoOff[language] ?? const <String>{};
+
+  void setAutoOff(String language, Set<String> skills) {
+    final next = _withSkills(_autoOff, language, skills);
+    if (next == null) return;
+    _autoOff = next;
+    notifyListeners();
+  }
+
+  /// [all] with [skills] kept for [language], none for an empty set; null
+  /// where that changes nothing.
+  static Map<String, Set<String>>? _withSkills(
+    Map<String, Set<String>> all,
+    String language,
+    Set<String> skills,
+  ) {
+    if (setEquals(all[language] ?? const <String>{}, skills)) return null;
+    final next = Map<String, Set<String>>.of(all);
+    skills.isEmpty
+        ? next.remove(language)
+        : next[language] = Set<String>.unmodifiable(skills);
+    return Map<String, Set<String>>.unmodifiable(next);
+  }
+
+  /// The skills of each language in [stored], as [toStored] wrote it.
+  static Map<String, Set<String>> _skillsIn(Map<String, Object?> stored) =>
+      Map<String, Set<String>>.unmodifiable(<String, Set<String>>{
+        for (final MapEntry(:key, :value) in stored.entries)
+          if (_languageCode.hasMatch(key) && value is List)
+            key: Set<String>.unmodifiable(<String>{
+              for (final id in value)
+                if (id is String && SkillKey.parse(id) != null) id,
+            }),
+      });
 
   /// A check of [language]'s course that found a skill lower than the learner
   /// said and has not been answered (`level_clash`).
@@ -835,6 +888,9 @@ class SettingsNotifier extends ChangeNotifier {
     skills: _languageSkills,
     levels: _languageLevels,
     stopped: _stoppedCourses,
+    switchedOff: _switchedOff,
+    autoOff: _autoOff,
+    offFor: _offFor,
     clashes: _levelClashes,
     spoken: _spokenLanguages,
     learning: _learningLanguages,
@@ -852,6 +908,9 @@ class SettingsNotifier extends ChangeNotifier {
     _languageSkills = choices._skills;
     _languageLevels = choices._levels;
     _stoppedCourses = choices._stopped;
+    _switchedOff = choices._switchedOff;
+    _autoOff = choices._autoOff;
+    _offFor = choices._offFor;
     _levelClashes = choices._clashes;
     _spokenLanguages = choices._spoken;
     _learningLanguages = choices._learning;
@@ -2023,6 +2082,14 @@ class SettingsNotifier extends ChangeNotifier {
       for (final MapEntry(:key, :value) in _stoppedCourses.entries)
         key: value.toList()..sort(),
     }),
+    'switched_off': jsonEncode(<String, List<String>>{
+      for (final MapEntry(:key, :value) in _switchedOff.entries)
+        key: value.toList()..sort(),
+    }),
+    'auto_off': jsonEncode(<String, List<String>>{
+      for (final MapEntry(:key, :value) in _autoOff.entries)
+        key: value.toList()..sort(),
+    }),
     'level_clash': jsonEncode(<String, Object>{
       for (final MapEntry(:key, :value) in _levelClashes.entries)
         key: <String, Object>{
@@ -2256,13 +2323,17 @@ class SettingsNotifier extends ChangeNotifier {
       }
     }
     if (pick('off_for', _parseJsonMap) case final v?) {
-      for (final MapEntry(:key, :value) in v.entries) {
-        final skill = Skill.values.asNameMap()[key];
-        if (skill == null || value is! List) continue;
-        for (final code in value) {
-          if (code is String && RegExp(r'^[a-z]{2,3}$').hasMatch(code)) {
-            setOffFor(skill, code, true);
-          }
+      // In place of what is held: a backup with none switched off switches
+      // none off.
+      for (final skill in Skill.values) {
+        final codes = v[skill.name];
+        final off = <String>{
+          if (codes is List)
+            for (final code in codes)
+              if (code is String && _languageCode.hasMatch(code)) code,
+        };
+        for (final code in <String>{...offFor(skill), ...off}) {
+          setOffFor(skill, code, off.contains(code));
         }
       }
     }
@@ -2588,6 +2659,14 @@ class SettingsNotifier extends ChangeNotifier {
       );
       notifyListeners();
     }
+    if (pick('switched_off', _parseJsonMap) case final v?) {
+      _switchedOff = _skillsIn(v);
+      notifyListeners();
+    }
+    if (pick('auto_off', _parseJsonMap) case final v?) {
+      _autoOff = _skillsIn(v);
+      notifyListeners();
+    }
     if (pick('level_clash', _parseJsonMap) case final v?) {
       final code = RegExp(r'^[a-z]{2,3}$');
       bool level(Object? n) => n is int && n >= 0 && n <= 3;
@@ -2814,6 +2893,9 @@ class LanguageChoices {
     required this._skills,
     required this._levels,
     required this._stopped,
+    required this._switchedOff,
+    required this._autoOff,
+    required this._offFor,
     required this._clashes,
     required this._spoken,
     required this._learning,
@@ -2829,6 +2911,9 @@ class LanguageChoices {
   final Map<String, Map<String, String>> _skills;
   final Map<String, Map<String, int>> _levels;
   final Map<String, Set<String>> _stopped;
+  final Map<String, Set<String>> _switchedOff;
+  final Map<String, Set<String>> _autoOff;
+  final Map<Skill, Set<String>> _offFor;
   final Map<String, LevelClash> _clashes;
   final List<String> _spoken;
   final List<String> _learning;

@@ -617,15 +617,11 @@ class _SkillsState extends State<_Skills> {
 
     void move(SkillKey key, int stop) {
       if (locked.contains(key)) return;
-      final next = standing.atStop(key, stop, shape: shape, course: true);
+      final result = standing.moved(key, stop, shape: shape);
+      final next = result.standing;
       final moved = next.changedFrom(standing);
       if (moved.isEmpty) return;
-      if (next.practised.isEmpty) {
-        state.haptics.error();
-        setState(() => _needOne = true);
-        return;
-      }
-      state.haptics.select();
+      result.keptOn ? state.haptics.error() : state.haptics.select();
       announceLinked(
         context,
         <SkillKey>[
@@ -638,7 +634,8 @@ class _SkillsState extends State<_Skills> {
         language: view.nameIn(l10n),
         notation: language.isNotation,
       );
-      setState(() => _needOne = false);
+      // "Know it" left the only skill of lessons in them.
+      setState(() => _needOne = result.keptOn);
       setup.setCourseSkills(view.code, next);
     }
 
@@ -653,7 +650,6 @@ class _SkillsState extends State<_Skills> {
           language: view.nameIn(l10n),
           notation: language.isNotation,
           locked: locked,
-          noSkip: state.noSkipKeys(language, app: setup.appLanguageCode),
           onSet: move,
         ),
       ],
