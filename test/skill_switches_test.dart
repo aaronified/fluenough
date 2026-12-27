@@ -184,6 +184,17 @@ void main() {
     expect(again.settings.isOffFor(Skill.listening, 'ta'), isFalse);
   });
 
+  test("clearing a language's settings switches what \"Know it\" turned off "
+      'back on', () async {
+    final state = await loaded();
+    say(state, _hear, SkillLevel.well);
+
+    state.settings.clearLanguageSettings('ta');
+
+    expect(state.settings.isOffFor(Skill.listening, 'ta'), isFalse);
+    expect(state.settings.autoOffOf('ta'), isEmpty);
+  });
+
   test('what was stored before the switches comes to them once, and again '
       'from an old backup', () async {
     // Speak at "Know it", Understand practised, Read skipped, Write at
