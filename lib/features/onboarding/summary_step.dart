@@ -385,6 +385,8 @@ class _CourseCard extends StatelessWidget {
       standing,
       state.skillShape(language),
       language: course,
+      locked: setup.lockedKeys(language),
+      untaught: state.untaughtKeys(language, app: setup.appLanguageCode),
     );
     final was = setup.explainedBefore(code);
     void felt(Future<void> Function() open) {
