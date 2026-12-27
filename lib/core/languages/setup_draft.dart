@@ -50,7 +50,7 @@ class SetupDraft {
   /// step 1.
   String? settledApp;
 
-  /// The language known that setup added itself: the app's, at "I get by".
+  /// The language known that setup added itself: the app's, known well.
   String? autoKnown;
 
   SetupAnswer? answer;

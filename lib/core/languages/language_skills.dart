@@ -447,10 +447,8 @@ LanguageSkills? assumedSkills(String code, String app) => code == app
 
 /// The skills of the language [code] that are locked with the app in [app]
 /// (owner, 2026-12-27): the app's own language in its own script is shown as
-/// Know it, and is neither changed nor taught. None with the app in English,
-/// where nothing changes.
-Set<SkillKey> lockedSkills(String code, String app) =>
-    code == app && app != englishCode
+/// Know it, and is neither changed nor taught, English as any other.
+Set<SkillKey> lockedSkills(String code, String app) => code == app
     ? _knownIn(interfaceScripts[app] ?? latinScript).held.toSet()
     : const <SkillKey>{};
 

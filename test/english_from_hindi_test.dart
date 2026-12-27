@@ -1,7 +1,8 @@
 // The app's language, in its own script, is what a learner is taken to know
-// (owner, 2026-12-27). With the app in Hindi or Bengali, English can be
-// learnt and the Latin script is not assumed; with it in any other language,
-// English and the Latin script stay known by default.
+// (owner, 2026-12-27), and is locked, English with the app in English too.
+// With the app in Hindi or Bengali, English can be learnt and the Latin script
+// is not assumed; with it in any other language, English and the Latin script
+// stay known by default.
 
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
@@ -604,52 +605,87 @@ void main() {
     expect(practised, isNot(contains(_writeLatin)));
   });
 
-  testWidgets("setup's languages you know shows the app's language as Well, "
-      'and locked', (tester) async {
-    usePhone(tester, textScale: 1.4);
-    final state = AppState.test(
-      decks: MemoryDeckSource(_english()),
-      settings: SettingsNotifier(),
-    );
-    addTearDown(state.dispose);
-    const gujarati = <SkillKey>[
-      _speak,
-      _hear,
-      SkillKey(SkillKind.read, 'gujarati'),
-      SkillKey(SkillKind.write, 'gujarati'),
-    ];
-    await pumpScreen(
-      tester,
-      OnboardingFlow(
-        startAt: SetupSteps.known,
-        choices: pickerSpokenList,
-        draft: SetupDraft()
-          ..app = 'gu'
-          ..settledApp = 'gu'
-          ..known['gu'] = <String, int>{
-            for (final key in gujarati) key.id: SkillLevel.getBy,
-          },
-      ),
-      state: state,
-    );
-    final text = l10nOf(tester);
-    final shown = levelsSummary(
-      text,
-      LanguageStanding(
-        levels: <SkillKey, int>{
-          for (final key in gujarati) key: SkillLevel.well,
-        },
-      ),
-    );
-    expect(find.text(shown), findsOneWidget);
+  for (final (app, name) in const <(String, String)>[
+    ('gu', 'Gujarati'),
+    ('en', 'English'),
+  ]) {
+    testWidgets("setup's languages you know shows $name, the app's language, "
+        'as Well, and locked', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      final state = AppState.test(
+        decks: MemoryDeckSource(_english()),
+        settings: SettingsNotifier(),
+      );
+      addTearDown(state.dispose);
+      final script = language(app).script;
+      final own = <SkillKey>[
+        _speak,
+        _hear,
+        SkillKey(SkillKind.read, script),
+        SkillKey(SkillKind.write, script),
+      ];
+      await pumpScreen(
+        tester,
+        OnboardingFlow(
+          startAt: SetupSteps.known,
+          choices: pickerSpokenList,
+          draft: SetupDraft()
+            ..app = app
+            ..settledApp = app
+            ..known[app] = <String, int>{
+              for (final key in own) key.id: SkillLevel.getBy,
+            },
+        ),
+        state: state,
+      );
+      final text = l10nOf(tester);
+      final shown = levelsSummary(
+        text,
+        LanguageStanding(
+          levels: <SkillKey, int>{for (final key in own) key: SkillLevel.well},
+        ),
+      );
+      expect(find.text(shown), findsOneWidget);
 
-    await tester.tap(find.byKey(const ValueKey<String>('setup-known-head-gu')));
-    await tester.pumpAndSettle();
+      await tester.tap(find.byKey(ValueKey<String>('setup-known-head-$app')));
+      await tester.pumpAndSettle();
 
-    expect(find.text(text.languagesAppLocked('Gujarati')), findsOneWidget);
-    for (final key in gujarati) {
-      expectLocked(tester, key);
-    }
+      expect(find.text(text.languagesAppLocked(name)), findsOneWidget);
+      for (final key in own) {
+        expectLocked(tester, key);
+      }
+    });
+  }
+
+  test('English taken out and then made the app language asks for no level '
+      'when setup changes the app back', () async {
+    final state = stateWith('gu');
+    await state.load();
+    state.forgetLanguage(language('en'));
+    state.settings.appLocale = const Locale('en');
+
+    final setup = SetupAnswers(state, redo: true)
+      ..begin(pickerSpokenList)
+      ..chooseApp('gu')
+      ..leaveApp();
+
+    expect(setup.needsLevel, isNull);
+  });
+
+  test('an English course picked before the app was changed to English is '
+      'dropped', () async {
+    final (state, setup) = await setUpIn(
+      'hi',
+      draft: SetupDraft()..learn.add('en'),
+    );
+
+    setup
+      ..chooseApp('en')
+      ..leaveApp()
+      ..save();
+
+    expect(state.learningCodes, isNot(contains('en')));
+    expect(state.skillsOf(language('en')), englishKnownByDefault());
   });
 
   testWidgets("setup's summary locks speech and Devanagari for a Hindustani "

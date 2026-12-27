@@ -249,20 +249,26 @@ void main() {
     expect(find.text(text.knownTitleCount(1)), findsOneWidget);
   });
 
-  testWidgets('on its page English is no longer fixed: a lower reading level '
-      'is saved', (tester) async {
-    final state = await pumpLanguages(tester);
+  testWidgets('on its page English is fixed with the app in English, and what '
+      'was saved of it shows again in another app language', (tester) async {
+    final state = learner();
+    const saved = <String, int>{'read:latin': SkillLevel.little};
+    state.settings.setLanguageLevels('en', saved);
+    await pumpLanguages(tester, state: state);
     await openKnown(tester, 'en');
     final en = pickerSpokenList.firstWhere((l) => l.code == 'en');
-    // Known only: Not yet, A little, I get by, Well.
-    await tapStop(tester, 'read:latin', 1, stops: 4);
-    // English is the app's language here, so no lessons move.
-    expect(find.byType(AlertDialog), findsNothing);
-    expect(state.settings.languageLevelsOf('en')?['read:latin'], 1);
+    const read = SkillKey(SkillKind.read, 'latin');
     expect(
-      state.standingOf(en).level(const SkillKey(SkillKind.read, 'latin')),
-      1,
+      find.text(l10n(tester).languagesAppLocked('English')),
+      findsOneWidget,
     );
+    // Known only: Not yet, A little, I get by, Well.
+    await tapStop(tester, 'read:latin', 0, stops: 4);
+    expect(state.settings.languageLevelsOf('en'), saved);
+    expect(state.standingOf(en).level(read), SkillLevel.well);
+
+    state.settings.appLocale = const Locale('gu');
+    expect(state.standingOf(en).level(read), SkillLevel.little);
     expect(tester.takeException(), isNull);
   });
 

@@ -248,16 +248,6 @@ class _KnownCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: <Widget>[
-                    if (setup.draft.autoKnown == code)
-                      Padding(
-                        padding: const EdgeInsetsDirectional.fromSTEB(
-                          6,
-                          0,
-                          6,
-                          8,
-                        ),
-                        child: Text(l10n.setupStartAt, style: muted),
-                      ),
                     SkillSliders(
                       standing: standing,
                       shape: shape,

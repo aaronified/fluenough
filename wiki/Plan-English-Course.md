@@ -180,10 +180,10 @@ Five, about equal, no file in common.
 
 Not part of the deck pull request. Line numbers are main at 0.18.0. One rule
 replaces the fixed English: **the app's language, in its own script, is known
-and locked.** With the app in Hindi or Bengali, English and the Latin script
-are not assumed known. With the app in any other language, which English is not
-yet taught from, both stay known by default, as today, but can be changed. With
-the app in English, behaviour stays as it is today.
+and locked.** With the app in English, that is English and the Latin script.
+With the app in Hindi or Bengali, English and the Latin script are not assumed
+known. With the app in any other language, which English is not yet taught
+from, both stay known by default, as today, but can be changed.
 
 | Where | Change |
 |---|---|
@@ -203,16 +203,19 @@ Tests to change or add are those of `test/english_latin_default_test.dart`,
 `language_levels_app_test.dart`, `languages_page_test.dart` and
 `onboarding_test.dart`, checking behaviour: app in Hindi, a fresh install
 offers English to learn with its alphabet units; saying "I read the Latin
-script" drops them; app in English, nothing changes; the Hindi learner sees
-the Hindi script guide.
+script" drops them; app in English, English and its Latin script are greyed at
+Know it; the Hindi learner sees the Hindi script guide.
 
 As built (decided in the app pull request, the owner can change any of them):
 
 - **The lock** is on the sliders (the language page and its sheet, and setup's
   "Languages I know" and summary) and on setup's pills: speaking, listening and
   the reading and writing of the app's own script are greyed at Know it. What
-  was already saved of those skills is shown as known and not written over.
-  With the app in English the sliders lock nothing.
+  was already saved of those skills is shown as known and not written over, and
+  shows again with the app in another language. This holds for English with the
+  app in English too; the Latin script of another course is not locked.
+- **Setup's app-language card** no longer says "We start at I get by. Tap to
+  change.": nothing on it can be changed.
 - **A course already going** in the language the app is changed to is left as
   it is: the tracks it practises keep their lessons and can be changed. A track
   locks once it is stopped.

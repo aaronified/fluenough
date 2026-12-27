@@ -4,6 +4,8 @@
 /// puts it all back.
 library;
 
+import 'dart:ui' show Locale;
+
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/catalog_set.dart';
 import 'package:fluenough/app/course_explaining.dart';
@@ -162,7 +164,9 @@ void main() {
   });
 
   test('English "Not yet" stays after a relaunch', () {
-    final state = stateWith(before())..migrateLanguages();
+    // With the app in English it could not be said: it is locked.
+    final state = stateWith(before()..appLocale = const Locale('gu'))
+      ..migrateLanguages();
     state.applyStanding(
       en,
       state
@@ -207,7 +211,9 @@ void main() {
   });
 
   test('a language forgotten is in no list, and Undo puts it back', () {
-    final state = stateWith(before())..migrateLanguages();
+    // English can be forgotten only where it is not the app's language.
+    final state = stateWith(before()..appLocale = const Locale('gu'))
+      ..migrateLanguages();
     final undo = state.languageUndo();
     final spoken = state.settings.spokenLanguages;
 

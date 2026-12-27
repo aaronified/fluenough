@@ -3,6 +3,8 @@
 // entry is not Leave, and the sole spoken language sent back to the pool is
 // not left reading.
 
+import 'dart:ui' show Locale;
+
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_downloads.dart';
 import 'package:fluenough/app/downloaded_decks.dart';
@@ -144,8 +146,11 @@ void main() {
       'open', () async {
     final state = AppState.test(
       deckDownloads: HeldDecks(<String>{}),
-      settings: SettingsNotifier(spokenLanguages: const <String>['hi', 'en'])
-        ..scriptsRead = <String, bool>{'hi': true, 'en': true},
+      // With the app in English it could not be taken out: it is locked.
+      settings: SettingsNotifier(
+        appLocale: const Locale('gu'),
+        spokenLanguages: const <String>['hi', 'en'],
+      )..scriptsRead = <String, bool>{'hi': true, 'en': true},
     );
     addTearDown(state.dispose);
     state.forgetLanguage(en);
@@ -240,7 +245,10 @@ void main() {
   test('English left out of everything stays left out, and stays listed while '
       'it is the only language spoken', () {
     final state = AppState.test(
-      settings: SettingsNotifier(spokenLanguages: const <String>['en']),
+      settings: SettingsNotifier(
+        appLocale: const Locale('gu'),
+        spokenLanguages: const <String>['en'],
+      ),
     );
     addTearDown(state.dispose);
     state.applySkills(en, LanguageSkills());

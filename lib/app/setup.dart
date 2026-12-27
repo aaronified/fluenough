@@ -122,7 +122,13 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
           (code == englishCode || !spoken.contains(code))) {
         continue;
       }
-      if (kept == null && !state.listsLanguage(language)) continue;
+      // One taken out of those known keeps an empty entry. The lock shows the
+      // app's language as known all the same, which is not an answer either.
+      if (kept == null &&
+          (!state.listsLanguage(language) ||
+              (settings.languageSkillsOf(code)?.isEmpty ?? false))) {
+        continue;
+      }
       // What was said, not what is shown: a locked skill is laid over it
       // where it is drawn, and never saved over it.
       saved.known[code] = state.savedStandingOf(language).toLevels();
@@ -363,9 +369,8 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
   }
 
   /// Settles what follows from the app language, on leaving step 1: it is
-  /// known well, and in English at "I get by" until said otherwise, and lessons
-  /// follow it unless another language was chosen. Nothing is written for a
-  /// tile only tried.
+  /// known well, and lessons follow it unless another language was chosen.
+  /// Nothing is written for a tile only tried.
   void leaveApp() {
     final app = draft.app;
     if (app == null || app == draft.settledApp) return;
@@ -381,8 +386,7 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     final language = _byCode[app];
     // A course of the app's language in its one script has nothing to teach,
     // unless it was learned before this setup.
-    if (app != englishCode &&
-        language != null &&
+    if (language != null &&
         language.scripts.length < 2 &&
         !before.learn.contains(app) &&
         draft.learn.contains(app)) {
@@ -394,7 +398,7 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
         !held.values.any((level) => level > SkillLevel.notYet)) {
       draft.known[app] = <String, int>{
         for (final key in _spokenAndFirstScript(language))
-          key.id: app == englishCode ? SkillLevel.getBy : SkillLevel.well,
+          key.id: SkillLevel.well,
         ...held,
       };
       draft.removed.remove(app);
