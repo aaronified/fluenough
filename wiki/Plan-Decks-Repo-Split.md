@@ -25,6 +25,7 @@ This reverses the 2026-11-06 choice of a branch over a second repository in [Pla
 - Folder names do not change (`decks/`, `dictionaries/`). The app's one address changes from `.../aaronified/fluenough/decks-live/` to `.../aaronified/fluenough-decks/main/`.
 - The tools (validator, index tool, bots) stay in the code repository. Deck CI puts them together with the decks at run time, as `decks-live` does today.
 - `decks-live` stays in the code repository as a read-only mirror for installed apps, for three months after the release that reads the new address. Then it is frozen. It is never deleted.
+- A frozen branch looks healthy to an old app, so the freeze leaves a notice behind ([After the freeze](#after-the-freeze-on-a-released-app)).
 - The wiki, issues, releases and main's frozen `decks/` do not change.
 
 Defaults, each the owner can change when approving:
@@ -32,6 +33,7 @@ Defaults, each the owner can change when approving:
 | Choice | Default |
 |---|---|
 | Mirror period | Three months after the release that reads the new repository |
+| Telling learners on older apps | A gated deck at the freeze, the release notes and the README |
 | Where deck issues live | This tracker, the code repository's |
 | History | Kept: `decks-live` is pushed as the new `main`, with the same commit ids |
 | A "the decks moved again" field in the index | Not built. The name is chosen, and it would let a downloaded file redirect the app |
@@ -54,7 +56,7 @@ Defaults, each the owner can change when approving:
 | `.github/workflows/` `ci.yml`, `deck-index.yml`, `dictionary-index.yml`, `review-queue.yml` | 4 | 22 KB | New repo, adapted (WP4) |
 | `.github/actions/main-tools/` | 1 | 1 KB | Replaced by a composite action in the code repo (WP1) |
 | `.github/PULL_REQUEST_TEMPLATE.md`, `ISSUE_TEMPLATE/bug_report.md` | 2 | 2 KB | Rewritten in the new repo. The PR template licenses contributions under GPL-3.0, which is wrong for decks: it must say CC BY-SA 4.0 |
-| A stale copy of the app: `lib/`, `test/`, `tools/`, `assets/`, `wiki/`, `fluenough-brand/`, the rest of `docs/`, `.claude/`, `pubspec.yaml` and other root files | about 1,470 | about 22 MB | Not carried forward: deleted in the new repo's first commit (they stay in history). `.claude/skills/build-deck` is replaced by main's current one |
+| A stale copy of the app: `lib/`, `test/`, `tools/`, `assets/`, `wiki/`, `fluenough-brand/`, the rest of `docs/`, `.claude/`, `pubspec.yaml` and other root files | about 1,470 | about 22 MB | Not carried forward: deleted in the new repo's first commit (they stay in history). CI and deck sessions lay the code repo's current tools over the decks instead ([Design](#design)). `.claude/skills/build-deck` is replaced by main's current one |
 
 `main` has no `dictionaries/`. Its `decks/` is a frozen copy (4,193 files, 104.9 MB, 59 languages, index last changed 2026-11-06) and stays as it is.
 
@@ -84,7 +86,7 @@ Found by searching `main` and `decks-live` for the branch name, the raw address 
 | `reviewer-revocation.yml`, `tools/revoke_reviewers.py` | Every 6 hours: reverts a revoked reviewer's merged answers | Same retarget. It reads old commits by id, so history must keep its ids | 3b, 7 |
 | `readme-languages.yml`, `tools/readme_languages.py` | Daily: reads `decks-live`'s index and updates the README on main | Read the new repo's index | 7 |
 | `review-coverage.yml`, `placement-audit-live.yml` | Manual: check out `decks-live` | Check out `aaronified/fluenough-decks` | 7 |
-| `tools/check_main_decks_guard.py`, `check_themes_in_sync.py`, `check_sample_contract.py`, `snapshot_sample_decks.py`, `lib/app/repository_decks.dart` | Name the branch in messages and comments only | Wording | 9 |
+| `tools/check_main_decks_guard.py`, `check_themes_in_sync.py`, `check_sample_contract.py`, `snapshot_sample_decks.py`, `lib/app/repository_decks.dart` | Name the branch in messages and comments only | Wording | 7, 9b |
 
 `roadmap.yml`, `wiki-sync.yml`, `readme-media.yml`, `asr-export.yml` and `tests-only.yml` read nothing from `decks-live`.
 
@@ -97,7 +99,7 @@ Found by searching `main` and `decks-live` for the branch name, the raw address 
 
 ### Documents
 
-`CLAUDE.md`, `AGENTS.md`, `.claude/skills/build-deck/SKILL.md`, `README.md`, the PR template and many wiki pages name `decks-live` (189 files under `wiki/`, `docs/`, `.claude/`, `.github/` and the root, 94 of them deck work queue pages). Update the ones that give instructions (WP9): Contributing, Deck-Format, Deck-Building-Guide, Deck-Tools, Releasing, Review-Bot-Setup, Plan-Decks-Branch (a note), and an ADR that replaces the download address of [ADR-0037](ADR-0037-Decks-Download-From-Main). Queue pages and history stay as written.
+`CLAUDE.md`, `AGENTS.md`, `.claude/skills/build-deck/SKILL.md`, `README.md`, the PR template and many wiki pages name `decks-live` (189 files under `wiki/`, `docs/`, `.claude/`, `.github/` and the root, 94 of them deck work queue pages). Update the ones that give instructions, before step 7 where they say where a deck pull request goes (WP9a) and after the release for the rest (WP9b): Contributing, Deck-Format, Deck-Building-Guide, Deck-Tools, Releasing, Review-Bot-Setup, Plan-Decks-Branch (a note), and an ADR that replaces the download address of [ADR-0037](ADR-0037-Decks-Download-From-Main). Queue pages and history stay as written.
 
 ## Released apps
 
@@ -113,6 +115,17 @@ Checked at all 70 `v*` tags: the address and the index parser in each.
 **Index keys.** Every released parser supports index `version` 1 and at the top level reads only `version`, `languages` and (from v0.10.0) `shared` and `shared_media`; below that, too, it looks entries up by name. A new optional key at version 1 is ignored by all of them. Raising the version would break them all. Up to v0.13.2 one unreadable language entry fails the whole index; from v0.13.3 only that language is dropped. Every release requires file paths that begin `decks/`, so the folder names must stay.
 
 A field in the old index naming the new address would help nobody: released apps ignore it, and new apps do not read the old address. That is why it is not proposed any more.
+
+### After the freeze, on a released app
+
+Nothing in a released app says the decks moved. When the mirror stops, downloads still succeed against the frozen branch, so no error shows and courses just stop improving. The CHANGELOG line of the new release is seen only by someone who has updated, and the check for a new app release is off by default (`_autoUpdateCheck = false`, `lib/app/settings.dart`).
+
+One thing a released app does say: a deck whose `min_app` is newer than the app is not downloaded and is counted in a notice ([ADR-0052](ADR-0052-Minimum-App-Version-In-The-Deck-Index)). The code is in every release that reads `decks-live` that was looked at (v0.9.0, v0.9.4, v0.9.5, v0.10.0, v0.18.0). So the freeze (WP11) adds to `decks-live`:
+
+- one small new deck, listed in `decks/min_app.json` with `min_app` set to the first release with the new address. It must be a new file: `tools/deck_index.py` refuses to gate a file the released app already has;
+- `FROZEN.md` at the root.
+
+Older apps then show "1 new deck needs an app update", with an Update button, under the deck update button on the languages page (in v0.18.0, its Deck updates sheet), and "needs a newer version" on that language's row. It is no pop-up: a learner who never opens those screens sees nothing. It has not been tried. Try it on a v0.18.0 build against a staging index before relying on it. The release notes and the README also say that older versions get no new courses after the freeze date.
 
 ## Secrets, GitHub Apps and branch rules
 
@@ -132,7 +145,7 @@ The new repo needs no other secret: the code repo is public, so its CI reads it 
 
 ### GitHub Apps
 
-- `fluenough-review-bot`: Contents and Pull requests read and write ([Review-Bot-Setup](Review-Bot-Setup)). Install it on `fluenough-decks`. Its token is made for one repository, so the workflows must ask for `owner: aaronified`, `repositories: fluenough-decks`. It reads check results with the workflow's own token; whether that token can read them in another public repository is untested (see Risks).
+- `fluenough-review-bot`: Contents and Pull requests read and write ([Review-Bot-Setup](Review-Bot-Setup)). Install it on `fluenough-decks`. Its token is made for one repository, so the workflows must ask for `owner: aaronified`, `repositories: fluenough-decks`. It reads check results with the workflow's own token (`mail_to_issues.py` passes `GITHUB_TOKEN` as the reader, `RestGitHub.checks()` uses it), and a refused read shows only as "pending", for ever. Whether that token can read another public repository is untested, so WP3a reads checks with the App's token when the decks are elsewhere, and the App gets **Checks: read** (owner step C).
 - Claude GitHub App: needs access to the new repo before a session can push to it.
 
 ### Rulesets
@@ -155,7 +168,7 @@ Repository settings to match: public, head branches deleted on merge, merge, squ
 
 | Branch in the code repo | Last commit | Commits ahead of `decks-live` | State of its files |
 |---|---|---|---|
-| `decks/es-hi-bn` | 2026-12-24 | 6 | 300 files not on `decks-live` (work in progress) |
+| `decks/es-hi-bn` | 2026-12-24 | 6 | 376 files not on `decks-live` (188 each in `decks/es/hi` and `decks/es/bn`; work in progress). Count commit by commit: the compare view stops at 300 |
 | `decks/tlh-a1-wave1` | 2026-12-12 | 1 | 42 files not on `decks-live`; PR #2049 closed unmerged |
 | `decks/el-b1-wave2` | 2026-12-13 | 15 | 13 files identical now, 66 differ |
 | `decks/ml-phonetics-wave1` | 2026-11-23 | 29 | 84 identical, 80 differ |
@@ -179,32 +192,44 @@ Today `decks-live` checks itself out and lays main's `tools/`, `assets/`, `test/
 A composite action in the code repo, `.github/actions/compose-decks/`, does it in this order (a checkout to the workspace root empties the workspace, so it must come first):
 
 1. Check out `aaronified/fluenough` at the input `tools-ref` (default `main`) into the root. Input `fetch-depth` (0 for the index and release-reader jobs, with `filter: blob:none`).
-2. Check out the calling repository into `_decks/`, with the input `token` (the default workflow token in CI, `ADMIN_TOKEN` in jobs that commit).
+2. Check out the calling repository into `_decks/`, with the inputs `token` (the default workflow token in CI, `ADMIN_TOKEN` in jobs that commit) and `ref` (empty by default, so CI gets the pull request). The three index jobs pass `ref: main`, as they pass `ref: decks-live` today: without it a run that waited in the queue builds from the commit that started it, without the earlier run's index commit, and its rebase can conflict.
 3. Remove `decks/`, `dictionaries/`, `review-answers/` and `docs/review-queue/` from the root, then copy the four from `_decks/`.
 
 Each deck workflow then replaces its `checkout` and `main-tools` steps with `uses: aaronified/fluenough/.github/actions/compose-decks@main`; every other step stays. A job that commits copies the one generated file back into `_decks/` and commits there. Job names, and so the two required checks, do not change. A pull request's own `tools/` files are never copied, so a deck pull request cannot change the tools that judge it.
 
 Rejected: a git submodule (every validator change needs a pin bump) and publishing the tools as a package (more to run).
 
+### Tools for deck sessions
+
+The new repo holds no tools, and the tools read the decks beside them. `validate_decks.py --next-id <lang>`, step 2 of the deck skill, run in a code checkout would read main's frozen `decks/` and hand out ids already used. CI catches a clash with a card that exists, not the reuse of a deleted card's permanent id.
+
+So a script in the code repo, `tools/lay_tools.py <decks checkout>` (WP1), lays `tools/`, `assets/`, `test/` and `lib/` over a decks checkout, the folders `main-tools` lays today. The new repo ignores them, so they are never committed. Builders run every tool from the decks checkout, and the deck skill and both repositories' agent rules say so (WP5, WP9a). The bot uses the same script (WP3a). The rule that no agent runs tests or the validator locally stands.
+
 ### The mirror
 
 A workflow in the code repo pulls, so it needs no new secret.
 
-- `.github/workflows/decks-mirror.yml`: hourly and by hand. `MIRROR_UNTIL` in the file is a date; empty or past means "do nothing".
+- `.github/workflows/decks-mirror.yml`: hourly and by hand. `MIRROR_UNTIL` in the file is a date; empty means "do nothing", and after the date nothing more is mirrored.
 - It reads the new repo's `main` commit id. If the newest mirror commit on `decks-live` already names it, it stops without downloading anything.
-- Otherwise `tools/decks_mirror.py` replaces `decks/`, `dictionaries/`, `review-answers/` and `docs/review-queue/` on `decks-live` with the new repo's, commits "Mirror aaronified/fluenough-decks@<id>" and pushes with `ADMIN_TOKEN`.
-- It refuses, and the run fails, when either index is missing or has an unknown format (`decks/index.json` `version` 1, `dictionaries/index.json` `format` 1), or when more than 200 files would be deleted. A run by hand can raise that limit.
+- Otherwise `tools/decks_mirror.py` replaces `decks/`, `dictionaries/`, `review-answers/` and `docs/review-queue/` on `decks-live` with the new repo's, commits "Mirror aaronified/fluenough-decks@<id>" and pushes with `ADMIN_TOKEN`. It moves git trees, not checked-out files, so no line-ending rule can change a byte.
+- **It waits for the index.** Between a merge and the index commit the files are new and the index is old (the last 40 `Deck index` runs took up to 31 minutes). So every entry with a `path` and a `sha256` in either index, shared files, media, fonts and dictionary packs among them, must match the file's size and hash. On a mismatch the run does nothing. It fails when the new `main` has moved and nothing has been mirrored for 24 hours.
+- **It refuses to overwrite.** The run fails when one of the four folders on `decks-live` differs from what the last mirror commit wrote. Before the first one, it compares with `MIRROR_SEED`, the commit of step 3; a later `MIRROR_SEED` wins, for a restart after going back.
+- It fails when either index is missing or has an unknown format (`decks/index.json` `version` 1, `dictionaries/index.json` `format` 1), or when more than 1,500 files would be deleted: the largest language folder has 1,117, the Finnish pack 240. A run by hand can raise that limit.
+- A date that has passed, with no `FROZEN.md` on `decks-live`, fails the run, so a late release does not stop old apps in silence.
+- A failed run opens an issue in the code repo, unless one is open already (`issues: write`). That is what the owner and sessions watch.
 - It never touches `.github/`.
 
 **Keeps it going:** the schedule on `main`, a valid `ADMIN_TOKEN` whose owner can bypass `decks-live`'s rules, and the workflow left enabled.
 
 **Stops it:** `MIRROR_UNTIL` passing, someone disabling the workflow, the token expiring or being revoked, a ruleset change, or GitHub switching schedules off in a repository with no activity (not verified; the code repo is busy).
 
-After the first mirror commit, nothing is merged into `decks-live`'s data folders: the mirror would overwrite it. NC languages are not added to the new repo until the mirror has stopped, so nothing needs filtering.
+From step 7, `decks-live` takes no deck change: its Deck CI fails a pull request that touches one of the four folders (`tools/check_decks_moved.py`, laid over by `main-tools`), with a message naming the new repository. NC languages are not added to the new repo until the mirror has stopped, so nothing needs filtering.
 
 ### Bots
 
-Two settings, read by the tools, both defaulting to today's behaviour: `DECKS_REPOSITORY` (default: the workflow's own repository) and `DECKS_BRANCH` (default `decks-live`). Issues always go to `GITHUB_REPOSITORY`. When the two repositories differ, `LocalGit` in `tools/review_bot.py` clones the decks repo into its work folder, makes its worktrees from that clone, and copies `tools/`, `assets/` and the sample deck in from the code checkout; only `decks/` and `review-answers/` are ever committed. The cut-over sets the two values in the workflow files, so undoing it is a single revert.
+Two settings, read by the tools, both defaulting to today's behaviour: `DECKS_REPOSITORY` (default: the workflow's own repository) and `DECKS_BRANCH` (default `decks-live`). Issues always go to `GITHUB_REPOSITORY`. When the two repositories differ, `LocalGit` in `tools/review_bot.py` clones the decks repo into its work folder, makes its worktrees from that clone, and lays the tools over each from the code checkout with the WP1 script; only `decks/` and `review-answers/` are ever committed. The cut-over sets the two values in the workflow files. Undoing it is not a lone revert while the mirror runs ([Going back](#going-back)).
+
+When the two repositories differ, check runs are read with the App's token. `revoke_reviewers.py` gets a `--check` flag that reaches GitHub (finds the repository, lists the agreement pull requests, writes nothing), because with an empty denylist it exits before touching any repository.
 
 ### The app
 
@@ -212,27 +237,50 @@ Two settings, read by the tools, both defaulting to today's behaviour: `DECKS_RE
 
 ## Cut-over runbook
 
-Steps 1 to 11 are in order. Each has a check and a way back. "Owner" steps are written out in the next section.
+Steps 1 to 11 are in order. Each has a check and a way back. Ways back are taken in reverse order, from the latest step reached: each assumes the later steps are already undone. "Owner" steps are written out in [their own section](#what-only-the-owner-can-do).
 
 **Before the day.** Release 0.19.0 is out, this plan is approved, and WP1, WP2, WP3a and WP3b are merged. They change nothing yet. Check: main's CI is green, and a manual mirror run says it has nothing to do. Roll back: revert.
 
 | # | Step | Check | Roll back |
 |---|---|---|---|
-| 1 | Owner: create the empty repo, give Claude access, install the review bot, add `ADMIN_TOKEN` (A to D below) | `gh api repos/aaronified/fluenough-decks --jq .visibility` says `public`; a session with the repo added can push | Delete the new repo |
-| 2 | Freeze. Start no deck session, merge nothing into `decks-live`. Owner: disable "Feedback mail to issues" and "Reviewer revocation" (E) | `gh api 'repos/aaronified/fluenough/pulls?state=open&base=decks-live' --jq length` is 0; both workflows show disabled; note `decks-live`'s commit id | Enable the two workflows |
-| 3 | Push the history (commands in F) | New `main`'s commit id equals the noted one; `gh api repos/aaronified/fluenough-decks/tags --jq length` is 0 | Delete and recreate the repo |
+| 1 | Owner: create the empty repo, give Claude access, install the review bot and add its Checks permission, add `ADMIN_TOKEN` (A to D below). Push nothing: a test push could set the default branch or block step 3 | `gh api repos/aaronified/fluenough-decks --jq .visibility` says `public`; a session has the repo added with push access | Delete the new repo |
+| 2 | Freeze. Start no deck session, merge nothing into `decks-live`. Owner: disable "Feedback mail to issues" and "Reviewer revocation" (E). Bug reports then wait in Gmail until step 9 | The [freeze checks](#freeze-checks) all pass; note `decks-live`'s commit id | Enable the two workflows |
+| 3 | Push the history (commands in F). This is also the push test | New `main`'s commit id equals the noted one; `gh api repos/aaronified/fluenough-decks --jq .default_branch` says `main`; `gh api repos/aaronified/fluenough-decks/tags --jq length` is 0 | Delete and recreate the repo |
 | 4 | WP4 and WP5 on the new `main` (before the rulesets): new workflows, front matter, stale app files deleted | Run "Deck CI" by hand: all jobs green. Run the three index workflows by hand: **none commits anything**, so the new set-up builds the same bytes. The `decks` and `dictionaries` tree ids equal those of step 3 | Revert the commit |
 | 5 | Owner: add the three rulesets (G) | `gh api repos/aaronified/fluenough-decks/rulesets` lists three | Disable them |
 | 6 | One small real deck pull request in the new repo | Both required checks report; after the merge "Deck index" commits (the token bypasses the rules); the raw `decks/index.json` shows the new hash | Revert the pull request |
-| 7 | Merge WP6 into `decks-live`: its four workflows lose their `push` triggers | The merge starts no run on `decks-live` | Revert (an ordinary pull request) |
-| 8 | Start the mirror: set `MIRROR_UNTIL` to a date past the expected release plus three months, then run it by hand | `decks-live`'s `decks` and `dictionaries` tree ids equal the new `main`'s | Empty `MIRROR_UNTIL`. Deck work can go back to `decks-live`, which holds everything merged in the new repo so far |
-| 9 | Merge WP7 (bots and jobs); owner enables the two workflows | Run both by hand: green, and the App token step succeeds. "README languages" run by hand changes nothing unexpected. The next real review mail opens its pull request in the new repo | Revert WP7 |
+| 7 | Close `decks-live` to deck work: push WP9a (the instructions) to main, then merge WP6 into `decks-live`: its four workflows lose their `push` triggers, and Deck CI refuses deck changes | WP6's own pull request is green; the merge starts no run on `decks-live` | Revert both |
+| 8 | Start the mirror: set `MIRROR_SEED` to the step 3 commit and `MIRROR_UNTIL` to a date past the expected release plus three months, then run it by hand | The run says it mirrored; `decks-live`'s `decks` and `dictionaries` tree ids equal the new `main`'s | [Going back](#going-back) |
+| 9 | Merge WP7 (bots and jobs); owner enables the two workflows | Mail run by hand: green, and the App token step succeeds. Revocation run by hand with `check`: it reaches the new repo. "README languages" run by hand changes nothing unexpected. The next real review mail opens its pull request in the new repo, and its checks go from pending to passed | [Going back](#going-back) |
 | 10 | Merge WP8 (the app's address). The web app moves at once | "Web" smoke test and `App: live downloads` green; the web app's requests go to `fluenough-decks` | Revert WP8: the web app redeploys on the old address, which the mirror keeps current |
 | 11 | Owner: run the Release workflow. Then set `MIRROR_UNTIL` to that day plus three months | The release's live downloads test passes; a phone on the new version downloads a course and a dictionary | **Point of no return.** Only another release could move installed apps again, with the mirror turned round |
 
-Deck work restarts in the new repo after step 9. Then WP9 (documents) and WP10 (branches), and close #1677.
+Deck work restarts in the new repo after step 9. Then WP9b (documents) and WP10 (branches), and close #1677.
 
-**When `MIRROR_UNTIL` passes** the mirror stops by itself. Add one last commit to `decks-live` (a README note that it is frozen), leave the branch, and check that its raw `decks/index.json` still answers.
+**When `MIRROR_UNTIL` passes** the mirror stops by itself. Then WP11: from a branch named `decks-freeze`, which the refusal in Deck CI lets through, open one pull request to `decks-live` with the gated deck and `FROZEN.md`, run `Deck index` there by hand, and check that the raw `decks/index.json` answers and lists the deck with its `min_app`. Leave the branch.
+
+### Freeze checks
+
+All on the code repository. On 2026-12-27 the first four held (the only two review bot pull requests ever opened are merged).
+
+- No open pull request against `decks-live`: `gh api 'repos/aaronified/fluenough/pulls?state=open&base=decks-live' --jq length` is 0.
+- No `Deck index`, `Dictionary index` or `Review queue` run queued or running: `gh api 'repos/aaronified/fluenough/actions/runs?branch=decks-live&per_page=30' --jq '[.workflow_runs[]|select(.status!="completed")]|length'` is 0.
+- No open review or questions issue: `gh api 'repos/aaronified/fluenough/issues?state=open&labels=from-app,review' --jq length` and the same with `questions` are 0.
+- No review bot pull request closed without merge, the agreement ones (`review-bot/apply/`) above all. The bot looks only in the new repo after the move, so it would open and merge again what the owner closed: `gh api --paginate 'repos/aaronified/fluenough/pulls?state=closed&base=decks-live' --jq '.[]|select((.head.ref|startswith("review-bot/")) and .merged_at==null)|.number'` prints nothing. If it prints one, `find_pr` must also look in the code repo before step 9.
+- Both disabled workflows show disabled, and no run of them is still going.
+
+### Going back
+
+**From step 8.** Emptying `MIRROR_UNTIL` alone is not enough: after step 7 nothing regenerates an index on `decks-live`, so a deck merged there would not be offered, and anyone downloading a changed course would be refused it. In this order:
+
+1. Merge nothing more into the new repo; let its index runs finish. Run the mirror once more and compare the tree ids, so `decks-live` holds everything merged.
+2. Empty `MIRROR_UNTIL`.
+3. Revert WP6 and WP9a.
+4. Run `Deck index`, `Dictionary index` and `Review queue` on `decks-live` by hand; each should commit nothing.
+
+Only then does deck work restart on `decks-live`. To start the mirror again later, first carry into the new repo what was merged on `decks-live`, then set `MIRROR_SEED` to that commit.
+
+**From step 9.** Disable both workflows. The default is to fix the fault and leave the bots on the new repo. Never point them back at `decks-live` while the mirror runs: what they merged there would not reach the new repo, the mirror would stop on it or overwrite it, and the mail, already labelled done, is never processed again. To go back altogether: go back from step 8 in full, then revert WP7, then enable.
 
 Where tree ids are compared, `gh api repos/{owner}/{repo}/git/trees/{branch}` lists each folder's id.
 
@@ -244,7 +292,7 @@ Where tree ids are compared, `gh api repos/{owner}/{repo}/git/trees/{branch}` li
 2. Owner `aaronified`, name `fluenough-decks`, visibility **Public**.
 3. Add no README, no `.gitignore`, no licence: anything here makes the history push fail.
 4. Click **Create repository**.
-5. In the new repo, **Settings > General > Features**: untick **Issues** and **Wikis**.
+5. In the new repo, **Settings > General > Features**: untick **Wikis**. Leave **Issues** on: revocation lists pull requests through the issues address (`revoke_reviewers.py`), and the issue template page that points to this tracker needs it.
 6. **Settings > General > Pull Requests**: tick **Automatically delete head branches**.
 
 **B. Give Claude access**
@@ -257,6 +305,7 @@ Where tree ids are compared, `gh api repos/{owner}/{repo}/git/trees/{branch}` li
 
 1. GitHub **Settings > Developer settings > GitHub Apps > fluenough-review-bot > Edit > Install App**.
 2. Click the gear beside `aaronified`, add `fluenough-decks` under **Repository access**, save.
+3. Back in the App's **Permissions & events > Repository permissions**, set **Checks** to **Read-only**, save, and accept the new permission on the installation (GitHub asks by email and on the installations page).
 
 **D. The token for the new repo**
 
@@ -299,17 +348,19 @@ Size: S under 100 changed lines, M 100 to 300, L over 300 (estimates). Each pull
 
 | WP | Repo | What | Files | Size | Coder | Needs |
 |---|---|---|---|---|---|---|
-| 1 | code | Composite action that puts code and decks together | `.github/actions/compose-decks/action.yml` (new) | S | Haiku | approval |
-| 2 | code | The mirror, inert while `MIRROR_UNTIL` is empty; tests on two temporary repositories: copies, deletes, refuses | `.github/workflows/decks-mirror.yml`, `tools/decks_mirror.py`, `tools/test_decks_mirror.py` (new) | M | Sonnet | approval |
-| 3a | code | The bot takes `DECKS_REPOSITORY` and `DECKS_BRANCH`, and clones the decks repo when it is another one; defaults unchanged | `tools/review_bot.py`, `tools/test_review_bot.py` | M | Sonnet | approval |
-| 3b | code | Mail, issue closing and revocation take the same two settings; issues stay here, pull requests are read and written there; any pull request number written into an issue also names its repository | `tools/mail_to_issues.py`, `close_review_issues.py`, `revoke_reviewers.py` and their tests | M | Sonnet | WP3a |
-| 4 | decks | Workflows on the composite action; branch filters `main`; third-party actions pinned by commit; delete the stale app copy and `main-tools` | `.github/workflows/{ci,deck-index,dictionary-index,review-queue}.yml`; deletions | M | Sonnet | WP1, step 3 |
-| 5 | decks | Front matter: licences (below), README, templates (issue template points to this tracker), agent rules, deck skill | `README.md`, `LICENSE`, `LICENCES.md`, `.github/PULL_REQUEST_TEMPLATE.md`, `.github/ISSUE_TEMPLATE/config.yml`, `CLAUDE.md`, `AGENTS.md`, `.claude/skills/build-deck/SKILL.md`, `.gitignore` | M | Sonnet | step 3 |
-| 6 | code (`decks-live`) | Remove the `push` triggers; a README line saying where the decks went | `.github/workflows/{ci,deck-index,dictionary-index,review-queue}.yml`, `README.md` | S | Haiku | step 6 |
-| 7 | code | Point bots and jobs at the new repo; App token with `owner` and `repositories`; drop `workflow_run` | `.github/workflows/{feedback-mail,reviewer-revocation,readme-languages,review-coverage,placement-audit-live}.yml` | S | Sonnet | WP3b, step 8 |
+| 1 | code | Composite action that puts code and decks together; the script that lays the tools over a decks checkout | `.github/actions/compose-decks/action.yml`, `tools/lay_tools.py` and its test (new) | S | Haiku | approval |
+| 2 | code | The mirror, inert while `MIRROR_UNTIL` is empty; tests on temporary repositories: copies, deletes, waits on an index that does not match, refuses a changed `decks-live`, fails past the date without `FROZEN.md`. The guard that refuses deck changes on `decks-live`, with its test | `.github/workflows/decks-mirror.yml`, `tools/decks_mirror.py`, `tools/test_decks_mirror.py`, `tools/check_decks_moved.py`, `tools/test_check_decks_moved.py` (new) | M | Sonnet | approval |
+| 3a | code | The bot takes `DECKS_REPOSITORY` and `DECKS_BRANCH`, clones the decks repo when it is another one, lays the tools with the WP1 script and then reads check runs with the App's token; defaults unchanged | `tools/review_bot.py`, `tools/test_review_bot.py` | M | Sonnet | WP1 |
+| 3b | code | Mail, issue closing and revocation take the same two settings; issues stay here, pull requests are read and written there; any pull request number written into an issue also names its repository; revocation gets `--check` | `tools/mail_to_issues.py`, `close_review_issues.py`, `revoke_reviewers.py` and their tests | M | Sonnet | WP3a |
+| 4 | decks | Workflows on the composite action, the index jobs with `ref: main`; branch filters `main`; third-party actions pinned by commit; delete the stale app copy and `main-tools` | `.github/workflows/{ci,deck-index,dictionary-index,review-queue}.yml`; deletions | M | Sonnet | WP1, step 3 |
+| 5 | decks | Front matter: licences (below), README, templates (issue template points to this tracker), agent rules and deck skill (both name the WP1 script), `.gitignore` for the laid-over folders | `README.md`, `LICENSE`, `LICENCES.md`, `.github/PULL_REQUEST_TEMPLATE.md`, `.github/ISSUE_TEMPLATE/config.yml`, `CLAUDE.md`, `AGENTS.md`, `.claude/skills/build-deck/SKILL.md`, `.gitignore` | M | Sonnet | step 3 |
+| 6 | code (`decks-live`) | Remove the `push` triggers; the "Validate decks" job runs the WP2 guard on pull requests (`fetch-depth: 2`), except from `decks-freeze`; a README line saying where the decks went | `.github/workflows/{ci,deck-index,dictionary-index,review-queue}.yml`, `README.md` | S | Haiku | WP2, step 6 |
+| 7 | code | Point bots and jobs at the new repo; App token with `owner` and `repositories`; drop `workflow_run`; a `check` input for revocation; the main decks guard names the new repo | `.github/workflows/{feedback-mail,reviewer-revocation,readme-languages,review-coverage,placement-audit-live}.yml`, `tools/check_main_decks_guard.py` | S | Sonnet | WP3b, step 8 |
 | 8 | code | The app's address and its test; README sentence; CHANGELOG line | `lib/core/decks/deck_fetch.dart`, `test/deck_downloads_test.dart`, comments in `test/dictionary_packs_test.dart`, `test/support/dictionary_fixture.dart`, `pubspec.yaml`, `README.md`, `.github/PULL_REQUEST_TEMPLATE.md`, `CHANGELOG.md` | S | Haiku | step 9 |
-| 9 | code | Rules, skill, wiki, the new ADR, messages in the check tools | `CLAUDE.md`, `AGENTS.md`, `.claude/skills/build-deck/SKILL.md`; `wiki/` `Contributing`, `Deck-Format`, `Deck-Building-Guide`, `Deck-Tools`, `Releasing`, `Review-Bot-Setup`, `Plan-Decks-Branch`, the next free ADR; `tools/check_main_decks_guard.py`, `check_themes_in_sync.py`, `check_sample_contract.py`, `snapshot_sample_decks.py`, `lib/app/repository_decks.dart` | M | Sonnet | step 11 |
+| 9a | code | The instructions that say where a deck pull request goes, pushed straight to main (documents only) | `CLAUDE.md`, `AGENTS.md`, `.claude/skills/build-deck/SKILL.md`, `.github/PULL_REQUEST_TEMPLATE.md` | S | Sonnet | step 6 |
+| 9b | code | Wiki, the new ADR, messages in the check tools | `wiki/` `Contributing`, `Deck-Format`, `Deck-Building-Guide`, `Deck-Tools`, `Releasing`, `Review-Bot-Setup`, `Plan-Decks-Branch`, the next free ADR; `tools/check_themes_in_sync.py`, `check_sample_contract.py`, `snapshot_sample_decks.py`, `lib/app/repository_decks.dart` | M | Sonnet | step 11 |
 | 10 | decks | Carry over the wanted branches; list the rest for the owner | none (git) | S | Sonnet | step 6 |
+| 11 | code (`decks-live`) | The freeze: the gated deck, its `min_app` entry, `FROZEN.md`; the notice tried on a v0.18.0 build first | `decks/<lang>/`, `decks/min_app.json`, `FROZEN.md` | S | Sonnet | `MIRROR_UNTIL` passed |
 
 ### Licences in the new repo (WP5)
 
@@ -321,11 +372,12 @@ Size: S under 100 changed lines, M 100 to 300, L over 300 (estimates). Each pull
 | Risk | What happens | What holds it |
 |---|---|---|
 | The address change merges too early | The web app and every code pull request (`App: live downloads`) depend on a repo that is not ready | It is step 10, after a trial merge and a running mirror |
-| The mirror stops unnoticed (token expired, workflow disabled) | Old apps keep stale decks | Check the token's expiry at step D6; the run fails loudly when a push is refused |
-| The mirror copies an emptied or broken tree | Every old app gets it | The index and deletion guards; a revert on the new repo mirrors back |
-| Two places take deck changes during the move | Work is lost or overwritten | Freeze (step 2); after step 8 only the new repo is written to |
+| The mirror stops unnoticed (token expired, workflow disabled, date passed) | Old apps keep stale decks | Check the token's expiry at step D6; a failed run opens an issue. A disabled workflow raises nothing |
+| The mirror copies an emptied or broken tree | Every old app gets it | The index, hash and deletion guards; a revert on the new repo mirrors back |
+| Two places take deck changes during the move | Work is lost or overwritten | Freeze (step 2); the instructions and Deck CI move at step 7; the mirror refuses a changed `decks-live` |
+| Old apps freeze without a word | Courses stop improving and the learner does not know why | The gated deck (WP11), release notes, README. Learners who do not open the Deck updates sheet still see nothing |
 | The new repo is renamed or deleted later | Released apps lose their decks for good. Whether raw addresses follow a rename is not verified, so assume not | Treat the name as permanent |
-| The bot cannot read check results across repositories | Bot pull requests stay "pending" and never merge | Seen at step 9 with the first mail; fix by giving the App "Checks: read" |
+| The bot cannot read check results across repositories | Bot pull requests stay "pending" and never merge | WP3a reads them with the App's token; owner step C3; checked at step 9 with the first mail |
 | The history push is refused | Cut-over stalls at step 3 | Owner step F. The whole code repo is about 558 MB on GitHub, so this branch's history is smaller |
 | A change to the tools or the composite action on main | Deck CI changes at once, as today | Try such changes with a manual Deck CI run |
 | The composed workspace behaves differently from today's overlay | A deck check fails or passes wrongly | Step 4: all green and no index commit, before anything points at the new repo |
@@ -334,7 +386,7 @@ Size: S under 100 changed lines, M 100 to 300, L over 300 (estimates). Each pull
 
 ## Decisions for the owner
 
-None blocks the move: approve this plan, and change any default in [The move in one page](#the-move-in-one-page) if wanted.
+None blocks the move: approve this plan, and change any default in [The move in one page](#the-move-in-one-page) if wanted. Approving it accepts that a learner on an older app learns of the freeze only from the quiet notice, the release notes or the README.
 
 One has no sensible default, and belongs to the later NC step only: whether the Play build with paid cosmetics ([#1103](https://github.com/aaronified/fluenough/issues/1103)) may offer NC courses. NC forbids commercial use, and a paid app that offers NC content may count; this is a legal judgement.
 
@@ -360,14 +412,14 @@ Packages, in order: validator rule and tests; index `license` key; app licence d
 
 ## What was checked, and what was not
 
-Checked: the branch trees and sizes (`git ls-tree`); the workflows and tools on both branches (read, not run); the app address and index parser at every release tag (`gh api`); rulesets, open pull requests, branches, repository settings and the workflow list (`gh api`); the mail and revocation history.
+Checked: the branch trees and sizes (`git ls-tree`); the workflows and tools on both branches (read, not run); the app address and index parser at every release tag (`gh api`); rulesets, open pull requests, branches, repository settings and the workflow list (`gh api`); the mail and revocation history; on `decks-live`, all 31,597 index entries with a `path` and a `sha256` match their files (hashed from git, 2026-12-27), so the mirror's index check passes on today's data; the run times of the index workflows; the gated-deck notice's code at v0.9.0, v0.9.4, v0.9.5, v0.10.0 and v0.18.0.
 
 Not checked:
 
 - Secrets, variables, deploy keys, Actions permissions, Pages settings, collaborators and App permissions: the session's proxy refuses those reads. Token expiry dates are unknown.
 - Which App is 5870201.
 - GitHub's own behaviour: when schedules are suspended, whether raw addresses follow a rename, push size limits, whether one repository's workflow token reads another's check results, how `create-github-app-token` scopes its token, and the exact names in the GitHub settings screens. `docs.github.com` is outside the session's allowed network.
-- Nothing was run: no tests, validator, index tool or workflow. The composed workspace and the history push are untested.
+- Nothing was run: no tests, validator, index tool or workflow. The composed workspace, the laid-over tools, the history push and the gated-deck notice on an old build are untested.
 - The clone size of the new repo.
 
 See also: [Plan-Decks-Branch](Plan-Decks-Branch) · [Plan-Deck-Owned-Data](Plan-Deck-Owned-Data) · [Licence](Licence) · [ADR-0040](ADR-0040-Decks-Are-Cc-By-Sa) · [Deck-Licences-and-Quoted-Books](Deck-Licences-and-Quoted-Books) · [Owner-Decisions-History](Owner-Decisions-History) · [Plans Index](Plans-Index)
