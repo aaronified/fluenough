@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Language names stay whole on the top bar.** If you change your text size while the app is open, the name at the top is no longer cut short.
+
 ## [0.18.0] - 2026-12-26
 
 ### Changed

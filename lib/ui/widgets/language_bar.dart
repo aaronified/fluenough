@@ -363,20 +363,24 @@ class _LanguageBarState extends State<LanguageBar>
     super.dispose();
   }
 
-  /// The interface language the grown pill was measured in.
+  /// The interface language and text size the grown pill was measured in.
   Locale? _locale;
+  TextScaler? _textScaler;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     final locale = Localizations.localeOf(context);
-    if (_locale != null && _locale != locale) {
-      // The name is another word now: measure the grown pill again.
+    final textScaler = MediaQuery.textScalerOf(context);
+    if (_locale != null && (_locale != locale || _textScaler != textScaler)) {
+      // The name is another word now, or drawn at another size: measure the
+      // grown pill again.
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) _regrow(animate: false);
       });
     }
     _locale = locale;
+    _textScaler = textScaler;
   }
 
   bool get _onProgress => widget.screen == LanguageBarScreen.progress;
