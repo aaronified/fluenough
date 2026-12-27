@@ -301,6 +301,7 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1214](https://github.com/aaronified/fluenough/issues/1214) Language: Aramaic (Imperial): full deck format
 - [#1215](https://github.com/aaronified/fluenough/issues/1215) Language: Ashokan Prakrit: full deck format
 - [#2017](https://github.com/aaronified/fluenough/issues/2017) Languages complete: resource-limited or at B1 (nothing more to add)
+- [#2607](https://github.com/aaronified/fluenough/issues/2607) English course: facts file (en-facts.yaml) in Hindi and Bengali
 
 ## Plans
 

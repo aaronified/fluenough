@@ -140,7 +140,9 @@ Each is a grammar core (`kind: "grammar"`, a `pattern` with `slots` and
 layers (`pattern`: `name`, `slot_name`, `slots`, `entries`, `notes`), and a
 sentences deck (`pos: "phrase"`, 16 cards, each with a note and two
 `confusables` with a `why`). Only words the path has taught by that unit.
-Slots and keys are permanent.
+Slots and keys are permanent. As built (#2605), some sentences of the
+present-simple, question-forms, negation and sound units still use words the
+path teaches later.
 
 | Unit | Sentence ids | Slots | Rows |
 |---|---|---|---|
@@ -154,7 +156,7 @@ Slots and keys are permanent.
 
 - **`en-sound-differences`** (`kind: "grammar"`, slots `first` and `second`,
   as `af-sound-differences`): pairs Hindi and Bengali speakers merge: vet/wet,
-  fan/pan, zip/gyp, sip/ship, ship/sheep, full/fool, bed/bad, cot/caught,
+  fan/pan, zest/jest, sip/ship, ship/sheep, full/fool, bed/bad, cot/caught,
   tin/thin, den/then, and school (no vowel before sk). Plus
   `en-sound-differences-sentences` (en-4801, 16 sentences).
 - **`en-sounds`** (`kind: "sounds"`): contrasts `v-w`, `p-f`, `z-j`, `s-sh`,
