@@ -743,7 +743,9 @@ class _LanguagePageState extends State<LanguagePage>
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final key = SkillKey.parse(clash.skill);
-    if (key == null) return const <Widget>[];
+    // A check finds how much of the language is known, never how well its
+    // letters are, so Read and Write are never offered.
+    if (key == null || key.kind.isScript) return const <Widget>[];
     final ink = scheme.onSecondaryContainer;
     return <Widget>[
       Material(
