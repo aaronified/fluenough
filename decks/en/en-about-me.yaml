@@ -1,0 +1,89 @@
+# English words for talking about yourself: name, age, live, from, student,
+# language and country. IPA: the Received Pronunciation forms of the words'
+# English Wiktionary entries; live is the verb (lɪv), not the adjective (laɪv).
+schema: 1
+id: "en-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-0601"
+    target: "name"
+    ipa: "neɪm"
+    pos: "noun"
+    tags: ["about"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "What is your name?", ipa: "wɒt ɪz jɔː neɪm", bases: [{ word: "What", base: "what" }, { word: "is", base: "be" }, { word: "your", base: "you" }, { word: "name", base: "name" }] }
+      - { target: "Nice name.", ipa: "naɪs neɪm", bases: [{ word: "Nice", base: "nice" }, { word: "name", base: "name" }] }
+  - id: "en-0602"
+    target: "age"
+    ipa: "eɪdʒ"
+    pos: "noun"
+    tags: ["about"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "What is your age?", ipa: "wɒt ɪz jɔː eɪdʒ", bases: [{ word: "What", base: "what" }, { word: "is", base: "be" }, { word: "your", base: "you" }, { word: "age", base: "age" }] }
+      - { target: "My age is twelve.", ipa: "maɪ eɪdʒ ɪz twɛlv", bases: [{ word: "My", base: "my" }, { word: "age", base: "age" }, { word: "is", base: "be" }, { word: "twelve", base: "twelve" }] }
+  - id: "en-0603"
+    target: "live"
+    ipa: "lɪv"
+    pos: "verb"
+    tags: ["about"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I live here.", ipa: "aɪ lɪv hɪə", bases: [{ word: "I", base: "I" }, { word: "live", base: "live" }, { word: "here", base: "here" }] }
+      - { target: "Where do you live?", ipa: "wɛə duː juː lɪv", bases: [{ word: "Where", base: "where" }, { word: "do", base: "do" }, { word: "you", base: "you" }, { word: "live", base: "live" }] }
+  - id: "en-0604"
+    target: "from"
+    ipa: "frɒm"
+    pos: "other"
+    tags: ["about"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am from here.", ipa: "aɪ æm frɒm hɪə", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "from", base: "from" }, { word: "here", base: "here" }] }
+      - { target: "Where are you from?", ipa: "wɛə ɑː juː frɒm", bases: [{ word: "Where", base: "where" }, { word: "are", base: "be" }, { word: "you", base: "you" }, { word: "from", base: "from" }] }
+  - id: "en-0605"
+    target: "student"
+    ipa: "ˈstjuːdn̩t"
+    pos: "noun"
+    tags: ["about"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am a student.", ipa: "aɪ æm ə ˈstjuːdn̩t", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "a", base: "a" }, { word: "student", base: "student" }] }
+      - { target: "She is a student.", ipa: "ʃiː ɪz ə ˈstjuːdn̩t", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "student", base: "student" }] }
+  - id: "en-0606"
+    target: "language"
+    ipa: "ˈlæŋɡwɪdʒ"
+    pos: "noun"
+    tags: ["about"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "What language is this?", ipa: "wɒt ˈlæŋɡwɪdʒ ɪz ðɪs", bases: [{ word: "What", base: "what" }, { word: "language", base: "language" }, { word: "is", base: "be" }, { word: "this", base: "this" }] }
+      - { target: "What language do you speak?", ipa: "wɒt ˈlæŋɡwɪdʒ duː juː spiːk", bases: [{ word: "What", base: "what" }, { word: "language", base: "language" }, { word: "do", base: "do" }, { word: "you", base: "you" }, { word: "speak", base: "speak" }] }
+  - id: "en-0607"
+    target: "country"
+    ipa: "ˈkʌntɹi"
+    pos: "noun"
+    tags: ["about"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Which country are you from?", ipa: "wɪtʃ ˈkʌntɹi ɑː juː frɒm", bases: [{ word: "Which", base: "which" }, { word: "country", base: "country" }, { word: "are", base: "be" }, { word: "you", base: "you" }, { word: "from", base: "from" }] }
+      - { target: "This is my country.", ipa: "ðɪs ɪz maɪ ˈkʌntɹi", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "country", base: "country" }] }

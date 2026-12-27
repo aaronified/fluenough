@@ -1,0 +1,326 @@
+schema: 1
+id: "en-hi-groceries"
+kind: "layer"
+core: "en-groceries"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "राशन"
+description: "दुकान और घर के सामान के शब्द: shop, grocery, list, bag, box, tin, jar, soap, toothpaste, matches, candle, detergent, shampoo, tissue, noodles और pickle। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1701":
+    native: "दुकान"
+    notes:
+      "n1": "उच्चारण: शॉप। दुकान के लिए shop, और खरीदारी के लिए go shopping। खरीदारी को shop नहीं, shopping कहते हैं।"
+    examples:
+      "The shop is open.":
+        native: "दुकान खुली है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "shop": "दुकान"
+          "is": "है"
+          "open": "खुला"
+      "I go shopping on Sunday.":
+        native: "मैं रविवार को खरीदारी करने जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "go": "जाना"
+          "shopping": "खरीदारी"
+          "on": "को (दिन पर)"
+          "Sunday": "रविवार"
+  "en-1702":
+    native: "राशन की दुकान / किराना"
+    notes:
+      "n1": "उच्चारण: ग्रोसरी। grocery दुकान है, और groceries सामान: किराने का सामान। c का उच्चारण 's' जैसा होता है।"
+    examples:
+      "I buy groceries every week.":
+        native: "मैं हर हफ़्ते राशन खरीदता हूँ।"
+        bases:
+          "I": "मैं"
+          "buy": "खरीदना"
+          "groceries": "राशन"
+          "every": "हर"
+          "week": "सप्ताह"
+      "The grocery shop is near.":
+        native: "किराने की दुकान पास है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "grocery": "राशन की दुकान / किराना"
+          "shop": "दुकान"
+          "is": "है"
+          "near": "पास"
+  "en-1703":
+    native: "सूची"
+    notes:
+      "n1": "उच्चारण: लिस्ट। list के अंत में 'st' है: इसके बाद कोई स्वर न जोड़ें, 'लिस्ट' के जैसा बोलें।"
+    examples:
+      "Make a list.":
+        native: "एक सूची बनाओ।"
+        bases:
+          "Make": "बनाना"
+          "a": "एक (कोई)"
+          "list": "सूची"
+      "My list is long.":
+        native: "मेरी सूची लंबी है।"
+        bases:
+          "My": "मेरा"
+          "list": "सूची"
+          "is": "है"
+          "long": "लंबा"
+  "en-1704":
+    native: "थैला / बैग"
+    notes:
+      "n1": "उच्चारण: बैग। bag का a 'ऐ' जैसा है, 'बेग' नहीं। beg (भीख माँगना) से अलग शब्द है।"
+    examples:
+      "Take your bag.":
+        native: "अपना बैग ले लो।"
+        bases:
+          "Take": "लेना"
+          "your": "आपका"
+          "bag": "थैला / बैग"
+      "This bag is heavy.":
+        native: "यह बैग भारी है।"
+        bases:
+          "This": "यह"
+          "bag": "थैला / बैग"
+          "is": "है"
+          "heavy": "भारी"
+  "en-1705":
+    native: "डिब्बा"
+    notes:
+      "n1": "उच्चारण: बॉक्स। box का बहुवचन boxes है, 'x' के बाद -es लगता है: दो boxes।"
+    examples:
+      "Put the soap in the box.":
+        native: "साबुन डिब्बे में रखो।"
+        bases:
+          "Put": "रखना"
+          "the": "वह (ख़ास चीज़)"
+          "soap": "साबुन"
+          "in": "में"
+          "box": "डिब्बा"
+      "Two boxes of matches.":
+        native: "माचिस के दो डिब्बे।"
+        bases:
+          "Two": "दो"
+          "boxes": "डिब्बे"
+          "of": "का"
+          "matches": "माचिस"
+  "en-1706":
+    native: "टिन का डिब्बा"
+    notes:
+      "n1": "उच्चारण: टिन। tin धातु या धातु का डिब्बा है। thin (पतला) में th की आवाज़ है, इसलिए दोनों अलग हैं।"
+    examples:
+      "A tin of milk.":
+        native: "दूध का एक डिब्बा।"
+        bases:
+          "A": "एक (कोई)"
+          "tin": "टिन का डिब्बा"
+          "of": "का"
+          "milk": "दूध"
+      "This tin is empty.":
+        native: "यह डिब्बा ख़ाली है।"
+        bases:
+          "This": "यह"
+          "tin": "टिन का डिब्बा"
+          "is": "है"
+          "empty": "ख़ाली"
+  "en-1707":
+    native: "मर्तबान"
+    notes:
+      "n1": "उच्चारण: जार। jar के अंत का r भारतीय उच्चारण में बोला जाता है। यह काँच या मिट्टी का बड़ा बर्तन है।"
+    examples:
+      "A jar of pickle.":
+        native: "अचार का एक मर्तबान।"
+        bases:
+          "A": "एक (कोई)"
+          "jar": "मर्तबान"
+          "of": "का"
+          "pickle": "अचार"
+      "Open the jar.":
+        native: "मर्तबान खोलो।"
+        bases:
+          "Open": "खुला"
+          "the": "वह (ख़ास चीज़)"
+          "jar": "मर्तबान"
+  "en-1708":
+    native: "साबुन"
+    notes:
+      "n1": "उच्चारण: सोप। soap में oa की आवाज़ 'ओ' जैसी है: 'सोप'। नहाने और कपड़े धोने दोनों में आता है।"
+    examples:
+      "Wash with soap.":
+        native: "साबुन से धोओ।"
+        bases:
+          "Wash": "धोना"
+          "with": "के साथ"
+          "soap": "साबुन"
+      "The soap is in the bathroom.":
+        native: "साबुन बाथरूम में है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "soap": "साबुन"
+          "is": "है"
+          "in": "में"
+          "bathroom": "बाथरूम"
+  "en-1709":
+    native: "टूथपेस्ट"
+    notes:
+      "n1": "उच्चारण: टूथपेस्ट। toothpaste एक शब्द है, बीच में space नहीं। th की आवाज़ जीभ दाँतों के बीच रखकर बोलते हैं।"
+    examples:
+      "Buy toothpaste and a brush.":
+        native: "टूथपेस्ट और ब्रश ख़रीदो।"
+        bases:
+          "Buy": "खरीदना"
+          "toothpaste": "टूथपेस्ट"
+          "and": "और"
+          "a": "एक (कोई)"
+          "brush": "ब्रश"
+      "Use a little toothpaste.":
+        native: "थोड़ा टूथपेस्ट इस्तेमाल करो।"
+        bases:
+          "Use": "इस्तेमाल करना"
+          "a": "एक (कोई)"
+          "little": "थोड़ा"
+          "toothpaste": "टूथपेस्ट"
+  "en-1710":
+    native: "माचिस"
+    notes:
+      "n1": "उच्चारण: मैचेज़। matches माचिस है, जो एक डिब्बा है। match का एक और मतलब खेल भी है।"
+    examples:
+      "Do you have matches?":
+        native: "क्या आपके पास माचिस है?"
+        bases:
+          "Do": "(सवाल बनाने वाला शब्द)"
+          "you": "आप"
+          "have": "(के पास) होना"
+          "matches": "माचिस"
+      "Light the candle with a match.":
+        native: "माचिस की तीली से मोमबत्ती जलाओ।"
+        bases:
+          "Light": "जलाना"
+          "the": "वह (ख़ास चीज़)"
+          "candle": "मोमबत्ती"
+          "with": "के साथ"
+          "a": "एक (कोई)"
+          "match": "तीली"
+  "en-1711":
+    native: "मोमबत्ती"
+    notes:
+      "n1": "उच्चारण: कैंडल। candle मोमबत्ती है। candy (टॉफ़ी, मिठाई) से इसका उच्चारण और मतलब अलग है।"
+    examples:
+      "Light a candle.":
+        native: "एक मोमबत्ती जलाओ।"
+        bases:
+          "Light": "जलाना"
+          "a": "एक (कोई)"
+          "candle": "मोमबत्ती"
+      "The candle is burning.":
+        native: "मोमबत्ती जल रही है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "candle": "मोमबत्ती"
+          "is": "है"
+          "burning": "जल रही है"
+  "en-1712":
+    native: "डिटर्जेंट"
+    notes:
+      "n1": "उच्चारण: डिटर्जेंट। detergent कपड़े धोने का पाउडर या तरल है। साबुन की टिकिया (soap) से अलग है।"
+    examples:
+      "Add detergent to the water.":
+        native: "पानी में डिटर्जेंट डालो।"
+        bases:
+          "Add": "डालना"
+          "detergent": "डिटर्जेंट"
+          "to": "की ओर"
+          "the": "वह (ख़ास चीज़)"
+          "water": "पानी"
+      "This detergent is good.":
+        native: "यह डिटर्जेंट अच्छा है।"
+        bases:
+          "This": "यह"
+          "detergent": "डिटर्जेंट"
+          "is": "है"
+          "good": "अच्छा"
+  "en-1713":
+    native: "शैम्पू"
+    notes:
+      "n1": "उच्चारण: शैम्पू। shampoo का ज़ोर आख़िरी अक्षर पर है: sham-POO। 'oo' लंबा 'ऊ' है।"
+    examples:
+      "Use shampoo for your hair.":
+        native: "बालों के लिए शैम्पू इस्तेमाल करो।"
+        bases:
+          "Use": "इस्तेमाल करना"
+          "shampoo": "शैम्पू"
+          "for": "के लिए"
+          "your": "आपका"
+          "hair": "बाल"
+      "I wash my hair with shampoo.":
+        native: "मैं शैम्पू से बाल धोता हूँ।"
+        bases:
+          "I": "मैं"
+          "wash": "धोना"
+          "my": "मेरा"
+          "hair": "बाल"
+          "with": "के साथ"
+          "shampoo": "शैम्पू"
+  "en-1714":
+    native: "टिश्यू / कागज़ का रुमाल"
+    notes:
+      "n1": "उच्चारण: टिश्यू। tissue का ज़ोर पहले अक्षर पर है: TIS-yoo। tissue पेपर को भी tissue कहते हैं।"
+    examples:
+      "Give me a tissue.":
+        native: "मुझे एक टिश्यू दो।"
+        bases:
+          "Give": "दो"
+          "me": "मुझे"
+          "a": "एक (कोई)"
+          "tissue": "टिश्यू / कागज़ का रुमाल"
+      "She has a tissue in her bag.":
+        native: "उसके बैग में एक टिश्यू है।"
+        bases:
+          "She": "वह (महिला)"
+          "has": "(के पास) है"
+          "a": "एक (कोई)"
+          "tissue": "टिश्यू / कागज़ का रुमाल"
+          "in": "में"
+          "her": "उसके"
+          "bag": "थैला / बैग"
+  "en-1715":
+    native: "नूडल्स"
+    notes:
+      "n1": "उच्चारण: नूडल्स। noodles हमेशा बहुवचन में बोलते हैं: The noodles are hot। 'a noodle' कम सुनने में आता है।"
+    examples:
+      "The noodles are hot.":
+        native: "नूडल्स गर्म हैं।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "noodles": "नूडल्स"
+          "are": "हैं"
+          "hot": "गर्म"
+      "I cook noodles for dinner.":
+        native: "मैं रात के खाने के लिए नूडल्स बनाता हूँ।"
+        bases:
+          "I": "मैं"
+          "cook": "बनाना"
+          "noodles": "नूडल्स"
+          "for": "के लिए"
+          "dinner": "रात का खाना"
+  "en-1716":
+    native: "अचार"
+    notes:
+      "n1": "उच्चारण: पिकल। pickle अचार है, जो नमक, तेल और मसालों में रखा जाता है। pickle का k साफ़ बोलें।"
+    examples:
+      "Eat rice with pickle.":
+        native: "अचार के साथ चावल खाओ।"
+        bases:
+          "Eat": "खाना"
+          "rice": "चावल"
+          "with": "के साथ"
+          "pickle": "अचार"
+      "This pickle is very spicy.":
+        native: "यह अचार बहुत तीखा है।"
+        bases:
+          "This": "यह"
+          "pickle": "अचार"
+          "is": "है"
+          "very": "बहुत"
+          "spicy": "तीखा"

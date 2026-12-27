@@ -1,0 +1,308 @@
+schema: 1
+id: "en-bn-location"
+kind: "layer"
+core: "en-location"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জায়গার শব্দ"
+description: "ইংরেজির যে শব্দগুলো বলে কোনও জিনিস কোথায় আছে: on, in, under, over, behind, beside, between, near, far, left, right, middle, opposite আর front। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1201":
+    native: "ওপরে"
+    notes:
+      "n1": "উচ্চারণ: অন। কোনও তলের ওপরে থাকলে on: on the table। বার আর তারিখের আগেও on বসে: on Monday।"
+    examples:
+      "The book is on the table.":
+        native: "বইটা টেবিলের ওপরে আছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "book": "বই"
+          "is": "আছে"
+          "on": "ওপরে"
+          "table": "টেবিল"
+      "The phone is on the bed.":
+        native: "ফোনটা বিছানার ওপরে আছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "phone": "ফোন"
+          "is": "আছে"
+          "on": "ওপরে"
+          "bed": "বিছানা"
+  "en-1202":
+    native: "ভেতরে"
+    notes:
+      "n1": "উচ্চারণ: ইন। কোনও জায়গার ভেতরে থাকলে in: in the room। শহর আর দেশের আগেও in বসে: in Delhi।"
+    examples:
+      "My bag is in the room.":
+        native: "আমার ব্যাগটা ঘরের ভেতরে আছে।"
+        bases:
+          "My": "আমার"
+          "bag": "ব্যাগ"
+          "is": "আছে"
+          "in": "ভেতরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "room": "ঘর"
+      "The shop is in the market.":
+        native: "দোকানটা বাজারের ভেতরে আছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "shop": "দোকান"
+          "is": "আছে"
+          "in": "ভেতরে"
+          "market": "বাজার"
+  "en-1203":
+    native: "নিচে"
+    notes:
+      "n1": "উচ্চারণ: আন্ডার। কোনও জিনিসের ঠিক নিচে: under the bed। ওপর থেকে ঢাকা জিনিসের নিচেও under: under the blanket।"
+    examples:
+      "The cat is under the bed.":
+        native: "বিড়ালটা বিছানার নিচে আছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "cat": "বিড়াল"
+          "is": "আছে"
+          "under": "নিচে"
+          "bed": "বিছানা"
+      "Put your bag under the chair.":
+        native: "তোমার ব্যাগটা চেয়ারের নিচে রাখো।"
+        bases:
+          "Put": "রাখা"
+          "your": "আপনার"
+          "bag": "ব্যাগ"
+          "under": "নিচে"
+          "the": "নির্দিষ্ট (-টা)"
+          "chair": "চেয়ার"
+  "en-1204":
+    native: "ওপরে (না ছুঁয়ে)"
+    notes:
+      "n1": "উচ্চারণ: ওভার। না ছুঁয়ে ওপরে থাকলে over, আর তলের ওপর টিকে থাকলে on। সেতুর এক প্রান্ত থেকে আরেক প্রান্ত পর্যন্তও over।"
+    examples:
+      "The lamp is over the table.":
+        native: "বাতিটা টেবিলের ওপরে ঝুলছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "lamp": "বাতি"
+          "is": "আছে"
+          "over": "ওপরে (না ছুঁয়ে)"
+          "table": "টেবিল"
+      "We walked over the bridge.":
+        native: "আমরা সেতুর ওপর দিয়ে হাঁটলাম।"
+        bases:
+          "We": "আমরা"
+          "walked": "হাঁটা"
+          "over": "ওপরে (না ছুঁয়ে)"
+          "the": "নির্দিষ্ট (-টা)"
+          "bridge": "সেতু"
+  "en-1205":
+    native: "পেছনে"
+    notes:
+      "n1": "উচ্চারণ: বিহাইন্ড। দরজার পেছনে: behind the door। সামনের জন্য in front of বলে, শুধু front of নয়: in front of the house।"
+    examples:
+      "The shoes are behind the door.":
+        native: "জুতোগুলো দরজার পেছনে আছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "shoes": "জুতো"
+          "are": "আছে"
+          "behind": "পেছনে"
+          "door": "দরজা"
+      "The garden is behind the house.":
+        native: "বাগানটা বাড়ির পেছনে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "garden": "বাগান"
+          "is": "আছে"
+          "behind": "পেছনে"
+          "house": "বাড়ি"
+  "en-1206":
+    native: "পাশে"
+    notes:
+      "n1": "উচ্চারণ: বিসাইড। কারও পাশে, মানে লেগে বা পাশাপাশি: beside the bank। besides আলাদা শব্দ, তার মানে 'এ ছাড়া'।"
+    examples:
+      "She sits beside her father.":
+        native: "সে বাবার পাশে বসে।"
+        bases:
+          "She": "সে (মহিলা)"
+          "sits": "বসা"
+          "beside": "পাশে"
+          "her": "তার (মহিলা)"
+          "father": "বাবা"
+      "The bank is beside the school.":
+        native: "ব্যাংকটা স্কুলের পাশে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bank": "ব্যাংক"
+          "is": "আছে"
+          "beside": "পাশে"
+          "school": "স্কুল"
+  "en-1207":
+    native: "মাঝখানে"
+    notes:
+      "n1": "উচ্চারণ: বিটুইন। দুটো জিনিসের মাঝখানে: between the two shops। দুটো নামকে and দিয়ে জোড়ে: between A and B।"
+    examples:
+      "Sit between us.":
+        native: "আমাদের মাঝখানে বসো।"
+        bases:
+          "Sit": "বসা"
+          "between": "মাঝখানে"
+          "us": "আমাদের"
+      "The shop is between two houses.":
+        native: "দোকানটা দুটো বাড়ির মাঝখানে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "shop": "দোকান"
+          "is": "আছে"
+          "between": "মাঝখানে"
+          "two": "দুই"
+          "houses": "বাড়িগুলো"
+  "en-1208":
+    native: "কাছে"
+    notes:
+      "n1": "উচ্চারণ: নিয়ার। কাছে: near the station। near-এর পরে সরাসরি জায়গার নাম বসে: near the station, to ছাড়া।"
+    examples:
+      "The bank is near the station.":
+        native: "ব্যাংকটা স্টেশনের কাছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bank": "ব্যাংক"
+          "is": "আছে"
+          "near": "কাছে"
+          "station": "স্টেশন"
+      "Is the hospital near?":
+        native: "হাসপাতালটা কি কাছে?"
+        bases:
+          "Is": "আছে"
+          "the": "নির্দিষ্ট (-টা)"
+          "hospital": "হাসপাতাল"
+          "near": "কাছে"
+  "en-1209":
+    native: "দূরে"
+    notes:
+      "n1": "উচ্চারণ: ফার। দূরে: far from the station। প্রশ্ন How far? মানে কতদূর?"
+    examples:
+      "The school is far from here.":
+        native: "স্কুলটা এখান থেকে দূরে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "school": "স্কুল"
+          "is": "আছে"
+          "far": "দূরে"
+          "from": "থেকে"
+          "here": "এখানে"
+      "How far is the station?":
+        native: "স্টেশন কতদূর?"
+        bases:
+          "How": "কীভাবে"
+          "far": "দূরে"
+          "is": "আছে"
+          "the": "নির্দিষ্ট (-টা)"
+          "station": "স্টেশন"
+  "en-1210":
+    native: "বাঁ"
+    notes:
+      "n1": "উচ্চারণ: লেফট। বাঁ দিক: on the left। একই শব্দ leave (ছাড়া)-র অতীতও: I left home, আমি বাড়ি ছাড়লাম।"
+    examples:
+      "Turn left at the corner.":
+        native: "কোণে বাঁ দিকে ঘোরো।"
+        bases:
+          "Turn": "ঘোরা"
+          "left": "বাঁ"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "corner": "কোণ"
+      "Keep the bag to your left.":
+        native: "ব্যাগটা তোমার বাঁ দিকে রাখো।"
+        bases:
+          "Keep": "রাখা"
+          "the": "নির্দিষ্ট (-টা)"
+          "bag": "ব্যাগ"
+          "to": "-তে"
+          "your": "আপনার"
+          "left": "বাঁ"
+  "en-1211":
+    native: "ডান"
+    notes:
+      "n1": "উচ্চারণ: রাইট। ডান দিক: turn right। right-এর আরেক মানে 'ঠিক', যেমন You are right, মানে তুমি ঠিক বলছ।"
+    examples:
+      "Turn right after the bridge.":
+        native: "সেতুর পরে ডান দিকে ঘোরো।"
+        bases:
+          "Turn": "ঘোরা"
+          "right": "ডান"
+          "after": "পরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "bridge": "সেতু"
+      "The bank is on the right.":
+        native: "ব্যাংকটা ডান দিকে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bank": "ব্যাংক"
+          "is": "আছে"
+          "on": "ওপরে"
+          "right": "ডান"
+  "en-1212":
+    native: "মাঝখান"
+    notes:
+      "n1": "উচ্চারণ: মিডল। মাঝখানের অংশ: in the middle of the room। of-এর সঙ্গে বসে: the middle of, একা নয়।"
+    examples:
+      "He stands in the middle.":
+        native: "সে মাঝখানে দাঁড়িয়ে আছে।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "stands": "দাঁড়ানো"
+          "in": "ভেতরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "middle": "মাঝখান"
+      "Put the chair in the middle.":
+        native: "চেয়ারটা মাঝখানে রাখো।"
+        bases:
+          "Put": "রাখা"
+          "the": "নির্দিষ্ট (-টা)"
+          "chair": "চেয়ার"
+          "in": "ভেতরে"
+          "middle": "মাঝখান"
+  "en-1213":
+    native: "উল্টো দিকে"
+    notes:
+      "n1": "উচ্চারণ: অপোজিট। রাস্তা বা ঘরের উল্টো পাশে, ঠিক সামনে: opposite the bank। the opposite side বললে মানে উল্টো পাশ।"
+    examples:
+      "The school is opposite the park.":
+        native: "স্কুলটা পার্কের উল্টো দিকে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "school": "স্কুল"
+          "is": "আছে"
+          "opposite": "উল্টো দিকে"
+          "park": "পার্ক"
+      "My house is opposite the temple.":
+        native: "আমার বাড়িটা মন্দিরের উল্টো দিকে।"
+        bases:
+          "My": "আমার"
+          "house": "বাড়ি"
+          "is": "আছে"
+          "opposite": "উল্টো দিকে"
+          "the": "নির্দিষ্ট (-টা)"
+          "temple": "মন্দির"
+  "en-1214":
+    native: "সবচেয়ে সামনের অংশ"
+    notes:
+      "n1": "উচ্চারণ: ফ্রন্ট। সবচেয়ে সামনের অংশ: the front of the bus। কারও সামনে বলতে in front of: in front of the house।"
+    examples:
+      "Wait in front of the bank.":
+        native: "ব্যাংকের সামনে অপেক্ষা করো।"
+        bases:
+          "Wait": "অপেক্ষা করা"
+          "in": "ভেতরে"
+          "front": "সবচেয়ে সামনের অংশ"
+          "of": "-র"
+          "the": "নির্দিষ্ট (-টা)"
+          "bank": "ব্যাংক"
+      "He is at the front.":
+        native: "সে সবার সামনে আছে।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "আছে"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "front": "সবচেয়ে সামনের অংশ"

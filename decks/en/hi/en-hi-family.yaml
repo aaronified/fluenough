@@ -1,0 +1,485 @@
+schema: 1
+id: "en-hi-family"
+kind: "layer"
+core: "en-family"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "परिवार"
+description: "परिवार, माता-पिता, बेटा, बेटी, भाई, बहन, पति, पत्नी, बच्चा, दादी-नानी, दादा-नाना, चाचा, चाची, चचेरे भाई-बहन, भतीजा, भतीजी, पोता, पोती, विवाहित, बड़ा, छोटा, रिश्तेदार, माँ और पापा जैसे शब्द। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0401":
+    native: "परिवार"
+    notes:
+      "n1": "उच्चारण: फ़ैमिली। उच्चारण: फ़ैमिली। बीच का a 'ऐ' जैसा (æ), 'आ' नहीं। family एकवचन है।"
+    examples:
+      "My family is here.":
+        native: "मेरा परिवार यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "family": "परिवार"
+          "is": "है"
+          "here": "यहाँ"
+      "Family is good.":
+        native: "परिवार अच्छा है।"
+        bases:
+          "Family": "परिवार"
+          "is": "है"
+          "good": "अच्छा"
+  "en-0402":
+    native: "माता-पिता"
+    notes:
+      "n1": "उच्चारण: पेरेंट्स। उच्चारण: पेरेंट्स। parent (माँ या पिता) का बहुवचन; एक के लिए parent।"
+    examples:
+      "My parents are good.":
+        native: "मेरे माता-पिता अच्छे हैं।"
+        bases:
+          "My": "मेरा"
+          "parents": "माता-पिता"
+          "are": "हैं"
+          "good": "अच्छा"
+      "Where are your parents?":
+        native: "आपके माता-पिता कहाँ हैं?"
+        bases:
+          "Where": "कहाँ"
+          "are": "हैं"
+          "your": "आपका"
+          "parents": "माता-पिता"
+  "en-0403":
+    native: "बेटा"
+    notes:
+      "n1": "उच्चारण: सन। उच्चारण: सन। sun (सूरज) के साथ तुक मिलाता है; 'सोन' नहीं।"
+    examples:
+      "He is my son.":
+        native: "वह मेरा बेटा है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "son": "बेटा"
+      "My son is here.":
+        native: "मेरा बेटा यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "son": "बेटा"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0404":
+    native: "बेटी"
+    notes:
+      "n1": "उच्चारण: डॉटर। उच्चारण: डॉटर। यहाँ gh चुप है; आवाज़ लंबी 'ऑ' (ɔː) की है।"
+    examples:
+      "She is my daughter.":
+        native: "वह मेरी बेटी है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "my": "मेरा"
+          "daughter": "बेटी"
+      "My daughter is good.":
+        native: "मेरी बेटी अच्छी है।"
+        bases:
+          "My": "मेरा"
+          "daughter": "बेटी"
+          "is": "है"
+          "good": "अच्छा"
+  "en-0405":
+    native: "भाई"
+    notes:
+      "n1": "उच्चारण: ब्रदर। उच्चारण: ब्रदर। th यहाँ 'द' जैसा बोला जाता है (ð), 'थ' नहीं।"
+    examples:
+      "He is my brother.":
+        native: "वह मेरा भाई है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "brother": "भाई"
+      "My brother is here.":
+        native: "मेरा भाई यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "brother": "भाई"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0406":
+    native: "बहन"
+    notes:
+      "n1": "उच्चारण: सिस्टर। उच्चारण: सिस्टर। पहला i छोटा (ɪ) है, 'सीस्टर' नहीं।"
+    examples:
+      "She is my sister.":
+        native: "वह मेरी बहन है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "my": "मेरा"
+          "sister": "बहन"
+      "My sister is here.":
+        native: "मेरी बहन यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "sister": "बहन"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0407":
+    native: "पति"
+    notes:
+      "n1": "उच्चारण: हस्बंड। उच्चारण: हस्बंड। s की आवाज़ 'ज़' (z) है, 'स' नहीं।"
+    examples:
+      "He is my husband.":
+        native: "वह मेरे पति हैं।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "husband": "पति"
+      "My husband is here.":
+        native: "मेरे पति यहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "husband": "पति"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0408":
+    native: "पत्नी"
+    notes:
+      "n1": "उच्चारण: वाइफ़। उच्चारण: वाइफ़। अंत का f 'फ' की आवाज़ है; wife और life तुक मिलाते हैं।"
+    examples:
+      "She is my wife.":
+        native: "वह मेरी पत्नी हैं।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "my": "मेरा"
+          "wife": "पत्नी"
+      "My wife is here.":
+        native: "मेरी पत्नी यहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "wife": "पत्नी"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0409":
+    native: "बच्चा (छोटा)"
+    notes:
+      "n1": "उच्चारण: बेबी। उच्चारण: बेबी। पहला अक्षर 'ए' (eɪ), आख़िरी y छोटे 'इ' जैसा।"
+    examples:
+      "This is my baby.":
+        native: "यह मेरा छोटा बच्चा है।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "my": "मेरा"
+          "baby": "बच्चा (छोटा)"
+      "Our baby is here.":
+        native: "हमारा बच्चा यहाँ है।"
+        bases:
+          "Our": "हमारा"
+          "baby": "बच्चा (छोटा)"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0410":
+    native: "दादी या नानी"
+    notes:
+      "n1": "उच्चारण: ग्रैंडमदर। उच्चारण: ग्रैंडमदर। grand (बड़ा) और mother; पिता या माँ, दोनों की माँ के लिए।"
+    examples:
+      "My grandmother is here.":
+        native: "मेरी दादी या नानी यहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "grandmother": "दादी या नानी"
+          "is": "है"
+          "here": "यहाँ"
+      "She is my grandmother.":
+        native: "वह मेरी दादी हैं।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "my": "मेरा"
+          "grandmother": "दादी या नानी"
+  "en-0411":
+    native: "दादा या नाना"
+    notes:
+      "n1": "उच्चारण: ग्रैंडफ़ादर। उच्चारण: ग्रैंडफ़ादर। th यहाँ 'द' जैसा बोला जाता है (ð)।"
+    examples:
+      "He is my grandfather.":
+        native: "वह मेरे दादा हैं।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "grandfather": "दादा या नाना"
+      "My grandfather is here.":
+        native: "मेरे दादा यहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "grandfather": "दादा या नाना"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0412":
+    native: "चाचा, मामा"
+    notes:
+      "n1": "उच्चारण: अंकल। उच्चारण: अंकल। uncle माँ या पिता का भाई है; बड़ों को आदर से भी यही कहते हैं।"
+    examples:
+      "My uncle is here.":
+        native: "मेरे चाचा यहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "uncle": "चाचा, मामा"
+          "is": "है"
+          "here": "यहाँ"
+      "He is my uncle.":
+        native: "वह मेरे मामा हैं।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "uncle": "चाचा, मामा"
+  "en-0413":
+    native: "चाची, मौसी, बुआ"
+    notes:
+      "n1": "उच्चारण: आंट। उच्चारण: आंट। a लंबा 'आ' (ɑː) है; ant (चींटी) का a छोटा 'ऐ' है।"
+    examples:
+      "She is my aunt.":
+        native: "वह मेरी मौसी हैं।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "my": "मेरा"
+          "aunt": "चाची, मौसी, बुआ"
+      "My aunt is here.":
+        native: "मेरी बुआ यहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "aunt": "चाची, मौसी, बुआ"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0414":
+    native: "चचेरा, ममेरा भाई-बहन"
+    notes:
+      "n1": "उच्चारण: कज़न। उच्चारण: कज़न। s की आवाज़ 'ज़' (z)। चाचा, मामा, मौसी या बुआ के बच्चे, सबके लिए cousin।"
+    examples:
+      "He is my cousin.":
+        native: "वह मेरा चचेरा भाई है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "cousin": "चचेरा, ममेरा भाई-बहन"
+      "My cousin is here.":
+        native: "मेरी ममेरी बहन यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "cousin": "चचेरा, ममेरा भाई-बहन"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0415":
+    native: "भतीजा, भांजा"
+    notes:
+      "n1": "उच्चारण: नेफ़्यू। उच्चारण: नेफ़्यू। ph यहाँ 'व' की आवाज़ है (v), 'फ' नहीं; ew 'यू' (juː) है।"
+    examples:
+      "He is my nephew.":
+        native: "वह मेरा भतीजा है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "nephew": "भतीजा, भांजा"
+      "My nephew is here.":
+        native: "मेरा भांजा यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "nephew": "भतीजा, भांजा"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0416":
+    native: "भतीजी, भांजी"
+    notes:
+      "n1": "उच्चारण: नीस। उच्चारण: नीस। ie लंबे 'ई' (iː) की आवाज़ है; s 'स' जैसा है।"
+    examples:
+      "She is my niece.":
+        native: "वह मेरी भतीजी है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "my": "मेरा"
+          "niece": "भतीजी, भांजी"
+      "My niece is here.":
+        native: "मेरी भांजी यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "niece": "भतीजी, भांजी"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0417":
+    native: "पोता, नाती"
+    notes:
+      "n1": "उच्चारण: ग्रैंडसन। उच्चारण: ग्रैंडसन। बेटे या बेटी का बेटा; son का o 'अ' जैसा है।"
+    examples:
+      "He is my grandson.":
+        native: "वह मेरा पोता है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "grandson": "पोता, नाती"
+      "My grandson is here.":
+        native: "मेरा नाती यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "grandson": "पोता, नाती"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0418":
+    native: "पोती, नातिन"
+    notes:
+      "n1": "उच्चारण: ग्रैंडडॉटर। उच्चारण: ग्रैंडडॉटर। बेटे या बेटी की बेटी; gh यहाँ भी चुप है।"
+    examples:
+      "She is my granddaughter.":
+        native: "वह मेरी पोती है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "my": "मेरा"
+          "granddaughter": "पोती, नातिन"
+      "My granddaughter is here.":
+        native: "मेरी नातिन यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "granddaughter": "पोती, नातिन"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0419":
+    native: "पोता या पोती"
+    notes:
+      "n1": "उच्चारण: ग्रैंडचाइल्ड। उच्चारण: ग्रैंडचाइल्ड। एक के लिए grandchild; बहुवचन grandchildren।"
+    examples:
+      "I have two grandchildren.":
+        native: "मेरे दो पोते-पोतियाँ हैं।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "two": "दो"
+          "grandchildren": "पोते-पोतियाँ"
+      "My grandchild is here.":
+        native: "मेरा पोता या पोती यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "grandchild": "पोता या पोती"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0420":
+    native: "विवाहित"
+    notes:
+      "n1": "उच्चारण: मैरिड। उच्चारण: मैरिड। पहला a 'ऐ' (æ); अंत का -ied 'इड' जैसा।"
+    examples:
+      "I am married.":
+        native: "मेरी शादी हो चुकी है।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "married": "विवाहित"
+      "Are you married?":
+        native: "क्या आपकी शादी हो गई है?"
+        bases:
+          "Are": "हैं"
+          "you": "आप"
+          "married": "विवाहित"
+  "en-0421":
+    native: "बड़ा (उम्र में)"
+    notes:
+      "n1": "उच्चारण: एल्डर। उच्चारण: एल्डर। परिवार में बड़े भाई-बहन के लिए; अंत का -er 'अ' जैसा।"
+    examples:
+      "My elder brother is here.":
+        native: "मेरे बड़े भाई यहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "elder": "बड़ा (उम्र में)"
+          "brother": "भाई"
+          "is": "है"
+          "here": "यहाँ"
+      "She is my elder sister.":
+        native: "वह मेरी बड़ी बहन हैं।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "my": "मेरा"
+          "elder": "बड़ा (उम्र में)"
+          "sister": "बहन"
+  "en-0422":
+    native: "छोटा (उम्र में)"
+    notes:
+      "n1": "उच्चारण: यंगर। उच्चारण: यंगर। ng की आवाज़ 'ंग' है; young से बना है।"
+    examples:
+      "My younger brother is here.":
+        native: "मेरा छोटा भाई यहाँ है।"
+        bases:
+          "My": "मेरा"
+          "younger": "छोटा (उम्र में)"
+          "brother": "भाई"
+          "is": "है"
+          "here": "यहाँ"
+      "She is my younger sister.":
+        native: "वह मेरी छोटी बहन हैं।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "my": "मेरा"
+          "younger": "छोटा (उम्र में)"
+          "sister": "बहन"
+  "en-0423":
+    native: "रिश्तेदार"
+    notes:
+      "n1": "उच्चारण: रेलेटिव। उच्चारण: रेलेटिव। पहला e छोटा (ɛ) है। कोई भी रिश्तेदार, दूर के रिश्ते का भी।"
+    examples:
+      "He is my relative.":
+        native: "वह मेरे रिश्तेदार हैं।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "relative": "रिश्तेदार"
+      "Are you a relative?":
+        native: "क्या आप रिश्तेदार हैं?"
+        bases:
+          "Are": "हैं"
+          "you": "आप"
+          "a": "एक"
+          "relative": "रिश्तेदार"
+  "en-0424":
+    native: "माँ, मम्मी"
+    notes:
+      "n1": "उच्चारण: मम। उच्चारण: मम। ब्रिटिश अंग्रेज़ी में माँ के लिए बोलचाल का शब्द; अमेरिकी में mom।"
+    examples:
+      "This is my mum.":
+        native: "यह मेरी माँ हैं।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "my": "मेरा"
+          "mum": "माँ, मम्मी"
+      "Mum is here.":
+        native: "माँ यहाँ हैं।"
+        bases:
+          "Mum": "माँ, मम्मी"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0425":
+    native: "डैडी, पापा"
+    notes:
+      "n1": "उच्चारण: डैड। उच्चारण: डैड। a 'ऐ' (æ) है। father से ज़्यादा बोलचाल का शब्द।"
+    examples:
+      "This is my dad.":
+        native: "यह मेरे डैडी हैं।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "my": "मेरा"
+          "dad": "डैडी, पापा"
+      "My dad is here.":
+        native: "मेरे पापा यहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "dad": "डैडी, पापा"
+          "is": "है"
+          "here": "यहाँ"

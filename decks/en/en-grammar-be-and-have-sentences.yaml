@@ -1,0 +1,187 @@
+# Sixteen sentences for the be and have unit. Each uses only words taught by the
+# first words, the phrasebook, the questions and the pronouns. Each has two wrong
+# words to avoid, with the reason in Hindi and Bengali. IPA: the words' forms.
+schema: 1
+id: "en-grammar-be-and-have-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "en-4001"
+    target: "I am fine."
+    ipa: "aɪ æm faɪn"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "fine", base: "fine" }]
+    confusables:
+      - { id: "c1", word: "are", kind: "word" }
+      - { id: "c2", word: "is", kind: "word" }
+  - id: "en-4002"
+    target: "You are here."
+    ipa: "juː ɑː hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "You", base: "you" }, { word: "are", base: "be" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "am", kind: "word" }
+      - { id: "c2", word: "is", kind: "word" }
+  - id: "en-4003"
+    target: "He is here."
+    ipa: "hiː ɪz hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "are", kind: "word" }
+      - { id: "c2", word: "am", kind: "word" }
+  - id: "en-4004"
+    target: "It is good."
+    ipa: "ɪt ɪz ɡʊd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "good", base: "good" }]
+    confusables:
+      - { id: "c1", word: "are", kind: "word" }
+      - { id: "c2", word: "am", kind: "word" }
+  - id: "en-4005"
+    target: "We are here."
+    ipa: "wiː ɑː hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "We", base: "we" }, { word: "are", base: "be" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "is", kind: "word" }
+      - { id: "c2", word: "am", kind: "word" }
+  - id: "en-4006"
+    target: "They are there."
+    ipa: "ðeɪ ɑː ðɛə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "They", base: "they" }, { word: "are", base: "be" }, { word: "there", base: "there" }]
+    confusables:
+      - { id: "c1", word: "is", kind: "word" }
+      - { id: "c2", word: "has", kind: "word" }
+  - id: "en-4007"
+    target: "Are you fine?"
+    ipa: "ɑː juː faɪn"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Are", base: "be" }, { word: "you", base: "you" }, { word: "fine", base: "fine" }]
+    confusables:
+      - { id: "c1", word: "is", kind: "word" }
+      - { id: "c2", word: "am", kind: "word" }
+  - id: "en-4008"
+    target: "Is he here?"
+    ipa: "ɪz hiː hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Is", base: "be" }, { word: "he", base: "he" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "are", kind: "word" }
+      - { id: "c2", word: "am", kind: "word" }
+  - id: "en-4009"
+    target: "Am I here?"
+    ipa: "æm aɪ hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Am", base: "be" }, { word: "I", base: "I" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "is", kind: "word" }
+      - { id: "c2", word: "are", kind: "word" }
+  - id: "en-4010"
+    target: "Where is it?"
+    ipa: "wɛə ɪz ɪt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Where", base: "where" }, { word: "is", base: "be" }, { word: "it", base: "it" }]
+    confusables:
+      - { id: "c1", word: "are", kind: "word" }
+      - { id: "c2", word: "have", kind: "word" }
+  - id: "en-4011"
+    target: "I have water."
+    ipa: "aɪ hæv ˈwɔːtə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "water", base: "water" }]
+    confusables:
+      - { id: "c1", word: "has", kind: "word" }
+      - { id: "c2", word: "is", kind: "word" }
+  - id: "en-4012"
+    target: "You have water."
+    ipa: "juː hæv ˈwɔːtə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "You", base: "you" }, { word: "have", base: "have" }, { word: "water", base: "water" }]
+    confusables:
+      - { id: "c1", word: "has", kind: "word" }
+      - { id: "c2", word: "am", kind: "word" }
+  - id: "en-4013"
+    target: "He has water."
+    ipa: "hiː hæz ˈwɔːtə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "He", base: "he" }, { word: "has", base: "have" }, { word: "water", base: "water" }]
+    confusables:
+      - { id: "c1", word: "have", kind: "word" }
+      - { id: "c2", word: "is", kind: "word" }
+  - id: "en-4014"
+    target: "She has two children."
+    ipa: "ʃiː hæz tuː ˈtʃɪldɹən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "She", base: "she" }, { word: "has", base: "have" }, { word: "two", base: "two" }, { word: "children", base: "child" }]
+    confusables:
+      - { id: "c1", word: "have", kind: "word" }
+      - { id: "c2", word: "are", kind: "word" }
+  - id: "en-4015"
+    target: "They have two children."
+    ipa: "ðeɪ hæv tuː ˈtʃɪldɹən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "They", base: "they" }, { word: "have", base: "have" }, { word: "two", base: "two" }, { word: "children", base: "child" }]
+    confusables:
+      - { id: "c1", word: "has", kind: "word" }
+      - { id: "c2", word: "are", kind: "word" }
+  - id: "en-4016"
+    target: "Who has water?"
+    ipa: "huː hæz ˈwɔːtə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Who", base: "who" }, { word: "has", base: "have" }, { word: "water", base: "water" }]
+    confusables:
+      - { id: "c1", word: "have", kind: "word" }
+      - { id: "c2", word: "is", kind: "word" }

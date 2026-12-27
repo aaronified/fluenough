@@ -1,0 +1,326 @@
+schema: 1
+id: "en-bn-groceries"
+kind: "layer"
+core: "en-groceries"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মুদিখানা"
+description: "দোকান আর ঘরের জিনিসের শব্দ: shop, grocery, list, bag, box, tin, jar, soap, toothpaste, matches, candle, detergent, shampoo, tissue, noodles আর pickle। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1701":
+    native: "দোকান"
+    notes:
+      "n1": "উচ্চারণ: শপ। দোকানের জন্য shop, আর কেনাকাটায় go shopping। কেনাকাটাকে shop নয়, shopping বলে।"
+    examples:
+      "The shop is open.":
+        native: "দোকান খোলা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "shop": "দোকান"
+          "is": "আছে"
+          "open": "খোলা"
+      "I go shopping on Sunday.":
+        native: "আমি রোববার কেনাকাটা করতে যাই।"
+        bases:
+          "I": "আমি"
+          "go": "যাওয়া"
+          "shopping": "কেনাকাটা"
+          "on": "-তে"
+          "Sunday": "রবিবার"
+  "en-1702":
+    native: "মুদিখানা"
+    notes:
+      "n1": "উচ্চারণ: গ্রোসারি। grocery মানে মুদির দোকান, আর groceries মানে জিনিসপত্র। c-এর উচ্চারণ 's'-এর মতো।"
+    examples:
+      "I buy groceries every week.":
+        native: "আমি প্রতি সপ্তাহে মুদি কিনি।"
+        bases:
+          "I": "আমি"
+          "buy": "কেনা"
+          "groceries": "মুদি"
+          "every": "প্রতি"
+          "week": "সপ্তাহ"
+      "The grocery shop is near.":
+        native: "মুদির দোকানটা কাছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "grocery": "মুদিখানা"
+          "shop": "দোকান"
+          "is": "আছে"
+          "near": "কাছে"
+  "en-1703":
+    native: "তালিকা"
+    notes:
+      "n1": "উচ্চারণ: লিস্ট। list-এর শেষে 'st': এর পরে কোনও স্বর যোগ কোরো না, 'লিস্ট'-এর মতো বলো।"
+    examples:
+      "Make a list.":
+        native: "একটা তালিকা করো।"
+        bases:
+          "Make": "বানানো"
+          "a": "একটি"
+          "list": "তালিকা"
+      "My list is long.":
+        native: "আমার তালিকাটা লম্বা।"
+        bases:
+          "My": "আমার"
+          "list": "তালিকা"
+          "is": "আছে"
+          "long": "লম্বা"
+  "en-1704":
+    native: "ব্যাগ"
+    notes:
+      "n1": "উচ্চারণ: ব্যাগ। bag-এর a 'অ্যা'-র মতো, 'বেগ' নয়। beg (ভিক্ষে চাওয়া) থেকে আলাদা শব্দ।"
+    examples:
+      "Take your bag.":
+        native: "তোমার ব্যাগটা নাও।"
+        bases:
+          "Take": "নেওয়া"
+          "your": "আপনার"
+          "bag": "ব্যাগ"
+      "This bag is heavy.":
+        native: "এই ব্যাগটা ভারী।"
+        bases:
+          "This": "এটা"
+          "bag": "ব্যাগ"
+          "is": "আছে"
+          "heavy": "ভারী"
+  "en-1705":
+    native: "বাক্স"
+    notes:
+      "n1": "উচ্চারণ: বক্স। box-এর বহুবচন boxes, x-এর পরে -es বসে: দুটো boxes।"
+    examples:
+      "Put the soap in the box.":
+        native: "সাবানটা বাক্সে রাখো।"
+        bases:
+          "Put": "রাখা"
+          "the": "নির্দিষ্ট (-টা)"
+          "soap": "সাবান"
+          "in": "-তে"
+          "box": "বাক্স"
+      "Two boxes of matches.":
+        native: "দুটো দেশলাই বাক্স।"
+        bases:
+          "Two": "দুই"
+          "boxes": "বাক্স"
+          "of": "-র"
+          "matches": "দেশলাই"
+  "en-1706":
+    native: "টিনের কৌটো"
+    notes:
+      "n1": "উচ্চারণ: টিন। tin মানে ধাতুর কৌটো। thin (পাতলা)-এ th-এর ধ্বনি আছে, তাই দুটো আলাদা।"
+    examples:
+      "A tin of milk.":
+        native: "এক টিন দুধ।"
+        bases:
+          "A": "একটি"
+          "tin": "টিনের কৌটো"
+          "of": "-র"
+          "milk": "দুধ"
+      "This tin is empty.":
+        native: "এই টিনটা খালি।"
+        bases:
+          "This": "এটা"
+          "tin": "টিনের কৌটো"
+          "is": "আছে"
+          "empty": "খালি"
+  "en-1707":
+    native: "বয়াম"
+    notes:
+      "n1": "উচ্চারণ: জার। jar-এর শেষের r ভারতীয় উচ্চারণে বলা হয়। এটি কাচ বা মাটির বড় পাত্র।"
+    examples:
+      "A jar of pickle.":
+        native: "এক বয়াম আচার।"
+        bases:
+          "A": "একটি"
+          "jar": "বয়াম"
+          "of": "-র"
+          "pickle": "আচার"
+      "Open the jar.":
+        native: "বয়ামটা খোলো।"
+        bases:
+          "Open": "খোলা"
+          "the": "নির্দিষ্ট (-টা)"
+          "jar": "বয়াম"
+  "en-1708":
+    native: "সাবান"
+    notes:
+      "n1": "উচ্চারণ: সোপ। soap-এ oa-র ধ্বনি 'ও'-র মতো: 'সোপ'। স্নান আর কাপড় কাচা দুটোতেই লাগে।"
+    examples:
+      "Wash with soap.":
+        native: "সাবান দিয়ে ধোও।"
+        bases:
+          "Wash": "ধোওয়া"
+          "with": "সঙ্গে"
+          "soap": "সাবান"
+      "The soap is in the bathroom.":
+        native: "সাবানটা বাথরুমে আছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "soap": "সাবান"
+          "is": "আছে"
+          "in": "-তে"
+          "bathroom": "বাথরুম"
+  "en-1709":
+    native: "টুথপেস্ট"
+    notes:
+      "n1": "উচ্চারণ: টুথপেস্ট। toothpaste একটাই শব্দ, মাঝে ফাঁক নেই। th-এর ধ্বনি জিভ দাঁতের ফাঁকে রেখে বলতে হয়।"
+    examples:
+      "Buy toothpaste and a brush.":
+        native: "টুথপেস্ট আর ব্রাশ কেনো।"
+        bases:
+          "Buy": "কেনা"
+          "toothpaste": "টুথপেস্ট"
+          "and": "আর"
+          "a": "একটি"
+          "brush": "ব্রাশ"
+      "Use a little toothpaste.":
+        native: "অল্প টুথপেস্ট ব্যবহার করো।"
+        bases:
+          "Use": "ব্যবহার করা"
+          "a": "একটি"
+          "little": "অল্প"
+          "toothpaste": "টুথপেস্ট"
+  "en-1710":
+    native: "দেশলাই"
+    notes:
+      "n1": "উচ্চারণ: ম্যাচেস। matches মানে দেশলাই। match-এর আরেক মানে খেলা।"
+    examples:
+      "Do you have matches?":
+        native: "আপনার কাছে দেশলাই আছে?"
+        bases:
+          "Do": "(প্রশ্ন বানানোর শব্দ)"
+          "you": "আপনি"
+          "have": "থাকা"
+          "matches": "দেশলাই"
+      "Light the candle with a match.":
+        native: "কাঠি দিয়ে মোমবাতি জ্বালাও।"
+        bases:
+          "Light": "জ্বালানো"
+          "the": "নির্দিষ্ট (-টা)"
+          "candle": "মোমবাতি"
+          "with": "সঙ্গে"
+          "a": "একটি"
+          "match": "কাঠি"
+  "en-1711":
+    native: "মোমবাতি"
+    notes:
+      "n1": "উচ্চারণ: ক্যান্ডল। candle মোমবাতি। candy (টফি, মিষ্টি) থেকে উচ্চারণ আর মানে আলাদা।"
+    examples:
+      "Light a candle.":
+        native: "একটা মোমবাতি জ্বালাও।"
+        bases:
+          "Light": "জ্বালানো"
+          "a": "একটি"
+          "candle": "মোমবাতি"
+      "The candle is burning.":
+        native: "মোমবাতিটা জ্বলছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "candle": "মোমবাতি"
+          "is": "আছে"
+          "burning": "জ্বলছে"
+  "en-1712":
+    native: "ডিটারজেন্ট"
+    notes:
+      "n1": "উচ্চারণ: ডিটারজেন্ট। detergent কাপড় কাচার পাউডার বা তরল। সাবানের টুকরো (soap) থেকে আলাদা।"
+    examples:
+      "Add detergent to the water.":
+        native: "জলে ডিটারজেন্ট দাও।"
+        bases:
+          "Add": "দেওয়া"
+          "detergent": "ডিটারজেন্ট"
+          "to": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "water": "জল"
+      "This detergent is good.":
+        native: "এই ডিটারজেন্টটা ভালো।"
+        bases:
+          "This": "এটা"
+          "detergent": "ডিটারজেন্ট"
+          "is": "আছে"
+          "good": "ভালো"
+  "en-1713":
+    native: "শ্যাম্পু"
+    notes:
+      "n1": "উচ্চারণ: শ্যাম্পু। shampoo-তে জোর শেষ অংশে: sham-POO। 'oo' লম্বা 'উ'।"
+    examples:
+      "Use shampoo for your hair.":
+        native: "চুলের জন্য শ্যাম্পু ব্যবহার করো।"
+        bases:
+          "Use": "ব্যবহার করা"
+          "shampoo": "শ্যাম্পু"
+          "for": "-র জন্য"
+          "your": "আপনার"
+          "hair": "চুল"
+      "I wash my hair with shampoo.":
+        native: "আমি শ্যাম্পু দিয়ে চুল ধুই।"
+        bases:
+          "I": "আমি"
+          "wash": "ধোওয়া"
+          "my": "আমার"
+          "hair": "চুল"
+          "with": "সঙ্গে"
+          "shampoo": "শ্যাম্পু"
+  "en-1714":
+    native: "টিস্যু"
+    notes:
+      "n1": "উচ্চারণ: টিস্যু। tissue-র জোর প্রথম অংশে: TIS-yoo। tissue paper-কেও tissue বলে।"
+    examples:
+      "Give me a tissue.":
+        native: "আমাকে একটা টিস্যু দাও।"
+        bases:
+          "Give": "দাও"
+          "me": "আমাকে"
+          "a": "একটি"
+          "tissue": "টিস্যু"
+      "She has a tissue in her bag.":
+        native: "তার ব্যাগে একটা টিস্যু আছে।"
+        bases:
+          "She": "সে (মহিলা)"
+          "has": "আছে"
+          "a": "একটি"
+          "tissue": "টিস্যু"
+          "in": "-তে"
+          "her": "তার"
+          "bag": "ব্যাগ"
+  "en-1715":
+    native: "নুডলস"
+    notes:
+      "n1": "উচ্চারণ: নুডলস। noodles সাধারণত বহুবচনে বলে: The noodles are hot। 'a noodle' কমই শোনা যায়।"
+    examples:
+      "The noodles are hot.":
+        native: "নুডলস গরম।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "noodles": "নুডলস"
+          "are": "আছে"
+          "hot": "গরম"
+      "I cook noodles for dinner.":
+        native: "আমি রাতের খাবারে নুডলস রাঁধি।"
+        bases:
+          "I": "আমি"
+          "cook": "রাঁধা"
+          "noodles": "নুডলস"
+          "for": "-র জন্য"
+          "dinner": "রাতের খাবার"
+  "en-1716":
+    native: "আচার"
+    notes:
+      "n1": "উচ্চারণ: পিকল। pickle আচার, যা নুন, তেল আর মশলায় রাখা হয়। pickle-এর k পরিষ্কার বলো।"
+    examples:
+      "Eat rice with pickle.":
+        native: "আচার দিয়ে ভাত খাও।"
+        bases:
+          "Eat": "খাওয়া"
+          "rice": "ভাত"
+          "with": "সঙ্গে"
+          "pickle": "আচার"
+      "This pickle is very spicy.":
+        native: "এই আচারটা খুব ঝাল।"
+        bases:
+          "This": "এটা"
+          "pickle": "আচার"
+          "is": "আছে"
+          "very": "খুব"
+          "spicy": "ঝাল"

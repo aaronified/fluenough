@@ -1,0 +1,396 @@
+schema: 1
+id: "en-bn-work"
+kind: "layer"
+core: "en-work"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কাজকর্ম"
+description: "কাজ আর চাকরির শব্দ: work, job, office, school, teacher, doctor, nurse, farmer, driver, police, shopkeeper, engineer, worker, boss, company, salary, holiday, meeting আর business। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1401":
+    native: "কাজ"
+    notes:
+      "n1": "উচ্চারণ: ওয়ার্ক। work গোনা যায় না: a job বলা হয়, a work নয়। at work মানে কাজে।"
+    examples:
+      "I have work today.":
+        native: "আজ আমার কাজ আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "work": "কাজ"
+          "today": "আজ"
+      "Work starts at nine.":
+        native: "কাজ নটায় শুরু হয়।"
+        bases:
+          "Work": "কাজ"
+          "starts": "শুরু হয়"
+          "at": "-তে"
+          "nine": "নয়"
+  "en-1402":
+    native: "চাকরি"
+    notes:
+      "n1": "উচ্চারণ: জব। job গোনা যায়: a job, two jobs। চাকরি পাওয়ার জন্য get a job বলে।"
+    examples:
+      "She got a new job.":
+        native: "সে নতুন চাকরি পেল।"
+        bases:
+          "She": "সে (মহিলা)"
+          "got": "পেল"
+          "a": "একটি"
+          "new": "নতুন"
+          "job": "চাকরি"
+      "He has a good job.":
+        native: "তার একটা ভালো চাকরি আছে।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "has": "আছে"
+          "a": "একটি"
+          "good": "ভালো"
+          "job": "চাকরি"
+  "en-1403":
+    native: "অফিস"
+    notes:
+      "n1": "উচ্চারণ: অফিস। প্রথম অংশে জোর: অফিস, ওফিস নয়। at the office আর in the office দুটোই চলে।"
+    examples:
+      "The office is closed today.":
+        native: "অফিস আজ বন্ধ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "office": "অফিস"
+          "is": "আছে"
+          "closed": "বন্ধ"
+          "today": "আজ"
+      "I am at the office.":
+        native: "আমি অফিসে আছি।"
+        bases:
+          "I": "আমি"
+          "am": "আছি"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "office": "অফিস"
+  "en-1404":
+    native: "স্কুল"
+    notes:
+      "n1": "উচ্চারণ: স্কুল। sk-এর আগে স্বর যোগ কোরো না: 'ইস্কুল' নয়, 'স্কুল'। go to school-এ the বসে না।"
+    examples:
+      "The children go to school.":
+        native: "বাচ্চারা স্কুলে যায়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "children": "বাচ্চারা"
+          "go": "যাওয়া"
+          "to": "-তে"
+          "school": "স্কুল"
+      "My school is near the park.":
+        native: "আমার স্কুলটা পার্কের কাছে।"
+        bases:
+          "My": "আমার"
+          "school": "স্কুল"
+          "is": "আছে"
+          "near": "কাছে"
+          "the": "নির্দিষ্ট (-টা)"
+          "park": "পার্ক"
+  "en-1405":
+    native: "শিক্ষক"
+    notes:
+      "n1": "উচ্চারণ: টিচার। শেষের -er অর / আর-এর মতো হালকা বলা হয়। teacher হলো যে teach করে।"
+    examples:
+      "My teacher is kind.":
+        native: "আমার শিক্ষক দয়ালু।"
+        bases:
+          "My": "আমার"
+          "teacher": "শিক্ষক"
+          "is": "আছে"
+          "kind": "দয়ালু"
+      "The teacher teaches English.":
+        native: "শিক্ষক ইংরেজি পড়ান।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "teacher": "শিক্ষক"
+          "teaches": "পড়ান"
+          "English": "ইংরেজি"
+  "en-1406":
+    native: "ডাক্তার"
+    notes:
+      "n1": "উচ্চারণ: ডাক্টর। doctor-এ c আর t দুটোরই ধ্বনি আছে: 'ডক্টর'-এর মতো। শেষের -or হালকা: অর।"
+    examples:
+      "Call the doctor.":
+        native: "ডাক্তারকে ডাকো।"
+        bases:
+          "Call": "ডাকা"
+          "the": "নির্দিষ্ট (-টা)"
+          "doctor": "ডাক্তার"
+      "The doctor is in the clinic.":
+        native: "ডাক্তার ক্লিনিকে আছেন।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "doctor": "ডাক্তার"
+          "is": "আছে"
+          "in": "-তে"
+          "clinic": "ক্লিনিক"
+  "en-1407":
+    native: "নার্স"
+    notes:
+      "n1": "উচ্চারণ: নার্স। nurse পুরুষ আর মহিলা দুজনের জন্যই। উচ্চারণে 'ur' এ 'অ' আর 'র'-এর মাঝামাঝি ধ্বনি।"
+    examples:
+      "The nurse gave the medicine.":
+        native: "নার্স ওষুধ দিলেন।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "nurse": "নার্স"
+          "gave": "দিলেন"
+          "medicine": "ওষুধ"
+      "My sister is a nurse.":
+        native: "আমার বোন নার্স।"
+        bases:
+          "My": "আমার"
+          "sister": "বোন"
+          "is": "আছে"
+          "a": "একটি"
+          "nurse": "নার্স"
+  "en-1408":
+    native: "কৃষক"
+    notes:
+      "n1": "উচ্চারণ: ফার্মার। farm-এর পরে -er লাগিয়ে farmer হয়। শেষের র ভারতীয় উচ্চারণে বলা হয়।"
+    examples:
+      "The farmer works in the field.":
+        native: "কৃষক মাঠে কাজ করে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "farmer": "কৃষক"
+          "works": "কাজ করে"
+          "in": "-তে"
+          "field": "মাঠ"
+      "We buy milk from the farmer.":
+        native: "আমরা কৃষকের কাছ থেকে দুধ কিনি।"
+        bases:
+          "We": "আমরা"
+          "buy": "কেনা"
+          "milk": "দুধ"
+          "from": "থেকে"
+          "the": "নির্দিষ্ট (-টা)"
+          "farmer": "কৃষক"
+  "en-1409":
+    native: "ড্রাইভার"
+    notes:
+      "n1": "উচ্চারণ: ড্রাইভার। drive মানে গাড়ি চালানো, আর driver যে চালায়। teacher যেমন teach থেকে।"
+    examples:
+      "The driver is waiting.":
+        native: "ড্রাইভার অপেক্ষা করছেন।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "driver": "ড্রাইভার"
+          "is": "আছে"
+          "waiting": "অপেক্ষা করছেন"
+      "Ask the driver the way.":
+        native: "ড্রাইভারকে রাস্তাটা জিজ্ঞেস করো।"
+        bases:
+          "Ask": "জিজ্ঞেস করো"
+          "the": "নির্দিষ্ট (-টা)"
+          "driver": "ড্রাইভার"
+          "way": "পথ"
+  "en-1410":
+    native: "পুলিশ"
+    notes:
+      "n1": "উচ্চারণ: পলিস। police সবসময় বহুবচন: The police are here। 'a police' বলে না।"
+    examples:
+      "The police are here.":
+        native: "পুলিশ এখানে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "police": "পুলিশ"
+          "are": "আছে"
+          "here": "এখানে"
+      "Call the police.":
+        native: "পুলিশকে ডাকো।"
+        bases:
+          "Call": "ডাকা"
+          "the": "নির্দিষ্ট (-টা)"
+          "police": "পুলিশ"
+  "en-1411":
+    native: "দোকানদার"
+    notes:
+      "n1": "উচ্চারণ: শপকিপার। shop আর keeper মিলে একটা শব্দ: shopkeeper, মাঝখানে ফাঁক নেই।"
+    examples:
+      "The shopkeeper is kind.":
+        native: "দোকানদার ভালো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "shopkeeper": "দোকানদার"
+          "is": "আছে"
+          "kind": "দয়ালু"
+      "I buy milk from the shopkeeper.":
+        native: "আমি দোকানদারের কাছ থেকে দুধ কিনি।"
+        bases:
+          "I": "আমি"
+          "buy": "কেনা"
+          "milk": "দুধ"
+          "from": "থেকে"
+          "the": "নির্দিষ্ট (-টা)"
+          "shopkeeper": "দোকানদার"
+  "en-1412":
+    native: "ইঞ্জিনিয়ার"
+    notes:
+      "n1": "উচ্চারণ: এনজিনিয়ার। e বা i-র আগে g থাকলে তার ধ্বনি 'জ'-এর মতো: en-JIN-eer, 'এনজিনিয়ার'।"
+    examples:
+      "My brother is an engineer.":
+        native: "আমার ভাই ইঞ্জিনিয়ার।"
+        bases:
+          "My": "আমার"
+          "brother": "ভাই"
+          "is": "আছে"
+          "an": "একটি"
+          "engineer": "ইঞ্জিনিয়ার"
+      "The engineer fixed the road.":
+        native: "ইঞ্জিনিয়ার রাস্তাটা ঠিক করলেন।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "engineer": "ইঞ্জিনিয়ার"
+          "fixed": "ঠিক করলেন"
+          "road": "রাস্তা"
+  "en-1413":
+    native: "শ্রমিক / কর্মী"
+    notes:
+      "n1": "উচ্চারণ: ওয়ার্কার। worker হলো যে work করে। শেষের -er হালকা অর: 'ওয়ার্কার' নয় 'ওয়ার্কা'।"
+    examples:
+      "The workers are tired.":
+        native: "শ্রমিকরা ক্লান্ত।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "workers": "শ্রমিকরা"
+          "are": "আছে"
+          "tired": "ক্লান্ত"
+      "She is a factory worker.":
+        native: "সে একটা কারখানার শ্রমিক।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "আছে"
+          "a": "একটি"
+          "factory": "কারখানা"
+          "worker": "শ্রমিক / কর্মী"
+  "en-1414":
+    native: "বস"
+    notes:
+      "n1": "উচ্চারণ: বস। boss কথ্য শব্দ: অফিসের মালিক বা উপরওয়ালার জন্য। আনুষ্ঠানিক সম্বোধনে নয়।"
+    examples:
+      "My boss is at the office.":
+        native: "আমার বস অফিসে।"
+        bases:
+          "My": "আমার"
+          "boss": "বস"
+          "is": "আছে"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "office": "অফিস"
+      "The boss says go home.":
+        native: "বস বলছেন বাড়ি যাও।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "boss": "বস"
+          "says": "বলছেন"
+          "go": "যাওয়া"
+          "home": "বাড়ি"
+  "en-1415":
+    native: "কোম্পানি"
+    notes:
+      "n1": "উচ্চারণ: কোম্পানি। company-র -pany 'পানি'-র মতো নয়, হালকা 'পনি'-র মতো: KUM-pə-ni। 'অতিথি' অর্থেও আসে।"
+    examples:
+      "She works for a big company.":
+        native: "সে একটা বড় কোম্পানিতে কাজ করে।"
+        bases:
+          "She": "সে (মহিলা)"
+          "works": "কাজ করে"
+          "for": "-তে"
+          "a": "একটি"
+          "big": "বড়"
+          "company": "কোম্পানি"
+      "We have company tonight.":
+        native: "আজ রাতে আমাদের বাড়িতে অতিথি আছে।"
+        bases:
+          "We": "আমরা"
+          "have": "থাকা"
+          "company": "কোম্পানি"
+          "tonight": "আজ রাতে"
+  "en-1416":
+    native: "বেতন"
+    notes:
+      "n1": "উচ্চারণ: স্যালারি। salary মাসের বেতন, সাধারণত প্রতি মাসে পাওয়া যায়। প্রথম অংশে জোর: SAL-ə-ri।"
+    examples:
+      "The salary comes every month.":
+        native: "বেতন প্রতি মাসে আসে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "salary": "বেতন"
+          "comes": "আসে"
+          "every": "প্রতি"
+          "month": "মাস"
+      "She got her salary today.":
+        native: "আজ তার বেতন পেল।"
+        bases:
+          "She": "সে (মহিলা)"
+          "got": "পেল"
+          "her": "তার (মহিলা)"
+          "salary": "বেতন"
+          "today": "আজ"
+  "en-1417":
+    native: "ছুটি"
+    notes:
+      "n1": "উচ্চারণ: হলিডে। ব্রিটিশ ইংরেজিতে holiday মানে ছুটি। on holiday মানে ছুটিতে, কোথাও বাইরে।"
+    examples:
+      "We are on holiday.":
+        native: "আমরা ছুটিতে আছি।"
+        bases:
+          "We": "আমরা"
+          "are": "আছে"
+          "on": "-তে"
+          "holiday": "ছুটি"
+      "Today is a holiday.":
+        native: "আজ ছুটি।"
+        bases:
+          "Today": "আজ"
+          "is": "আছে"
+          "a": "একটি"
+          "holiday": "ছুটি"
+  "en-1418":
+    native: "সভা / মিটিং"
+    notes:
+      "n1": "উচ্চারণ: মিটিং। meeting মানে সভা, meet থেকে তৈরি। 'ee' লম্বা: MEE-ting, 'মিটিং'-এর 'ই'-এর মতো।"
+    examples:
+      "We have a meeting at ten.":
+        native: "আমাদের দশটায় মিটিং।"
+        bases:
+          "We": "আমরা"
+          "have": "থাকা"
+          "a": "একটি"
+          "meeting": "সভা / মিটিং"
+          "at": "-তে"
+          "ten": "দশ"
+      "The meeting is in the office.":
+        native: "মিটিং অফিসে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "meeting": "সভা / মিটিং"
+          "is": "আছে"
+          "in": "-তে"
+          "office": "অফিস"
+  "en-1419":
+    native: "ব্যবসা"
+    notes:
+      "n1": "উচ্চারণ: বিজনেস। business-এ u উচ্চারণ হয় না: BIZ-nəs, 'বিজনেস'। মানে ব্যবসা।"
+    examples:
+      "He runs a small business.":
+        native: "সে একটা ছোট ব্যবসা চালায়।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "runs": "চালায়"
+          "a": "একটি"
+          "small": "ছোট"
+          "business": "ব্যবসা"
+      "Business is good today.":
+        native: "আজ ব্যবসা ভালো।"
+        bases:
+          "Business": "ব্যবসা"
+          "is": "আছে"
+          "good": "ভালো"
+          "today": "আজ"

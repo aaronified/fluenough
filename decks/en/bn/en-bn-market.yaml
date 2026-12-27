@@ -1,0 +1,153 @@
+schema: 1
+id: "en-bn-market"
+kind: "layer"
+core: "en-market"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাজার"
+description: "বাজারে কেনা আর টাকা দেওয়ার শব্দ: market, price, money, rupee, change, bill আর discount। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1801":
+    native: "বাজার"
+    notes:
+      "n1": "উচ্চারণ: মার্কেট। market-এর শেষ 'ket', 'কিট'-এর মতো বলা হয়। the market মানে নির্দিষ্ট একটা বাজার।"
+    examples:
+      "The market is crowded today.":
+        native: "বাজারে আজ ভিড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "market": "বাজার"
+          "is": "আছে"
+          "crowded": "ভিড়ে ভরা"
+          "today": "আজ"
+      "Vegetables are cheap in the market.":
+        native: "বাজারে সবজি সস্তা।"
+        bases:
+          "Vegetables": "সবজি"
+          "are": "আছে"
+          "cheap": "সস্তা"
+          "in": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "market": "বাজার"
+  "en-1802":
+    native: "দাম"
+    notes:
+      "n1": "উচ্চারণ: প্রাইস। price (দাম) আর prize (পুরস্কার) আলাদা: price-এর শেষে 's', prize-এর 'z'।"
+    examples:
+      "What is the price?":
+        native: "দাম কত?"
+        bases:
+          "What": "কী"
+          "is": "আছে"
+          "the": "নির্দিষ্ট (-টা)"
+          "price": "দাম"
+      "The price of rice is high.":
+        native: "চালের দাম বেশি।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "price": "দাম"
+          "of": "-র"
+          "rice": "চাল"
+          "is": "আছে"
+          "high": "বেশি"
+  "en-1803":
+    native: "টাকা"
+    notes:
+      "n1": "উচ্চারণ: মানি। money গোনা যায় না: two rupees বলে, two moneys নয়। some money বা a lot of money।"
+    examples:
+      "I have no money.":
+        native: "আমার কাছে টাকা নেই।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "no": "কোনো না"
+          "money": "টাকা"
+      "Keep your money safe.":
+        native: "তোমার টাকা সাবধানে রাখো।"
+        bases:
+          "Keep": "রাখা"
+          "your": "আপনার"
+          "money": "টাকা"
+          "safe": "নিরাপদ"
+  "en-1804":
+    native: "টাকা"
+    notes:
+      "n1": "উচ্চারণ: রুপি। rupee-র বহুবচন rupees। ভারতীয় মুদ্রার জন্য ₹ চিহ্ন বা Rs লেখা হয়।"
+    examples:
+      "This costs ten rupees.":
+        native: "এটার দাম দশ টাকা।"
+        bases:
+          "This": "এটা"
+          "costs": "দাম হয়"
+          "ten": "দশ"
+          "rupees": "টাকা"
+      "Give me two rupees.":
+        native: "আমাকে দুটো টাকা দাও।"
+        bases:
+          "Give": "দাও"
+          "me": "আমাকে"
+          "two": "দুই"
+          "rupees": "টাকা"
+  "en-1805":
+    native: "খুচরো টাকা (ফেরত)"
+    notes:
+      "n1": "উচ্চারণ: চেঞ্জ। বাজারে change মানে দোকানদার যে বাকি টাকা ফেরত দেয়। 'বদলানো' অর্থও আছে, সেটা আলাদা।"
+    examples:
+      "Keep the change.":
+        native: "বাকি টাকা রেখে দাও।"
+        bases:
+          "Keep": "রাখা"
+          "the": "নির্দিষ্ট (-টা)"
+          "change": "খুচরো টাকা (ফেরত)"
+      "Can I have my change?":
+        native: "আমার বাকি টাকাটা কি পাব?"
+        bases:
+          "Can": "পারি"
+          "I": "আমি"
+          "have": "থাকা"
+          "my": "আমার"
+          "change": "খুচরো টাকা (ফেরত)"
+  "en-1806":
+    native: "বিল"
+    notes:
+      "n1": "উচ্চারণ: বিল। bill হিসেবের কাগজ, দোকান বা হোটেলে দেওয়া হয়। ll-এর ধ্বনি একটাই 'ল'।"
+    examples:
+      "Can I have the bill?":
+        native: "বিলটা কি দেবেন?"
+        bases:
+          "Can": "পারি"
+          "I": "আমি"
+          "have": "থাকা"
+          "the": "নির্দিষ্ট (-টা)"
+          "bill": "বিল"
+      "The bill is two hundred rupees.":
+        native: "বিল দুশো টাকা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bill": "বিল"
+          "is": "আছে"
+          "two": "দুই"
+          "hundred": "একশো"
+          "rupees": "টাকা"
+  "en-1807":
+    native: "ছাড়"
+    notes:
+      "n1": "উচ্চারণ: ডিসকাউন্ট। discount-এ জোর প্রথম অংশে: DIS-kaunt। দ্বিতীয় অংশে জোর দেওয়া হয় না।"
+    examples:
+      "There is a ten percent discount.":
+        native: "দশ শতাংশ ছাড় আছে।"
+        bases:
+          "There": "ওখানে"
+          "is": "আছে"
+          "a": "একটি"
+          "ten": "দশ"
+          "percent": "শতাংশ"
+          "discount": "ছাড়"
+      "Is there any discount?":
+        native: "কোনো ছাড় আছে?"
+        bases:
+          "Is": "আছে"
+          "there": "ওখানে"
+          "any": "কোনো"
+          "discount": "ছাড়"
