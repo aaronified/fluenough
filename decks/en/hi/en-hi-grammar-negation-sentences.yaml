@@ -1,0 +1,138 @@
+schema: 1
+id: "en-hi-grammar-negation-sentences"
+kind: "layer"
+core: "en-grammar-negation-sentences"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "नकारात्मक वाक्य: उदाहरण"
+description: " अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "en-4401":
+    native: "मुझे नहीं पता।"
+    notes:
+      "n1": "I के साथ don't आता है: I don't know। doesn't केवल he, she, it के साथ आता है।"
+    confusables:
+      "c1": { why: "doesn't he, she, it के साथ है; I के साथ नहीं।" }
+      "c2": { why: "isn't 'है' का नकार है; यहाँ क्रिया know है।" }
+    bases: {"I": "मैं", "don't": "नहीं", "know": "जानना"}
+  "en-4402":
+    native: "आपको चाय पसंद नहीं।"
+    notes:
+      "n1": "you के साथ भी don't: You don't like। doesn't बस he, she, it के लिए है।"
+    confusables:
+      "c1": { why: "you के साथ doesn't नहीं आता।" }
+      "c2": { why: "aren't 'हो' का नकार है; यहाँ like क्रिया है।" }
+    bases: {"You": "आप", "don't": "नहीं", "like": "पसंद करना", "tea": "चाय"}
+  "en-4403":
+    native: "हमें पानी नहीं चाहिए।"
+    notes:
+      "n1": "we के साथ don't: We don't want। doesn't का उपयोग नहीं।"
+    confusables:
+      "c1": { why: "we के साथ doesn't गलत है।" }
+      "c2": { why: "isn't 'है' का नकार है; we के साथ नहीं।" }
+    bases: {"We": "हम", "don't": "नहीं", "want": "चाहना", "water": "पानी"}
+  "en-4404":
+    native: "वे यहाँ नहीं खेलते।"
+    notes:
+      "n1": "they के साथ don't आता है, भले वह एक व्यक्ति के लिए हो: They don't play।"
+    confusables:
+      "c1": { why: "they के साथ doesn't नहीं आता।" }
+      "c2": { why: "aren't 'हैं' का नकार है; यहाँ क्रिया play है।" }
+    bases: {"They": "वे", "don't": "नहीं", "play": "खेलना", "here": "यहाँ"}
+  "en-4405":
+    native: "वह आज नहीं आता।"
+    notes:
+      "n1": "he के साथ doesn't, और come अपने मूल रूप में रहता है, comes नहीं।"
+    confusables:
+      "c1": { why: "he के साथ don't गलत है।" }
+      "c2": { why: "isn't 'है' का नकार है; यहाँ क्रिया come है।" }
+    bases: {"He": "वह (पुरुष)", "doesn't": "नहीं", "come": "आना", "today": "आज"}
+  "en-4406":
+    native: "वह चावल नहीं खाती।"
+    notes:
+      "n1": "she के साथ doesn't, और eat अपने मूल रूप में रहता है, eats नहीं।"
+    confusables:
+      "c1": { why: "she के साथ don't गलत है।" }
+      "c2": { why: "isn't 'है' का नकार है; यहाँ क्रिया eat है।" }
+    bases: {"She": "वह (महिला)", "doesn't": "नहीं", "eat": "खाना", "rice": "चावल"}
+  "en-4407":
+    native: "यह नहीं चलता।"
+    notes:
+      "n1": "it के साथ doesn't, जैसे he और she के साथ।"
+    confusables:
+      "c1": { why: "it के साथ don't गलत है।" }
+      "c2": { why: "isn't 'है' का नकार है; यहाँ क्रिया work है।" }
+    bases: {"It": "यह (चीज़)", "doesn't": "नहीं", "work": "काम करना; चलना"}
+  "en-4408":
+    native: "वह अंग्रेज़ी नहीं बोलता।"
+    notes:
+      "n1": "he के साथ doesn't, और speak बिना s के: speaks नहीं।"
+    confusables:
+      "c1": { why: "he के साथ don't गलत है।" }
+      "c2": { why: "isn't 'है' का नकार है; यहाँ क्रिया speak है।" }
+    bases: {"He": "वह (पुरुष)", "doesn't": "नहीं", "speak": "बोलना", "English": "अंग्रेज़ी"}
+  "en-4409":
+    native: "मैं भूखा नहीं हूँ।"
+    notes:
+      "n1": "am not: I के साथ 'हूँ' का नकार। I am not, I'm not भी कहते हैं।"
+    confusables:
+      "c1": { why: "isn't he, she, it के साथ है; I के साथ नहीं।" }
+      "c2": { why: "don't क्रिया के साथ आता है; यहाँ be है।" }
+    bases: {"I": "मैं", "am": "हूँ", "not": "नहीं", "hungry": "भूखा"}
+  "en-4410":
+    native: "यह मेरी किताब नहीं है।"
+    notes:
+      "n1": "is not: this, he, she, it के साथ 'है' का नकार। isn't भी यही है।"
+    confusables:
+      "c1": { why: "doesn't क्रिया के साथ आता है; यहाँ is है।" }
+      "c2": { why: "don't क्रिया के साथ आता है; यहाँ is है।" }
+    bases: {"This": "यह", "is": "है", "not": "नहीं", "my": "मेरा", "book": "किताब"}
+  "en-4411":
+    native: "वे यहाँ नहीं हैं।"
+    notes:
+      "n1": "are not: they के साथ। aren't भी यही है।"
+    confusables:
+      "c1": { why: "isn't he, she, it के साथ है; they के साथ नहीं।" }
+      "c2": { why: "doesn't क्रिया के साथ आता है; यहाँ are है।" }
+    bases: {"They": "वे", "are": "हैं", "not": "नहीं", "here": "यहाँ"}
+  "en-4412":
+    native: "हम देर से नहीं पहुँचे।"
+    notes:
+      "n1": "are not: we के साथ। we are not का मतलब 'हम हैं' का नकार है, 'हम पहुँचे' का नहीं।"
+    confusables:
+      "c1": { why: "isn't we के साथ नहीं आता।" }
+      "c2": { why: "don't क्रिया के साथ आता है; यहाँ are है।" }
+    bases: {"We": "हम", "are": "हैं", "not": "नहीं", "late": "देर से"}
+  "en-4413":
+    native: "मैं अच्छा नहीं लिखता।"
+    notes:
+      "n1": "I के साथ don't, और write के बाद well (अच्छे से)।"
+    confusables:
+      "c1": { why: "doesn't I के साथ नहीं आता।" }
+      "c2": { why: "isn't 'है' का नकार है; यहाँ क्रिया write है।" }
+    bases: {"I": "मैं", "don't": "नहीं", "write": "लिखना", "well": "अच्छे से"}
+  "en-4414":
+    native: "तुम यहाँ नहीं सोते।"
+    notes:
+      "n1": "you के साथ don't: You don't sleep।"
+    confusables:
+      "c1": { why: "you के साथ doesn't नहीं आता।" }
+      "c2": { why: "aren't 'हो' का नकार है; यहाँ क्रिया sleep है।" }
+    bases: {"You": "आप", "don't": "नहीं", "sleep": "सोना", "here": "यहाँ"}
+  "en-4415":
+    native: "वह घर नहीं जाती।"
+    notes:
+      "n1": "she के साथ doesn't, और go बिना s के: goes नहीं।"
+    confusables:
+      "c1": { why: "she के साथ don't गलत है।" }
+      "c2": { why: "isn't 'है' का नकार है; यहाँ क्रिया go है।" }
+    bases: {"She": "वह (महिला)", "doesn't": "नहीं", "go": "जाना", "home": "घर"}
+  "en-4416":
+    native: "मैं शिक्षक नहीं हूँ।"
+    notes:
+      "n1": "am not: I के साथ। I'm not भी लिखा जाता है।"
+    confusables:
+      "c1": { why: "isn't I के साथ नहीं आता।" }
+      "c2": { why: "don't क्रिया के साथ आता है; यहाँ am है।" }
+    bases: {"I": "मैं", "am": "हूँ", "not": "नहीं", "a": "एक (कोई)", "teacher": "शिक्षक"}
