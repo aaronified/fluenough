@@ -1,0 +1,446 @@
+# English things: the objects of a home and a bag, from thing and table to needle.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary entries.
+schema: 1
+id: "en-things"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "things"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-2301"
+    target: "thing"
+    ipa: "θɪŋ"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is a thing.", ipa: "ðɪs ɪz ə θɪŋ", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "thing", base: "thing" }] }
+      - { target: "What is the thing?", ipa: "wɒt ɪz ðə θɪŋ", bases: [{ word: "What", base: "what" }, { word: "is", base: "be" }, { word: "the", base: "the" }, { word: "thing", base: "thing" }] }
+  - id: "en-2302"
+    target: "table"
+    ipa: "ˈteɪbəl"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The table is big.", ipa: "ðə ˈteɪbəl ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "table", base: "table" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "Put the book on the table.", ipa: "pʊt ðə bʊk ɒn ðə ˈteɪbəl", bases: [{ word: "Put", base: "put" }, { word: "the", base: "the" }, { word: "book", base: "book" }, { word: "on", base: "on" }, { word: "table", base: "table" }] }
+  - id: "en-2303"
+    target: "chair"
+    ipa: "tʃɛə"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Sit on the chair.", ipa: "sɪt ɒn ðə tʃɛə", bases: [{ word: "Sit", base: "sit" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "chair", base: "chair" }] }
+      - { target: "This chair is red.", ipa: "ðɪs tʃɛə ɪz ɹɛd", bases: [{ word: "This", base: "this" }, { word: "chair", base: "chair" }, { word: "is", base: "be" }, { word: "red", base: "red" }] }
+  - id: "en-2304"
+    target: "bed"
+    ipa: "bɛd"
+    picture: "🛏"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The bed is soft.", ipa: "ðə bɛd ɪz sɒft", bases: [{ word: "The", base: "the" }, { word: "bed", base: "bed" }, { word: "is", base: "be" }, { word: "soft", base: "soft" }] }
+      - { target: "I sleep on the bed.", ipa: "aɪ sliːp ɒn ðə bɛd", bases: [{ word: "I", base: "I" }, { word: "sleep", base: "sleep" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "bed", base: "bed" }] }
+  - id: "en-2305"
+    target: "door"
+    ipa: "dɔː"
+    picture: "🚪"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Open the door.", ipa: "ˈəʊpən ðə dɔː", bases: [{ word: "Open", base: "open" }, { word: "the", base: "the" }, { word: "door", base: "door" }] }
+      - { target: "The door is closed.", ipa: "ðə dɔː ɪz kləʊzd", bases: [{ word: "The", base: "the" }, { word: "door", base: "door" }, { word: "is", base: "be" }, { word: "closed", base: "close" }] }
+  - id: "en-2306"
+    target: "window"
+    ipa: "ˈwɪndəʊ"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Open the window.", ipa: "ˈəʊpən ðə ˈwɪndəʊ", bases: [{ word: "Open", base: "open" }, { word: "the", base: "the" }, { word: "window", base: "window" }] }
+      - { target: "The window is small.", ipa: "ðə ˈwɪndəʊ ɪz smɔːl", bases: [{ word: "The", base: "the" }, { word: "window", base: "window" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+  - id: "en-2307"
+    target: "book"
+    ipa: "bʊk"
+    picture: "📖"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is my book.", ipa: "ðɪs ɪz maɪ bʊk", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "my", base: "I" }, { word: "book", base: "book" }] }
+      - { target: "I read a book.", ipa: "aɪ ɹiːd ə bʊk", bases: [{ word: "I", base: "I" }, { word: "read", base: "read" }, { word: "a", base: "a" }, { word: "book", base: "book" }] }
+  - id: "en-2308"
+    target: "pen"
+    ipa: "pɛn"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have a pen.", ipa: "aɪ hæv ə pɛn", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "pen", base: "pen" }] }
+      - { target: "Write with the pen.", ipa: "ɹaɪt wɪð ðə pɛn", bases: [{ word: "Write", base: "write" }, { word: "with", base: "with" }, { word: "the", base: "the" }, { word: "pen", base: "pen" }] }
+  - id: "en-2309"
+    target: "pencil"
+    ipa: "ˈpɛnsɪl"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Write with a pencil.", ipa: "ɹaɪt wɪð ə ˈpɛnsɪl", bases: [{ word: "Write", base: "write" }, { word: "with", base: "with" }, { word: "a", base: "a" }, { word: "pencil", base: "pencil" }] }
+      - { target: "This pencil is red.", ipa: "ðɪs ˈpɛnsɪl ɪz ɹɛd", bases: [{ word: "This", base: "this" }, { word: "pencil", base: "pencil" }, { word: "is", base: "be" }, { word: "red", base: "red" }] }
+  - id: "en-2310"
+    target: "paper"
+    ipa: "ˈpeɪpə"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Read the paper.", ipa: "ɹiːd ðə ˈpeɪpə", bases: [{ word: "Read", base: "read" }, { word: "the", base: "the" }, { word: "paper", base: "paper" }] }
+      - { target: "I have white paper.", ipa: "aɪ hæv waɪt ˈpeɪpə", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "white", base: "white" }, { word: "paper", base: "paper" }] }
+  - id: "en-2311"
+    target: "phone"
+    ipa: "ˈfəʊn"
+    picture: "📱"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Call me on the phone.", ipa: "kɔːl miː ɒn ðə ˈfəʊn", bases: [{ word: "Call", base: "call" }, { word: "me", base: "I" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "phone", base: "phone" }] }
+      - { target: "My phone is new.", ipa: "maɪ ˈfəʊn ɪz njuː", bases: [{ word: "My", base: "I" }, { word: "phone", base: "phone" }, { word: "is", base: "be" }, { word: "new", base: "new" }] }
+  - id: "en-2312"
+    target: "computer"
+    ipa: "kəmˈpjuːtə"
+    picture: "💻"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My computer is slow.", ipa: "maɪ kəmˈpjuːtə ɪz sləʊ", bases: [{ word: "My", base: "I" }, { word: "computer", base: "computer" }, { word: "is", base: "be" }, { word: "slow", base: "slow" }] }
+      - { target: "I read on the computer.", ipa: "aɪ ɹiːd ɒn ðə kəmˈpjuːtə", bases: [{ word: "I", base: "I" }, { word: "read", base: "read" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "computer", base: "computer" }] }
+  - id: "en-2313"
+    target: "television"
+    ipa: "ˈtɛlɪˌvɪʒən"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The television is on.", ipa: "ðə ˈtɛlɪˌvɪʒən ɪz ɒn", bases: [{ word: "The", base: "the" }, { word: "television", base: "television" }, { word: "is", base: "be" }, { word: "on", base: "on" }] }
+      - { target: "We watch television.", ipa: "wiː ˈwɒtʃ ˈtɛlɪˌvɪʒən", bases: [{ word: "We", base: "we" }, { word: "watch", base: "watch" }, { word: "television", base: "television" }] }
+  - id: "en-2314"
+    target: "radio"
+    ipa: "ˈɹeɪdiˌəʊ"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The radio is loud.", ipa: "ðə ˈɹeɪdiˌəʊ ɪz laʊd", bases: [{ word: "The", base: "the" }, { word: "radio", base: "radio" }, { word: "is", base: "be" }, { word: "loud", base: "loud" }] }
+      - { target: "Turn on the radio.", ipa: "tɜːn ɒn ðə ˈɹeɪdiˌəʊ", bases: [{ word: "Turn", base: "turn" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "radio", base: "radio" }] }
+  - id: "en-2315"
+    target: "clock"
+    ipa: "klɒk"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The clock is on the wall.", ipa: "ðə klɒk ɪz ɒn ðə wɔːl", bases: [{ word: "The", base: "the" }, { word: "clock", base: "clock" }, { word: "is", base: "be" }, { word: "on", base: "on" }, { word: "wall", base: "wall" }] }
+      - { target: "What time is it by the clock?", ipa: "wɒt taɪm ɪz ɪt baɪ ðə klɒk", bases: [{ word: "What", base: "what" }, { word: "time", base: "time" }, { word: "is", base: "be" }, { word: "it", base: "it" }, { word: "by", base: "by" }, { word: "the", base: "the" }, { word: "clock", base: "clock" }] }
+  - id: "en-2316"
+    target: "watch"
+    ipa: "ˈwɒtʃ"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My watch is new.", ipa: "maɪ ˈwɒtʃ ɪz njuː", bases: [{ word: "My", base: "I" }, { word: "watch", base: "watch" }, { word: "is", base: "be" }, { word: "new", base: "new" }] }
+      - { target: "Look at your watch.", ipa: "lʊk æt jɔː ˈwɒtʃ", bases: [{ word: "Look", base: "look" }, { word: "at", base: "at" }, { word: "your", base: "you" }, { word: "watch", base: "watch" }] }
+  - id: "en-2317"
+    target: "key"
+    ipa: "kiː"
+    picture: "🔑"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Where is the key?", ipa: "wɛə ɪz ðə kiː", bases: [{ word: "Where", base: "where" }, { word: "is", base: "be" }, { word: "the", base: "the" }, { word: "key", base: "key" }] }
+      - { target: "I have a key.", ipa: "aɪ hæv ə kiː", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "key", base: "key" }] }
+  - id: "en-2318"
+    target: "lock"
+    ipa: "lɒk"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Close the lock.", ipa: "ˈkləʊz ðə lɒk", bases: [{ word: "Close", base: "close" }, { word: "the", base: "the" }, { word: "lock", base: "lock" }] }
+      - { target: "The door has a lock.", ipa: "ðə dɔː hæz ə lɒk", bases: [{ word: "The", base: "the" }, { word: "door", base: "door" }, { word: "has", base: "have" }, { word: "a", base: "a" }, { word: "lock", base: "lock" }] }
+  - id: "en-2319"
+    target: "lamp"
+    ipa: "ˈlæ̞mp"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Turn on the lamp.", ipa: "tɜːn ɒn ðə ˈlæ̞mp", bases: [{ word: "Turn", base: "turn" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "lamp", base: "lamp" }] }
+      - { target: "The lamp is on the table.", ipa: "ðə ˈlæ̞mp ɪz ɒn ðə ˈteɪbəl", bases: [{ word: "The", base: "the" }, { word: "lamp", base: "lamp" }, { word: "is", base: "be" }, { word: "on", base: "on" }, { word: "table", base: "table" }] }
+  - id: "en-2320"
+    target: "fan"
+    ipa: "fæn"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The fan is on.", ipa: "ðə fæn ɪz ɒn", bases: [{ word: "The", base: "the" }, { word: "fan", base: "fan" }, { word: "is", base: "be" }, { word: "on", base: "on" }] }
+      - { target: "Turn off the fan.", ipa: "tɜːn ɒf ðə fæn", bases: [{ word: "Turn", base: "turn" }, { word: "off", base: "off" }, { word: "the", base: "the" }, { word: "fan", base: "fan" }] }
+  - id: "en-2321"
+    target: "mirror"
+    ipa: "ˈmɪɹə"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Look in the mirror.", ipa: "lʊk ɪn ðə ˈmɪɹə", bases: [{ word: "Look", base: "look" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "mirror", base: "mirror" }] }
+      - { target: "The mirror is clean.", ipa: "ðə ˈmɪɹə ɪz kliːn", bases: [{ word: "The", base: "the" }, { word: "mirror", base: "mirror" }, { word: "is", base: "be" }, { word: "clean", base: "clean" }] }
+  - id: "en-2322"
+    target: "comb"
+    ipa: "kəʊm"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Use the comb.", ipa: "juːs ðə kəʊm", bases: [{ word: "Use", base: "use" }, { word: "the", base: "the" }, { word: "comb", base: "comb" }] }
+      - { target: "My comb is red.", ipa: "maɪ kəʊm ɪz ɹɛd", bases: [{ word: "My", base: "I" }, { word: "comb", base: "comb" }, { word: "is", base: "be" }, { word: "red", base: "red" }] }
+  - id: "en-2323"
+    target: "towel"
+    ipa: "ˈtaʊəl"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Take the towel.", ipa: "ˈteɪk ðə ˈtaʊəl", bases: [{ word: "Take", base: "take" }, { word: "the", base: "the" }, { word: "towel", base: "towel" }] }
+      - { target: "The towel is wet.", ipa: "ðə ˈtaʊəl ɪz wɛt", bases: [{ word: "The", base: "the" }, { word: "towel", base: "towel" }, { word: "is", base: "be" }, { word: "wet", base: "wet" }] }
+  - id: "en-2324"
+    target: "plate"
+    ipa: "ˈpleɪt"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Put the food on the plate.", ipa: "pʊt ðə fuːd ɒn ðə ˈpleɪt", bases: [{ word: "Put", base: "put" }, { word: "the", base: "the" }, { word: "food", base: "food" }, { word: "on", base: "on" }, { word: "plate", base: "plate" }] }
+      - { target: "The plate is big.", ipa: "ðə ˈpleɪt ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "plate", base: "plate" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2325"
+    target: "cup"
+    ipa: "kʌp"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A cup of tea.", ipa: "ə kʌp əv tiː", bases: [{ word: "A", base: "a" }, { word: "cup", base: "cup" }, { word: "of", base: "of" }, { word: "tea", base: "tea" }] }
+      - { target: "Water is in the cup.", ipa: "ˈwɔːtə ɪz ɪn ðə kʌp", bases: [{ word: "Water", base: "water" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "cup", base: "cup" }] }
+  - id: "en-2326"
+    target: "glass"
+    ipa: "ɡlɑːs"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A glass of water.", ipa: "ə ɡlɑːs əv ˈwɔːtə", bases: [{ word: "A", base: "a" }, { word: "glass", base: "glass" }, { word: "of", base: "of" }, { word: "water", base: "water" }] }
+      - { target: "The glass is clean.", ipa: "ðə ɡlɑːs ɪz kliːn", bases: [{ word: "The", base: "the" }, { word: "glass", base: "glass" }, { word: "is", base: "be" }, { word: "clean", base: "clean" }] }
+  - id: "en-2327"
+    target: "spoon"
+    ipa: "spuːn"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Use a spoon.", ipa: "juːs ə spuːn", bases: [{ word: "Use", base: "use" }, { word: "a", base: "a" }, { word: "spoon", base: "spoon" }] }
+      - { target: "This spoon is big.", ipa: "ðɪs spuːn ɪz bɪɡ", bases: [{ word: "This", base: "this" }, { word: "spoon", base: "spoon" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2328"
+    target: "knife"
+    ipa: "naɪf"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Cut it with a knife.", ipa: "kʌt ɪt wɪð ə naɪf", bases: [{ word: "Cut", base: "cut" }, { word: "it", base: "it" }, { word: "with", base: "with" }, { word: "a", base: "a" }, { word: "knife", base: "knife" }] }
+      - { target: "The knife is sharp.", ipa: "ðə naɪf ɪz ʃɑːp", bases: [{ word: "The", base: "the" }, { word: "knife", base: "knife" }, { word: "is", base: "be" }, { word: "sharp", base: "sharp" }] }
+  - id: "en-2329"
+    target: "bucket"
+    ipa: "ˈbʌkɪt"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Fill the bucket.", ipa: "fɪl ðə ˈbʌkɪt", bases: [{ word: "Fill", base: "fill" }, { word: "the", base: "the" }, { word: "bucket", base: "bucket" }] }
+      - { target: "The bucket is full.", ipa: "ðə ˈbʌkɪt ɪz fʊl", bases: [{ word: "The", base: "the" }, { word: "bucket", base: "bucket" }, { word: "is", base: "be" }, { word: "full", base: "full" }] }
+  - id: "en-2330"
+    target: "broom"
+    ipa: "bɹuːm"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Use the broom.", ipa: "juːs ðə bɹuːm", bases: [{ word: "Use", base: "use" }, { word: "the", base: "the" }, { word: "broom", base: "broom" }] }
+      - { target: "The broom is old.", ipa: "ðə bɹuːm ɪz əʊld", bases: [{ word: "The", base: "the" }, { word: "broom", base: "broom" }, { word: "is", base: "be" }, { word: "old", base: "old" }] }
+  - id: "en-2331"
+    target: "umbrella"
+    ipa: "ʌmˈbɹɛlə"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Take an umbrella.", ipa: "ˈteɪk ən ʌmˈbɹɛlə", bases: [{ word: "Take", base: "take" }, { word: "an", base: "a" }, { word: "umbrella", base: "umbrella" }] }
+      - { target: "My umbrella is red.", ipa: "maɪ ʌmˈbɹɛlə ɪz ɹɛd", bases: [{ word: "My", base: "I" }, { word: "umbrella", base: "umbrella" }, { word: "is", base: "be" }, { word: "red", base: "red" }] }
+  - id: "en-2332"
+    target: "toy"
+    ipa: "tɔɪ"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This toy is blue.", ipa: "ðɪs tɔɪ ɪz bluː", bases: [{ word: "This", base: "this" }, { word: "toy", base: "toy" }, { word: "is", base: "be" }, { word: "blue", base: "blue" }] }
+      - { target: "The child has a toy.", ipa: "ðə tʃaɪld hæz ə tɔɪ", bases: [{ word: "The", base: "the" }, { word: "child", base: "child" }, { word: "has", base: "have" }, { word: "a", base: "a" }, { word: "toy", base: "toy" }] }
+  - id: "en-2333"
+    target: "picture"
+    ipa: "ˈpɪktʃə"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Look at the picture.", ipa: "lʊk æt ðə ˈpɪktʃə", bases: [{ word: "Look", base: "look" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "picture", base: "picture" }] }
+      - { target: "The picture is good.", ipa: "ðə ˈpɪktʃə ɪz ɡʊd", bases: [{ word: "The", base: "the" }, { word: "picture", base: "picture" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-2334"
+    target: "newspaper"
+    ipa: "ˈnjuːsˌpeɪpə"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Read the newspaper.", ipa: "ɹiːd ðə ˈnjuːsˌpeɪpə", bases: [{ word: "Read", base: "read" }, { word: "the", base: "the" }, { word: "newspaper", base: "newspaper" }] }
+      - { target: "My newspaper is new.", ipa: "maɪ ˈnjuːsˌpeɪpə ɪz njuː", bases: [{ word: "My", base: "I" }, { word: "newspaper", base: "newspaper" }, { word: "is", base: "be" }, { word: "new", base: "new" }] }
+  - id: "en-2335"
+    target: "camera"
+    ipa: "ˈkæməɹə"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Take a picture with the camera.", ipa: "ˈteɪk ə ˈpɪktʃə wɪð ðə ˈkæməɹə", bases: [{ word: "Take", base: "take" }, { word: "a", base: "a" }, { word: "picture", base: "picture" }, { word: "with", base: "with" }, { word: "the", base: "the" }, { word: "camera", base: "camera" }] }
+      - { target: "The camera is new.", ipa: "ðə ˈkæməɹə ɪz njuː", bases: [{ word: "The", base: "the" }, { word: "camera", base: "camera" }, { word: "is", base: "be" }, { word: "new", base: "new" }] }
+  - id: "en-2336"
+    target: "battery"
+    ipa: "ˈbætəɹi"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The battery is low.", ipa: "ðə ˈbætəɹi ɪz ləʊ", bases: [{ word: "The", base: "the" }, { word: "battery", base: "battery" }, { word: "is", base: "be" }, { word: "low", base: "low" }] }
+      - { target: "Put in a new battery.", ipa: "pʊt ɪn ə njuː ˈbætəɹi", bases: [{ word: "Put", base: "put" }, { word: "in", base: "in" }, { word: "a", base: "a" }, { word: "new", base: "new" }, { word: "battery", base: "battery" }] }
+  - id: "en-2337"
+    target: "wallet"
+    ipa: "ˈwɒlɪt"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My wallet is in the bag.", ipa: "maɪ ˈwɒlɪt ɪz ɪn ðə bæɡ", bases: [{ word: "My", base: "I" }, { word: "wallet", base: "wallet" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "bag", base: "bag" }] }
+      - { target: "Where is the wallet?", ipa: "wɛə ɪz ðə ˈwɒlɪt", bases: [{ word: "Where", base: "where" }, { word: "is", base: "be" }, { word: "the", base: "the" }, { word: "wallet", base: "wallet" }] }
+  - id: "en-2338"
+    target: "scissors"
+    ipa: "ˈsɪzəz"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Cut it with scissors.", ipa: "kʌt ɪt wɪð ˈsɪzəz", bases: [{ word: "Cut", base: "cut" }, { word: "it", base: "it" }, { word: "with", base: "with" }, { word: "scissors", base: "scissors" }] }
+      - { target: "The scissors are sharp.", ipa: "ðə ˈsɪzəz ɑː ʃɑːp", bases: [{ word: "The", base: "the" }, { word: "scissors", base: "scissors" }, { word: "are", base: "be" }, { word: "sharp", base: "sharp" }] }
+  - id: "en-2339"
+    target: "needle"
+    ipa: "ˈniːdəl"
+    pos: "noun"
+    tags: ["object"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Take a needle and thread.", ipa: "ˈteɪk ə ˈniːdəl ənd θɹɛd", bases: [{ word: "Take", base: "take" }, { word: "a", base: "a" }, { word: "needle", base: "needle" }, { word: "and", base: "and" }, { word: "thread", base: "thread" }] }
+      - { target: "The needle is small.", ipa: "ðə ˈniːdəl ɪz smɔːl", bases: [{ word: "The", base: "the" }, { word: "needle", base: "needle" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }

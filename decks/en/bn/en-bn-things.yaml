@@ -1,0 +1,759 @@
+schema: 1
+id: "en-bn-things"
+kind: "layer"
+core: "en-things"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জিনিসপত্র"
+description: "জিনিস, টেবিল, চেয়ার, বিছানা, দরজা, জানালা, বই, কলম, পেনসিল, কাগজ, ফোন, কম্পিউটার, টেলিভিশন, রেডিও, ঘড়ি, তালা, চাবি, বাতি, পাখা, আয়না, চিরুনি, তোয়ালে, থালা, কাপ, গ্লাস, চামচ, ছুরি, বালতি, ঝাড়ু, ছাতা, খেলনা, ছবি, খবরের কাগজ, ক্যামেরা, ব্যাটারি, ব্যাগ, কাঁচি আর সুচ মতো রোজকার শব্দ। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-2301":
+    native: "জিনিস"
+    notes:
+      "n1": "উচ্চারণ: থিং। শুরুর th জিভের ডগা দাঁতের ফাঁকে রেখে বলুন; শেষের ng নাক দিয়ে বেরোয়, g শোনা যায় না।"
+    examples:
+      "This is a thing.":
+        native: "এটা একটা জিনিস।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "a": "একটি"
+          "thing": "জিনিস"
+      "What is the thing?":
+        native: "জিনিসটা কী?"
+        bases:
+          "What": "কী"
+          "is": "হয়"
+          "the": "নির্দিষ্ট (-টা)"
+          "thing": "জিনিস"
+  "en-2302":
+    native: "টেবিল"
+    notes:
+      "n1": "উচ্চারণ: টেবল। দুটি অংশ: ta-ble, জোর প্রথমে। শেষের -ble হালকা 'ল'-এ শেষ হয়।"
+    examples:
+      "The table is big.":
+        native: "টেবিলটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "table": "টেবিল"
+          "is": "হয়"
+          "big": "বড়"
+      "Put the book on the table.":
+        native: "বইটা টেবিলের ওপর রাখো।"
+        bases:
+          "Put": "রাখা"
+          "the": "নির্দিষ্ট (-টা)"
+          "book": "বই"
+          "on": "উপরে"
+          "table": "টেবিল"
+  "en-2303":
+    native: "চেয়ার"
+    notes:
+      "n1": "উচ্চারণ: চেয়ার। ch-কে 'চ' দিয়ে বলুন; ai-এর আওয়াজ 'এয়া'-র মতো, 'আই' নয়।"
+    examples:
+      "Sit on the chair.":
+        native: "চেয়ারে বসো।"
+        bases:
+          "Sit": "বসা"
+          "on": "উপরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "chair": "চেয়ার"
+      "This chair is red.":
+        native: "এই চেয়ারটা লাল।"
+        bases:
+          "This": "এটা"
+          "chair": "চেয়ার"
+          "is": "হয়"
+          "red": "লাল"
+  "en-2304":
+    native: "বিছানা; খাট"
+    notes:
+      "n1": "উচ্চারণ: বেড। শব্দে একটাই 'e', সেটা 'এ'-র মতো; শেষের d 'ড'-এর মতো বলুন।"
+    examples:
+      "The bed is soft.":
+        native: "বিছানাটা নরম।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bed": "বিছানা; খাট"
+          "is": "হয়"
+          "soft": "নরম"
+      "I sleep on the bed.":
+        native: "আমি বিছানায় ঘুমাই।"
+        bases:
+          "I": "আমি"
+          "sleep": "ঘুমানো"
+          "on": "উপরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "bed": "বিছানা; খাট"
+  "en-2305":
+    native: "দরজা"
+    notes:
+      "n1": "উচ্চারণ: ডোর। এখানে oo-র আওয়াজ 'ও'; r হালকা রাখুন।"
+    examples:
+      "Open the door.":
+        native: "দরজাটা খোলো।"
+        bases:
+          "Open": "খোলা"
+          "the": "নির্দিষ্ট (-টা)"
+          "door": "দরজা"
+      "The door is closed.":
+        native: "দরজাটা বন্ধ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "door": "দরজা"
+          "is": "হয়"
+          "closed": "বন্ধ"
+  "en-2306":
+    native: "জানালা"
+    notes:
+      "n1": "উচ্চারণ: উইন্ডো। দুটি অংশ: win-dow, জোর প্রথমে; শেষের ow 'ও'-র মতো।"
+    examples:
+      "Open the window.":
+        native: "জানালাটা খোলো।"
+        bases:
+          "Open": "খোলা"
+          "the": "নির্দিষ্ট (-টা)"
+          "window": "জানালা"
+      "The window is small.":
+        native: "জানালাটা ছোট।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "window": "জানালা"
+          "is": "হয়"
+          "small": "ছোট"
+  "en-2307":
+    native: "বই"
+    notes:
+      "n1": "উচ্চারণ: বুক। oo-র আওয়াজ 'উ'-র মতো ছোট; book আর look একই রকম।"
+    examples:
+      "This is my book.":
+        native: "এটা আমার বই।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "my": "আমার"
+          "book": "বই"
+      "I read a book.":
+        native: "আমি একটা বই পড়ি।"
+        bases:
+          "I": "আমি"
+          "read": "পড়া"
+          "a": "একটি"
+          "book": "বই"
+  "en-2308":
+    native: "কলম"
+    notes:
+      "n1": "উচ্চারণ: পেন। e-র আওয়াজ 'এ'; pen আর pin-এর পার্থক্য শুনুন।"
+    examples:
+      "I have a pen.":
+        native: "আমার একটা কলম আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "a": "একটি"
+          "pen": "কলম"
+      "Write with the pen.":
+        native: "কলম দিয়ে লেখো।"
+        bases:
+          "Write": "লেখা"
+          "with": "সঙ্গে"
+          "the": "নির্দিষ্ট (-টা)"
+          "pen": "কলম"
+  "en-2309":
+    native: "পেনসিল"
+    notes:
+      "n1": "উচ্চারণ: পেনসিল। শুরুর pen-এ e 'এ'-র মতো; শেষের -cil 'সিল', জোর প্রথমে।"
+    examples:
+      "Write with a pencil.":
+        native: "পেনসিল দিয়ে লেখো।"
+        bases:
+          "Write": "লেখা"
+          "with": "সঙ্গে"
+          "a": "একটি"
+          "pencil": "পেনসিল"
+      "This pencil is red.":
+        native: "এই পেনসিলটা লাল।"
+        bases:
+          "This": "এটা"
+          "pencil": "পেনসিল"
+          "is": "হয়"
+          "red": "লাল"
+  "en-2310":
+    native: "কাগজ"
+    notes:
+      "n1": "উচ্চারণ: পেপার। দুটি অংশ: pa-per, জোর প্রথমে; শেষের -er হালকা 'আর'।"
+    examples:
+      "Read the paper.":
+        native: "কাগজটা পড়ো।"
+        bases:
+          "Read": "পড়া"
+          "the": "নির্দিষ্ট (-টা)"
+          "paper": "কাগজ"
+      "I have white paper.":
+        native: "আমার সাদা কাগজ আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "white": "সাদা"
+          "paper": "কাগজ"
+  "en-2311":
+    native: "ফোন"
+    notes:
+      "n1": "উচ্চারণ: ফোন। ph-এর আওয়াজ 'ফ', 'প' আর 'হ' আলাদা নয়।"
+    examples:
+      "Call me on the phone.":
+        native: "ফোনে আমাকে ফোন করো।"
+        bases:
+          "Call": "ডাকা; ফোন করা"
+          "me": "আমাকে"
+          "on": "উপরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "phone": "ফোন"
+      "My phone is new.":
+        native: "আমার ফোনটা নতুন।"
+        bases:
+          "My": "আমার"
+          "phone": "ফোন"
+          "is": "হয়"
+          "new": "নতুন"
+  "en-2312":
+    native: "কম্পিউটার"
+    notes:
+      "n1": "উচ্চারণ: কম্পিউটার। জোর মাঝের অংশে: com-PU-ter; শেষে 'টা'-র মতো হালকা 'টর'।"
+    examples:
+      "My computer is slow.":
+        native: "আমার কম্পিউটার ধীর।"
+        bases:
+          "My": "আমার"
+          "computer": "কম্পিউটার"
+          "is": "হয়"
+          "slow": "ধীর"
+      "I read on the computer.":
+        native: "আমি কম্পিউটারে পড়ি।"
+        bases:
+          "I": "আমি"
+          "read": "পড়া"
+          "on": "উপরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "computer": "কম্পিউটার"
+  "en-2313":
+    native: "টেলিভিশন"
+    notes:
+      "n1": "উচ্চারণ: টেলিভিশন। জোর -vi- অংশে: tel-e-VI-sion; শেষের -sion 'জন' ধরনের।"
+    examples:
+      "The television is on.":
+        native: "টেলিভিশন চালু।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "television": "টেলিভিশন"
+          "is": "হয়"
+          "on": "উপরে"
+      "We watch television.":
+        native: "আমরা টেলিভিশন দেখি।"
+        bases:
+          "We": "আমরা"
+          "watch": "হাতঘড়ি"
+          "television": "টেলিভিশন"
+  "en-2314":
+    native: "রেডিও"
+    notes:
+      "n1": "উচ্চারণ: রেডিও। তিনটি অংশ: ra-di-o, জোর প্রথমে; শেষের o 'ও'-র মতো।"
+    examples:
+      "The radio is loud.":
+        native: "রেডিওটা জোরে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "radio": "রেডিও"
+          "is": "হয়"
+          "loud": "জোরে"
+      "Turn on the radio.":
+        native: "রেডিওটা চালাও।"
+        bases:
+          "Turn": "ঘোরানো; চালু করা"
+          "on": "উপরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "radio": "রেডিও"
+  "en-2315":
+    native: "ঘড়ি"
+    notes:
+      "n1": "উচ্চারণ: ক্লক। শুরুতে cl 'ক্ল', শেষে ck 'ক'।"
+    examples:
+      "The clock is on the wall.":
+        native: "ঘড়িটা দেওয়ালে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "clock": "ঘড়ি"
+          "is": "হয়"
+          "on": "উপরে"
+          "wall": "দেওয়াল"
+      "What time is it by the clock?":
+        native: "ঘড়িতে কয়টা বাজে?"
+        bases:
+          "What": "কী"
+          "time": "সময়"
+          "is": "হয়"
+          "it": "এটা"
+          "by": "কাছে"
+          "the": "নির্দিষ্ট (-টা)"
+          "clock": "ঘড়ি"
+  "en-2316":
+    native: "হাতঘড়ি"
+    notes:
+      "n1": "উচ্চারণ: ওয়াচ। শুরুর wa 'ওয়ো'-র মতো; tch 'চ' দেয়।"
+    examples:
+      "My watch is new.":
+        native: "আমার হাতঘড়িটা নতুন।"
+        bases:
+          "My": "আমার"
+          "watch": "হাতঘড়ি"
+          "is": "হয়"
+          "new": "নতুন"
+      "Look at your watch.":
+        native: "তোমার ঘড়ির দিকে তাকাও।"
+        bases:
+          "Look": "দেখা"
+          "at": "এ"
+          "your": "আপনার"
+          "watch": "হাতঘড়ি"
+  "en-2317":
+    native: "চাবি"
+    notes:
+      "n1": "উচ্চারণ: কি। এক অক্ষর, লম্বা 'ঈ'-র মতো আওয়াজ।"
+    examples:
+      "Where is the key?":
+        native: "চাবিটা কোথায়?"
+        bases:
+          "Where": "কোথায়"
+          "is": "হয়"
+          "the": "নির্দিষ্ট (-টা)"
+          "key": "চাবি"
+      "I have a key.":
+        native: "আমার একটা চাবি আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "a": "একটি"
+          "key": "চাবি"
+  "en-2318":
+    native: "তালা"
+    notes:
+      "n1": "উচ্চারণ: লক। এখানে o 'অ'-র মতো, শেষের ck 'ক'।"
+    examples:
+      "Close the lock.":
+        native: "তালাটা লাগাও।"
+        bases:
+          "Close": "বন্ধ করা"
+          "the": "নির্দিষ্ট (-টা)"
+          "lock": "তালা"
+      "The door has a lock.":
+        native: "দরজায় একটা তালা আছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "door": "দরজা"
+          "has": "আছে"
+          "a": "একটি"
+          "lock": "তালা"
+  "en-2319":
+    native: "বাতি; ল্যাম্প"
+    notes:
+      "n1": "উচ্চারণ: ল্যাম্প। a 'অ্যা'-র মতো; শেষের mp ঠোঁট বন্ধ করে হয়।"
+    examples:
+      "Turn on the lamp.":
+        native: "বাতিটা জ্বালাও।"
+        bases:
+          "Turn": "ঘোরানো; চালু করা"
+          "on": "উপরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "lamp": "বাতি; ল্যাম্প"
+      "The lamp is on the table.":
+        native: "বাতিটা টেবিলে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "lamp": "বাতি; ল্যাম্প"
+          "is": "হয়"
+          "on": "উপরে"
+          "table": "টেবিল"
+  "en-2320":
+    native: "পাখা"
+    notes:
+      "n1": "উচ্চারণ: ফ্যান। a 'অ্যা'-র মতো: fan আর pan আলাদা করে শুনুন।"
+    examples:
+      "The fan is on.":
+        native: "পাখাটা চলছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "fan": "পাখা"
+          "is": "হয়"
+          "on": "উপরে"
+      "Turn off the fan.":
+        native: "পাখাটা বন্ধ করো।"
+        bases:
+          "Turn": "ঘোরানো; চালু করা"
+          "off": "বন্ধ"
+          "the": "নির্দিষ্ট (-টা)"
+          "fan": "পাখা"
+  "en-2321":
+    native: "আয়না"
+    notes:
+      "n1": "উচ্চারণ: মিরর। দুটি অংশ: mir-ror, জোর প্রথমে; শেষের -or হালকা 'আর'।"
+    examples:
+      "Look in the mirror.":
+        native: "আয়নায় দেখো।"
+        bases:
+          "Look": "দেখা"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "mirror": "আয়না"
+      "The mirror is clean.":
+        native: "আয়নাটা পরিষ্কার।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "mirror": "আয়না"
+          "is": "হয়"
+          "clean": "পরিষ্কার"
+  "en-2322":
+    native: "চিরুনি"
+    notes:
+      "n1": "উচ্চারণ: কোম। b নীরব: comb-এ 'ব' উচ্চারিত হয় না।"
+    examples:
+      "Use the comb.":
+        native: "চিরুনিটা ব্যবহার করো।"
+        bases:
+          "Use": "ব্যবহার করা"
+          "the": "নির্দিষ্ট (-টা)"
+          "comb": "চিরুনি"
+      "My comb is red.":
+        native: "আমার চিরুনিটা লাল।"
+        bases:
+          "My": "আমার"
+          "comb": "চিরুনি"
+          "is": "হয়"
+          "red": "লাল"
+  "en-2323":
+    native: "তোয়ালে"
+    notes:
+      "n1": "উচ্চারণ: টাওয়েল। ow 'আউ'-র মতো; শুরুতে 'টা', বিশেষ 'টাউ' নয়।"
+    examples:
+      "Take the towel.":
+        native: "তোয়ালেটা নাও।"
+        bases:
+          "Take": "নেওয়া"
+          "the": "নির্দিষ্ট (-টা)"
+          "towel": "তোয়ালে"
+      "The towel is wet.":
+        native: "তোয়ালেটা ভেজা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "towel": "তোয়ালে"
+          "is": "হয়"
+          "wet": "ভেজা"
+  "en-2324":
+    native: "থালা; প্লেট"
+    notes:
+      "n1": "উচ্চারণ: প্লেট। শেষের e নীরব; a 'এ'-র মতো।"
+    examples:
+      "Put the food on the plate.":
+        native: "খাবারটা প্লেটে রাখো।"
+        bases:
+          "Put": "রাখা"
+          "the": "নির্দিষ্ট (-টা)"
+          "food": "খাবার"
+          "on": "উপরে"
+          "plate": "থালা; প্লেট"
+      "The plate is big.":
+        native: "প্লেটটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "plate": "থালা; প্লেট"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2325":
+    native: "কাপ"
+    notes:
+      "n1": "উচ্চারণ: কাপ। এখানে u 'আ' নয়, 'অ'-র মতো ছোট।"
+    examples:
+      "A cup of tea.":
+        native: "এক কাপ চা।"
+        bases:
+          "A": "একটি"
+          "cup": "কাপ"
+          "of": "-র"
+          "tea": "চা"
+      "Water is in the cup.":
+        native: "কাপে জল আছে।"
+        bases:
+          "Water": "জল"
+          "is": "হয়"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "cup": "কাপ"
+  "en-2326":
+    native: "গ্লাস"
+    notes:
+      "n1": "উচ্চারণ: গ্লাস। a লম্বা 'আ'-র মতো, ss 'স'।"
+    examples:
+      "A glass of water.":
+        native: "এক গ্লাস জল।"
+        bases:
+          "A": "একটি"
+          "glass": "গ্লাস"
+          "of": "-র"
+          "water": "জল"
+      "The glass is clean.":
+        native: "গ্লাসটা পরিষ্কার।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "glass": "গ্লাস"
+          "is": "হয়"
+          "clean": "পরিষ্কার"
+  "en-2327":
+    native: "চামচ"
+    notes:
+      "n1": "উচ্চারণ: স্পুন। oo দীর্ঘ 'ঊ'-র মতো।"
+    examples:
+      "Use a spoon.":
+        native: "একটা চামচ ব্যবহার করো।"
+        bases:
+          "Use": "ব্যবহার করা"
+          "a": "একটি"
+          "spoon": "চামচ"
+      "This spoon is big.":
+        native: "এই চামচটা বড়।"
+        bases:
+          "This": "এটা"
+          "spoon": "চামচ"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2328":
+    native: "ছুরি"
+    notes:
+      "n1": "উচ্চারণ: নাইফ। শুরুর k নীরব; শুরুতে 'ন'-এর আওয়াজ।"
+    examples:
+      "Cut it with a knife.":
+        native: "ছুরি দিয়ে কাটো।"
+        bases:
+          "Cut": "কাটা"
+          "it": "এটা"
+          "with": "সঙ্গে"
+          "a": "একটি"
+          "knife": "ছুরি"
+      "The knife is sharp.":
+        native: "ছুরিটা ধারালো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "knife": "ছুরি"
+          "is": "হয়"
+          "sharp": "ধারালো"
+  "en-2329":
+    native: "বালতি"
+    notes:
+      "n1": "উচ্চারণ: বাকিট। u 'অ'-র মতো; ck 'ক'।"
+    examples:
+      "Fill the bucket.":
+        native: "বালতিটা ভরো।"
+        bases:
+          "Fill": "ভরা"
+          "the": "নির্দিষ্ট (-টা)"
+          "bucket": "বালতি"
+      "The bucket is full.":
+        native: "বালতিটা ভর্তি।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bucket": "বালতি"
+          "is": "হয়"
+          "full": "ভর্তি"
+  "en-2330":
+    native: "ঝাড়ু"
+    notes:
+      "n1": "উচ্চারণ: ব্রুম। oo দীর্ঘ 'ঊ'; br 'ব্র'।"
+    examples:
+      "Use the broom.":
+        native: "ঝাড়ুটা ব্যবহার করো।"
+        bases:
+          "Use": "ব্যবহার করা"
+          "the": "নির্দিষ্ট (-টা)"
+          "broom": "ঝাড়ু"
+      "The broom is old.":
+        native: "ঝাড়ুটা পুরনো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "broom": "ঝাড়ু"
+          "is": "হয়"
+          "old": "পুরনো"
+  "en-2331":
+    native: "ছাতা"
+    notes:
+      "n1": "উচ্চারণ: আমব্রেলা। তিনটি অংশ: um-BRE-lla, জোর মাঝে; শেষের -lla হালকা 'লা'।"
+    examples:
+      "Take an umbrella.":
+        native: "একটা ছাতা নাও।"
+        bases:
+          "Take": "নেওয়া"
+          "an": "একটি"
+          "umbrella": "ছাতা"
+      "My umbrella is red.":
+        native: "আমার ছাতাটা লাল।"
+        bases:
+          "My": "আমার"
+          "umbrella": "ছাতা"
+          "is": "হয়"
+          "red": "লাল"
+  "en-2332":
+    native: "খেলনা"
+    notes:
+      "n1": "উচ্চারণ: টয়। oy 'অয়'-এর মতো, 'ওই' নয়।"
+    examples:
+      "This toy is blue.":
+        native: "এই খেলনাটা নীল।"
+        bases:
+          "This": "এটা"
+          "toy": "খেলনা"
+          "is": "হয়"
+          "blue": "নীল"
+      "The child has a toy.":
+        native: "বাচ্চার একটা খেলনা আছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "child": "বাচ্চা"
+          "has": "আছে"
+          "a": "একটি"
+          "toy": "খেলনা"
+  "en-2333":
+    native: "ছবি"
+    notes:
+      "n1": "উচ্চারণ: পিকচার। দুটি অংশ: PIC-ture, জোর প্রথমে; -ture হালকা 'চার'।"
+    examples:
+      "Look at the picture.":
+        native: "ছবিটা দেখো।"
+        bases:
+          "Look": "দেখা"
+          "at": "এ"
+          "the": "নির্দিষ্ট (-টা)"
+          "picture": "ছবি"
+      "The picture is good.":
+        native: "ছবিটা ভালো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "picture": "ছবি"
+          "is": "হয়"
+          "good": "ভালো"
+  "en-2334":
+    native: "খবরের কাগজ"
+    notes:
+      "n1": "উচ্চারণ: নিউজপেপার। দুটি শব্দ জোড়া: news আর paper; জোর প্রথমে।"
+    examples:
+      "Read the newspaper.":
+        native: "খবরের কাগজটা পড়ো।"
+        bases:
+          "Read": "পড়া"
+          "the": "নির্দিষ্ট (-টা)"
+          "newspaper": "খবরের কাগজ"
+      "My newspaper is new.":
+        native: "আমার খবরের কাগজ নতুন।"
+        bases:
+          "My": "আমার"
+          "newspaper": "খবরের কাগজ"
+          "is": "হয়"
+          "new": "নতুন"
+  "en-2335":
+    native: "ক্যামেরা"
+    notes:
+      "n1": "উচ্চারণ: ক্যামেরা। তিনটি অংশ: CAM-er-a, জোর প্রথমে; শেষের a হালকা 'আ'।"
+    examples:
+      "Take a picture with the camera.":
+        native: "ক্যামেরা দিয়ে ছবি তোলো।"
+        bases:
+          "Take": "নেওয়া"
+          "a": "একটি"
+          "picture": "ছবি"
+          "with": "সঙ্গে"
+          "the": "নির্দিষ্ট (-টা)"
+          "camera": "ক্যামেরা"
+      "The camera is new.":
+        native: "ক্যামেরাটা নতুন।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "camera": "ক্যামেরা"
+          "is": "হয়"
+          "new": "নতুন"
+  "en-2336":
+    native: "ব্যাটারি"
+    notes:
+      "n1": "উচ্চারণ: ব্যাটারি। জোর প্রথমে: BAT-ter-y; শেষের y 'ই'-র মতো।"
+    examples:
+      "The battery is low.":
+        native: "ব্যাটারিটা কম।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "battery": "ব্যাটারি"
+          "is": "হয়"
+          "low": "কম"
+      "Put in a new battery.":
+        native: "নতুন ব্যাটারি লাগাও।"
+        bases:
+          "Put": "রাখা"
+          "in": "মধ্যে"
+          "a": "একটি"
+          "new": "নতুন"
+          "battery": "ব্যাটারি"
+  "en-2337":
+    native: "মানিব্যাগ"
+    notes:
+      "n1": "উচ্চারণ: ওয়ালেট। শুরুর w 'ও'-র মতো; জোর প্রথমে।"
+    examples:
+      "My wallet is in the bag.":
+        native: "আমার মানিব্যাগটা ব্যাগে।"
+        bases:
+          "My": "আমার"
+          "wallet": "মানিব্যাগ"
+          "is": "হয়"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "bag": "ব্যাগ"
+      "Where is the wallet?":
+        native: "মানিব্যাগটা কোথায়?"
+        bases:
+          "Where": "কোথায়"
+          "is": "হয়"
+          "the": "নির্দিষ্ট (-টা)"
+          "wallet": "মানিব্যাগ"
+  "en-2338":
+    native: "কাঁচি"
+    notes:
+      "n1": "উচ্চারণ: সিজার্জ। c নীরব: শুরু 's'; শেষের -s 'জ' শোনায়।"
+    examples:
+      "Cut it with scissors.":
+        native: "কাঁচি দিয়ে কাটো।"
+        bases:
+          "Cut": "কাটা"
+          "it": "এটা"
+          "with": "সঙ্গে"
+          "scissors": "কাঁচি"
+      "The scissors are sharp.":
+        native: "কাঁচিটা ধারালো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "scissors": "কাঁচি"
+          "are": "হন"
+          "sharp": "ধারালো"
+  "en-2339":
+    native: "সুচ"
+    notes:
+      "n1": "উচ্চারণ: নিডল। দুটি অংশ: nee-dle, জোর প্রথমে; ee দীর্ঘ 'ঈ'।"
+    examples:
+      "Take a needle and thread.":
+        native: "একটা সুচ আর সুতো নাও।"
+        bases:
+          "Take": "নেওয়া"
+          "a": "একটি"
+          "needle": "সুচ"
+          "and": "আর"
+          "thread": "সুতো"
+      "The needle is small.":
+        native: "সুচটা ছোট।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "needle": "সুচ"
+          "is": "হয়"
+          "small": "ছোট"
