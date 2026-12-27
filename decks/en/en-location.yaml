@@ -1,0 +1,169 @@
+# English location words: on, in, under, over, behind, beside, between,
+# near, far, left, right, middle, opposite and front. Each card gives the
+# sound in the learner's script and one teaching point.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary
+# entries; a sentence's is its words' joined, with the weak forms of a, the
+# and to.
+schema: 1
+id: "en-location"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-1201"
+    target: "on"
+    ipa: "ɒn"
+    pos: "other"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The book is on the table.", ipa: "ðə bʊk ɪz ɒn ðə ˈteɪbl", bases: [{ word: "The", base: "the" }, { word: "book", base: "book" }, { word: "is", base: "be" }, { word: "on", base: "on" }, { word: "table", base: "table" }] }
+      - { target: "The phone is on the bed.", ipa: "ðə ˈfəʊn ɪz ɒn ðə bɛd", bases: [{ word: "The", base: "the" }, { word: "phone", base: "phone" }, { word: "is", base: "be" }, { word: "on", base: "on" }, { word: "bed", base: "bed" }] }
+  - id: "en-1202"
+    target: "in"
+    ipa: "ɪn"
+    pos: "other"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My bag is in the room.", ipa: "maɪ bæɡ ɪz ɪn ðə ɹʊm", bases: [{ word: "My", base: "my" }, { word: "bag", base: "bag" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "room", base: "room" }] }
+      - { target: "The shop is in the market.", ipa: "ðə ʃɒp ɪz ɪn ðə ˈmɑːkɪt", bases: [{ word: "The", base: "the" }, { word: "shop", base: "shop" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "market", base: "market" }] }
+  - id: "en-1203"
+    target: "under"
+    ipa: "ˈʌndə"
+    pos: "other"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The cat is under the bed.", ipa: "ðə ˈkæt ɪz ˈʌndə ðə bɛd", bases: [{ word: "The", base: "the" }, { word: "cat", base: "cat" }, { word: "is", base: "be" }, { word: "under", base: "under" }, { word: "bed", base: "bed" }] }
+      - { target: "Put your bag under the chair.", ipa: "pʊt jɔː bæɡ ˈʌndə ðə tʃɛə", bases: [{ word: "Put", base: "put" }, { word: "your", base: "you" }, { word: "bag", base: "bag" }, { word: "under", base: "under" }, { word: "the", base: "the" }, { word: "chair", base: "chair" }] }
+  - id: "en-1204"
+    target: "over"
+    ipa: "ˈəʊvə"
+    pos: "other"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The lamp is over the table.", ipa: "ðə læmp ɪz ˈəʊvə ðə ˈteɪbl", bases: [{ word: "The", base: "the" }, { word: "lamp", base: "lamp" }, { word: "is", base: "be" }, { word: "over", base: "over" }, { word: "table", base: "table" }] }
+      - { target: "We walked over the bridge.", ipa: "wiː wɔːkt ˈəʊvə ðə bɹɪdʒ", bases: [{ word: "We", base: "we" }, { word: "walked", base: "walk" }, { word: "over", base: "over" }, { word: "the", base: "the" }, { word: "bridge", base: "bridge" }] }
+  - id: "en-1205"
+    target: "behind"
+    ipa: "bɪˈhaɪnd"
+    pos: "other"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The shoes are behind the door.", ipa: "ðə ʃuːz ɑː bɪˈhaɪnd ðə dɔː", bases: [{ word: "The", base: "the" }, { word: "shoes", base: "shoe" }, { word: "are", base: "be" }, { word: "behind", base: "behind" }, { word: "door", base: "door" }] }
+      - { target: "The garden is behind the house.", ipa: "ðə ˈɡɑːdən ɪz bɪˈhaɪnd ðə haʊs", bases: [{ word: "The", base: "the" }, { word: "garden", base: "garden" }, { word: "is", base: "be" }, { word: "behind", base: "behind" }, { word: "house", base: "house" }] }
+  - id: "en-1206"
+    target: "beside"
+    ipa: "bɪˈsaɪd"
+    pos: "other"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "She sits beside her father.", ipa: "ʃiː sɪts bɪˈsaɪd hɜː ˈfɑːðə", bases: [{ word: "She", base: "she" }, { word: "sits", base: "sit" }, { word: "beside", base: "beside" }, { word: "her", base: "she" }, { word: "father", base: "father" }] }
+      - { target: "The bank is beside the school.", ipa: "ðə ˈbæŋk ɪz bɪˈsaɪd ðə skuːl", bases: [{ word: "The", base: "the" }, { word: "bank", base: "bank" }, { word: "is", base: "be" }, { word: "beside", base: "beside" }, { word: "school", base: "school" }] }
+  - id: "en-1207"
+    target: "between"
+    ipa: "bɪˈtwiːn"
+    pos: "other"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Sit between us.", ipa: "sɪt bɪˈtwiːn ʌs", bases: [{ word: "Sit", base: "sit" }, { word: "between", base: "between" }, { word: "us", base: "we" }] }
+      - { target: "The shop is between two houses.", ipa: "ðə ʃɒp ɪz bɪˈtwiːn tuː ˈhaʊzɪz", bases: [{ word: "The", base: "the" }, { word: "shop", base: "shop" }, { word: "is", base: "be" }, { word: "between", base: "between" }, { word: "two", base: "two" }, { word: "houses", base: "house" }] }
+  - id: "en-1208"
+    target: "near"
+    ipa: "nɪə"
+    pos: "adj"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The bank is near the station.", ipa: "ðə ˈbæŋk ɪz nɪə ðə ˈsteɪʃən", bases: [{ word: "The", base: "the" }, { word: "bank", base: "bank" }, { word: "is", base: "be" }, { word: "near", base: "near" }, { word: "station", base: "station" }] }
+      - { target: "Is the hospital near?", ipa: "ɪz ðə ˈhɒspɪtl nɪə", bases: [{ word: "Is", base: "be" }, { word: "the", base: "the" }, { word: "hospital", base: "hospital" }, { word: "near", base: "near" }] }
+  - id: "en-1209"
+    target: "far"
+    ipa: "fɑː"
+    pos: "adj"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The school is far from here.", ipa: "ðə skuːl ɪz fɑː frɒm hɪə", bases: [{ word: "The", base: "the" }, { word: "school", base: "school" }, { word: "is", base: "be" }, { word: "far", base: "far" }, { word: "from", base: "from" }, { word: "here", base: "here" }] }
+      - { target: "How far is the station?", ipa: "haʊ fɑː ɪz ðə ˈsteɪʃən", bases: [{ word: "How", base: "how" }, { word: "far", base: "far" }, { word: "is", base: "be" }, { word: "the", base: "the" }, { word: "station", base: "station" }] }
+  - id: "en-1210"
+    target: "left"
+    ipa: "ˈlɛft"
+    pos: "noun"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Turn left at the corner.", ipa: "tɜːn ˈlɛft æt ðə ˈkɔːnə", bases: [{ word: "Turn", base: "turn" }, { word: "left", base: "left" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "corner", base: "corner" }] }
+      - { target: "Keep the bag to your left.", ipa: "kiːp ðə bæɡ tə jɔː ˈlɛft", bases: [{ word: "Keep", base: "keep" }, { word: "the", base: "the" }, { word: "bag", base: "bag" }, { word: "to", base: "to" }, { word: "your", base: "you" }, { word: "left", base: "left" }] }
+  - id: "en-1211"
+    target: "right"
+    ipa: "ɹaɪt"
+    pos: "noun"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Turn right after the bridge.", ipa: "tɜːn ɹaɪt ˈɑːftə ðə bɹɪdʒ", bases: [{ word: "Turn", base: "turn" }, { word: "right", base: "right" }, { word: "after", base: "after" }, { word: "the", base: "the" }, { word: "bridge", base: "bridge" }] }
+      - { target: "The bank is on the right.", ipa: "ðə ˈbæŋk ɪz ɒn ðə ɹaɪt", bases: [{ word: "The", base: "the" }, { word: "bank", base: "bank" }, { word: "is", base: "be" }, { word: "on", base: "on" }, { word: "right", base: "right" }] }
+  - id: "en-1212"
+    target: "middle"
+    ipa: "ˈmɪdl"
+    pos: "noun"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "He stands in the middle.", ipa: "hiː stændz ɪn ðə ˈmɪdl", bases: [{ word: "He", base: "he" }, { word: "stands", base: "stand" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "middle", base: "middle" }] }
+      - { target: "Put the chair in the middle.", ipa: "pʊt ðə tʃɛə ɪn ðə ˈmɪdl", bases: [{ word: "Put", base: "put" }, { word: "the", base: "the" }, { word: "chair", base: "chair" }, { word: "in", base: "in" }, { word: "middle", base: "middle" }] }
+  - id: "en-1213"
+    target: "opposite"
+    ipa: "ˈɒpəzɪt"
+    pos: "other"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The school is opposite the park.", ipa: "ðə skuːl ɪz ˈɒpəzɪt ðə pɑːk", bases: [{ word: "The", base: "the" }, { word: "school", base: "school" }, { word: "is", base: "be" }, { word: "opposite", base: "opposite" }, { word: "park", base: "park" }] }
+      - { target: "My house is opposite the temple.", ipa: "maɪ haʊs ɪz ˈɒpəzɪt ðə ˈtɛmpl", bases: [{ word: "My", base: "my" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "opposite", base: "opposite" }, { word: "the", base: "the" }, { word: "temple", base: "temple" }] }
+  - id: "en-1214"
+    target: "front"
+    ipa: "fɹʌnt"
+    pos: "noun"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Wait in front of the bank.", ipa: "weɪt ɪn fɹʌnt əv ðə ˈbæŋk", bases: [{ word: "Wait", base: "wait" }, { word: "in", base: "in" }, { word: "front", base: "front" }, { word: "of", base: "of" }, { word: "the", base: "the" }, { word: "bank", base: "bank" }] }
+      - { target: "He is at the front.", ipa: "hiː ɪz æt ðə fɹʌnt", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "front", base: "front" }] }

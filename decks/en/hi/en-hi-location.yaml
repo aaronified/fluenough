@@ -1,0 +1,308 @@
+schema: 1
+id: "en-hi-location"
+kind: "layer"
+core: "en-location"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "जगह के शब्द"
+description: "अंग्रेज़ी के वे शब्द जो बताते हैं कोई चीज़ कहाँ है: on, in, under, over, behind, beside, between, near, far, left, right, middle, opposite और front। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1201":
+    native: "पर (सतह के ऊपर)"
+    notes:
+      "n1": "उच्चारण: ऑन। सतह के ऊपर हो तो on: on the table। दिनों और तारीख़ों के साथ भी on आता है: on Monday।"
+    examples:
+      "The book is on the table.":
+        native: "किताब मेज़ पर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "book": "किताब"
+          "is": "है"
+          "on": "पर (सतह के ऊपर)"
+          "table": "मेज़"
+      "The phone is on the bed.":
+        native: "फ़ोन बिस्तर पर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "phone": "फ़ोन"
+          "is": "है"
+          "on": "पर (सतह के ऊपर)"
+          "bed": "बिस्तर"
+  "en-1202":
+    native: "में"
+    notes:
+      "n1": "उच्चारण: इन। किसी जगह के भीतर हो तो in: in the room। शहर और देश के आगे भी in आता है: in Delhi।"
+    examples:
+      "My bag is in the room.":
+        native: "मेरा बैग कमरे में है।"
+        bases:
+          "My": "मेरा"
+          "bag": "थैला"
+          "is": "है"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "room": "कमरा"
+      "The shop is in the market.":
+        native: "दुकान बाज़ार में है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "shop": "दुकान"
+          "is": "है"
+          "in": "में"
+          "market": "बाज़ार"
+  "en-1203":
+    native: "नीचे"
+    notes:
+      "n1": "उच्चारण: अंडर। किसी चीज़ के ठीक नीचे: under the bed। ऊपर से ढकी चीज़ के नीचे भी under: under the blanket।"
+    examples:
+      "The cat is under the bed.":
+        native: "बिल्ली बिस्तर के नीचे है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "cat": "बिल्ली"
+          "is": "है"
+          "under": "नीचे"
+          "bed": "बिस्तर"
+      "Put your bag under the chair.":
+        native: "अपना बैग कुर्सी के नीचे रखो।"
+        bases:
+          "Put": "रखना"
+          "your": "आपका"
+          "bag": "थैला"
+          "under": "नीचे"
+          "the": "वह (ख़ास चीज़)"
+          "chair": "कुर्सी"
+  "en-1204":
+    native: "ऊपर (बिना छुए)"
+    notes:
+      "n1": "उच्चारण: ओवर। बिना छुए ऊपर हो तो over, और सतह पर टिका हो तो on। पुल के एक सिरे से दूसरे सिरे तक भी over है।"
+    examples:
+      "The lamp is over the table.":
+        native: "लैंप मेज़ के ऊपर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "lamp": "लैंप"
+          "is": "है"
+          "over": "ऊपर (बिना छुए)"
+          "table": "मेज़"
+      "We walked over the bridge.":
+        native: "हम पुल के ऊपर से चले।"
+        bases:
+          "We": "हम"
+          "walked": "चलना"
+          "over": "ऊपर (बिना छुए)"
+          "the": "वह (ख़ास चीज़)"
+          "bridge": "पुल"
+  "en-1205":
+    native: "पीछे"
+    notes:
+      "n1": "उच्चारण: बिहाइंड। दरवाज़े के पीछे: behind the door। सामने के लिए in front of कहते हैं, अकेला front of नहीं: in front of the house।"
+    examples:
+      "The shoes are behind the door.":
+        native: "जूते दरवाज़े के पीछे हैं।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "shoes": "जूते"
+          "are": "हैं"
+          "behind": "पीछे"
+          "door": "दरवाज़ा"
+      "The garden is behind the house.":
+        native: "बग़ीचा घर के पीछे है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "garden": "बग़ीचा"
+          "is": "है"
+          "behind": "पीछे"
+          "house": "घर"
+  "en-1206":
+    native: "बगल में"
+    notes:
+      "n1": "उच्चारण: बिसाइड। किसी के बगल में, यानी लगकर या पास-पास: beside the bank। besides अलग शब्द है, उसका मतलब 'इसके सिवा' है।"
+    examples:
+      "She sits beside her father.":
+        native: "वह अपने पिता के बगल में बैठती है।"
+        bases:
+          "She": "वह (महिला)"
+          "sits": "बैठना"
+          "beside": "बगल में"
+          "her": "उसका (महिला)"
+          "father": "पिता"
+      "The bank is beside the school.":
+        native: "बैंक स्कूल के बगल में है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bank": "बैंक"
+          "is": "है"
+          "beside": "बगल में"
+          "school": "स्कूल"
+  "en-1207":
+    native: "बीच में"
+    notes:
+      "n1": "उच्चारण: बिटवीन। दो चीज़ों के बीच में: between the two shops। दो नामों को and से जोड़ते हैं: between A and B।"
+    examples:
+      "Sit between us.":
+        native: "हमारे बीच में बैठो।"
+        bases:
+          "Sit": "बैठना"
+          "between": "बीच में"
+          "us": "हमें"
+      "The shop is between two houses.":
+        native: "दुकान दो घरों के बीच है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "shop": "दुकान"
+          "is": "है"
+          "between": "बीच में"
+          "two": "दो"
+          "houses": "घर (बहुवचन)"
+  "en-1208":
+    native: "पास"
+    notes:
+      "n1": "उच्चारण: नियर। पास में: near the station। near के बाद सीधे जगह का नाम आता है: near the station, to के बिना।"
+    examples:
+      "The bank is near the station.":
+        native: "बैंक स्टेशन के पास है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bank": "बैंक"
+          "is": "है"
+          "near": "पास"
+          "station": "स्टेशन"
+      "Is the hospital near?":
+        native: "क्या अस्पताल पास है?"
+        bases:
+          "Is": "है"
+          "the": "वह (ख़ास चीज़)"
+          "hospital": "अस्पताल"
+          "near": "पास"
+  "en-1209":
+    native: "दूर"
+    notes:
+      "n1": "उच्चारण: फ़ार। दूर: far from the station। सवाल How far? का मतलब है कितनी दूर?"
+    examples:
+      "The school is far from here.":
+        native: "स्कूल यहाँ से दूर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "school": "स्कूल"
+          "is": "है"
+          "far": "दूर"
+          "from": "से"
+          "here": "यहाँ"
+      "How far is the station?":
+        native: "स्टेशन कितनी दूर है?"
+        bases:
+          "How": "कैसे"
+          "far": "दूर"
+          "is": "है"
+          "the": "वह (ख़ास चीज़)"
+          "station": "स्टेशन"
+  "en-1210":
+    native: "बायाँ"
+    notes:
+      "n1": "उच्चारण: लेफ़्ट। बायीं तरफ़: on the left। यही शब्द leave (छोड़ना) का past भी है: I left home, मैं घर से निकला।"
+    examples:
+      "Turn left at the corner.":
+        native: "कोने पर बाएँ मुड़ो।"
+        bases:
+          "Turn": "मुड़ना"
+          "left": "बायाँ"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "corner": "कोना"
+      "Keep the bag to your left.":
+        native: "बैग अपनी बायीं तरफ़ रखो।"
+        bases:
+          "Keep": "रखना"
+          "the": "वह (ख़ास चीज़)"
+          "bag": "थैला"
+          "to": "की ओर"
+          "your": "आपका"
+          "left": "बायाँ"
+  "en-1211":
+    native: "दायाँ"
+    notes:
+      "n1": "उच्चारण: राइट। दायीं तरफ़: turn right। right का एक और मतलब 'सही' भी है, जैसे You are right, यानी तुम सही हो।"
+    examples:
+      "Turn right after the bridge.":
+        native: "पुल के बाद दायीं तरफ़ मुड़ो।"
+        bases:
+          "Turn": "मुड़ना"
+          "right": "दायाँ"
+          "after": "के बाद"
+          "the": "वह (ख़ास चीज़)"
+          "bridge": "पुल"
+      "The bank is on the right.":
+        native: "बैंक दायीं तरफ़ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bank": "बैंक"
+          "is": "है"
+          "on": "पर (सतह के ऊपर)"
+          "right": "दायाँ"
+  "en-1212":
+    native: "बीच"
+    notes:
+      "n1": "उच्चारण: मिडल। बीच का हिस्सा: in the middle of the room। of के साथ आता है: the middle of, अकेले नहीं।"
+    examples:
+      "He stands in the middle.":
+        native: "वह बीच में खड़ा है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "stands": "खड़ा होना"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "middle": "बीच"
+      "Put the chair in the middle.":
+        native: "कुर्सी बीच में रखो।"
+        bases:
+          "Put": "रखना"
+          "the": "वह (ख़ास चीज़)"
+          "chair": "कुर्सी"
+          "in": "में"
+          "middle": "बीच"
+  "en-1213":
+    native: "सामने (उल्टी तरफ़)"
+    notes:
+      "n1": "उच्चारण: ऑपज़िट। सड़क या कमरे की दूसरी तरफ़, ठीक सामने: opposite the bank। the opposite side बोलने पर मतलब उल्टी तरफ़।"
+    examples:
+      "The school is opposite the park.":
+        native: "स्कूल पार्क के सामने है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "school": "स्कूल"
+          "is": "है"
+          "opposite": "सामने (उल्टी तरफ़)"
+          "park": "पार्क"
+      "My house is opposite the temple.":
+        native: "मेरा घर मंदिर के सामने है।"
+        bases:
+          "My": "मेरा"
+          "house": "घर"
+          "is": "है"
+          "opposite": "सामने (उल्टी तरफ़)"
+          "the": "वह (ख़ास चीज़)"
+          "temple": "मंदिर"
+  "en-1214":
+    native: "सबसे आगे वाला हिस्सा"
+    notes:
+      "n1": "उच्चारण: फ़्रंट। सबसे आगे का हिस्सा: the front of the bus। किसी के सामने कहने के लिए in front of: in front of the house।"
+    examples:
+      "Wait in front of the bank.":
+        native: "बैंक के सामने इंतज़ार करो।"
+        bases:
+          "Wait": "इंतज़ार करना"
+          "in": "में"
+          "front": "सबसे आगे वाला हिस्सा"
+          "of": "का"
+          "the": "वह (ख़ास चीज़)"
+          "bank": "बैंक"
+      "He is at the front.":
+        native: "वह सबसे आगे है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "front": "सबसे आगे वाला हिस्सा"
