@@ -201,7 +201,6 @@ class SettingsNotifier extends ChangeNotifier {
   Map<String, Map<String, int>> _languageLevels =
       const <String, Map<String, int>>{};
   Map<String, Set<String>> _stoppedCourses = const <String, Set<String>>{};
-  Map<String, Set<String>> _switchedOff = const <String, Set<String>>{};
   Map<String, Set<String>> _autoOff = const <String, Set<String>>{};
   Map<String, LevelClash> _levelClashes = const <String, LevelClash>{};
   bool _latinKnownDone = false;
@@ -286,19 +285,6 @@ class SettingsNotifier extends ChangeNotifier {
       next[language] = Set<String>.unmodifiable(skills);
     }
     _stoppedCourses = Map<String, Set<String>>.unmodifiable(next);
-    notifyListeners();
-  }
-
-  /// The Read, Write and Sign skills, by id, the learner switched off in
-  /// [language]'s lessons (`switched_off`). Understand and Speak are kept in
-  /// [offFor], as Settings keeps them.
-  Set<String> switchedOffOf(String language) =>
-      _switchedOff[language] ?? const <String>{};
-
-  void setSwitchedOff(String language, Set<String> skills) {
-    final next = _withSkills(_switchedOff, language, skills);
-    if (next == null) return;
-    _switchedOff = next;
     notifyListeners();
   }
 
@@ -888,7 +874,6 @@ class SettingsNotifier extends ChangeNotifier {
     skills: _languageSkills,
     levels: _languageLevels,
     stopped: _stoppedCourses,
-    switchedOff: _switchedOff,
     autoOff: _autoOff,
     offFor: _offFor,
     clashes: _levelClashes,
@@ -908,7 +893,6 @@ class SettingsNotifier extends ChangeNotifier {
     _languageSkills = choices._skills;
     _languageLevels = choices._levels;
     _stoppedCourses = choices._stopped;
-    _switchedOff = choices._switchedOff;
     _autoOff = choices._autoOff;
     _offFor = choices._offFor;
     _levelClashes = choices._clashes;
@@ -1515,6 +1499,15 @@ class SettingsNotifier extends ChangeNotifier {
     _situationsShown = _without(_situationsShown, language);
     _placedReview = _without(_placedReview, language);
     _voices = _without(_voices, language);
+    // The switches "Know it" turned off, and the ones off for it.
+    _autoOff = _without(_autoOff, language);
+    _offFor = Map<Skill, Set<String>>.unmodifiable(<Skill, Set<String>>{
+      for (final MapEntry(:key, :value) in _offFor.entries)
+        key: Set<String>.unmodifiable(<String>{
+          for (final code in value)
+            if (code != language) code,
+        }),
+    });
     _speechAlerted = Set<String>.unmodifiable(<String>{
       for (final code in _speechAlerted)
         if (code != language) code,
@@ -2080,10 +2073,6 @@ class SettingsNotifier extends ChangeNotifier {
     'language_levels': jsonEncode(_languageLevels),
     'stopped_courses': jsonEncode(<String, List<String>>{
       for (final MapEntry(:key, :value) in _stoppedCourses.entries)
-        key: value.toList()..sort(),
-    }),
-    'switched_off': jsonEncode(<String, List<String>>{
-      for (final MapEntry(:key, :value) in _switchedOff.entries)
         key: value.toList()..sort(),
     }),
     'auto_off': jsonEncode(<String, List<String>>{
@@ -2659,10 +2648,6 @@ class SettingsNotifier extends ChangeNotifier {
       );
       notifyListeners();
     }
-    if (pick('switched_off', _parseJsonMap) case final v?) {
-      _switchedOff = _skillsIn(v);
-      notifyListeners();
-    }
     if (pick('auto_off', _parseJsonMap) case final v?) {
       _autoOff = _skillsIn(v);
       notifyListeners();
@@ -2893,7 +2878,6 @@ class LanguageChoices {
     required this._skills,
     required this._levels,
     required this._stopped,
-    required this._switchedOff,
     required this._autoOff,
     required this._offFor,
     required this._clashes,
@@ -2911,7 +2895,6 @@ class LanguageChoices {
   final Map<String, Map<String, String>> _skills;
   final Map<String, Map<String, int>> _levels;
   final Map<String, Set<String>> _stopped;
-  final Map<String, Set<String>> _switchedOff;
   final Map<String, Set<String>> _autoOff;
   final Map<Skill, Set<String>> _offFor;
   final Map<String, LevelClash> _clashes;

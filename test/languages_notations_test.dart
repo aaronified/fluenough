@@ -219,7 +219,7 @@ void main() {
       findsNothing,
     );
     expect(find.text(text.languagesDialectLabel), findsNothing);
-    await tapStop(tester, 'read:ipa', 4, stops: 5);
+    await tapStop(tester, 'read:ipa', 3, stops: 4);
     expect(
       state.settings.languageSkillsOf('ipa')!.keys,
       isNot(contains('write:ipa')),

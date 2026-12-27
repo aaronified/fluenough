@@ -436,11 +436,10 @@ void main() {
       'en',
       setup
           .courseStanding(english)
-          .atStop(
+          .withLevel(
             _writeLatin,
-            knowItStop,
+            SkillLevel.well,
             shape: state.skillShape(english),
-            course: true,
           ),
     );
 
@@ -462,7 +461,7 @@ void main() {
     );
     final preset = setup.courseStanding(language('en'));
     expect(preset.level(_readLatin), SkillLevel.well);
-    expect(preset.practised, isNot(contains(_readLatin)));
+    expect(preset.practised, contains(_readLatin));
   });
 
   test('what was saved is kept when the app is changed to Hindi', () {
@@ -634,12 +633,12 @@ void main() {
     final spanish = language('es');
     final preset = setup.courseStanding(spanish);
     expect(preset.level(_writeLatin), SkillLevel.well);
-    expect(preset.practised, isNot(contains(_writeLatin)));
+    expect(preset.practised, contains(_writeLatin));
 
     setup.save();
 
     expect(state.standingOf(spanish).level(_writeLatin), SkillLevel.well);
-    expect(state.standingOf(spanish).practised, isNot(contains(_writeLatin)));
+    expect(state.standingOf(spanish).practised, contains(_writeLatin));
   });
 
   test('English said not to be read leaves the Latin script to be learnt, '
@@ -714,26 +713,21 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('in an English course learnt from Hindi, reading does not go to '
-      'Skip, and writing does', (tester) async {
-    final state = stateWith('hi');
-    await state.load();
-    state.learnLanguage(language('en'));
-    await openPage(tester, state, 'en');
+  test('an English course learnt from Hindi keeps reading in lessons until '
+      'its letters are known, and writing can be left', () async {
+    final state = await learningEnglish();
+    final english = language('en');
+    final held = state.heldKeys(english);
+    final standing = state.standingOf(english);
 
-    await tapStop(tester, _readLatin.id, 3, stops: 5);
-    await tapStop(tester, _readLatin.id, 0, stops: 5);
-    expect(state.standingOf(language('en')).practised, contains(_readLatin));
-    expect(
-      state.standingOf(language('en')).level(_readLatin),
-      SkillLevel.notYet,
-      reason: 'the knob stops at New',
+    expect(standing.flipped(_readLatin, held: held).refused, isTrue);
+    expect(standing.flipped(_writeLatin, held: held).refused, isFalse);
+    final known = standing.withLevel(
+      _readLatin,
+      SkillLevel.well,
+      shape: state.skillShape(english),
     );
-
-    await tapStop(tester, _writeLatin.id, 0, stops: 5);
-    final practised = state.standingOf(language('en')).practised;
-    expect(practised, contains(_readLatin));
-    expect(practised, isNot(contains(_writeLatin)));
+    expect(known.flipped(_readLatin, held: held).refused, isFalse);
   });
 
   for (final (app, name) in const <(String, String)>[
@@ -886,13 +880,13 @@ void main() {
     await tester.tap(tile);
     await tester.pumpAndSettle();
 
-    ({Map<String, int> levels, List<String> practised})? set() =>
+    DraftSkills? set() =>
         SetupDraft.fromJson(state.settings.setupDraft)?.skills['hi'];
     expectLocked(tester, _speak);
-    await tapStop(tester, _speak.id, 1, stops: 5);
+    await tapStop(tester, _speak.id, 1, stops: 4);
     expect(set(), isNull);
 
-    await tapStop(tester, _readUrdu.id, 3, stops: 5);
+    await tapStop(tester, _readUrdu.id, SkillLevel.getBy, stops: 4);
     expect(set()!.practised, contains(_readUrdu.id));
     expect(set()!.practised, isNot(contains(_speak.id)));
   });

@@ -27,7 +27,7 @@ SpokenLanguage _language(String code) =>
     pickerSpokenList.firstWhere((l) => l.code == code);
 
 /// Hindustani at every level: Understand "A little", Speak "New", Devanagari
-/// read "Know it" and written "I get by", Perso-Arabic skipped.
+/// read "Know it" and written "I get by", Perso-Arabic not practised.
 const Map<String, int> _levels = <String, int>{
   'hear': SkillLevel.little,
   'speak': SkillLevel.notYet,
@@ -116,7 +116,7 @@ void _expectPills(WidgetTester tester, String key) {
       reason: id,
     );
   }
-  // A skipped skill has no pill.
+  // A skill neither practised nor known has no pill.
   expect(_pill(tile, 'read:perso_arabic'), findsNothing);
   expect(_pill(tile, 'write:perso_arabic'), findsNothing);
   // A screen reader hears every pill with its level, and no letter.
@@ -166,8 +166,8 @@ Future<void> _pumpSummary(
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('the Languages card has a pill for each skill not skipped, in '
-      'its level\'s colour and icon', (tester) async {
+  testWidgets('the Languages card has a pill for each skill practised or '
+      'known, in its level\'s colour and icon', (tester) async {
     usePhone(tester, textScale: 1.4);
     final state = AppState.test(
       settings: SettingsNotifier(
@@ -197,7 +197,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('a course with every skill skipped says None', (tester) async {
+  testWidgets('a course with no skill practised says None', (tester) async {
     await _pumpSummary(
       tester,
       levels: const <String, int>{},
@@ -258,8 +258,7 @@ void main() {
       (Icons.keyboard_double_arrow_up, modes.levelGetBy),
       (Icons.star, modes.levelKnow),
     ];
-    // The key to the colours: what lessons practise, so not "Know it", which
-    // is not learnt.
+    // The key to the colours of the levels lessons teach, so not "Know it".
     final legend = find
         .ancestor(
           of: find.text(l10n.levelLegendOn),
@@ -283,18 +282,13 @@ void main() {
     Finder stop(int i) => find.byKey(ValueKey<String>('stop-hear-$i'));
     Color fill(int i) =>
         (tester.widget<Container>(stop(i)).decoration! as BoxDecoration).color!;
-    expect(
-      find.descendant(of: stop(skipStop), matching: find.byType(Icon)),
-      findsNothing,
-    );
-    for (final (i, (icon, colours)) in levels.indexed) {
-      final at = i + 1;
+    for (final (at, (icon, colours)) in levels.indexed) {
       expect(
         find.descendant(of: stop(at), matching: find.byIcon(icon)),
         findsOneWidget,
       );
       // Full colour where a knob stands, soft elsewhere.
-      final chosen = at <= 2;
+      final chosen = at <= 1;
       expect(
         fill(at),
         chosen ? colours.container : colours.container.withValues(alpha: 0.3),

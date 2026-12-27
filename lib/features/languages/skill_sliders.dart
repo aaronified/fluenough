@@ -536,11 +536,9 @@ class _TrackState extends State<_Track> {
     );
   }
 
-  /// The stops, their names inside them under their level's icon, the two
-  /// ends of a course's track dashed boxes apart from the lesson zone. A
-  /// level has its colour, full where a knob stands and soft elsewhere.
-  /// Narrow stops scale every name of the row down together, never wrapping
-  /// one.
+  /// The stops, their names inside them under their level's icon. A level
+  /// has its colour, full where a knob stands and soft elsewhere. Narrow
+  /// stops scale every name of the row down together, never wrapping one.
   Widget _rail(BuildContext context, double segment) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);

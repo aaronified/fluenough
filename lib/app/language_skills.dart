@@ -421,6 +421,8 @@ extension LanguageSkillsOnState on AppState {
         },
       ),
       writeLevels: !unlisted,
+      // One left out of everything reads nothing, the app's letters too.
+      letters: !next.isAllLeave,
     );
   }
 
@@ -508,18 +510,23 @@ extension LanguageSkillsOnState on AppState {
       _apply(language, standing);
 
   /// [applyStanding]; with [stop], the language leaves lessons. It also
-  /// leaves them where nothing is left practised of what was.
+  /// leaves them where nothing is left practised of what was. Without
+  /// [letters], the app's letters are not laid over [standing].
   void _apply(
     SpokenLanguage language,
     LanguageStanding standing, {
     bool stop = false,
     bool writeLevels = true,
+    bool letters = true,
   }) {
     final code = language.code;
     // Read before anything is written: they follow what is practised now.
     final untaught = untaughtKeys(language);
     final locked = lockedKeys(language);
-    final shown = standing.knowing(locked, untaught: untaught);
+    final shown = standing.knowing(
+      letters ? locked : untaught,
+      untaught: untaught,
+    );
     final leaving =
         shown.practised.isEmpty &&
         (stop || standingOf(language).practised.isNotEmpty);

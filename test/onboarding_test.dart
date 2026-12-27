@@ -1241,6 +1241,7 @@ void main() {
           ..skills['es'] = (
             levels: <String, int>{'read:latin': 0, 'write:latin': 0},
             practised: <String>['read:latin', 'write:latin'],
+            auto: const <String>[],
           ),
       );
 
@@ -1258,15 +1259,17 @@ void main() {
       // What the review-languages, fact-languages and script-offers screens
       // read: who speaks what, which scripts are read, what is learned.
       expect(state.settings.spokenLanguages, ['en', 'bn']);
+      // The Latin letters of Spanish are known with the app in English.
       expect(state.settings.scriptsRead, <String, bool>{
         'en': true,
         'bn': true,
+        'es': true,
       });
       expect(state.learningCodes, {'es'});
-      expect(scriptReaders(choices, state.settings.scriptsRead), {
-        'bengali': ['bn'],
-        'latin': ['en'],
-      });
+      final readers = scriptReaders(choices, state.settings.scriptsRead);
+      expect(readers.keys, unorderedEquals(<String>['bengali', 'latin']));
+      expect(readers['bengali'], <String>['bn']);
+      expect(readers['latin'], unorderedEquals(<String>['en', 'es']));
     });
 
     test('a language with no level is not saved, and English never asked '

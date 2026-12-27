@@ -80,7 +80,7 @@ void main() {
     test('gets Well for what is known, New for a course, English Well', () {
       final state = stateWith(before())..migrateLanguages();
       final settings = state.settings;
-      expect(settings.languageModel, '2');
+      expect(settings.languageModel, '3');
       expect(settings.languageLevelsOf('en'), <String, int>{
         'speak': 3,
         'hear': 3,
@@ -91,7 +91,9 @@ void main() {
       expect(tamil['speak'], SkillLevel.well);
       expect(tamil['hear'], SkillLevel.well);
       final spanish = state.standingOf(es);
-      expect(spanish.practised, <SkillKey>{_speak, _hear});
+      // Latin letters are known with the app in English; reading and writing
+      // Spanish stay in lessons.
+      expect(spanish.practised, <SkillKey>{_speak, _hear, _read, _write});
       expect(spanish.level(_speak), SkillLevel.notYet);
       expect(spanish.level(_read), SkillLevel.well);
     });
@@ -105,7 +107,7 @@ void main() {
 
     test('a new install gets no levels', () {
       final state = stateWith(SettingsNotifier())..migrateLanguages();
-      expect(state.settings.languageModel, '2');
+      expect(state.settings.languageModel, '3');
       expect(state.settings.languageLevelsOf('en'), isNull);
     });
   });
@@ -131,7 +133,7 @@ void main() {
       );
       addTearDown(state.dispose);
       await state.load();
-      expect(state.settings.languageModel, '2');
+      expect(state.settings.languageModel, '3');
       expect(state.settings.languageLevelsOf('ta')!['speak'], SkillLevel.getBy);
     },
   );
@@ -146,8 +148,7 @@ void main() {
     );
   });
 
-  test('a reading level that would leave no skill in lessons keeps the '
-      'reading in them at "I get by"', () {
+  test('a reading level said well leaves the lessons as they were', () {
     final state = stateWith(before())..migrateLanguages();
     final read = SkillKey(SkillKind.read, ta.scripts.first);
     state.applyStanding(
@@ -160,7 +161,7 @@ void main() {
     state.setReadLevel(ta, SkillLevel.well);
     expect(state.learningCodes, contains('ta'));
     expect(state.standingOf(ta).practised, <SkillKey>{read});
-    expect(state.standingOf(ta).level(read), SkillLevel.getBy);
+    expect(state.standingOf(ta).level(read), SkillLevel.well);
   });
 
   test('English "Not yet" stays after a relaunch', () {
@@ -171,7 +172,7 @@ void main() {
       en,
       state
           .standingOf(en)
-          .atStop(_read, 0, shape: state.skillShape(en), course: false),
+          .withLevel(_read, SkillLevel.notYet, shape: state.skillShape(en)),
     );
     expect(state.standingOf(en).level(_read), SkillLevel.notYet);
     expect(state.readLevelOf('en'), ReadLevel.notYet);
@@ -190,14 +191,15 @@ void main() {
     final shape = state.skillShape(es);
     state.applyStanding(
       es,
-      state.standingOf(es).atStop(_speak, 2, shape: shape, course: true),
+      state.standingOf(es).withLevel(_speak, SkillLevel.little, shape: shape),
     );
+    // "Know it" on Understand switches it off.
     state.applyStanding(
       es,
-      state.standingOf(es).atStop(_hear, 4, shape: shape, course: true),
+      state.standingOf(es).withLevel(_hear, SkillLevel.well, shape: shape),
     );
     final practised = state.standingOf(es).practised;
-    expect(practised, <SkillKey>{_speak});
+    expect(practised, <SkillKey>{_speak, _read, _write});
 
     state.stopLearning(es);
     expect(state.learningCodes, isNot(contains('es')));
@@ -235,7 +237,7 @@ void main() {
       ta,
       state
           .standingOf(ta)
-          .atStop(read, 1, shape: state.skillShape(ta), course: false),
+          .withLevel(read, SkillLevel.little, shape: state.skillShape(ta)),
     );
     expect(state.readLevelOf('ta'), ReadLevel.little);
     expect(state.settings.scriptsRead['ta'], isFalse);

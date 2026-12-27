@@ -5,7 +5,9 @@
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/course_explaining.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/settings.dart';
+import 'package:fluenough/core/languages/language_skills.dart';
 import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/features/languages/language_page.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
@@ -163,6 +165,15 @@ void main() {
       )..scriptsRead = <String, bool>{'en': true},
     );
     await state.load();
+    // Spanish with its reading switched off.
+    final es = pickerSpokenList.firstWhere((l) => l.code == 'es');
+    state.applyStanding(
+      es,
+      state
+          .standingOf(es)
+          .flipped(const SkillKey(SkillKind.read, 'latin'))
+          .standing,
+    );
     state.progress.record(
       deckId: 'te-en-a',
       cardId: 'te-en-a-0001',
@@ -191,8 +202,6 @@ void main() {
 
     await _tap(tester, 'languages-show-all');
     expect(_key('course-bn'), findsOneWidget);
-    // The Latin script is known to everyone, so only the courses in other
-    // scripts practise reading.
     await _tap(tester, 'skill-filter-read');
     expect(_key('course-hi'), findsOneWidget);
     expect(_key('course-es'), findsNothing);

@@ -191,6 +191,12 @@ extension LanguageMigration on AppState {
   /// among those "Know it" switched off; one switched off in Settings stays
   /// off. A course is never left with nothing practised.
   void _giveSwitches(String code) {
+    // A check's reading is of the language, never of the letters: one kept
+    // from before is not offered for them.
+    if (SkillKey.parse(settings.levelClashOf(code)?.skill ?? '')
+        case final SkillKey key when key.kind.isScript) {
+      settings.setLevelClash(code, null);
+    }
     final stored = settings.languageSkillsOf(code);
     if (stored == null) return;
     var skills = LanguageSkills.fromStored(stored);

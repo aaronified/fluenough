@@ -7,6 +7,7 @@ import 'dart:ui' show Locale;
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/settings.dart';
+import 'package:fluenough/core/languages/language_levels.dart';
 import 'package:fluenough/core/languages/language_skills.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -112,7 +113,7 @@ void main() {
     expect(state.skillsOf(es).isAllLeave, isTrue);
   });
 
-  test('Spanish learned: Speak and Hear Learn, the Latin script Know', () {
+  test('Spanish learned: every skill practised, the Latin letters known', () {
     final state = stateWith(
       SettingsNotifier(
         spokenLanguages: const <String>['hi'],
@@ -122,48 +123,51 @@ void main() {
     );
     expect(state.skillShape(hi).any((k) => k.script == 'latin'), isFalse);
     expect(state.skillsOf(hi).held.where((k) => k.script == 'latin'), isEmpty);
-    final skills = state.skillsOf(es);
-    expect(skills.stateOf(const SkillKey(SkillKind.speak)), SkillState.learn);
+    final standing = state.standingOf(es);
+    for (final key in allKnow) {
+      expect(standing.practises(key), isTrue, reason: '$key');
+    }
     for (final kind in const <SkillKind>[SkillKind.read, SkillKind.write]) {
-      expect(skills.stateOf(SkillKey(kind, 'latin')), SkillState.know);
+      expect(standing.level(SkillKey(kind, 'latin')), SkillLevel.well);
     }
   });
 
-  test('a saved Learn of the Latin script becomes Know once, and a later '
-      'hand-set Learn is kept', () {
+  test('the Latin letters of a saved course are known once, and lessons go on '
+      'practising its words', () {
+    // With the app in Gujarati the Latin letters are not locked, and English
+    // is still assumed.
     final state = stateWith(
       SettingsNotifier(
+        appLocale: const Locale('gu'),
         spokenLanguages: const <String>['hi'],
         learningLanguages: const <String>['es'],
         learningChosen: true,
       ),
     );
-    state.settings.setLanguageSkills('es', const <String, String>{
-      'speak': 'learn',
-      'hear': 'learn',
-      'read:latin': 'learn',
-      'write:latin': 'learn',
+    state.settings.setLanguageSkills('es', <String, String>{
+      for (final key in allKnow) key.id: 'learn',
     });
+    state.settings.setLanguageLevels('es', <String, int>{
+      for (final key in allKnow) key.id: SkillLevel.notYet,
+    });
+    const write = SkillKey(SkillKind.write, 'latin');
+
     state.ensureLatinKnown();
-    var skills = state.skillsOf(es);
-    expect(skills.stateOf(const SkillKey(SkillKind.speak)), SkillState.learn);
-    expect(
-      skills.stateOf(const SkillKey(SkillKind.read, 'latin')),
-      SkillState.know,
-    );
-    state.applySkills(
+
+    for (final kind in const <SkillKind>[SkillKind.read, SkillKind.write]) {
+      final key = SkillKey(kind, 'latin');
+      expect(state.standingOf(es).level(key), SkillLevel.well);
+      expect(state.standingOf(es).practises(key), isTrue);
+    }
+    // A level said after is kept.
+    state.applyStanding(
       es,
-      skills.withState(
-        const SkillKey(SkillKind.write, 'latin'),
-        SkillState.learn,
-      ),
+      state
+          .standingOf(es)
+          .withLevel(write, SkillLevel.little, shape: state.skillShape(es)),
     );
     state.ensureLatinKnown();
-    skills = state.skillsOf(es);
-    expect(
-      skills.stateOf(const SkillKey(SkillKind.write, 'latin')),
-      SkillState.learn,
-    );
+    expect(state.standingOf(es).level(write), SkillLevel.little);
   });
 
   test('English known changes no profile\'s learned languages', () {

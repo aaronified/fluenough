@@ -5,6 +5,8 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/settings.dart';
+import 'package:fluenough/app/skill.dart';
+import 'package:fluenough/core/languages/language_levels.dart';
 import 'package:fluenough/core/languages/language_skills.dart';
 import 'package:fluenough/features/languages/explaining_sheets.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
@@ -15,6 +17,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'support/harness.dart';
 import 'support/hindi_courses.dart';
 import 'support/picker.dart';
+
+const _speak = SkillKey(SkillKind.speak);
+const _hear = SkillKey(SkillKind.hear);
+const _readDevanagari = SkillKey(SkillKind.read, 'devanagari');
 
 /// A Bengali and English speaker learning Hindustani, whose course has
 /// [telugu]'s units in Telugu too.
@@ -61,30 +67,34 @@ void main() {
       'known, and lessons leave it', (tester) async {
     final state = await _pump(tester);
     await _tap(tester, 'language-hi');
-    await tapStop(tester, 'speak', 4, stops: 5);
-    final skills = state.settings.languageSkillsOf('hi')!;
+    await tapStop(tester, 'speak', SkillLevel.well, stops: 4);
+    final hi = pickerSpokenList.firstWhere((l) => l.code == 'hi');
+    final standing = state.standingOf(hi);
     // Speaking well says understanding well too.
-    expect(skills['speak'], 'know');
-    expect(skills['hear'], 'know');
-    expect(skills['read:devanagari'], 'learn');
-    expect(state.settings.languageLevelsOf('hi')!['speak'], 3);
+    expect(standing.level(_speak), SkillLevel.well);
+    expect(standing.level(_hear), SkillLevel.well);
+    expect(standing.practises(_speak), isFalse);
+    expect(standing.practises(_hear), isFalse);
+    expect(standing.practises(_readDevanagari), isTrue);
+    // The switches are the ones Settings keeps for the language.
+    expect(state.settings.isOffFor(Skill.speaking, 'hi'), isTrue);
+    expect(state.settings.isOffFor(Skill.listening, 'hi'), isTrue);
     expect(state.learningCodes, contains('hi'));
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('the last skill lessons practise stays, and the page says why', (
-    tester,
-  ) async {
+  testWidgets('"Know it" leaves the last skill lessons practise in them, and '
+      'the page says why', (tester) async {
     final state = _bengaliLearner();
-    state.settings.setLanguageSkills('hi', <String, String>{
-      'read:devanagari': 'learn',
-    });
+    state.settings.setLanguageSkills('hi', <String, String>{'speak': 'learn'});
+    state.settings.setOffFor(Skill.listening, 'hi', true);
     await _pump(tester, state: state);
     await _tap(tester, 'language-hi');
-    final before = state.settings.languageSkillsOf('hi');
-    await tapStop(tester, 'read:devanagari', 0, stops: 5);
+    await tapStop(tester, 'speak', SkillLevel.well, stops: 4);
     expect(find.text(_l10n(tester).skillsNeedOne), findsOneWidget);
-    expect(state.settings.languageSkillsOf('hi'), before);
+    final hi = pickerSpokenList.firstWhere((l) => l.code == 'hi');
+    expect(state.standingOf(hi).practises(_speak), isTrue);
+    expect(state.standingOf(hi).level(_speak), SkillLevel.well);
     expect(state.learningCodes, contains('hi'));
   });
 
@@ -194,11 +204,7 @@ void main() {
         '${use ? 'its own' : 'mine'} can be kept', (tester) async {
       final state = _bengaliLearner();
       await state.load();
-      state.settings.setLevelClash('hi', (
-        skill: 'read:devanagari',
-        said: 2,
-        found: 1,
-      ));
+      state.settings.setLevelClash('hi', (skill: 'hear', said: 2, found: 1));
       await _pump(tester, state: state);
       await _tap(tester, 'language-hi');
       final l10n = _l10n(tester);
@@ -215,7 +221,7 @@ void main() {
       );
       expect(state.settings.levelClashOf('hi'), isNull);
       if (use) {
-        expect(state.settings.languageLevelsOf('hi')!['read:devanagari'], 1);
+        expect(state.settings.languageLevelsOf('hi')!['hear'], 1);
       }
     });
   }
