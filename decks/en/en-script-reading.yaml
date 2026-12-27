@@ -1,0 +1,228 @@
+# English spelling patterns for readers of Devanagari and Bengali: twenty-four
+# words, each showing one pattern (silent e, sh, ch, th, oo, ee, ai, oa, oi, igh,
+# ph, qu, kn, wr, ng, ar, er). Each card is heard, not read. ipa is the word's
+# Received Pronunciation, from the English Wiktionary entry.
+schema: 1
+id: "en-script-reading"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "en-9301"
+    target: "bat"
+    ipa: "bæt"
+    hears: "form"
+    pos: "noun"
+    tags: ["a"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9302"
+    target: "bake"
+    ipa: "beɪk"
+    hears: "form"
+    pos: "verb"
+    tags: ["silent-e"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9303"
+    target: "pin"
+    ipa: "pɪn"
+    hears: "form"
+    pos: "noun"
+    tags: ["i"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9304"
+    target: "pine"
+    ipa: "paɪn"
+    hears: "form"
+    pos: "noun"
+    tags: ["silent-e"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9305"
+    target: "hop"
+    ipa: "hɒp"
+    hears: "form"
+    pos: "verb"
+    tags: ["o"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9306"
+    target: "hope"
+    ipa: "həʊp"
+    hears: "form"
+    pos: "verb"
+    tags: ["silent-e"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9307"
+    target: "cub"
+    ipa: "kʌb"
+    hears: "form"
+    pos: "noun"
+    tags: ["u"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9308"
+    target: "cube"
+    ipa: "kjuːb"
+    hears: "form"
+    pos: "noun"
+    tags: ["silent-e"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9309"
+    target: "ship"
+    ipa: "ʃɪp"
+    hears: "form"
+    pos: "noun"
+    tags: ["sh"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9310"
+    target: "chip"
+    ipa: "tʃɪp"
+    hears: "form"
+    pos: "noun"
+    tags: ["ch"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9311"
+    target: "thin"
+    ipa: "θɪn"
+    hears: "form"
+    pos: "adj"
+    tags: ["th"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9312"
+    target: "moon"
+    ipa: "muːn"
+    hears: "form"
+    pos: "noun"
+    tags: ["oo"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9313"
+    target: "feet"
+    ipa: "fiːt"
+    hears: "form"
+    pos: "noun"
+    tags: ["ee"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "feet", base: "foot" }]
+  - id: "en-9314"
+    target: "rain"
+    ipa: "ɹeɪn"
+    hears: "form"
+    pos: "noun"
+    tags: ["ai"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9315"
+    target: "boat"
+    ipa: "bəʊt"
+    hears: "form"
+    pos: "noun"
+    tags: ["oa"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9316"
+    target: "coin"
+    ipa: "kɔɪn"
+    hears: "form"
+    pos: "noun"
+    tags: ["oi"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9317"
+    target: "high"
+    ipa: "haɪ"
+    hears: "form"
+    pos: "adj"
+    tags: ["igh"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9318"
+    target: "photo"
+    ipa: "ˈfəʊtəʊ"
+    hears: "form"
+    pos: "noun"
+    tags: ["ph"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9319"
+    target: "quick"
+    ipa: "kwɪk"
+    hears: "form"
+    pos: "adj"
+    tags: ["qu"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9320"
+    target: "knot"
+    ipa: "nɒt"
+    hears: "form"
+    pos: "noun"
+    tags: ["kn"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9321"
+    target: "wrist"
+    ipa: "ɹɪst"
+    hears: "form"
+    pos: "noun"
+    tags: ["wr"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9322"
+    target: "ring"
+    ipa: "ɹɪŋ"
+    hears: "form"
+    pos: "noun"
+    tags: ["ng"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9323"
+    target: "star"
+    ipa: "stɑː"
+    hears: "form"
+    pos: "noun"
+    tags: ["ar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "en-9324"
+    target: "fern"
+    ipa: "fɜːn"
+    hears: "form"
+    pos: "noun"
+    tags: ["er"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

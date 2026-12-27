@@ -1,0 +1,26 @@
+# English's sound contrasts: pairs of letters or sounds that change a word, for
+# the speaking drill's feedback and the minimal-pair drill. Each id is the tag
+# the language's sound-differences deck uses. See ADR-0015 and docs/DECK-FORMAT.md.
+schema: 1
+kind: "sounds"
+part: "core"
+id: "en-sounds"
+language: "en"
+contrasts:
+  - id: "v-w"
+    pairs: [["v", "w"]]
+  - id: "p-f"
+    pairs: [["p", "f"]]
+  - id: "z-j"
+    pairs: [["z", "j"]]
+  - id: "s-sh"
+    pairs: [["s", "sh"]]
+  - id: "t-th"
+    pairs: [["t", "th"]]
+  - id: "d-th"
+    pairs: [["d", "th"]]
+  - id: "short-long"
+    within_word: true
+    pairs: [["i", "ee"], ["u", "oo"]]
+  - id: "e-a"
+    pairs: [["e", "a"]]

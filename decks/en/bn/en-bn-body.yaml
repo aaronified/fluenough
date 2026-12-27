@@ -1,0 +1,513 @@
+schema: 1
+id: "en-bn-body"
+kind: "layer"
+core: "en-body"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "শরীর"
+description: "শরীরের অংশের নাম: মাথা, চুল, মুখ, চোখ, কান, নাক, মুখের ভেতর, হাত, পা, হৃদয়, রক্ত, হাড় আর বাকিগুলো। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-2101":
+    native: "শরীর"
+    notes:
+      "n1": "উচ্চারণ: বডি। o-এর ছোট 'অ': বডি। শরীরের জন্য এই শব্দ।"
+    examples:
+      "My body is strong.":
+        native: "আমার শরীর শক্তপোক্ত।"
+        bases:
+          "My": "আমার"
+          "body": "শরীর"
+          "is": "হয়"
+          "strong": "শক্তপোক্ত"
+      "Wash your body.":
+        native: "শরীর ধুয়ে নাও।"
+        bases:
+          "Wash": "ধোওয়া"
+          "your": "আপনার"
+          "body": "শরীর"
+  "en-2102":
+    native: "মাথা"
+    notes:
+      "n1": "উচ্চারণ: হেড। ea-র ছোট 'এ': হেড। মাথার জন্য; head মানে প্রধানও।"
+    examples:
+      "My head is hot.":
+        native: "আমার মাথা গরম।"
+        bases:
+          "My": "আমার"
+          "head": "মাথা"
+          "is": "হয়"
+          "hot": "গরম"
+      "Touch your head.":
+        native: "মাথা ছোঁও।"
+        bases:
+          "Touch": "ছোঁয়া"
+          "your": "আপনার"
+          "head": "মাথা"
+  "en-2103":
+    native: "চুল"
+    notes:
+      "n1": "উচ্চারণ: হেয়ার। ai-এর 'এয়': হেয়ার। চুলের জন্য; hair আর hare (খরগোশ) একই রকম বলা হয়।"
+    examples:
+      "My hair is long.":
+        native: "আমার চুল লম্বা।"
+        bases:
+          "My": "আমার"
+          "hair": "চুল"
+          "is": "হয়"
+          "long": "লম্বা"
+      "Black hair.":
+        native: "কালো চুল।"
+        bases:
+          "Black": "কালো"
+          "hair": "চুল"
+  "en-2104":
+    native: "মুখ"
+    notes:
+      "n1": "উচ্চারণ: ফেইস। a লম্বা 'এ' (ei): ফেইস। f-এর 'ফ' নিচের ঠোঁট আর দাঁত দিয়ে।"
+    examples:
+      "Wash your face.":
+        native: "মুখ ধোও।"
+        bases:
+          "Wash": "ধোওয়া"
+          "your": "আপনার"
+          "face": "মুখ"
+      "A happy face.":
+        native: "খুশি মুখ।"
+        bases:
+          "A": "একটি"
+          "happy": "খুশি"
+          "face": "মুখ"
+  "en-2105":
+    native: "চোখ"
+    notes:
+      "n1": "উচ্চারণ: আই। eye আর I (আমি) একই রকম বলা হয়: আই।"
+    examples:
+      "I see with my eyes.":
+        native: "আমি চোখ দিয়ে দেখি।"
+        bases:
+          "I": "আমি"
+          "see": "দেখা"
+          "with": "সঙ্গে"
+          "my": "আমার"
+          "eyes": "চোখ"
+      "This eye is small.":
+        native: "এই চোখটা ছোট।"
+        bases:
+          "This": "এটা"
+          "eye": "চোখ"
+          "is": "হয়"
+          "small": "ছোট"
+  "en-2106":
+    native: "কান"
+    notes:
+      "n1": "উচ্চারণ: ইয়ার। ea লম্বা 'ই', শেষের -r 'আর': ইয়ার। গমের শিষকেও ear বলা হয়।"
+    examples:
+      "I hear with my ear.":
+        native: "আমি কান দিয়ে শুনি।"
+        bases:
+          "I": "আমি"
+          "hear": "শোনা"
+          "with": "সঙ্গে"
+          "my": "আমার"
+          "ear": "কান"
+      "Touch your ear.":
+        native: "কান ছোঁও।"
+        bases:
+          "Touch": "ছোঁয়া"
+          "your": "আপনার"
+          "ear": "কান"
+  "en-2107":
+    native: "নাক"
+    notes:
+      "n1": "উচ্চারণ: নোজ। শেষের se 'জ' (z), 'স' নয়: নোজ। নাকের জন্য।"
+    examples:
+      "Smell with your nose.":
+        native: "নাক দিয়ে শোঁকো।"
+        bases:
+          "Smell": "শোঁকা"
+          "with": "সঙ্গে"
+          "your": "আপনার"
+          "nose": "নাক"
+      "This nose is small.":
+        native: "এই নাকটা ছোট।"
+        bases:
+          "This": "এটা"
+          "nose": "নাক"
+          "is": "হয়"
+          "small": "ছোট"
+  "en-2108":
+    native: "মুখ"
+    notes:
+      "n1": "উচ্চারণ: মাউথ। ou 'আউ', আর শেষের th 'থ' (জিভ দাঁতের মাঝে): মাউথ। মুখের জন্য।"
+    examples:
+      "Open your mouth.":
+        native: "মুখ খোলো।"
+        bases:
+          "Open": "খোলা"
+          "your": "আপনার"
+          "mouth": "মুখ"
+      "Wash your mouth.":
+        native: "মুখ ধোও।"
+        bases:
+          "Wash": "ধোওয়া"
+          "your": "আপনার"
+          "mouth": "মুখ"
+  "en-2109":
+    native: "দাঁত"
+    notes:
+      "n1": "উচ্চারণ: টুথ। oo লম্বা 'ঊ', th 'থ': টুথ। বহুবচন teeth-এ ee লম্বা 'ই': টিথ।"
+    examples:
+      "I have two teeth.":
+        native: "আমার দুটো দাঁত।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "two": "দুই"
+          "teeth": "দাঁত"
+      "This tooth is white.":
+        native: "এই দাঁতটা সাদা।"
+        bases:
+          "This": "এটা"
+          "tooth": "দাঁত"
+          "is": "হয়"
+          "white": "সাদা"
+  "en-2110":
+    native: "জিভ"
+    notes:
+      "n1": "উচ্চারণ: টাং। শেষের -gue-তে g বলা হয় না: টাং।"
+    examples:
+      "Show your tongue.":
+        native: "জিভ দেখাও।"
+        bases:
+          "Show": "দেখানো"
+          "your": "আপনার"
+          "tongue": "জিভ"
+      "This tongue is red.":
+        native: "এই জিভটা লাল।"
+        bases:
+          "This": "এটা"
+          "tongue": "জিভ"
+          "is": "হয়"
+          "red": "লাল"
+  "en-2111":
+    native: "ঠোঁট"
+    notes:
+      "n1": "উচ্চারণ: লিপ। i ছোট 'ই': লিপ। বহুবচন lips-এর শেষের s 'স' পরিষ্কার বলা হয়।"
+    examples:
+      "Touch your lip.":
+        native: "ঠোঁট ছোঁও।"
+        bases:
+          "Touch": "ছোঁয়া"
+          "your": "আপনার"
+          "lip": "ঠোঁট"
+      "My lip is red.":
+        native: "আমার ঠোঁট লাল।"
+        bases:
+          "My": "আমার"
+          "lip": "ঠোঁট"
+          "is": "হয়"
+          "red": "লাল"
+  "en-2112":
+    native: "ঘাড়"
+    notes:
+      "n1": "উচ্চারণ: নেক। e ছোট 'এ', ck 'ক': নেক। ঘাড়ের জন্য; গলার ভেতরের অংশ throat।"
+    examples:
+      "My neck is long.":
+        native: "আমার ঘাড় লম্বা।"
+        bases:
+          "My": "আমার"
+          "neck": "ঘাড়"
+          "is": "হয়"
+          "long": "লম্বা"
+      "Touch your neck.":
+        native: "ঘাড় ছোঁও।"
+        bases:
+          "Touch": "ছোঁয়া"
+          "your": "আপনার"
+          "neck": "ঘাড়"
+  "en-2113":
+    native: "কাঁধ"
+    notes:
+      "n1": "উচ্চারণ: শোল্ডার। sh 'শ', ou 'ও', শেষের -der হালকা 'ডার'। কাঁধের জন্য।"
+    examples:
+      "Touch your shoulder.":
+        native: "কাঁধ ছোঁও।"
+        bases:
+          "Touch": "ছোঁয়া"
+          "your": "আপনার"
+          "shoulder": "কাঁধ"
+      "My shoulder is big.":
+        native: "আমার কাঁধ বড়।"
+        bases:
+          "My": "আমার"
+          "shoulder": "কাঁধ"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2114":
+    native: "বাহু"
+    notes:
+      "n1": "উচ্চারণ: আর্ম। ar লম্বা 'আ', m 'ম': আর্ম। কাঁধ থেকে কবজি পর্যন্ত; কবজির নিচে hand।"
+    examples:
+      "Lift your arm.":
+        native: "হাত তোলো।"
+        bases:
+          "Lift": "তোলা"
+          "your": "আপনার"
+          "arm": "বাহু"
+      "My arm is long.":
+        native: "আমার বাহু লম্বা।"
+        bases:
+          "My": "আমার"
+          "arm": "বাহু"
+          "is": "হয়"
+          "long": "লম্বা"
+  "en-2115":
+    native: "হাত"
+    notes:
+      "n1": "উচ্চারণ: হ্যান্ড। a ছোট 'অ্যা', আর nd 'ড': হ্যান্ড। কবজি থেকে আঙুল পর্যন্ত।"
+    examples:
+      "Wash your hands.":
+        native: "হাত ধোও।"
+        bases:
+          "Wash": "ধোওয়া"
+          "your": "আপনার"
+          "hands": "হাত"
+      "Give your hand.":
+        native: "হাত দাও।"
+        bases:
+          "Give": "দেওয়া"
+          "your": "আপনার"
+          "hand": "হাত"
+  "en-2116":
+    native: "আঙুল"
+    notes:
+      "n1": "উচ্চারণ: ফিংগার। ng নাক দিয়ে 'ং', শেষের -er হালকা 'আর': ফিংগার।"
+    examples:
+      "Five fingers.":
+        native: "পাঁচটা আঙুল।"
+        bases:
+          "Five": "পাঁচ"
+          "fingers": "আঙুল"
+      "This finger is small.":
+        native: "এই আঙুলটা ছোট।"
+        bases:
+          "This": "এটা"
+          "finger": "আঙুল"
+          "is": "হয়"
+          "small": "ছোট"
+  "en-2117":
+    native: "বুড়ো আঙুল"
+    notes:
+      "n1": "উচ্চারণ: থাম। th 'থ' (জিভ দাঁতের মাঝে), শেষের b নীরব: থাম।"
+    examples:
+      "My thumb is big.":
+        native: "আমার বুড়ো আঙুল বড়।"
+        bases:
+          "My": "আমার"
+          "thumb": "বুড়ো আঙুল"
+          "is": "হয়"
+          "big": "বড়"
+      "Thumb up.":
+        native: "বুড়ো আঙুল ওপরে।"
+        bases:
+          "Thumb": "বুড়ো আঙুল"
+          "up": "ওপরে"
+  "en-2118":
+    native: "নখ"
+    notes:
+      "n1": "উচ্চারণ: নেইল। ai লম্বা 'এ' (ei): নেইল। নখের জন্য; ধাতুর পেরেককেও nail বলে।"
+    examples:
+      "Cut your nails.":
+        native: "নখ কাটো।"
+        bases:
+          "Cut": "কাটা"
+          "your": "আপনার"
+          "nails": "নখ"
+      "This nail is long.":
+        native: "এই নখটা লম্বা।"
+        bases:
+          "This": "এটা"
+          "nail": "নখ"
+          "is": "হয়"
+          "long": "লম্বা"
+  "en-2119":
+    native: "বুক"
+    notes:
+      "n1": "উচ্চারণ: চেস্ট। ch 'চ', 'ক' নয়: চেস্ট। বুকের জন্য।"
+    examples:
+      "Touch your chest.":
+        native: "বুক ছোঁও।"
+        bases:
+          "Touch": "ছোঁয়া"
+          "your": "আপনার"
+          "chest": "বুক"
+      "This chest is wide.":
+        native: "এই বুকটা চওড়া।"
+        bases:
+          "This": "এটা"
+          "chest": "বুক"
+          "is": "হয়"
+          "wide": "চওড়া"
+  "en-2120":
+    native: "পেট"
+    notes:
+      "n1": "উচ্চারণ: স্টমাক। st 'স্ট', u ছোট 'অ', আর ch 'ক'-র মতো: স্টমাক। পেটের জন্য।"
+    examples:
+      "My stomach is empty.":
+        native: "আমার পেট খালি।"
+        bases:
+          "My": "আমার"
+          "stomach": "পেট"
+          "is": "হয়"
+          "empty": "খালি"
+      "Touch your stomach.":
+        native: "পেট ছোঁও।"
+        bases:
+          "Touch": "ছোঁয়া"
+          "your": "আপনার"
+          "stomach": "পেট"
+  "en-2121":
+    native: "কোমর"
+    notes:
+      "n1": "উচ্চারণ: ওয়েস্ট। ai ছোট 'এ': ওয়েস্ট। waste (অপচয়) একই রকম বলা হয়।"
+    examples:
+      "Hands on your waist.":
+        native: "কোমরে হাত।"
+        bases:
+          "Hands": "হাত"
+          "on": "উপরে"
+          "your": "আপনার"
+          "waist": "কোমর"
+      "My waist is small.":
+        native: "আমার কোমর ছোট।"
+        bases:
+          "My": "আমার"
+          "waist": "কোমর"
+          "is": "হয়"
+          "small": "ছোট"
+  "en-2122":
+    native: "পা"
+    notes:
+      "n1": "উচ্চারণ: লেগ। e ছোট 'এ', g 'গ': লেগ। পা; পুরো পায়ের জন্যও leg।"
+    examples:
+      "My leg is long.":
+        native: "আমার পা লম্বা।"
+        bases:
+          "My": "আমার"
+          "leg": "পা"
+          "is": "হয়"
+          "long": "লম্বা"
+      "Touch your leg.":
+        native: "পা ছোঁও।"
+        bases:
+          "Touch": "ছোঁয়া"
+          "your": "আপনার"
+          "leg": "পা"
+  "en-2123":
+    native: "হাঁটু"
+    notes:
+      "n1": "উচ্চারণ: নি। kn-এ k বলা হয় না: নি। kn দিয়ে শুরু অনেক শব্দে এমন হয়।"
+    examples:
+      "Touch your knee.":
+        native: "হাঁটু ছোঁও।"
+        bases:
+          "Touch": "ছোঁয়া"
+          "your": "আপনার"
+          "knee": "হাঁটু"
+      "This knee is big.":
+        native: "এই হাঁটুটা বড়।"
+        bases:
+          "This": "এটা"
+          "knee": "হাঁটু"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2124":
+    native: "পা"
+    notes:
+      "n1": "উচ্চারণ: ফুট। oo ছোট 'উ', put-এর মতো: ফুট। বহুবচন feet।"
+    examples:
+      "My foot is small.":
+        native: "আমার পা ছোট।"
+        bases:
+          "My": "আমার"
+          "foot": "পা"
+          "is": "হয়"
+          "small": "ছোট"
+      "Wash your foot.":
+        native: "পা ধোও।"
+        bases:
+          "Wash": "ধোওয়া"
+          "your": "আপনার"
+          "foot": "পা"
+  "en-2125":
+    native: "ত্বক"
+    notes:
+      "n1": "উচ্চারণ: স্কিন। sk 'স্ক', আর i ছোট 'ই': স্কিন। ত্বকের জন্য।"
+    examples:
+      "My skin is dry.":
+        native: "আমার ত্বক শুকনো।"
+        bases:
+          "My": "আমার"
+          "skin": "ত্বক"
+          "is": "হয়"
+          "dry": "শুকনো"
+      "Clean skin.":
+        native: "পরিষ্কার ত্বক।"
+        bases:
+          "Clean": "পরিষ্কার"
+          "skin": "ত্বক"
+  "en-2126":
+    native: "হৃদয়"
+    notes:
+      "n1": "উচ্চারণ: হার্ট। ea লম্বা 'আ': হার্ট। হৃদয়ের জন্য।"
+    examples:
+      "My heart is strong.":
+        native: "আমার হৃদয় শক্তপোক্ত।"
+        bases:
+          "My": "আমার"
+          "heart": "হৃদয়"
+          "is": "হয়"
+          "strong": "শক্তপোক্ত"
+      "Touch your heart.":
+        native: "বুকে হাত দাও।"
+        bases:
+          "Touch": "ছোঁয়া"
+          "your": "আপনার"
+          "heart": "হৃদয়"
+  "en-2127":
+    native: "রক্ত"
+    notes:
+      "n1": "উচ্চারণ: ব্লাড। oo ছোট 'অ', bud-এর মতো: ব্লাড। 'ঊ' নয়।"
+    examples:
+      "Blood is red.":
+        native: "রক্ত লাল।"
+        bases:
+          "Blood": "রক্ত"
+          "is": "হয়"
+          "red": "লাল"
+      "I see blood.":
+        native: "আমি রক্ত দেখছি।"
+        bases:
+          "I": "আমি"
+          "see": "দেখা"
+          "blood": "রক্ত"
+  "en-2128":
+    native: "হাড়"
+    notes:
+      "n1": "উচ্চারণ: বোন। o লম্বা 'ও', শেষের e বলা হয় না: বোন। bun (বান) থেকে আলাদা শব্দ।"
+    examples:
+      "I have a bone.":
+        native: "আমার একটা হাড় আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "a": "একটি"
+          "bone": "হাড়"
+      "This bone is big.":
+        native: "এই হাড়টা বড়।"
+        bases:
+          "This": "এটা"
+          "bone": "হাড়"
+          "is": "হয়"
+          "big": "বড়"
