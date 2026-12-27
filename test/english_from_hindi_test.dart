@@ -22,14 +22,13 @@ import 'package:fluenough/core/placement/placement_questions.dart'
     show PlacementSkill;
 import 'package:fluenough/core/scheduling/session_queue.dart';
 import 'package:fluenough/features/drill/drill_session.dart';
-import 'package:fluenough/features/languages/known_languages_page.dart'
-    show levelsSummary;
 import 'package:fluenough/features/languages/language_page.dart';
 import 'package:fluenough/features/languages/language_pick_list.dart';
 import 'package:fluenough/features/languages/language_views.dart';
 import 'package:fluenough/features/onboarding/onboarding_flow.dart';
 import 'package:fluenough/features/placement/path_places.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
+import 'package:fluenough/ui/script_name.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -674,7 +673,16 @@ void main() {
     state.settings.setLanguageLevels('hi', _hindiSaid);
     await openPage(tester, state, 'hi');
 
-    expect(find.text(l10nOf(tester).languagesAppLockedSkills), findsOneWidget);
+    final text = l10nOf(tester);
+    expect(
+      find.text(
+        text.skillsWhyLockedScript(
+          text.localeOwnName,
+          text.scriptNameOr('devanagari', 'Hindustani'),
+        ),
+      ),
+      findsOneWidget,
+    );
     for (final key in <SkillKey>[_speak, _readDevanagari]) {
       expectLocked(tester, key);
       await tapStop(tester, key.id, 0, stops: 4);
@@ -696,10 +704,8 @@ void main() {
   ) async {
     final state = await openPage(tester, stateWith('bn'), 'bn');
 
-    expect(
-      find.text(l10nOf(tester).languagesAppLocked('Bengali')),
-      findsOneWidget,
-    );
+    final text = l10nOf(tester);
+    expect(find.text(text.skillsWhyLocked(text.localeOwnName)), findsOneWidget);
     for (final key in <SkillKey>[
       _speak,
       _hear,
@@ -735,7 +741,7 @@ void main() {
     ('en', 'English'),
   ]) {
     testWidgets("setup's languages you know shows $name, the app's language, "
-        'as Well, and locked', (tester) async {
+        'as known, with nothing to set', (tester) async {
       usePhone(tester, textScale: 1.4);
       final state = AppState.test(
         decks: MemoryDeckSource(_english()),
@@ -764,20 +770,18 @@ void main() {
         state: state,
       );
       final text = l10nOf(tester);
-      final shown = levelsSummary(
-        text,
-        LanguageStanding(
-          levels: <SkillKey, int>{for (final key in own) key: SkillLevel.well},
-        ),
-      );
-      expect(find.text(shown), findsOneWidget);
+      final card = find.byKey(ValueKey<String>('setup-known-$app'));
+      Finder within(Finder finder) =>
+          find.descendant(of: card, matching: finder);
+      expect(within(find.text(text.setupAppKnown)), findsOneWidget);
+      expect(within(find.text(text.setupAppLanguageNote)), findsOneWidget);
 
-      await tester.tap(find.byKey(ValueKey<String>('setup-known-head-$app')));
+      await tester.tap(card);
       await tester.pumpAndSettle();
 
-      expect(find.text(text.languagesAppLocked(name)), findsOneWidget);
+      expect(find.byKey(ValueKey<String>('setup-forget-$app')), findsNothing);
       for (final key in own) {
-        expectLocked(tester, key);
+        expect(within(track(key)), findsNothing, reason: key.id);
       }
     });
   }

@@ -258,10 +258,8 @@ void main() {
     await openKnown(tester, 'en');
     final en = pickerSpokenList.firstWhere((l) => l.code == 'en');
     const read = SkillKey(SkillKind.read, 'latin');
-    expect(
-      find.text(l10n(tester).languagesAppLocked('English')),
-      findsOneWidget,
-    );
+    final text = l10n(tester);
+    expect(find.text(text.skillsWhyLocked(text.localeOwnName)), findsOneWidget);
     // Known only: Not yet, A little, I get by, Well.
     await tapStop(tester, 'read:latin', 0, stops: 4);
     expect(state.settings.languageLevelsOf('en'), saved);
