@@ -11,6 +11,7 @@ import 'dart:io';
 
 import 'package:fluenough/app.dart';
 import 'package:fluenough/app/app_state.dart';
+import 'package:fluenough/app/course_explaining.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/deck_downloads.dart';
 import 'package:fluenough/app/downloaded_decks.dart';
@@ -1270,14 +1271,22 @@ void main() {
 
     test('a language with no level is not saved, and English never asked '
         'about is not taken as read', () async {
-      final state = await started(
-        SetupDraft()
-          ..app = 'hi'
-          ..known['bn'] = <String, int>{},
-      );
-      expect(state.settings.languageSkillsOf('bn'), isNull);
-      expect(state.settings.languageSkillsOf('en'), isEmpty);
-      expect(state.skillsOf(language('en')).isAllLeave, isTrue);
+      // With the app in Gujarati, English is assumed until setup says it was
+      // not; in Hindi nothing is assumed, so nothing is written over it.
+      for (final app in <String>['gu', 'hi']) {
+        final state = await started(
+          SetupDraft()
+            ..app = app
+            ..known['bn'] = <String, int>{},
+        );
+        expect(state.settings.languageSkillsOf('bn'), isNull);
+        expect(
+          state.settings.languageSkillsOf('en'),
+          app == 'gu' ? isEmpty : isNull,
+        );
+        expect(state.skillsOf(language('en')).isAllLeave, isTrue);
+        expect(state.readLevelOf('en'), isNull);
+      }
     });
 
     test(

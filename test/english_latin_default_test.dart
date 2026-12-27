@@ -2,6 +2,8 @@
 // Latin script by everyone (#926): the defaults, an install from before, and
 // what other profiles and the downloads see.
 
+import 'dart:ui' show Locale;
+
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/settings.dart';
@@ -64,8 +66,10 @@ void main() {
   });
 
   test('English left out stays out: it is not made Well again', () {
+    // With the app in English it could not be left out: it is locked.
     final state = stateWith(
       SettingsNotifier(
+        appLocale: const Locale('gu'),
         spokenLanguages: const <String>['hi'],
         learningChosen: true,
       ),

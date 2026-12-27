@@ -13380,9 +13380,18 @@
       }
     }
   },
-  "languagesEnglishLocked": "English is always known, so it cannot be changed.",
-  "@languagesEnglishLocked": {
-    "description": "Note on the English sheet: its skills are fixed as Know and the level found."
+  "languagesAppLocked": "{language} is always known, so it cannot be changed.",
+  "@languagesAppLocked": {
+    "description": "Note under the skill sliders, and on the setup sheet, of the app's own language: its skills are fixed as Know.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "languagesAppLockedSkills": "The skills with a lock are in the app's own language, so they are always known and cannot be changed.",
+  "@languagesAppLockedSkills": {
+    "description": "Note under the skill sliders when only some skills are locked: those of the app's own language in its own script, marked with a lock."
   },
   "languagesAdd": "Add a language",
   "@languagesAdd": {
@@ -20854,10 +20863,6 @@
   "setupKnownSub": "Check the levels, then add any other language you know, even a little.",
   "@setupKnownSub": {
     "description": "Under that question."
-  },
-  "setupStartAt": "We start at “I get by”. Tap to change.",
-  "@setupStartAt": {
-    "description": "On the app language’s card: it starts at “I get by” until changed."
   },
   "setupNeedLevel": "What can you do in {language}? Choose a level, or remove it.",
   "@setupNeedLevel": {

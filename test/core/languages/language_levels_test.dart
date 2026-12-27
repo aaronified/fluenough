@@ -133,15 +133,19 @@ void main() {
     );
   });
 
-  test('the Latin letters are known in a course added', () {
+  test('the Latin letters are known in a course added where they are read', () {
+    final shape = skillsOfLanguage(const <String>['latin']);
+    const read = SkillKey(SkillKind.read, 'latin');
     final standing = LanguageStanding().learning(
-      shape: skillsOfLanguage(const <String>['latin']),
+      shape: shape,
+      known: <SkillKey>{read, const SkillKey(SkillKind.write, 'latin')},
     );
     expect(standing.practised, <SkillKey>{_speak, _hear});
-    expect(
-      standing.level(const SkillKey(SkillKind.read, 'latin')),
-      SkillLevel.well,
-    );
+    expect(standing.level(read), SkillLevel.well);
+
+    final unread = LanguageStanding().learning(shape: shape);
+    expect(unread.practised, contains(read));
+    expect(unread.level(read), SkillLevel.notYet);
   });
 
   test('a course of a language all known still practises something', () {

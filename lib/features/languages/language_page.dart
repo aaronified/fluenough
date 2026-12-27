@@ -49,6 +49,12 @@ Future<Set<String>?> askScript(
 ) {
   final l10n = AppLocalizations.of(context)!;
   final scripts = language.scripts;
+  // The app's language is known in its own script, so where it has one other,
+  // that is what there is to learn.
+  if (scripts.length == 2 &&
+      language.code == Localizations.localeOf(context).languageCode) {
+    return Future<Set<String>?>.value(<String>{scripts.last});
+  }
   return showModalBottomSheet<Set<String>>(
     context: context,
     isScrollControlled: true,
@@ -149,6 +155,7 @@ mixin _SkillMoves<T extends StatefulWidget> on State<T> {
   final Set<SkillKey> pending = <SkillKey>{};
 
   Future<void> moveSkill(SkillKey key, int stop) async {
+    if (state.lockedKeys(language).contains(key)) return;
     final standing = state.standingOf(language);
     final course = standing.practised.isNotEmpty;
     final next = standing.atStop(key, stop, shape: shape, course: course);
@@ -268,6 +275,8 @@ mixin _SkillMoves<T extends StatefulWidget> on State<T> {
           language: view.nameIn(l10n),
           notation: language.isNotation,
           inCard: inCard,
+          locked: state.lockedKeys(language),
+          noSkip: state.noSkipKeys(language),
           onSet: moveSkill,
         ),
         if (needOne)
@@ -402,7 +411,7 @@ class _LanguagePageState extends State<LanguagePage>
           subtitle: l10n.stopBody,
           onTap: _stop,
         ),
-      if (!learning && view.canLearn && code != englishCode)
+      if (!learning && view.canLearn && !state.isWhollyLocked(language))
         GroupedTile(
           key: const ValueKey<String>('languages-learn'),
           leading: const Icon(Icons.add),
@@ -434,7 +443,12 @@ class _LanguagePageState extends State<LanguagePage>
         child: ListView(
           padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 24),
           children: <Widget>[
-            if (clash != null) ..._clash(l10n, standing, clash),
+            // A check's finding is not offered for a locked skill.
+            if (clash != null &&
+                !state
+                    .lockedKeys(language)
+                    .contains(SkillKey.parse(clash.skill)))
+              ..._clash(l10n, standing, clash),
             if (learning && use != null) ...<Widget>[
               GroupedList(children: <Widget>[_explainedRow(l10n, use)]),
               ..._waiting(l10n),

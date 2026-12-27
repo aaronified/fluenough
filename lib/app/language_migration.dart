@@ -65,8 +65,9 @@ extension LanguageMigration on AppState {
 
   /// Gives a level to each skill of each language listed: known is "Well", a
   /// course learned is as far as its placed decks say, what was left out is
-  /// "Not yet". English is "Well" in every skill. A language never listed is
-  /// never asked about, and a new install has none.
+  /// "Not yet". English, where it is assumed ([assumesEnglish]), is "Well" in
+  /// every skill. A language never listed is never asked about, and a new
+  /// install has none.
   void _toLevels() {
     final codes = <String>{
       ...settings.languagesWithSkills,
@@ -93,7 +94,8 @@ extension LanguageMigration on AppState {
   /// or one with decks placed that are not on the phone or not read yet.
   bool _giveLevels(String code) {
     if (settings.languageLevelsOf(code) != null) return true;
-    if (code == englishCode) {
+    final latin = assumesEnglish(appLanguageCode);
+    if (code == englishCode && latin) {
       settings.setLanguageLevels(code, <String, int>{
         for (final key in englishKnownByDefault().held) key.id: SkillLevel.well,
       });
@@ -112,6 +114,7 @@ extension LanguageMigration on AppState {
     }
     final scripts = <String>{
       ?own,
+      if (code == englishCode) latinScript,
       if (settings.hasScriptsChosen(code))
         ...settings.scriptsLearned(code, primary: own ?? latinScript),
       for (final key in settings.scriptsRead.keys)
@@ -123,21 +126,21 @@ extension LanguageMigration on AppState {
     final sign =
         saved?.stateOf(const SkillKey(SkillKind.gesture)) != null &&
         saved?.stateOf(const SkillKey(SkillKind.gesture)) != SkillState.leave;
-    final skills =
-        saved ??
-        withLatinKnown(
-          skillsFromLegacy(
-            scripts: scripts,
-            learned: learned,
-            known: known,
-            learnedScripts: settings.scriptsLearned(
-              code,
-              primary: own ?? latinScript,
-            ),
-            readsScript: (s) => settings.scriptsRead[readKey(s)] ?? false,
-          ),
-          scripts,
-        );
+    LanguageSkills fromLists() {
+      final read = skillsFromLegacy(
+        scripts: scripts,
+        learned: learned,
+        known: known,
+        learnedScripts: settings.scriptsLearned(
+          code,
+          primary: own ?? latinScript,
+        ),
+        readsScript: (s) => settings.scriptsRead[readKey(s)] ?? false,
+      );
+      return latin ? withLatinKnown(read, scripts) : read;
+    }
+
+    final skills = saved ?? fromLists();
     // Sent back to the pool, or never listed.
     if (skills.isAllLeave) return true;
     if (skills.anyLearn && _hasPlaced(code) && !_decksRead(code)) return false;

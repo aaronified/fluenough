@@ -43,7 +43,8 @@ const int finderSearchRows = 20;
 /// written, its size and what explains it; and its verification flag. A
 /// language with no course is listed with "Coming soon" and cannot be picked,
 /// and a course this app is too old to read says which app version it needs.
-/// English is not listed: every learner knows it (#926).
+/// The app's language, written in one script, is not listed: the learner knows
+/// it (owner, 2026-12-27).
 ///
 /// A [ListView], so it fills the space it is given; the page around it owns
 /// the title and what a pick does ([onPick]). The filters are its state, so
@@ -170,10 +171,16 @@ class _LanguagePickListState extends State<LanguagePickList> {
         : size + (state?.deckDownloads?.fontBytesToFetch(view.code) ?? 0);
   }
 
+  /// Whether [view] is the app's language in its one script, which there is
+  /// nothing to learn of.
+  bool _known(AppState? state, LanguageView view) =>
+      view.code == (_learner(state)?.appLanguageCode ?? englishCode) &&
+      view.language.scripts.length < 2;
+
   List<FinderEntry> _entries(AppLocalizations l10n, AppState? state) =>
       <FinderEntry>[
         for (final view in widget.views)
-          if (view.code != englishCode)
+          if (!_known(state, view))
             FinderEntry(
               language: view.language,
               shownName: view.nameIn(l10n),
@@ -196,7 +203,7 @@ class _LanguagePickListState extends State<LanguagePickList> {
     final learner = _learner(state);
     if (learner == null) return FinderReader(reads: (_) => false);
     final app = learner.appLanguageCode;
-    final scripts = <String>{latinScript};
+    final scripts = <String>{if (assumesEnglish(app)) latinScript};
     final families = <String>{};
     for (final view in widget.views) {
       final language = view.language;

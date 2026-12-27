@@ -413,22 +413,58 @@ LanguageSkills skillsFromLegacy({
   return LanguageSkills(states);
 }
 
-/// The language code of English, which is fixed (owner, 2026-10-31): Know in
-/// every skill, the level found, never changed and never tested.
+/// The language code of English.
 const String englishCode = 'en';
 
-/// English as every learner has it (owner, 2026-10-30, #926; locked
-/// 2026-10-31): Speak, Hear, Read and Write of the Latin script, all Know.
-/// The app is unusable without it, and it makes the Latin script known for
-/// everyone.
-LanguageSkills englishKnownByDefault() => LanguageSkills(<SkillKey, SkillState>{
+/// The languages English can be learnt from (owner, 2026-12-27): with the app
+/// in one of them, neither English nor the Latin script is taken as known.
+const Set<String> englishTaughtFrom = <String>{'hi', 'bn'};
+
+/// Whether English, and with it the Latin script, is taken as known with the
+/// app in [app].
+bool assumesEnglish(String app) => !englishTaughtFrom.contains(app);
+
+/// The script each interface language (`lib/l10n`) is written in: the first
+/// `assets/languages.yaml` lists for it.
+const Map<String, String> interfaceScripts = <String, String>{
+  'en': latinScript,
+  'bn': 'bengali',
+  'gu': 'gujarati',
+  'hi': 'devanagari',
+  'ta': 'tamil',
+  'te': 'telugu',
+};
+
+/// What a learner knows of the language [code] with the app in [app] where
+/// nothing was said of it (owner, 2026-12-27): the app's language in its own
+/// script, in every skill, and English where it is assumed
+/// ([assumesEnglish]). Null where nothing is assumed.
+LanguageSkills? assumedSkills(String code, String app) => code == app
+    ? _knownIn(interfaceScripts[app] ?? latinScript)
+    : code == englishCode && assumesEnglish(app)
+    ? englishKnownByDefault()
+    : null;
+
+/// The skills of the language [code] that are locked with the app in [app]
+/// (owner, 2026-12-27): the app's own language in its own script is shown as
+/// Know it, and is neither changed nor taught, English as any other.
+Set<SkillKey> lockedSkills(String code, String app) => code == app
+    ? _knownIn(interfaceScripts[app] ?? latinScript).held.toSet()
+    : const <SkillKey>{};
+
+/// Speak, Hear, and Read and Write of [script], all Know.
+LanguageSkills _knownIn(String script) => LanguageSkills(<SkillKey, SkillState>{
   const SkillKey(SkillKind.speak): SkillState.know,
   const SkillKey(SkillKind.hear): SkillState.know,
-  const SkillKey(SkillKind.read, latinScript): SkillState.know,
-  const SkillKey(SkillKind.write, latinScript): SkillState.know,
+  SkillKey(SkillKind.read, script): SkillState.know,
+  SkillKey(SkillKind.write, script): SkillState.know,
 });
 
-/// The script every learner knows (#926), as decks name it.
+/// English as known (#926): Speak, Hear, Read and Write of the Latin script,
+/// all Know.
+LanguageSkills englishKnownByDefault() => _knownIn(latinScript);
+
+/// The Latin script, as decks name it.
 const String latinScript = 'latin';
 
 /// Japanese's two scripts, as decks name them (ADR-0053): kana, the one its
@@ -447,7 +483,8 @@ bool hasKanji(String text) => _kanjiLetter.hasMatch(text);
 
 /// [skills] of a language written in [scripts], with the Latin script's Read
 /// and Write Know (#926; owner, 2026-10-31): everyone who knows English
-/// knows the Latin script, so a Leave or a legacy Learn of it becomes Know.
+/// knows the Latin script, so a Leave or a legacy Learn of it becomes Know,
+/// where English is taken as known ([assumesEnglish]).
 /// The diacritics of Spanish or French are still taught by their courses
 /// (Speak and Hear stay Learn). A language with every skill Leave stays so
 /// (it is in the pool, not on the page), and one that does not use the Latin
@@ -504,13 +541,14 @@ enum SkillMark {
 
 /// Whether the found level covers a skill: a level is found for the whole
 /// language at once, and covers everything the app can teach in it, so
-/// [taught] is whether the course teaches that skill (it has a course).
-/// [english] is always covered: it has no course and is never tested.
+/// [taught] is whether the course teaches that skill (it has a course). A
+/// [locked] skill, one of the app's own language, is always covered: it is
+/// known and never tested.
 bool levelCovers({
   required bool levelFound,
   required bool taught,
-  bool english = false,
-}) => english || (levelFound && taught);
+  bool locked = false,
+}) => locked || (levelFound && taught);
 
 /// The mark of a skill in [state]: Know with the level covering it is the
 /// double tick.

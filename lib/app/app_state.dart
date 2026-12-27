@@ -1413,13 +1413,13 @@ class AppState extends ChangeNotifier {
   }
 
   /// The facts that name [card], in [language]'s facts file, for the
-  /// languages the learner speaks, each with its text in them, best known
+  /// languages the learner knows, each with its text in them, best known
   /// first (#546): what the Facts section at the end of a card's sheet
   /// lists. Empty when none names the card.
   List<CardFact> factsNaming(Card card, LanguageInfo language) {
     final file = _filesOf(language.code).facts[language.code];
     if (file == null) return const <CardFact>[];
-    final spoken = settings.spokenLanguages;
+    final spoken = factLanguageChoices;
     return <CardFact>[
       for (final fact in factsNamingCard(file.facts, card.id, spoken: spoken))
         (fact: fact, texts: factTexts(fact, spoken)),
@@ -1431,8 +1431,8 @@ class AppState extends ChangeNotifier {
       _filesOf(language).situations[language];
 
   /// The languages Today's fact can be shown in (#926): those the learner
-  /// knows, in their order.
-  List<String> get factLanguageChoices => settings.spokenLanguages;
+  /// knows, in their order, the app's among them ([knownLanguages]).
+  List<String> get factLanguageChoices => knownLanguages;
 
   /// Those of [factLanguageChoices] whose box is checked.
   Set<String> get factLanguagesChecked =>
@@ -1449,11 +1449,11 @@ class AppState extends ChangeNotifier {
   }
 
   /// Today's fact for each language the profile learns that has facts
-  /// (#48), with its text in each language the learner speaks, best known
+  /// (#48), with its text in each language the learner knows, best known
   /// first. Choosing one records it as shown today, after this call, so
   /// that it stays today's fact.
   List<TodayFact> todaysFacts() {
-    final spoken = settings.spokenLanguages;
+    final spoken = factLanguageChoices;
     final learned = <String, LanguageInfo>{
       for (final entry in profileDecks) entry.language.code: entry.language,
     };
@@ -4526,8 +4526,18 @@ class AppState extends ChangeNotifier {
       if (script == null) continue;
       readers.putIfAbsent(script, () => <String>[]).add(parts.first);
     }
-    // Everyone reads the Latin script (#926), through English.
-    readers.putIfAbsent(latinScript, () => <String>['en']);
+    // The Latin script is read through English (#926), where that is assumed,
+    // and the app's own script through the app's language: an older answer
+    // that it is not read counts only while a course of that language goes.
+    final app = appLanguageCode;
+    if (assumesEnglish(app)) {
+      readers.putIfAbsent(latinScript, () => <String>[englishCode]);
+    }
+    if (interfaceScripts[app] case final script?
+        when settings.scriptsRead[app] != false ||
+            !learningCodes.contains(app)) {
+      readers.putIfAbsent(script, () => <String>[app]);
+    }
     return readers;
   }
 
@@ -6060,9 +6070,14 @@ class AppState extends ChangeNotifier {
 
   /// The script guide for a deck in [language] (#30, ADR-0016): the guide
   /// for the deck's own script ([LanguageInfo.script]), else the language's
-  /// default guide, or null if it has neither.
-  ScriptGuide? scriptGuideFor(LanguageInfo language) =>
-      _filesOf(language.code).scriptGuideFor(language.code, language.script);
+  /// default guide, or null if it has neither, worded in the language that
+  /// explains the course.
+  ScriptGuide? scriptGuideFor(LanguageInfo language) => _filesOf(language.code)
+      .scriptGuideFor(
+        language.code,
+        language.script,
+        native: courseNative(language.code),
+      );
 
   /// The code of the language whose unit holds the script guide with [key],
   /// from the directory (`scriptGuideKeys`), so that the Tips page reads that
@@ -6091,9 +6106,10 @@ class AppState extends ChangeNotifier {
   }
 
   /// [language]'s sound contrasts (#89, ADR-0015), or null if it has no
-  /// sounds file.
+  /// sounds file, worded in the language that explains the course.
   SoundContrasts? soundsFor(LanguageInfo language) =>
-      _filesOf(language.code).sounds[language.code];
+      _filesOf(language.code)
+          .soundsFor(language.code, native: courseNative(language.code));
 
   /// How [language] is romanised (#47), or null if it has no romanisation
   /// file.

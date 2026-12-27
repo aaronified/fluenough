@@ -1,3 +1,4 @@
+import '../core/languages/language_levels.dart';
 import '../core/languages/language_skills.dart';
 import '../core/models/drill_mode.dart';
 import '../core/placement/placement_check.dart';
@@ -5,6 +6,7 @@ import '../core/placement/placement_questions.dart' show PlacementSkill;
 import '../core/scheduling/placement_withdrawal.dart';
 import '../core/scheduling/replay.dart' show LoggedReview, logged;
 import 'app_state.dart';
+import 'course_explaining.dart';
 import 'placement_run_setup.dart';
 
 /// Checking a placement again (wiki, Plan-Placement-V2, point 17): which
@@ -154,21 +156,29 @@ extension PlacementRecheck on AppState {
 
   /// The keys a script known from another language started as Know in
   /// [code] (`autoKnownFrom`), over [shape]'s scripts and the learner's other
-  /// languages, English included. Worked out at run time, never stored
-  /// (point 17.6).
+  /// languages, with the app's and, where it is assumed, English, less what was
+  /// said not to be known of it ([assumedLess]). Worked out at run time, never
+  /// stored (point 17.6).
   Set<SkillKey> autoKnownKeysOf(String code, List<SkillKey> shape) {
     final scripts = <String>{
       for (final key in shape)
         if (key.script != null) key.script!,
     };
+    final app = appLanguageCode;
     final others = <String, LanguageSkills>{
       for (final other in settings.languagesWithSkills)
-        if (other != code && other != englishCode)
-          other: LanguageSkills.fromStored(
-            settings.languageSkillsOf(other) ?? const <String, String>{},
-          ),
-      if (code != englishCode) englishCode: englishKnownByDefault(),
-    };
+        if (settings.languageSkillsOf(other) case final stored?
+            when stored.isNotEmpty)
+          other: LanguageSkills.fromStored(stored),
+      // Over what is saved of English: a skill never asked about stays known.
+      if (assumesEnglish(app))
+        englishCode: assumedLess(
+          englishKnownByDefault(),
+          settings.languageLevelsOf(englishCode) ?? const <String, int>{},
+        ),
+      // The app's language is known whatever is saved of it.
+      app: assumedSkills(app, app)!,
+    }..remove(code);
     return autoKnownFrom(scripts: scripts, others: others).keys.toSet();
   }
 }

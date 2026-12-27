@@ -26,13 +26,14 @@ extension CourseExplaining on AppState {
 
   /// How well the learner reads [code] ([ReadLevel]), or null when they were
   /// never asked: the Read level of its first script where one is kept. Else
-  /// English is known, a language they speak or a script they read is known
+  /// the app's language is known, and English where it is assumed
+  /// ([assumedSkills]); a language they speak or a script they read is known
   /// well, and a script they said they do not read is not yet.
   int? readLevelOf(String code) {
     final kept = _keptReadLevel(code);
     if (kept != null) return kept;
-    if (code == englishCode) {
-      // An empty entry is English taken out of the languages known.
+    if (assumedSkills(code, appLanguageCode) != null) {
+      // An empty entry is one taken out of the languages known.
       return settings.languageSkillsOf(code)?.isEmpty ?? false
           ? null
           : ReadLevel.well;

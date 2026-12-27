@@ -141,6 +141,21 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets("the fact is shown in the app's language too, though it was "
+      'never listed as known', (tester) async {
+    final settings = SettingsNotifier(
+      appLocale: const Locale('bn'),
+      spokenLanguages: <String>['en'],
+    );
+    await _pump(tester, settings);
+    expect(find.text(_english), findsOneWidget);
+    expect(find.text(_bengali), findsOneWidget);
+    await _openMenu(tester);
+    expect(_box('bn'), findsOneWidget);
+    expect(settings.spokenLanguages, <String>['en']);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('unchecking a language hides it, the last one stays checked '
       'and says why', (tester) async {
     final settings = SettingsNotifier(spokenLanguages: <String>['bn', 'en']);
