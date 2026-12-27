@@ -1,0 +1,604 @@
+schema: 1
+id: "en-hi-animals"
+kind: "layer"
+core: "en-animals"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "जानवर"
+description: "जानवर, कुत्ता, बिल्ली, गाय, भैंस, बकरी, भेड़, घोड़ा, हाथी, बाघ, शेर, बंदर, भालू, हिरण, साँप, चिड़िया, मुर्गी, बत्तख़, कौआ, तोता, मोर, कबूतर, मेंढक, चूहा, चींटी, मधुमक्खी, मक्खी, मच्छर और तितली जैसे शब्द। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-2601":
+    native: "जानवर"
+    notes:
+      "n1": "उच्चारण: ऐनिमल। ज़ोर पहले पर: AN-i-mal; आख़िर का -al हल्का 'ल' है।"
+    examples:
+      "The animal is big.":
+        native: "जानवर बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "animal": "जानवर"
+          "is": "है"
+          "big": "बड़ा"
+      "Dogs are animals.":
+        native: "कुत्ते जानवर हैं।"
+        bases:
+          "Dogs": "कुत्ते"
+          "are": "हैं"
+          "animals": "जानवर (बहुवचन)"
+  "en-2602":
+    native: "कुत्ता"
+    notes:
+      "n1": "उच्चारण: डॉग। o 'ऑ' जैसा है, 'ओ' नहीं; g 'ग' है।"
+    examples:
+      "The dog is in the yard.":
+        native: "कुत्ता आँगन में है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "dog": "कुत्ता"
+          "is": "है"
+          "in": "में"
+          "yard": "आँगन"
+      "I have a dog.":
+        native: "मेरे पास एक कुत्ता है।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "a": "एक (कोई)"
+          "dog": "कुत्ता"
+  "en-2603":
+    native: "बिल्ली"
+    notes:
+      "n1": "उच्चारण: कैट। a 'ऐ' जैसा है; t हल्का 'ट' है।"
+    examples:
+      "The cat is black.":
+        native: "बिल्ली काली है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "cat": "बिल्ली"
+          "is": "है"
+          "black": "काला"
+      "I see a cat.":
+        native: "मुझे एक बिल्ली दिखती है।"
+        bases:
+          "I": "मैं"
+          "see": "देखना"
+          "a": "एक (कोई)"
+          "cat": "बिल्ली"
+  "en-2604":
+    native: "गाय"
+    notes:
+      "n1": "उच्चारण: काउ। ow 'आउ' की आवाज़ है।"
+    examples:
+      "The cow is white.":
+        native: "गाय सफ़ेद है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "cow": "गाय"
+          "is": "है"
+          "white": "सफ़ेद"
+      "A cow gives milk.":
+        native: "गाय दूध देती है।"
+        bases:
+          "A": "एक (कोई)"
+          "cow": "गाय"
+          "gives": "देती है"
+          "milk": "दूध"
+  "en-2605":
+    native: "भैंस"
+    notes:
+      "n1": "उच्चारण: बफ़ेलो। ज़ोर पहले पर: BUF-fa-lo; ff एक 'फ़' है; आख़िर का -lo 'लो' जैसा।"
+    examples:
+      "The buffalo is big.":
+        native: "भैंस बड़ी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "buffalo": "भैंस"
+          "is": "है"
+          "big": "बड़ा"
+      "Buffalo give milk.":
+        native: "भैंसें दूध देती हैं।"
+        bases:
+          "Buffalo": "भैंस"
+          "give": "देना"
+          "milk": "दूध"
+  "en-2606":
+    native: "बकरी"
+    notes:
+      "n1": "उच्चारण: गोट। oa 'ओ' की आवाज़ है; t 'ट' हल्का है।"
+    examples:
+      "The goat is small.":
+        native: "बकरी छोटी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "goat": "बकरी"
+          "is": "है"
+          "small": "छोटा"
+      "We have a goat.":
+        native: "हमारे पास एक बकरी है।"
+        bases:
+          "We": "हम"
+          "have": "(के पास) होना"
+          "a": "एक (कोई)"
+          "goat": "बकरी"
+  "en-2607":
+    native: "भेड़"
+    notes:
+      "n1": "उच्चारण: शीप। ee लंबी 'ई' है; ship के 'इ' से लंबा सुनें।"
+    examples:
+      "The sheep is white.":
+        native: "भेड़ सफ़ेद है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "sheep": "भेड़"
+          "is": "है"
+          "white": "सफ़ेद"
+      "Sheep eat grass.":
+        native: "भेड़ें घास खाती हैं।"
+        bases:
+          "Sheep": "भेड़"
+          "eat": "खाना"
+          "grass": "घास"
+  "en-2608":
+    native: "घोड़ा"
+    notes:
+      "n1": "उच्चारण: हॉर्स। h 'ह' है; or 'ओ' लंबा है; आख़िर का r अक्सर भारत में बोला जाता है।"
+    examples:
+      "The horse is fast.":
+        native: "घोड़ा तेज़ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "horse": "घोड़ा"
+          "is": "है"
+          "fast": "तेज़"
+      "I ride a horse.":
+        native: "मैं घोड़े पर चढ़ता हूँ।"
+        bases:
+          "I": "मैं"
+          "ride": "चढ़ना (सवारी पर)"
+          "a": "एक (कोई)"
+          "horse": "घोड़ा"
+  "en-2609":
+    native: "हाथी"
+    notes:
+      "n1": "उच्चारण: एलिफ़ेंट। ज़ोर पहले पर: EL-e-phant; ph 'फ़' है; -ant 'अंट' हल्का।"
+    examples:
+      "The elephant is big.":
+        native: "हाथी बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "elephant": "हाथी"
+          "is": "है"
+          "big": "बड़ा"
+      "I see an elephant.":
+        native: "मुझे एक हाथी दिखता है।"
+        bases:
+          "I": "मैं"
+          "see": "देखना"
+          "an": "एक (कोई)"
+          "elephant": "हाथी"
+  "en-2610":
+    native: "बाघ"
+    notes:
+      "n1": "उच्चारण: टाइगर। ti 'टाई' जैसा है; ger का g 'ज' नहीं, 'ग' जैसा; er हल्का 'अ'।"
+    examples:
+      "The tiger is big.":
+        native: "बाघ बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "tiger": "बाघ"
+          "is": "है"
+          "big": "बड़ा"
+      "A tiger is dangerous.":
+        native: "बाघ ख़तरनाक है।"
+        bases:
+          "A": "एक (कोई)"
+          "tiger": "बाघ"
+          "is": "है"
+          "dangerous": "ख़तरनाक"
+  "en-2611":
+    native: "शेर"
+    notes:
+      "n1": "उच्चारण: लाइअन। li 'लाइ' जैसा; -on 'ऑन' नहीं, हल्का 'यन' जैसा सुनाई देता है।"
+    examples:
+      "The lion is strong.":
+        native: "शेर ताकतवर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "lion": "शेर"
+          "is": "है"
+          "strong": "ताकतवर"
+      "I see a lion.":
+        native: "मुझे एक शेर दिखता है।"
+        bases:
+          "I": "मैं"
+          "see": "देखना"
+          "a": "एक (कोई)"
+          "lion": "शेर"
+  "en-2612":
+    native: "बंदर"
+    notes:
+      "n1": "उच्चारण: मंकी। ज़ोर पहले पर: MON-key; nk 'ंक' है; ey 'ई' है।"
+    examples:
+      "The monkey is in the tree.":
+        native: "बंदर पेड़ पर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "monkey": "बंदर"
+          "is": "है"
+          "in": "में"
+          "tree": "पेड़"
+      "Monkeys are fast.":
+        native: "बंदर तेज़ होते हैं।"
+        bases:
+          "Monkeys": "बंदर"
+          "are": "हैं"
+          "fast": "तेज़"
+  "en-2613":
+    native: "भालू"
+    notes:
+      "n1": "उच्चारण: बेअर। ea 'एअ' जैसा है; r आख़िर में हल्का।"
+    examples:
+      "The bear is big.":
+        native: "भालू बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bear": "भालू"
+          "is": "है"
+          "big": "बड़ा"
+      "A bear is in the forest.":
+        native: "जंगल में एक भालू है।"
+        bases:
+          "A": "एक (कोई)"
+          "bear": "भालू"
+          "is": "है"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "forest": "जंगल"
+  "en-2614":
+    native: "हिरण"
+    notes:
+      "n1": "उच्चारण: डिअर। ee छोटी 'इ' जैसी है, 'ई' नहीं; बाद में 'अ' की आवाज़ है।"
+    examples:
+      "The deer is fast.":
+        native: "हिरण तेज़ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "deer": "हिरण"
+          "is": "है"
+          "fast": "तेज़"
+      "I see a deer.":
+        native: "मुझे एक हिरण दिखता है।"
+        bases:
+          "I": "मैं"
+          "see": "देखना"
+          "a": "एक (कोई)"
+          "deer": "हिरण"
+  "en-2615":
+    native: "साँप"
+    notes:
+      "n1": "उच्चारण: स्नेक। sn शुरू में 'स्न' है; a 'ए' लंबा है।"
+    examples:
+      "A snake is in the garden.":
+        native: "बगीचे में एक साँप है।"
+        bases:
+          "A": "एक (कोई)"
+          "snake": "साँप"
+          "is": "है"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "garden": "बगीचा"
+      "The snake is long.":
+        native: "साँप लंबा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "snake": "साँप"
+          "is": "है"
+          "long": "लंबा"
+  "en-2616":
+    native: "चिड़िया"
+    notes:
+      "n1": "उच्चारण: बर्ड। ir 'अ' लंबा है; d आख़िर में हल्का 'द' है।"
+    examples:
+      "A bird is on the roof.":
+        native: "छत पर एक चिड़िया है।"
+        bases:
+          "A": "एक (कोई)"
+          "bird": "चिड़िया"
+          "is": "है"
+          "on": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "roof": "छत"
+      "The bird is small.":
+        native: "चिड़िया छोटी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bird": "चिड़िया"
+          "is": "है"
+          "small": "छोटा"
+  "en-2617":
+    native: "मुर्गी"
+    notes:
+      "n1": "उच्चारण: हेन। e छोटा 'ए' है; n 'न' है।"
+    examples:
+      "The hen has eggs.":
+        native: "मुर्गी के पास अंडे हैं।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "hen": "मुर्गी"
+          "has": "(के पास) है"
+          "eggs": "अंडे"
+      "A hen is in the yard.":
+        native: "आँगन में एक मुर्गी है।"
+        bases:
+          "A": "एक (कोई)"
+          "hen": "मुर्गी"
+          "is": "है"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "yard": "आँगन"
+  "en-2618":
+    native: "बत्तख़"
+    notes:
+      "n1": "उच्चारण: डक। u 'अ' जैसा छोटा है; ck 'क' है।"
+    examples:
+      "The duck is in the water.":
+        native: "बत्तख़ पानी में है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "duck": "बत्तख़"
+          "is": "है"
+          "in": "में"
+          "water": "पानी"
+      "I see a duck.":
+        native: "मुझे एक बत्तख़ दिखती है।"
+        bases:
+          "I": "मैं"
+          "see": "देखना"
+          "a": "एक (कोई)"
+          "duck": "बत्तख़"
+  "en-2619":
+    native: "कौआ"
+    notes:
+      "n1": "उच्चारण: क्रो। cr 'क्र' है; ow 'ओ' की आवाज़ है।"
+    examples:
+      "The crow is black.":
+        native: "कौआ काला है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "crow": "कौआ"
+          "is": "है"
+          "black": "काला"
+      "A crow is on the tree.":
+        native: "पेड़ पर एक कौआ है।"
+        bases:
+          "A": "एक (कोई)"
+          "crow": "कौआ"
+          "is": "है"
+          "on": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "tree": "पेड़"
+  "en-2620":
+    native: "तोता"
+    notes:
+      "n1": "उच्चारण: पैरट। ज़ोर पहले पर: PAR-rot; a 'ऐ' जैसा है; -rot 'रट' जैसा।"
+    examples:
+      "The parrot is green.":
+        native: "तोता हरा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "parrot": "तोता"
+          "is": "है"
+          "green": "हरा"
+      "A parrot can talk.":
+        native: "तोता बोल सकता है।"
+        bases:
+          "A": "एक (कोई)"
+          "parrot": "तोता"
+          "can": "सकना"
+          "talk": "बात करना; बोलना"
+  "en-2621":
+    native: "मोर"
+    notes:
+      "n1": "उच्चारण: पीकॉक। ea लंबी 'ई' है; ck 'क' है; ज़ोर पहले पर।"
+    examples:
+      "The peacock is beautiful.":
+        native: "मोर सुंदर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "peacock": "मोर"
+          "is": "है"
+          "beautiful": "सुंदर"
+      "I see a peacock.":
+        native: "मुझे एक मोर दिखता है।"
+        bases:
+          "I": "मैं"
+          "see": "देखना"
+          "a": "एक (कोई)"
+          "peacock": "मोर"
+  "en-2622":
+    native: "कबूतर"
+    notes:
+      "n1": "उच्चारण: पिजन। ज़ोर पहले पर: PI-geon; g 'ज' की तरह बोला जाता है।"
+    examples:
+      "A pigeon is on the roof.":
+        native: "छत पर एक कबूतर है।"
+        bases:
+          "A": "एक (कोई)"
+          "pigeon": "कबूतर"
+          "is": "है"
+          "on": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "roof": "छत"
+      "Pigeons eat rice.":
+        native: "कबूतर चावल खाते हैं।"
+        bases:
+          "Pigeons": "कबूतर"
+          "eat": "खाना"
+          "rice": "चावल"
+  "en-2623":
+    native: "मेंढक"
+    notes:
+      "n1": "उच्चारण: फ़्रॉग। fr 'फ़्र' है; o 'ऑ' जैसा है; g 'ग' है।"
+    examples:
+      "The frog is in the water.":
+        native: "मेंढक पानी में है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "frog": "मेंढक"
+          "is": "है"
+          "in": "में"
+          "water": "पानी"
+      "I see a frog.":
+        native: "मुझे एक मेंढक दिखता है।"
+        bases:
+          "I": "मैं"
+          "see": "देखना"
+          "a": "एक (कोई)"
+          "frog": "मेंढक"
+  "en-2624":
+    native: "चूहा"
+    notes:
+      "n1": "उच्चारण: रैट। a 'ऐ' जैसा है; r 'र' है।"
+    examples:
+      "The rat is in the house.":
+        native: "घर में चूहा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "rat": "चूहा"
+          "is": "है"
+          "in": "में"
+          "house": "घर"
+      "A rat is small.":
+        native: "चूहा छोटा है।"
+        bases:
+          "A": "एक (कोई)"
+          "rat": "चूहा"
+          "is": "है"
+          "small": "छोटा"
+  "en-2625":
+    native: "चूहा"
+    notes:
+      "n1": "उच्चारण: माउस। ou 'आउ' है; s 'स' है; बहुवचन mice है, mouses नहीं।"
+    examples:
+      "The mouse is small.":
+        native: "चूहा छोटा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "mouse": "चूहा"
+          "is": "है"
+          "small": "छोटा"
+      "Two mice are here.":
+        native: "यहाँ दो चूहे हैं।"
+        bases:
+          "Two": "दो"
+          "mice": "चूहे"
+          "are": "हैं"
+          "here": "यहाँ"
+  "en-2626":
+    native: "चींटी"
+    notes:
+      "n1": "उच्चारण: ऐंट। a 'ऐ' जैसा है; nt 'ंट' जैसा है।"
+    examples:
+      "The ant is small.":
+        native: "चींटी छोटी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "ant": "चींटी"
+          "is": "है"
+          "small": "छोटा"
+      "Ants are in the sugar.":
+        native: "चीनी में चींटियाँ हैं।"
+        bases:
+          "Ants": "चींटियाँ"
+          "are": "हैं"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "sugar": "चीनी"
+  "en-2627":
+    native: "मधुमक्खी"
+    notes:
+      "n1": "उच्चारण: बी। ee लंबी 'ई' है।"
+    examples:
+      "The bee is on the flower.":
+        native: "मधुमक्खी फूल पर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bee": "मधुमक्खी"
+          "is": "है"
+          "on": "पर"
+          "flower": "फूल"
+      "A bee can sting.":
+        native: "मधुमक्खी डंक मार सकती है।"
+        bases:
+          "A": "एक (कोई)"
+          "bee": "मधुमक्खी"
+          "can": "सकना"
+          "sting": "डंक मारना"
+  "en-2628":
+    native: "मक्खी"
+    notes:
+      "n1": "उच्चारण: फ़्लाई। y 'आई' जैसा है; fl 'फ़्ल' है।"
+    examples:
+      "A fly is on the food.":
+        native: "खाने पर एक मक्खी है।"
+        bases:
+          "A": "एक (कोई)"
+          "fly": "मक्खी"
+          "is": "है"
+          "on": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "food": "खाना"
+      "Close the door, a fly is in.":
+        native: "दरवाज़ा बंद करो, मक्खी घुस गई है।"
+        bases:
+          "Close": "बंद करना"
+          "the": "वह (ख़ास चीज़)"
+          "door": "दरवाज़ा"
+          "a": "एक (कोई)"
+          "fly": "मक्खी"
+          "is": "है"
+          "in": "में"
+  "en-2629":
+    native: "मच्छर"
+    notes:
+      "n1": "उच्चारण: मॉस्कीटो। ज़ोर -SKEE- पर: mos-QUI-to; q 'क' है; आख़िर का o 'ओ' है।"
+    examples:
+      "A mosquito is in the room.":
+        native: "कमरे में एक मच्छर है।"
+        bases:
+          "A": "एक (कोई)"
+          "mosquito": "मच्छर"
+          "is": "है"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "room": "कमरा"
+      "I have a mosquito bite.":
+        native: "मुझे मच्छर ने काटा है।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "a": "एक (कोई)"
+          "mosquito": "मच्छर"
+          "bite": "काटना"
+  "en-2630":
+    native: "तितली"
+    notes:
+      "n1": "उच्चारण: बटरफ़्लाई। दो हिस्से: butter और fly; ज़ोर पहले पर।"
+    examples:
+      "The butterfly is yellow.":
+        native: "तितली पीली है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "butterfly": "तितली"
+          "is": "है"
+          "yellow": "पीला"
+      "A butterfly is in the garden.":
+        native: "बगीचे में एक तितली है।"
+        bases:
+          "A": "एक (कोई)"
+          "butterfly": "तितली"
+          "is": "है"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "garden": "बगीचा"

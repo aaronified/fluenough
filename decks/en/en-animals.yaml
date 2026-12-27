@@ -1,0 +1,344 @@
+# English animals: the animals of a farm, a town and a garden, with the insects and birds.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary entries.
+schema: 1
+id: "en-animals"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-2601"
+    target: "animal"
+    ipa: "ˈænɪməl"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The animal is big.", ipa: "ði ˈænɪməl ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "animal", base: "animal" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "Dogs are animals.", ipa: "dɒɡz ɑː ˈænɪməlz", bases: [{ word: "Dogs", base: "dog" }, { word: "are", base: "be" }, { word: "animals", base: "animal" }] }
+  - id: "en-2602"
+    target: "dog"
+    ipa: "dɒɡ"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The dog is in the yard.", ipa: "ðə dɒɡ ɪz ɪn ðə jɑːd", bases: [{ word: "The", base: "the" }, { word: "dog", base: "dog" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "yard", base: "yard" }] }
+      - { target: "I have a dog.", ipa: "aɪ hæv ə dɒɡ", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "dog", base: "dog" }] }
+  - id: "en-2603"
+    target: "cat"
+    ipa: "kæt"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The cat is black.", ipa: "ðə kæt ɪz blæk", bases: [{ word: "The", base: "the" }, { word: "cat", base: "cat" }, { word: "is", base: "be" }, { word: "black", base: "black" }] }
+      - { target: "I see a cat.", ipa: "aɪ siː ə kæt", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "a", base: "a" }, { word: "cat", base: "cat" }] }
+  - id: "en-2604"
+    target: "cow"
+    ipa: "kaʊ"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The cow is white.", ipa: "ðə kaʊ ɪz waɪt", bases: [{ word: "The", base: "the" }, { word: "cow", base: "cow" }, { word: "is", base: "be" }, { word: "white", base: "white" }] }
+      - { target: "A cow gives milk.", ipa: "ə kaʊ ɡɪvz mɪlk", bases: [{ word: "A", base: "a" }, { word: "cow", base: "cow" }, { word: "gives", base: "give" }, { word: "milk", base: "milk" }] }
+  - id: "en-2605"
+    target: "buffalo"
+    ipa: "ˈbʌfələʊ"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The buffalo is big.", ipa: "ðə ˈbʌfələʊ ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "buffalo", base: "buffalo" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "Buffalo give milk.", ipa: "ˈbʌfələʊ ɡɪv mɪlk", bases: [{ word: "Buffalo", base: "buffalo" }, { word: "give", base: "give" }, { word: "milk", base: "milk" }] }
+  - id: "en-2606"
+    target: "goat"
+    ipa: "ɡəʊt"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The goat is small.", ipa: "ðə ɡəʊt ɪz smɔːl", bases: [{ word: "The", base: "the" }, { word: "goat", base: "goat" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+      - { target: "We have a goat.", ipa: "wiː hæv ə ɡəʊt", bases: [{ word: "We", base: "we" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "goat", base: "goat" }] }
+  - id: "en-2607"
+    target: "sheep"
+    ipa: "ʃiːp"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The sheep is white.", ipa: "ðə ʃiːp ɪz waɪt", bases: [{ word: "The", base: "the" }, { word: "sheep", base: "sheep" }, { word: "is", base: "be" }, { word: "white", base: "white" }] }
+      - { target: "Sheep eat grass.", ipa: "ʃiːp iːt ɡɹɑːs", bases: [{ word: "Sheep", base: "sheep" }, { word: "eat", base: "eat" }, { word: "grass", base: "grass" }] }
+  - id: "en-2608"
+    target: "horse"
+    ipa: "hɔːs"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The horse is fast.", ipa: "ðə hɔːs ɪz fɑːst", bases: [{ word: "The", base: "the" }, { word: "horse", base: "horse" }, { word: "is", base: "be" }, { word: "fast", base: "fast" }] }
+      - { target: "I ride a horse.", ipa: "aɪ ɹaɪd ə hɔːs", bases: [{ word: "I", base: "I" }, { word: "ride", base: "ride" }, { word: "a", base: "a" }, { word: "horse", base: "horse" }] }
+  - id: "en-2609"
+    target: "elephant"
+    ipa: "ˈɛlɪfənt"
+    picture: "🐘"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The elephant is big.", ipa: "ði ˈɛlɪfənt ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "elephant", base: "elephant" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "I see an elephant.", ipa: "aɪ siː ən ˈɛlɪfənt", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "an", base: "a" }, { word: "elephant", base: "elephant" }] }
+  - id: "en-2610"
+    target: "tiger"
+    ipa: "ˈtaɪɡə"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The tiger is big.", ipa: "ðə ˈtaɪɡə ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "tiger", base: "tiger" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "A tiger is dangerous.", ipa: "ə ˈtaɪɡə ɪz ˈdeɪnʒəɹəs", bases: [{ word: "A", base: "a" }, { word: "tiger", base: "tiger" }, { word: "is", base: "be" }, { word: "dangerous", base: "dangerous" }] }
+  - id: "en-2611"
+    target: "lion"
+    ipa: "ˈlaɪən"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The lion is strong.", ipa: "ðə ˈlaɪən ɪz stɹɒŋ", bases: [{ word: "The", base: "the" }, { word: "lion", base: "lion" }, { word: "is", base: "be" }, { word: "strong", base: "strong" }] }
+      - { target: "I see a lion.", ipa: "aɪ siː ə ˈlaɪən", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "a", base: "a" }, { word: "lion", base: "lion" }] }
+  - id: "en-2612"
+    target: "monkey"
+    ipa: "ˈmʌŋki"
+    picture: "🐒"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The monkey is in the tree.", ipa: "ðə ˈmʌŋki ɪz ɪn ðə tɹiː", bases: [{ word: "The", base: "the" }, { word: "monkey", base: "monkey" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "tree", base: "tree" }] }
+      - { target: "Monkeys are fast.", ipa: "ˈmʌŋkiz ɑː fɑːst", bases: [{ word: "Monkeys", base: "monkey" }, { word: "are", base: "be" }, { word: "fast", base: "fast" }] }
+  - id: "en-2613"
+    target: "bear"
+    ipa: "bɛə"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The bear is big.", ipa: "ðə bɛə ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "bear", base: "bear" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "A bear is in the forest.", ipa: "ə bɛə ɪz ɪn ðə ˈfɒɹɪst", bases: [{ word: "A", base: "a" }, { word: "bear", base: "bear" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "forest", base: "forest" }] }
+  - id: "en-2614"
+    target: "deer"
+    ipa: "dɪə"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The deer is fast.", ipa: "ðə dɪə ɪz fɑːst", bases: [{ word: "The", base: "the" }, { word: "deer", base: "deer" }, { word: "is", base: "be" }, { word: "fast", base: "fast" }] }
+      - { target: "I see a deer.", ipa: "aɪ siː ə dɪə", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "a", base: "a" }, { word: "deer", base: "deer" }] }
+  - id: "en-2615"
+    target: "snake"
+    ipa: "sneɪk"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A snake is in the garden.", ipa: "ə sneɪk ɪz ɪn ðə ˈɡɑːdən", bases: [{ word: "A", base: "a" }, { word: "snake", base: "snake" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "garden", base: "garden" }] }
+      - { target: "The snake is long.", ipa: "ðə sneɪk ɪz lɒŋ", bases: [{ word: "The", base: "the" }, { word: "snake", base: "snake" }, { word: "is", base: "be" }, { word: "long", base: "long" }] }
+  - id: "en-2616"
+    target: "bird"
+    ipa: "bɜːd"
+    picture: "🐦"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A bird is on the roof.", ipa: "ə bɜːd ɪz ɒn ðə ɹuːf", bases: [{ word: "A", base: "a" }, { word: "bird", base: "bird" }, { word: "is", base: "be" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "roof", base: "roof" }] }
+      - { target: "The bird is small.", ipa: "ðə bɜːd ɪz smɔːl", bases: [{ word: "The", base: "the" }, { word: "bird", base: "bird" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+  - id: "en-2617"
+    target: "hen"
+    ipa: "hɛn"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The hen has eggs.", ipa: "ðə hɛn hæz ɛɡz", bases: [{ word: "The", base: "the" }, { word: "hen", base: "hen" }, { word: "has", base: "have" }, { word: "eggs", base: "egg" }] }
+      - { target: "A hen is in the yard.", ipa: "ə hɛn ɪz ɪn ðə jɑːd", bases: [{ word: "A", base: "a" }, { word: "hen", base: "hen" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "yard", base: "yard" }] }
+  - id: "en-2618"
+    target: "duck"
+    ipa: "dʌk"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The duck is in the water.", ipa: "ðə dʌk ɪz ɪn ðə ˈwɔːtə", bases: [{ word: "The", base: "the" }, { word: "duck", base: "duck" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "water", base: "water" }] }
+      - { target: "I see a duck.", ipa: "aɪ siː ə dʌk", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "a", base: "a" }, { word: "duck", base: "duck" }] }
+  - id: "en-2619"
+    target: "crow"
+    ipa: "kɹəʊ"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The crow is black.", ipa: "ðə kɹəʊ ɪz blæk", bases: [{ word: "The", base: "the" }, { word: "crow", base: "crow" }, { word: "is", base: "be" }, { word: "black", base: "black" }] }
+      - { target: "A crow is on the tree.", ipa: "ə kɹəʊ ɪz ɒn ðə tɹiː", bases: [{ word: "A", base: "a" }, { word: "crow", base: "crow" }, { word: "is", base: "be" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "tree", base: "tree" }] }
+  - id: "en-2620"
+    target: "parrot"
+    ipa: "ˈpæɹət"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The parrot is green.", ipa: "ðə ˈpæɹət ɪz ɡɹiːn", bases: [{ word: "The", base: "the" }, { word: "parrot", base: "parrot" }, { word: "is", base: "be" }, { word: "green", base: "green" }] }
+      - { target: "A parrot can talk.", ipa: "ə ˈpæɹət kæn tɔːk", bases: [{ word: "A", base: "a" }, { word: "parrot", base: "parrot" }, { word: "can", base: "can" }, { word: "talk", base: "talk" }] }
+  - id: "en-2621"
+    target: "peacock"
+    ipa: "ˈpiːkɒk"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The peacock is beautiful.", ipa: "ðə ˈpiːkɒk ɪz ˈbjuːtɪfəl", bases: [{ word: "The", base: "the" }, { word: "peacock", base: "peacock" }, { word: "is", base: "be" }, { word: "beautiful", base: "beautiful" }] }
+      - { target: "I see a peacock.", ipa: "aɪ siː ə ˈpiːkɒk", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "a", base: "a" }, { word: "peacock", base: "peacock" }] }
+  - id: "en-2622"
+    target: "pigeon"
+    ipa: "ˈpɪdʒɪn"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A pigeon is on the roof.", ipa: "ə ˈpɪdʒɪn ɪz ɒn ðə ɹuːf", bases: [{ word: "A", base: "a" }, { word: "pigeon", base: "pigeon" }, { word: "is", base: "be" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "roof", base: "roof" }] }
+      - { target: "Pigeons eat rice.", ipa: "ˈpɪdʒɪns iːt ɹaɪs", bases: [{ word: "Pigeons", base: "pigeon" }, { word: "eat", base: "eat" }, { word: "rice", base: "rice" }] }
+  - id: "en-2623"
+    target: "frog"
+    ipa: "fɹɒɡ"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The frog is in the water.", ipa: "ðə fɹɒɡ ɪz ɪn ðə ˈwɔːtə", bases: [{ word: "The", base: "the" }, { word: "frog", base: "frog" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "water", base: "water" }] }
+      - { target: "I see a frog.", ipa: "aɪ siː ə fɹɒɡ", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "a", base: "a" }, { word: "frog", base: "frog" }] }
+  - id: "en-2624"
+    target: "rat"
+    ipa: "ɹæt"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The rat is in the house.", ipa: "ðə ɹæt ɪz ɪn ðə haʊs", bases: [{ word: "The", base: "the" }, { word: "rat", base: "rat" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "house", base: "house" }] }
+      - { target: "A rat is small.", ipa: "ə ɹæt ɪz smɔːl", bases: [{ word: "A", base: "a" }, { word: "rat", base: "rat" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+  - id: "en-2625"
+    target: "mouse"
+    ipa: "maʊs"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The mouse is small.", ipa: "ðə maʊs ɪz smɔːl", bases: [{ word: "The", base: "the" }, { word: "mouse", base: "mouse" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+      - { target: "Two mice are here.", ipa: "tuː maɪs ɑː hɪə", bases: [{ word: "Two", base: "two" }, { word: "mice", base: "mouse" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+  - id: "en-2626"
+    target: "ant"
+    ipa: "ænt"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The ant is small.", ipa: "ði ænt ɪz smɔːl", bases: [{ word: "The", base: "the" }, { word: "ant", base: "ant" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+      - { target: "Ants are in the sugar.", ipa: "ænts ɑː ɪn ðə ˈʃʊɡə", bases: [{ word: "Ants", base: "ant" }, { word: "are", base: "be" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "sugar", base: "sugar" }] }
+  - id: "en-2627"
+    target: "bee"
+    ipa: "biː"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The bee is on the flower.", ipa: "ðə biː ɪz ɒn ðə ˈflaʊə", bases: [{ word: "The", base: "the" }, { word: "bee", base: "bee" }, { word: "is", base: "be" }, { word: "on", base: "on" }, { word: "flower", base: "flower" }] }
+      - { target: "A bee can sting.", ipa: "ə biː kæn stɪŋ", bases: [{ word: "A", base: "a" }, { word: "bee", base: "bee" }, { word: "can", base: "can" }, { word: "sting", base: "sting" }] }
+  - id: "en-2628"
+    target: "fly"
+    ipa: "flaɪ"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A fly is on the food.", ipa: "ə flaɪ ɪz ɒn ðə fuːd", bases: [{ word: "A", base: "a" }, { word: "fly", base: "fly" }, { word: "is", base: "be" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "food", base: "food" }] }
+      - { target: "Close the door, a fly is in.", ipa: "kləʊz ðə dɔː ə flaɪ ɪz ɪn", bases: [{ word: "Close", base: "close" }, { word: "the", base: "the" }, { word: "door", base: "door" }, { word: "a", base: "a" }, { word: "fly", base: "fly" }, { word: "is", base: "be" }, { word: "in", base: "in" }] }
+  - id: "en-2629"
+    target: "mosquito"
+    ipa: "mɒˈskiːtəʊ"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A mosquito is in the room.", ipa: "ə mɒˈskiːtəʊ ɪz ɪn ðə ɹuːm", bases: [{ word: "A", base: "a" }, { word: "mosquito", base: "mosquito" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "room", base: "room" }] }
+      - { target: "I have a mosquito bite.", ipa: "aɪ hæv ə mɒˈskiːtəʊ baɪt", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "mosquito", base: "mosquito" }, { word: "bite", base: "bite" }] }
+  - id: "en-2630"
+    target: "butterfly"
+    ipa: "ˈbʌtəflaɪ"
+    pos: "noun"
+    tags: ["animal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The butterfly is yellow.", ipa: "ðə ˈbʌtəflaɪ ɪz ˈjɛləʊ", bases: [{ word: "The", base: "the" }, { word: "butterfly", base: "butterfly" }, { word: "is", base: "be" }, { word: "yellow", base: "yellow" }] }
+      - { target: "A butterfly is in the garden.", ipa: "ə ˈbʌtəflaɪ ɪz ɪn ðə ˈɡɑːdən", bases: [{ word: "A", base: "a" }, { word: "butterfly", base: "butterfly" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "garden", base: "garden" }] }
