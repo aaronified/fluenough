@@ -1,0 +1,209 @@
+# The English phrasebook: the first things to say, before their words are
+# learned (ADR-0036). IPA: the Received Pronunciation forms of the words'
+# English Wiktionary entries, joined word by word.
+schema: 1
+id: "en-phrasebook"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-0001"
+    target: "hello"
+    ipa: "həˈləʊ"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "hello", base: "hello" }]
+  - id: "en-0002"
+    target: "good morning"
+    ipa: "ɡʊd ˈmɔːnɪŋ"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "good", base: "good" }, { word: "morning", base: "morning" }]
+  - id: "en-0003"
+    target: "good night"
+    ipa: "ɡʊd naɪt"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "good", base: "good" }, { word: "night", base: "night" }]
+  - id: "en-0004"
+    target: "goodbye"
+    ipa: "ɡʊdˈbaɪ"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "goodbye", base: "goodbye" }]
+  - id: "en-0005"
+    target: "please"
+    ipa: "pliːz"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "please", base: "please" }]
+  - id: "en-0006"
+    target: "thank you"
+    ipa: "θæŋk juː"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "thank", base: "thank" }, { word: "you", base: "you" }]
+  - id: "en-0007"
+    target: "you're welcome"
+    ipa: "jɔː ˈwɛlkəm"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "you're", base: "you are" }, { word: "welcome", base: "welcome" }]
+  - id: "en-0008"
+    target: "sorry"
+    ipa: "ˈsɒɹi"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "sorry", base: "sorry" }]
+  - id: "en-0009"
+    target: "excuse me"
+    ipa: "ɪkˈskjuːz miː"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "excuse", base: "excuse" }, { word: "me", base: "I" }]
+  - id: "en-0010"
+    target: "I don't understand."
+    ipa: "aɪ dəʊnt ˌʌndəˈstænd"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "don't", base: "do not" }, { word: "understand", base: "understand" }]
+  - id: "en-0011"
+    target: "Please speak slowly."
+    ipa: "pliːz spiːk ˈsləʊli"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Please", base: "please" }, { word: "speak", base: "speak" }, { word: "slowly", base: "slowly" }]
+  - id: "en-0012"
+    target: "Please say that again."
+    ipa: "pliːz seɪ ðæt əˈɡɛn"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Please", base: "please" }, { word: "say", base: "say" }, { word: "that", base: "that" }, { word: "again", base: "again" }]
+  - id: "en-0013"
+    target: "Please help me."
+    ipa: "pliːz hɛlp miː"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Please", base: "please" }, { word: "help", base: "help" }, { word: "me", base: "I" }]
+  - id: "en-0014"
+    target: "Where is the toilet?"
+    ipa: "wɛə ɪz ðə ˈtɔɪlət"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Where", base: "where" }, { word: "is", base: "be" }, { word: "the", base: "the" }, { word: "toilet", base: "toilet" }]
+  - id: "en-0015"
+    target: "How much is this?"
+    ipa: "haʊ mʌtʃ ɪz ðɪs"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "How", base: "how" }, { word: "much", base: "much" }, { word: "is", base: "be" }, { word: "this", base: "this" }]
+  - id: "en-0016"
+    target: "How are you?"
+    ipa: "haʊ ɑː juː"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "How", base: "how" }, { word: "are", base: "be" }, { word: "you", base: "you" }]
+  - id: "en-0017"
+    target: "I am fine."
+    ipa: "aɪ æm faɪn"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "fine", base: "fine" }]
+  - id: "en-0018"
+    target: "What is your name?"
+    ipa: "wɒt ɪz jɔː neɪm"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "What", base: "what" }, { word: "is", base: "be" }, { word: "your", base: "you" }, { word: "name", base: "name" }]
+  - id: "en-0019"
+    target: "My name is"
+    ipa: "maɪ neɪm ɪz"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "My", base: "I" }, { word: "name", base: "name" }, { word: "is", base: "be" }]
+  - id: "en-0020"
+    target: "Nice to meet you."
+    ipa: "naɪs tə miːt juː"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nice", base: "nice" }, { word: "to", base: "to" }, { word: "meet", base: "meet" }, { word: "you", base: "you" }]
+  - id: "en-0021"
+    target: "See you later."
+    ipa: "siː juː ˈleɪtə"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "See", base: "see" }, { word: "you", base: "you" }, { word: "later", base: "late" }]
+  - id: "en-0022"
+    target: "I don't know."
+    ipa: "aɪ dəʊnt nəʊ"
+    pos: "phrase"
+    tags: ["courtesy"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "don't", base: "do not" }, { word: "know", base: "know" }]

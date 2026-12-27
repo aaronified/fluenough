@@ -1,0 +1,24 @@
+# How the Latin alphabet works for a reader of Devanagari or Bengali: what it
+# does that their script does not. Shown before the first letter and from a
+# script deck's Tips (ADR-0016).
+schema: 1
+kind: "script"
+part: "core"
+id: "en-script"
+language: "en"
+features:
+  - id: "two-cases"
+    example: "A"
+    letters: ["A", "a", "B", "b"]
+  - id: "names-and-sounds"
+    example: "c"
+    letters: ["c", "g", "a", "u"]
+  - id: "silent-letters"
+    example: "k"
+    letters: ["k", "w", "e", "h"]
+  - id: "letter-pairs"
+    example: "h"
+    letters: ["h", "s", "c", "t", "p"]
+  - id: "mirror-letters"
+    example: "b"
+    letters: ["b", "d", "p", "q"]
