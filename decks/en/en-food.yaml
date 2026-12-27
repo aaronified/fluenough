@@ -1,0 +1,736 @@
+# English food and drink: the grains, pulses, dairy, spices, vegetables, fruit,
+# meat, dishes, sweets, drinks, meals and the words for taste. Each word has its
+# Received Pronunciation IPA from the English Wiktionary entry, checked against
+# the sense taught.
+schema: 1
+id: "en-food"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "food"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-1601"
+    target: "rice"
+    ipa: "ɹaɪs"
+    picture: "🍚"
+    pos: "noun"
+    tags: ["grain"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like rice.", ipa: "aɪ laɪk ɹaɪs", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "rice", base: "rice" }] }
+      - { target: "This rice is good.", ipa: "ðɪs ɹaɪs ɪz ɡʊd", bases: [{ word: "This", base: "this" }, { word: "rice", base: "rice" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-1602"
+    target: "bread"
+    ipa: "bɹɛd"
+    picture: "🍞"
+    pos: "noun"
+    tags: ["grain"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I want bread.", ipa: "aɪ wɒnt bɹɛd", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "bread", base: "bread" }] }
+      - { target: "This bread is hot.", ipa: "ðɪs bɹɛd ɪz hɒt", bases: [{ word: "This", base: "this" }, { word: "bread", base: "bread" }, { word: "is", base: "be" }, { word: "hot", base: "hot" }] }
+  - id: "en-1603"
+    target: "roti"
+    ipa: "ˈɹəʊti"
+    pos: "noun"
+    tags: ["grain"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat roti.", ipa: "aɪ iːt ˈɹəʊti", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "roti", base: "roti" }] }
+      - { target: "Roti is good.", ipa: "ˈɹəʊti ɪz ɡʊd", bases: [{ word: "Roti", base: "roti" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-1604"
+    target: "wheat"
+    ipa: "wiːt"
+    pos: "noun"
+    tags: ["grain"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Wheat is good.", ipa: "wiːt ɪz ɡʊd", bases: [{ word: "Wheat", base: "wheat" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+      - { target: "I eat wheat bread.", ipa: "aɪ iːt wiːt bɹɛd", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "wheat", base: "wheat" }, { word: "bread", base: "bread" }] }
+  - id: "en-1605"
+    target: "flour"
+    ipa: "ˈflaʊə"
+    pos: "noun"
+    tags: ["grain"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I need flour.", ipa: "aɪ niːd ˈflaʊə", bases: [{ word: "I", base: "I" }, { word: "need", base: "need" }, { word: "flour", base: "flour" }] }
+      - { target: "This flour is white.", ipa: "ðɪs ˈflaʊə ɪz waɪt", bases: [{ word: "This", base: "this" }, { word: "flour", base: "flour" }, { word: "is", base: "be" }, { word: "white", base: "white" }] }
+  - id: "en-1606"
+    target: "lentil"
+    ipa: "ˈlɛntəl"
+    pos: "noun"
+    tags: ["pulse"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I cook lentil soup.", ipa: "aɪ kʊk ˈlɛntəl suːp", bases: [{ word: "I", base: "I" }, { word: "cook", base: "cook" }, { word: "lentil", base: "lentil" }, { word: "soup", base: "soup" }] }
+      - { target: "Lentil is good.", ipa: "ˈlɛntəl ɪz ɡʊd", bases: [{ word: "Lentil", base: "lentil" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-1607"
+    target: "bean"
+    ipa: "biːn"
+    pos: "noun"
+    tags: ["pulse"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like beans.", ipa: "aɪ laɪk biːnz", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "beans", base: "bean" }] }
+      - { target: "Beans are good.", ipa: "biːnz ɑː ɡʊd", bases: [{ word: "Beans", base: "bean" }, { word: "are", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-1608"
+    target: "pea"
+    ipa: "piː"
+    pos: "noun"
+    tags: ["pulse"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like peas.", ipa: "aɪ laɪk piːz", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "peas", base: "pea" }] }
+      - { target: "Peas are green.", ipa: "piːz ɑː ɡɹiːn", bases: [{ word: "Peas", base: "pea" }, { word: "are", base: "be" }, { word: "green", base: "green" }] }
+  - id: "en-1609"
+    target: "egg"
+    ipa: "ɛɡ"
+    picture: "🥚"
+    pos: "noun"
+    tags: ["protein"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat an egg.", ipa: "aɪ iːt ən ɛɡ", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "an", base: "a" }, { word: "egg", base: "egg" }] }
+      - { target: "This egg is hot.", ipa: "ðɪs ɛɡ ɪz hɒt", bases: [{ word: "This", base: "this" }, { word: "egg", base: "egg" }, { word: "is", base: "be" }, { word: "hot", base: "hot" }] }
+  - id: "en-1610"
+    target: "milk"
+    ipa: "mɪlk"
+    picture: "🥛"
+    pos: "noun"
+    tags: ["dairy"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I want milk.", ipa: "aɪ wɒnt mɪlk", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "milk", base: "milk" }] }
+      - { target: "This milk is cold.", ipa: "ðɪs mɪlk ɪz kəʊld", bases: [{ word: "This", base: "this" }, { word: "milk", base: "milk" }, { word: "is", base: "be" }, { word: "cold", base: "cold" }] }
+  - id: "en-1611"
+    target: "curd"
+    ipa: "kɜːd"
+    pos: "noun"
+    tags: ["dairy"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat curd and rice.", ipa: "aɪ iːt kɜːd ənd ɹaɪs", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "curd", base: "curd" }, { word: "and", base: "and" }, { word: "rice", base: "rice" }] }
+      - { target: "Curd is sour.", ipa: "kɜːd ɪz ˈsaʊə", bases: [{ word: "Curd", base: "curd" }, { word: "is", base: "be" }, { word: "sour", base: "sour" }] }
+  - id: "en-1612"
+    target: "butter"
+    ipa: "ˈbʌtə"
+    pos: "noun"
+    tags: ["dairy"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I want butter.", ipa: "aɪ wɒnt ˈbʌtə", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "butter", base: "butter" }] }
+      - { target: "Bread and butter.", ipa: "bɹɛd ənd ˈbʌtə", bases: [{ word: "Bread", base: "bread" }, { word: "and", base: "and" }, { word: "butter", base: "butter" }] }
+  - id: "en-1613"
+    target: "ghee"
+    ipa: "ɡiː"
+    pos: "noun"
+    tags: ["dairy"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat ghee.", ipa: "aɪ iːt ɡiː", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "ghee", base: "ghee" }] }
+      - { target: "This ghee is good.", ipa: "ðɪs ɡiː ɪz ɡʊd", bases: [{ word: "This", base: "this" }, { word: "ghee", base: "ghee" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-1614"
+    target: "cheese"
+    ipa: "tʃiːz"
+    picture: "🧀"
+    pos: "noun"
+    tags: ["dairy"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like cheese.", ipa: "aɪ laɪk tʃiːz", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "cheese", base: "cheese" }] }
+      - { target: "Cheese is good with bread.", ipa: "tʃiːz ɪz ɡʊd wɪð bɹɛd", bases: [{ word: "Cheese", base: "cheese" }, { word: "is", base: "be" }, { word: "good", base: "good" }, { word: "with", base: "with" }, { word: "bread", base: "bread" }] }
+  - id: "en-1615"
+    target: "oil"
+    ipa: "ɔɪl"
+    pos: "noun"
+    tags: ["fat"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I use oil.", ipa: "aɪ juːz ɔɪl", bases: [{ word: "I", base: "I" }, { word: "use", base: "use" }, { word: "oil", base: "oil" }] }
+      - { target: "Hot oil.", ipa: "hɒt ɔɪl", bases: [{ word: "Hot", base: "hot" }, { word: "oil", base: "oil" }] }
+  - id: "en-1616"
+    target: "salt"
+    ipa: "sɒlt"
+    picture: "🧂"
+    pos: "noun"
+    tags: ["spice"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Please add salt.", ipa: "pliːz æd sɒlt", bases: [{ word: "Please", base: "please" }, { word: "add", base: "add" }, { word: "salt", base: "salt" }] }
+      - { target: "This soup is salty.", ipa: "ðɪs suːp ɪz ˈsɒlti", bases: [{ word: "This", base: "this" }, { word: "soup", base: "soup" }, { word: "is", base: "be" }, { word: "salty", base: "salty" }] }
+  - id: "en-1617"
+    target: "sugar"
+    ipa: "ˈʃʊɡə"
+    pos: "noun"
+    tags: ["spice"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I want sugar.", ipa: "aɪ wɒnt ˈʃʊɡə", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "sugar", base: "sugar" }] }
+      - { target: "No sugar, thank you.", ipa: "nəʊ ˈʃʊɡə θæŋk juː", bases: [{ word: "No", base: "no" }, { word: "sugar", base: "sugar" }, { word: "thank", base: "thank" }, { word: "you", base: "you" }] }
+  - id: "en-1618"
+    target: "spice"
+    ipa: "spaɪs"
+    pos: "noun"
+    tags: ["spice"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Too much spice.", ipa: "tuː mʌtʃ spaɪs", bases: [{ word: "Too", base: "too" }, { word: "much", base: "much" }, { word: "spice", base: "spice" }] }
+      - { target: "This food has spice.", ipa: "ðɪs fuːd hæz spaɪs", bases: [{ word: "This", base: "this" }, { word: "food", base: "food" }, { word: "has", base: "have" }, { word: "spice", base: "spice" }] }
+  - id: "en-1619"
+    target: "pepper"
+    ipa: "ˈpɛpə"
+    pos: "noun"
+    tags: ["spice"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Add some pepper.", ipa: "æd sʌm ˈpɛpə", bases: [{ word: "Add", base: "add" }, { word: "some", base: "some" }, { word: "pepper", base: "pepper" }] }
+      - { target: "This pepper is spicy.", ipa: "ðɪs ˈpɛpə ɪz ˈspaɪsi", bases: [{ word: "This", base: "this" }, { word: "pepper", base: "pepper" }, { word: "is", base: "be" }, { word: "spicy", base: "spicy" }] }
+  - id: "en-1620"
+    target: "chilli"
+    ipa: "ˈtʃɪli"
+    picture: "🌶"
+    pos: "noun"
+    tags: ["spice"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like chilli.", ipa: "aɪ laɪk ˈtʃɪli", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "chilli", base: "chilli" }] }
+      - { target: "Green chilli.", ipa: "ɡɹiːn ˈtʃɪli", bases: [{ word: "Green", base: "green" }, { word: "chilli", base: "chilli" }] }
+  - id: "en-1621"
+    target: "turmeric"
+    ipa: "ˈtɜːməɹɪk"
+    pos: "noun"
+    tags: ["spice"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I use turmeric.", ipa: "aɪ juːz ˈtɜːməɹɪk", bases: [{ word: "I", base: "I" }, { word: "use", base: "use" }, { word: "turmeric", base: "turmeric" }] }
+      - { target: "Turmeric is yellow.", ipa: "ˈtɜːməɹɪk ɪz ˈjɛləʊ", bases: [{ word: "Turmeric", base: "turmeric" }, { word: "is", base: "be" }, { word: "yellow", base: "yellow" }] }
+  - id: "en-1622"
+    target: "ginger"
+    ipa: "ˈdʒɪndʒə"
+    pos: "noun"
+    tags: ["spice"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ginger tea is good.", ipa: "ˈdʒɪndʒə tiː ɪz ɡʊd", bases: [{ word: "Ginger", base: "ginger" }, { word: "tea", base: "tea" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+      - { target: "I like ginger.", ipa: "aɪ laɪk ˈdʒɪndʒə", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "ginger", base: "ginger" }] }
+  - id: "en-1623"
+    target: "garlic"
+    ipa: "ˈɡɑːlɪk"
+    picture: "🧄"
+    pos: "noun"
+    tags: ["spice"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Add garlic.", ipa: "æd ˈɡɑːlɪk", bases: [{ word: "Add", base: "add" }, { word: "garlic", base: "garlic" }] }
+      - { target: "Garlic and onion.", ipa: "ˈɡɑːlɪk ənd ˈʌnjən", bases: [{ word: "Garlic", base: "garlic" }, { word: "and", base: "and" }, { word: "onion", base: "onion" }] }
+  - id: "en-1624"
+    target: "onion"
+    ipa: "ˈʌnjən"
+    picture: "🧅"
+    pos: "noun"
+    tags: ["vegetable"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like onion.", ipa: "aɪ laɪk ˈʌnjən", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "onion", base: "onion" }] }
+      - { target: "Fried onion.", ipa: "fɹaɪd ˈʌnjən", bases: [{ word: "Fried", base: "fried" }, { word: "onion", base: "onion" }] }
+  - id: "en-1625"
+    target: "potato"
+    ipa: "pəˈteɪtəʊ"
+    picture: "🥔"
+    pos: "noun"
+    tags: ["vegetable"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like potato curry.", ipa: "aɪ laɪk pəˈteɪtəʊ ˈkʌɹi", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "potato", base: "potato" }, { word: "curry", base: "curry" }] }
+      - { target: "This potato is big.", ipa: "ðɪs pəˈteɪtəʊ ɪz bɪɡ", bases: [{ word: "This", base: "this" }, { word: "potato", base: "potato" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-1626"
+    target: "tomato"
+    ipa: "təˈmɑːtəʊ"
+    picture: "🍅"
+    pos: "noun"
+    tags: ["vegetable"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like tomato soup.", ipa: "aɪ laɪk təˈmɑːtəʊ suːp", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "tomato", base: "tomato" }, { word: "soup", base: "soup" }] }
+      - { target: "Tomato is red.", ipa: "təˈmɑːtəʊ ɪz ɹɛd", bases: [{ word: "Tomato", base: "tomato" }, { word: "is", base: "be" }, { word: "red", base: "red" }] }
+  - id: "en-1627"
+    target: "carrot"
+    ipa: "ˈkæɹət"
+    pos: "noun"
+    tags: ["vegetable"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat carrots.", ipa: "aɪ iːt ˈkæɹəts", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "carrots", base: "carrot" }] }
+      - { target: "This carrot is orange.", ipa: "ðɪs ˈkæɹət ɪz ˈɒɹɪndʒ", bases: [{ word: "This", base: "this" }, { word: "carrot", base: "carrot" }, { word: "is", base: "be" }, { word: "orange", base: "orange" }] }
+  - id: "en-1628"
+    target: "cabbage"
+    ipa: "ˈkæbɪdʒ"
+    pos: "noun"
+    tags: ["vegetable"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Cabbage is green.", ipa: "ˈkæbɪdʒ ɪz ɡɹiːn", bases: [{ word: "Cabbage", base: "cabbage" }, { word: "is", base: "be" }, { word: "green", base: "green" }] }
+      - { target: "This cabbage is big.", ipa: "ðɪs ˈkæbɪdʒ ɪz bɪɡ", bases: [{ word: "This", base: "this" }, { word: "cabbage", base: "cabbage" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-1629"
+    target: "cauliflower"
+    ipa: "ˈkɒliflaʊə"
+    pos: "noun"
+    tags: ["vegetable"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like cauliflower.", ipa: "aɪ laɪk ˈkɒliflaʊə", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "cauliflower", base: "cauliflower" }] }
+      - { target: "Cauliflower is white.", ipa: "ˈkɒliflaʊə ɪz waɪt", bases: [{ word: "Cauliflower", base: "cauliflower" }, { word: "is", base: "be" }, { word: "white", base: "white" }] }
+  - id: "en-1630"
+    target: "spinach"
+    ipa: "ˈspɪnɪtʃ"
+    pos: "noun"
+    tags: ["vegetable"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like spinach.", ipa: "aɪ laɪk ˈspɪnɪtʃ", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "spinach", base: "spinach" }] }
+      - { target: "Spinach is green.", ipa: "ˈspɪnɪtʃ ɪz ɡɹiːn", bases: [{ word: "Spinach", base: "spinach" }, { word: "is", base: "be" }, { word: "green", base: "green" }] }
+  - id: "en-1631"
+    target: "brinjal"
+    ipa: "ˈbɹɪndʒəl"
+    pos: "noun"
+    tags: ["vegetable"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like brinjal curry.", ipa: "aɪ laɪk ˈbɹɪndʒəl ˈkʌɹi", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "brinjal", base: "brinjal" }, { word: "curry", base: "curry" }] }
+      - { target: "This brinjal is big.", ipa: "ðɪs ˈbɹɪndʒəl ɪz bɪɡ", bases: [{ word: "This", base: "this" }, { word: "brinjal", base: "brinjal" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-1632"
+    target: "cucumber"
+    ipa: "ˈkjuːˌkʌmbə"
+    pos: "noun"
+    tags: ["vegetable"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like cucumber.", ipa: "aɪ laɪk ˈkjuːˌkʌmbə", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "cucumber", base: "cucumber" }] }
+      - { target: "Cucumber is cold.", ipa: "ˈkjuːˌkʌmbə ɪz kəʊld", bases: [{ word: "Cucumber", base: "cucumber" }, { word: "is", base: "be" }, { word: "cold", base: "cold" }] }
+  - id: "en-1633"
+    target: "lemon"
+    ipa: "ˈlɛmən"
+    picture: "🍋"
+    pos: "noun"
+    tags: ["fruit"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Add lemon.", ipa: "æd ˈlɛmən", bases: [{ word: "Add", base: "add" }, { word: "lemon", base: "lemon" }] }
+      - { target: "I like lemon tea.", ipa: "aɪ laɪk ˈlɛmən tiː", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "lemon", base: "lemon" }, { word: "tea", base: "tea" }] }
+  - id: "en-1634"
+    target: "fruit"
+    ipa: "fɹuːt"
+    pos: "noun"
+    tags: ["fruit"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like fruit.", ipa: "aɪ laɪk fɹuːt", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "fruit", base: "fruit" }] }
+      - { target: "Fresh fruit is good.", ipa: "fɹɛʃ fɹuːt ɪz ɡʊd", bases: [{ word: "Fresh", base: "fresh" }, { word: "fruit", base: "fruit" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-1635"
+    target: "apple"
+    ipa: "ˈæpəl"
+    pos: "noun"
+    tags: ["fruit"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat an apple.", ipa: "aɪ iːt ən ˈæpəl", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "an", base: "a" }, { word: "apple", base: "apple" }] }
+      - { target: "This apple is red.", ipa: "ðɪs ˈæpəl ɪz ɹɛd", bases: [{ word: "This", base: "this" }, { word: "apple", base: "apple" }, { word: "is", base: "be" }, { word: "red", base: "red" }] }
+  - id: "en-1636"
+    target: "banana"
+    ipa: "bəˈnɑːnə"
+    picture: "🍌"
+    pos: "noun"
+    tags: ["fruit"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like bananas.", ipa: "aɪ laɪk bəˈnɑːnəz", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "bananas", base: "banana" }] }
+      - { target: "This banana is ripe.", ipa: "ðɪs bəˈnɑːnə ɪz ɹaɪp", bases: [{ word: "This", base: "this" }, { word: "banana", base: "banana" }, { word: "is", base: "be" }, { word: "ripe", base: "ripe" }] }
+  - id: "en-1637"
+    target: "mango"
+    ipa: "ˈmæŋɡəʊ"
+    picture: "🥭"
+    pos: "noun"
+    tags: ["fruit"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like mango.", ipa: "aɪ laɪk ˈmæŋɡəʊ", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "mango", base: "mango" }] }
+      - { target: "Mango juice, please.", ipa: "ˈmæŋɡəʊ dʒuːs pliːz", bases: [{ word: "Mango", base: "mango" }, { word: "juice", base: "juice" }, { word: "please", base: "please" }] }
+  - id: "en-1638"
+    target: "grape"
+    ipa: "ɡɹeɪp"
+    pos: "noun"
+    tags: ["fruit"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like grapes.", ipa: "aɪ laɪk ɡɹeɪps", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "grapes", base: "grape" }] }
+      - { target: "Green grapes are sweet.", ipa: "ɡɹiːn ɡɹeɪps ɑː swiːt", bases: [{ word: "Green", base: "green" }, { word: "grapes", base: "grape" }, { word: "are", base: "be" }, { word: "sweet", base: "sweet" }] }
+  - id: "en-1639"
+    target: "coconut"
+    ipa: "ˈkəʊkənʌt"
+    picture: "🥥"
+    pos: "noun"
+    tags: ["fruit"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like coconut water.", ipa: "aɪ laɪk ˈkəʊkənʌt ˈwɔːtə", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "coconut", base: "coconut" }, { word: "water", base: "water" }] }
+      - { target: "This coconut is big.", ipa: "ðɪs ˈkəʊkənʌt ɪz bɪɡ", bases: [{ word: "This", base: "this" }, { word: "coconut", base: "coconut" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-1640"
+    target: "meat"
+    ipa: "miːt"
+    picture: "🍖"
+    pos: "noun"
+    tags: ["meat"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This meat is hot.", ipa: "ðɪs miːt ɪz hɒt", bases: [{ word: "This", base: "this" }, { word: "meat", base: "meat" }, { word: "is", base: "be" }, { word: "hot", base: "hot" }] }
+      - { target: "I eat fish and meat.", ipa: "aɪ iːt fɪʃ ənd miːt", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "fish", base: "fish" }, { word: "and", base: "and" }, { word: "meat", base: "meat" }] }
+  - id: "en-1641"
+    target: "chicken"
+    ipa: "ˈtʃɪkɪn"
+    picture: "🍗"
+    pos: "noun"
+    tags: ["meat"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like chicken.", ipa: "aɪ laɪk ˈtʃɪkɪn", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "chicken", base: "chicken" }] }
+      - { target: "Hot chicken curry.", ipa: "hɒt ˈtʃɪkɪn ˈkʌɹi", bases: [{ word: "Hot", base: "hot" }, { word: "chicken", base: "chicken" }, { word: "curry", base: "curry" }] }
+  - id: "en-1642"
+    target: "fish"
+    ipa: "fɪʃ"
+    picture: "🐟"
+    pos: "noun"
+    tags: ["meat"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat fish.", ipa: "aɪ iːt fɪʃ", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "fish", base: "fish" }] }
+      - { target: "This fish is fresh.", ipa: "ðɪs fɪʃ ɪz fɹɛʃ", bases: [{ word: "This", base: "this" }, { word: "fish", base: "fish" }, { word: "is", base: "be" }, { word: "fresh", base: "fresh" }] }
+  - id: "en-1643"
+    target: "mutton"
+    ipa: "ˈmʌtən"
+    pos: "noun"
+    tags: ["meat"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like mutton.", ipa: "aɪ laɪk ˈmʌtən", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "mutton", base: "mutton" }] }
+      - { target: "Mutton curry is hot.", ipa: "ˈmʌtən ˈkʌɹi ɪz hɒt", bases: [{ word: "Mutton", base: "mutton" }, { word: "curry", base: "curry" }, { word: "is", base: "be" }, { word: "hot", base: "hot" }] }
+  - id: "en-1644"
+    target: "vegetable"
+    ipa: "ˈvɛdʒtəbəl"
+    pos: "noun"
+    tags: ["vegetable"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat vegetables.", ipa: "aɪ iːt ˈvɛdʒtəbəlz", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "vegetables", base: "vegetable" }] }
+      - { target: "This vegetable is fresh.", ipa: "ðɪs ˈvɛdʒtəbəl ɪz fɹɛʃ", bases: [{ word: "This", base: "this" }, { word: "vegetable", base: "vegetable" }, { word: "is", base: "be" }, { word: "fresh", base: "fresh" }] }
+  - id: "en-1645"
+    target: "soup"
+    ipa: "suːp"
+    pos: "noun"
+    tags: ["dish"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Hot soup, please.", ipa: "hɒt suːp pliːz", bases: [{ word: "Hot", base: "hot" }, { word: "soup", base: "soup" }, { word: "please", base: "please" }] }
+      - { target: "I like tomato soup.", ipa: "aɪ laɪk təˈmɑːtəʊ suːp", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "tomato", base: "tomato" }, { word: "soup", base: "soup" }] }
+  - id: "en-1646"
+    target: "salad"
+    ipa: "ˈsæləd"
+    pos: "noun"
+    tags: ["dish"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like salad.", ipa: "aɪ laɪk ˈsæləd", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "salad", base: "salad" }] }
+      - { target: "Salad with lemon.", ipa: "ˈsæləd wɪð ˈlɛmən", bases: [{ word: "Salad", base: "salad" }, { word: "with", base: "with" }, { word: "lemon", base: "lemon" }] }
+  - id: "en-1647"
+    target: "sweet"
+    ipa: "swiːt"
+    pos: "noun"
+    tags: ["sweet"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This sweet is good.", ipa: "ðɪs swiːt ɪz ɡʊd", bases: [{ word: "This", base: "this" }, { word: "sweet", base: "sweet" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+      - { target: "I like sweet tea.", ipa: "aɪ laɪk swiːt tiː", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "sweet", base: "sweet" }, { word: "tea", base: "tea" }] }
+  - id: "en-1648"
+    target: "cake"
+    ipa: "keɪk"
+    pos: "noun"
+    tags: ["sweet"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I want cake.", ipa: "aɪ wɒnt keɪk", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "cake", base: "cake" }] }
+      - { target: "Birthday cake.", ipa: "ˈbɜːθdeɪ keɪk", bases: [{ word: "Birthday", base: "birthday" }, { word: "cake", base: "cake" }] }
+  - id: "en-1649"
+    target: "biscuit"
+    ipa: "ˈbɪskɪt"
+    pos: "noun"
+    tags: ["sweet"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat a biscuit.", ipa: "aɪ iːt ə ˈbɪskɪt", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "a", base: "a" }, { word: "biscuit", base: "biscuit" }] }
+      - { target: "Tea and biscuit.", ipa: "tiː ənd ˈbɪskɪt", bases: [{ word: "Tea", base: "tea" }, { word: "and", base: "and" }, { word: "biscuit", base: "biscuit" }] }
+  - id: "en-1650"
+    target: "honey"
+    ipa: "ˈhʌni"
+    pos: "noun"
+    tags: ["sweet"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like honey.", ipa: "aɪ laɪk ˈhʌni", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "honey", base: "honey" }] }
+      - { target: "Tea with honey.", ipa: "tiː wɪð ˈhʌni", bases: [{ word: "Tea", base: "tea" }, { word: "with", base: "with" }, { word: "honey", base: "honey" }] }
+  - id: "en-1651"
+    target: "tea"
+    ipa: "tiː"
+    picture: "🍵"
+    pos: "noun"
+    tags: ["drink"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I drink tea.", ipa: "aɪ ˈdɹɪŋk tiː", bases: [{ word: "I", base: "I" }, { word: "drink", base: "drink" }, { word: "tea", base: "tea" }] }
+      - { target: "Tea is hot.", ipa: "tiː ɪz hɒt", bases: [{ word: "Tea", base: "tea" }, { word: "is", base: "be" }, { word: "hot", base: "hot" }] }
+  - id: "en-1652"
+    target: "coffee"
+    ipa: "ˈkɒfi"
+    pos: "noun"
+    tags: ["drink"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I drink coffee.", ipa: "aɪ ˈdɹɪŋk ˈkɒfi", bases: [{ word: "I", base: "I" }, { word: "drink", base: "drink" }, { word: "coffee", base: "coffee" }] }
+      - { target: "Black coffee, please.", ipa: "blæk ˈkɒfi pliːz", bases: [{ word: "Black", base: "black" }, { word: "coffee", base: "coffee" }, { word: "please", base: "please" }] }
+  - id: "en-1653"
+    target: "juice"
+    ipa: "dʒuːs"
+    pos: "noun"
+    tags: ["drink"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I want orange juice.", ipa: "aɪ wɒnt ˈɒɹɪndʒ dʒuːs", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "orange", base: "orange" }, { word: "juice", base: "juice" }] }
+      - { target: "Fresh juice is good.", ipa: "fɹɛʃ dʒuːs ɪz ɡʊd", bases: [{ word: "Fresh", base: "fresh" }, { word: "juice", base: "juice" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-1654"
+    target: "breakfast"
+    ipa: "ˈbreɪkˌfɑːst"
+    pos: "noun"
+    tags: ["meal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat breakfast.", ipa: "aɪ iːt ˈbreɪkˌfɑːst", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "breakfast", base: "breakfast" }] }
+      - { target: "Breakfast is at eight.", ipa: "ˈbreɪkˌfɑːst ɪz æt eɪt", bases: [{ word: "Breakfast", base: "breakfast" }, { word: "is", base: "be" }, { word: "at", base: "at" }, { word: "eight", base: "eight" }] }
+  - id: "en-1655"
+    target: "lunch"
+    ipa: "lʌntʃ"
+    pos: "noun"
+    tags: ["meal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat lunch at one.", ipa: "aɪ iːt lʌntʃ æt wʌn", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "lunch", base: "lunch" }, { word: "at", base: "at" }, { word: "one", base: "one" }] }
+      - { target: "Lunch is ready.", ipa: "lʌntʃ ɪz ˈɹɛdi", bases: [{ word: "Lunch", base: "lunch" }, { word: "is", base: "be" }, { word: "ready", base: "ready" }] }
+  - id: "en-1656"
+    target: "dinner"
+    ipa: "ˈdɪnə"
+    pos: "noun"
+    tags: ["meal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "We eat dinner at nine.", ipa: "wiː iːt ˈdɪnə æt naɪn", bases: [{ word: "We", base: "we" }, { word: "eat", base: "eat" }, { word: "dinner", base: "dinner" }, { word: "at", base: "at" }, { word: "nine", base: "nine" }] }
+      - { target: "Dinner is ready.", ipa: "ˈdɪnə ɪz ˈɹɛdi", bases: [{ word: "Dinner", base: "dinner" }, { word: "is", base: "be" }, { word: "ready", base: "ready" }] }
+  - id: "en-1657"
+    target: "meal"
+    ipa: "ˈmiːl"
+    pos: "noun"
+    tags: ["meal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Have a meal.", ipa: "hæv ə ˈmiːl", bases: [{ word: "Have", base: "have" }, { word: "a", base: "a" }, { word: "meal", base: "meal" }] }
+      - { target: "Hot meal.", ipa: "hɒt ˈmiːl", bases: [{ word: "Hot", base: "hot" }, { word: "meal", base: "meal" }] }
+  - id: "en-1658"
+    target: "snack"
+    ipa: "snæk"
+    pos: "noun"
+    tags: ["meal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat a snack.", ipa: "aɪ iːt ə snæk", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "a", base: "a" }, { word: "snack", base: "snack" }] }
+      - { target: "Snack time.", ipa: "snæk taɪm", bases: [{ word: "Snack", base: "snack" }, { word: "time", base: "time" }] }
+  - id: "en-1659"
+    target: "taste"
+    ipa: "teɪst"
+    pos: "noun"
+    tags: ["taste"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This has a good taste.", ipa: "ðɪs hæz ə ɡʊd teɪst", bases: [{ word: "This", base: "this" }, { word: "has", base: "have" }, { word: "a", base: "a" }, { word: "good", base: "good" }, { word: "taste", base: "taste" }] }
+      - { target: "Taste it.", ipa: "teɪst ɪt", bases: [{ word: "Taste", base: "taste" }, { word: "it", base: "it" }] }
+  - id: "en-1660"
+    target: "spicy"
+    ipa: "ˈspaɪsi"
+    pos: "adj"
+    tags: ["taste"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This curry is spicy.", ipa: "ðɪs ˈkʌɹi ɪz ˈspaɪsi", bases: [{ word: "This", base: "this" }, { word: "curry", base: "curry" }, { word: "is", base: "be" }, { word: "spicy", base: "spicy" }] }
+      - { target: "Not too spicy.", ipa: "nɒt tuː ˈspaɪsi", bases: [{ word: "Not", base: "not" }, { word: "too", base: "too" }, { word: "spicy", base: "spicy" }] }
+  - id: "en-1661"
+    target: "sour"
+    ipa: "ˈsaʊə"
+    pos: "adj"
+    tags: ["taste"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This lemon is sour.", ipa: "ðɪs ˈlɛmən ɪz ˈsaʊə", bases: [{ word: "This", base: "this" }, { word: "lemon", base: "lemon" }, { word: "is", base: "be" }, { word: "sour", base: "sour" }] }
+      - { target: "Sour and sweet.", ipa: "ˈsaʊə ənd swiːt", bases: [{ word: "Sour", base: "sour" }, { word: "and", base: "and" }, { word: "sweet", base: "sweet" }] }
+  - id: "en-1662"
+    target: "bitter"
+    ipa: "ˈbɪtə"
+    pos: "adj"
+    tags: ["taste"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This medicine is bitter.", ipa: "ðɪs ˈmɛdɪsɪn ɪz ˈbɪtə", bases: [{ word: "This", base: "this" }, { word: "medicine", base: "medicine" }, { word: "is", base: "be" }, { word: "bitter", base: "bitter" }] }
+      - { target: "Neem is bitter.", ipa: "niːm ɪz ˈbɪtə", bases: [{ word: "Neem", base: "neem" }, { word: "is", base: "be" }, { word: "bitter", base: "bitter" }] }
+  - id: "en-1663"
+    target: "salty"
+    ipa: "ˈsɒlti"
+    pos: "adj"
+    tags: ["taste"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This dal is salty.", ipa: "ðɪs dɑːl ɪz ˈsɒlti", bases: [{ word: "This", base: "this" }, { word: "dal", base: "dal" }, { word: "is", base: "be" }, { word: "salty", base: "salty" }] }
+      - { target: "Too salty.", ipa: "tuː ˈsɒlti", bases: [{ word: "Too", base: "too" }, { word: "salty", base: "salty" }] }
+  - id: "en-1664"
+    target: "ripe"
+    ipa: "ɹaɪp"
+    pos: "adj"
+    tags: ["ripeness"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This mango is ripe.", ipa: "ðɪs ˈmæŋɡəʊ ɪz ɹaɪp", bases: [{ word: "This", base: "this" }, { word: "mango", base: "mango" }, { word: "is", base: "be" }, { word: "ripe", base: "ripe" }] }
+      - { target: "Ripe banana is sweet.", ipa: "ɹaɪp bəˈnɑːnə ɪz swiːt", bases: [{ word: "Ripe", base: "ripe" }, { word: "banana", base: "banana" }, { word: "is", base: "be" }, { word: "sweet", base: "sweet" }] }
