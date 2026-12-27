@@ -29,6 +29,7 @@ import '../core/models/script_guide.dart';
 import '../core/models/sound_contrasts.dart';
 import '../core/notes/note_rotation.dart';
 import '../core/numbers/number_practice.dart';
+import '../core/scheduling/lesson_rules.dart';
 import '../core/scheduling/picture_choice.dart';
 import '../core/scheduling/placed_review.dart';
 import '../core/scheduling/placement_withdrawal.dart' show momentOf;
@@ -381,6 +382,10 @@ class AppState extends ChangeNotifier {
     final modes = _modes(ignorePauses: true);
     final leeches = progress.leechEffects;
     final profile = currentProfile;
+    final asked = _askedByLog(<String>{
+      for (final language in languages)
+        if (profile.learns(language.code)) language.code,
+    });
     final result = <HomeWidgetLanguageDue>[];
     for (final language in languages) {
       if (!profile.learns(language.code)) continue;
@@ -389,6 +394,7 @@ class AppState extends ChangeNotifier {
         days: 2,
         counts: (key) =>
             languageOfId(key.cardId) == language.code &&
+            asked(key) &&
             modes.contains(key.mode) &&
             !leeches.isSetAside(key),
       );
@@ -3256,8 +3262,46 @@ class AppState extends ChangeNotifier {
         ...skill.modes,
   };
 
+  /// Whether lessons ask a card a mode: its language's switches and, for a
+  /// letter deck, how well its letters are known ([LessonRules]). With
+  /// [studying], a learner chose the cards, so a letter deck the course
+  /// leaves out is asked all the same. Each deck's rules are read once.
+  bool Function(Card card, DrillMode mode) _lessonsAsk({
+    bool studying = false,
+  }) {
+    final decks = <String, bool Function(DrillMode mode)>{};
+    return (card, mode) => decks.putIfAbsent(card.deckId, () {
+      final entry = deckOf(card);
+      if (entry == null) return (_) => true;
+      final rules = lessonRulesOf(entry.language.code);
+      final letters = letterScriptOf(entry);
+      return (mode) => rules.allows(mode, letters: letters, studying: studying);
+    })(mode);
+  }
+
+  /// Whether lessons ask a pair of one of [languages], whose units are not
+  /// loaded: only the log says whether its card is a letter one.
+  bool Function(ProgressKey key) _askedByLog(Set<String> languages) {
+    final letters = <String>{
+      for (final event in progress.log)
+        if (languages.contains(languageOfId(event.cardId)) &&
+            progress.skills.isScriptDeck(event.deckId))
+          event.cardId,
+    };
+    final rules = <String, LessonRules>{
+      for (final code in languages) code: lessonRulesOf(code),
+    };
+    return (key) =>
+        rules[languageOfId(key.cardId)]?.allowsSome(
+          key.mode,
+          letters: letters.contains(key.cardId),
+        ) ??
+        false;
+  }
+
   /// Whether a pair counts as due, as Today counts it: in the decks the
-  /// profile learns, in the skills switched on, and not set aside.
+  /// profile learns, in the skills switched on and lessons ask, and not set
+  /// aside.
   ///
   /// A language the catalog has not read (one language at a time, ADR-0062)
   /// counts by the log: a pair of a language the profile learns that is on
@@ -3267,19 +3311,26 @@ class AppState extends ChangeNotifier {
   /// languages ([onlyShown] false) reads this; the shown language is loaded.
   bool Function(ProgressKey key) _countsAsDue({bool onlyShown = true}) {
     final modes = _modes(ignorePauses: true);
-    final learned = <String>{
-      for (final entry
-          in onlyShown ? profileDecks : _learnedDecks(onlyShown: false))
-        for (final card in entry.cards) card.id,
-    };
+    final learned = <String, Card>{};
+    for (final entry
+        in onlyShown ? profileDecks : _learnedDecks(onlyShown: false)) {
+      for (final card in entry.cards) {
+        learned.putIfAbsent(card.id, () => card);
+      }
+    }
+    final asks = _lessonsAsk();
     final byLog = onlyShown ? const <String>{} : _learnedUnloadedLanguages();
+    final logged = byLog.isEmpty ? null : _askedByLog(byLog);
     final leeches = progress.leechEffects;
-    return (key) =>
-        (learned.contains(key.cardId) ||
-            (byLog.isNotEmpty && byLog.contains(languageOfId(key.cardId)))) &&
-        modes.contains(key.mode) &&
-        !leeches.isSetAside(key) &&
-        !_restsAsPlaced(key);
+    return (key) {
+      final card = learned[key.cardId];
+      return (card != null
+              ? asks(card, key.mode)
+              : logged?.call(key) ?? false) &&
+          modes.contains(key.mode) &&
+          !leeches.isSetAside(key) &&
+          !_restsAsPlaced(key);
+    };
   }
 
   /// The languages the profile learns that are on the phone and whose units
@@ -3303,12 +3354,14 @@ class AppState extends ChangeNotifier {
   /// [dueForecast] counts, so the two agree.
   bool hasDueInLog(String language) {
     final modes = _modes(ignorePauses: true);
+    final asked = _askedByLog(<String>{language});
     final leeches = progress.leechEffects;
     final due = progress.dueByDay(
       now(),
       days: 1,
       counts: (key) =>
           languageOfId(key.cardId) == language &&
+          asked(key) &&
           modes.contains(key.mode) &&
           !leeches.isSetAside(key) &&
           !_restsAsPlaced(key),
@@ -4006,6 +4059,7 @@ class AppState extends ChangeNotifier {
       },
     );
     final leeches = progress.leechEffects;
+    final asks = _lessonsAsk(studying: ids != null || request.cardIds != null);
     final fromToday =
         ids == null &&
         request.cardIds == null &&
@@ -4038,7 +4092,8 @@ class AppState extends ChangeNotifier {
       newCardLimit: newCardLimit,
       isSetAside: (card, mode) =>
           leeches.isSetAside((cardId: card.id, mode: mode)) ||
-          split.leavesOut(scope, card, mode),
+          split.leavesOut(scope, card, mode) ||
+          !asks(card, mode),
       reviseAll: request.revise,
       // A session of new cards only offers a card's new pair even while
       // another of its pairs is due, so a deck with reviews due is not
@@ -4395,7 +4450,12 @@ class AppState extends ChangeNotifier {
       course.removeWhere(
         (e) =>
             path.alphabet.contains(e.id) &&
-            !learnsScriptOf(e.language, alphabet: alphabet, scripts: scripts),
+            (!learnsScriptOf(
+                  e.language,
+                  alphabet: alphabet,
+                  scripts: scripts,
+                ) ||
+                _knowsLettersOf(e.language)),
       );
     }
     final byId = <String, DeckEntry>{for (final e in course) e.id: e};
@@ -4411,9 +4471,20 @@ class AppState extends ChangeNotifier {
   }
 
   /// Whether [entry] needs an alphabet the learner is not learning: its
-  /// course leaves it out (#47). It can still be opened and studied.
+  /// course leaves it out (#47), as it does a letter deck of a script whose
+  /// letters they know. It can still be opened and studied.
   bool leavesOut(DeckEntry entry) =>
-      needsAlphabet(entry) && !learnsScriptOf(entry.language);
+      needsAlphabet(entry) &&
+      (!learnsScriptOf(entry.language) || _knowsLettersOf(entry.language));
+
+  /// Whether the learner reads and writes [language]'s letters well.
+  bool _knowsLettersOf(LanguageInfo language) =>
+      lessonRulesOf(language.code).knowsLetters(language.script);
+
+  /// The script whose letters [entry] teaches, where it is one of its
+  /// course's letter decks; null for any other deck.
+  String? letterScriptOf(DeckEntry entry) =>
+      needsAlphabet(entry) ? entry.language.script : null;
 
   /// The script [code]'s course starts with: the one most of its decks use.
   String primaryScript(String code) {
@@ -4561,7 +4632,14 @@ class AppState extends ChangeNotifier {
   /// be learned to be read (owner, 2026-10-20). A language written in one
   /// script and learned without it shows none, as before.
   List<String> _shownScripts(LanguageInfo language, {Set<String>? scripts}) {
-    final learned = learnedScripts(language, scripts: scripts);
+    var learned = learnedScripts(language, scripts: scripts);
+    if (scripts == null) {
+      // Cards are shown in the scripts whose Read is on, where any is.
+      final read = <String>[
+        ...learned.where(lessonRulesOf(language.code).readsIn),
+      ];
+      if (read.isNotEmpty) learned = read;
+    }
     final all = _courseScripts(language);
     if (learned.isNotEmpty || all.length < 2) return learned;
     final read = scriptsReadKnown;
@@ -5613,6 +5691,10 @@ class AppState extends ChangeNotifier {
     final entry = deckOf(card);
     if (entry == null) return const <DrillMode>{};
     final language = entry.language;
+    final rules = lessonRulesOf(language.code);
+    final letters = letterScriptOf(entry);
+    // A letter deck the course leaves out is still studied from its page.
+    final studying = letters != null && leavesOut(entry);
     return <DrillMode>{
       for (final mode in card.modesIn(
         ttsAvailable:
@@ -5624,7 +5706,8 @@ class AppState extends ChangeNotifier {
         siblings: siblingsOf(card),
       ))
         if (modes.contains(mode) &&
-            !leeches.isSetAside((cardId: card.id, mode: mode)))
+            !leeches.isSetAside((cardId: card.id, mode: mode)) &&
+            rules.allows(mode, letters: letters, studying: studying))
           mode,
     };
   }

@@ -2,7 +2,9 @@ import '../core/models/card.dart';
 import '../core/models/drill_mode.dart';
 import '../core/placement/placement_check.dart';
 import '../core/scheduling/ask.dart';
+import '../core/scheduling/lesson_rules.dart';
 import 'app_state.dart';
+import 'language_skills.dart';
 import 'placement.dart';
 import 'placement_plan.dart';
 import 'skill.dart';
@@ -28,7 +30,8 @@ extension PlacementCredit on AppState {
   ///   for the decks it placed, those of its letters and composites, and no
   ///   Write.
   /// - The cards of the other decks in [placed] get a review in each skill
-  ///   the learner has switched on.
+  ///   the learner has switched on, in Settings and for the language
+  ///   ([LessonRules]).
   ///
   /// With [only], the word decks are credited in those modes alone (Find
   /// my level credits each skill up to its own placed level); the script
@@ -84,6 +87,7 @@ extension PlacementCredit on AppState {
         if (!skill.hasSwitch || settings.isEnabled(skill)) ...skill.modes,
     };
     final speaks = settings.isEnabled(Skill.speaking);
+    final rules = lessonRulesOf(code);
     for (final id in placed) {
       final entry = deckById(id);
       if (entry == null || entry.language.code != code) continue;
@@ -94,7 +98,9 @@ extension PlacementCredit on AppState {
           speechAvailable: speaks,
           siblings: siblingsOf(card),
         )) {
-          if (on.contains(mode) && (only?.contains(mode) ?? true)) {
+          if (on.contains(mode) &&
+              rules.allows(mode) &&
+              (only?.contains(mode) ?? true)) {
             want(card, id, mode, null);
           }
         }

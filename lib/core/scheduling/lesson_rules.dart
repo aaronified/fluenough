@@ -42,21 +42,23 @@ class LessonRules {
   /// The scripts whose letters are written well.
   final Set<String> writeKnown;
 
-  bool _readOn(String script) => !switchedOff.contains('read:$script');
+  /// Whether Read is on for [script].
+  bool readsIn(String script) => !switchedOff.contains('read:$script');
 
-  bool _writeOn(String script) =>
+  /// Whether Write is on for [script]; never for a language not typed.
+  bool writesIn(String script) =>
       typed && !switchedOff.contains('write:$script');
 
   /// Whether seen words and passages are asked: Read is practised in a
   /// script.
-  bool get read => scripts.isEmpty || scripts.any(_readOn);
+  bool get read => scripts.isEmpty || scripts.any(readsIn);
 
   /// Whether written words are asked: Write is practised in a script, or the
   /// language has no Write to switch.
-  bool get write => !typed || scripts.isEmpty || scripts.any(_writeOn);
+  bool get write => !typed || scripts.isEmpty || scripts.any(writesIn);
 
   /// Whether lessons practise [script], by reading or writing it.
-  bool practises(String script) => _readOn(script) || _writeOn(script);
+  bool practises(String script) => readsIn(script) || writesIn(script);
 
   /// Whether nothing of [script]'s letters is left to learn.
   bool knowsLetters(String script) =>
