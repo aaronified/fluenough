@@ -167,7 +167,7 @@ B1, in teaching order, those not yet written shown as "Coming". The list
 below is written from `decks/index.json` each time the decks change.
 
 <!-- languages:start -->
-**91 languages**
+**92 languages**
 
 | Language | Family | Subfamily | Scripts | Level reached |
 |---|---|---|---|---|
@@ -191,6 +191,7 @@ below is written from `decks/index.json` each time the decks change.
 | Dogri | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Dutch | Indo-European | Germanic | Latin | B1 |
 | Egyptian | Afro-Asiatic | Egyptian | Egyptian hieroglyphs | in progress |
+| English | Indo-European | Germanic | Latin | A1 |
 | Esperanto | Constructed | Romance | Latin | B1 |
 | Filipino | Austronesian | Malayo-Polynesian | Latin | B1 |
 | Finnish | Uralic | Finnic | Latin | B1 |
