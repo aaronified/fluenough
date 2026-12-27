@@ -1,0 +1,320 @@
+# English words for the parts of the body: the head and face, the limbs, the
+# organs and bones. Each word has its Received Pronunciation IPA from the English
+# Wiktionary entry, checked against the sense taught.
+schema: 1
+id: "en-body"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "body"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-2101"
+    target: "body"
+    ipa: "ˈbɒdi"
+    pos: "noun"
+    tags: ["whole"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My body is strong.", ipa: "maɪ ˈbɒdi ɪz stɹɒŋ", bases: [{ word: "My", base: "my" }, { word: "body", base: "body" }, { word: "is", base: "be" }, { word: "strong", base: "strong" }] }
+      - { target: "Wash your body.", ipa: "wɒʃ jɔː ˈbɒdi", bases: [{ word: "Wash", base: "wash" }, { word: "your", base: "you" }, { word: "body", base: "body" }] }
+  - id: "en-2102"
+    target: "head"
+    ipa: "hɛd"
+    pos: "noun"
+    tags: ["head"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My head is hot.", ipa: "maɪ hɛd ɪz hɒt", bases: [{ word: "My", base: "my" }, { word: "head", base: "head" }, { word: "is", base: "be" }, { word: "hot", base: "hot" }] }
+      - { target: "Touch your head.", ipa: "tʌtʃ jɔː hɛd", bases: [{ word: "Touch", base: "touch" }, { word: "your", base: "you" }, { word: "head", base: "head" }] }
+  - id: "en-2103"
+    target: "hair"
+    ipa: "ˈhɛə"
+    pos: "noun"
+    tags: ["head"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My hair is long.", ipa: "maɪ ˈhɛə ɪz lɒŋ", bases: [{ word: "My", base: "my" }, { word: "hair", base: "hair" }, { word: "is", base: "be" }, { word: "long", base: "long" }] }
+      - { target: "Black hair.", ipa: "blæk ˈhɛə", bases: [{ word: "Black", base: "black" }, { word: "hair", base: "hair" }] }
+  - id: "en-2104"
+    target: "face"
+    ipa: "feɪs"
+    pos: "noun"
+    tags: ["face"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Wash your face.", ipa: "wɒʃ jɔː feɪs", bases: [{ word: "Wash", base: "wash" }, { word: "your", base: "you" }, { word: "face", base: "face" }] }
+      - { target: "A happy face.", ipa: "ə ˈhæpi feɪs", bases: [{ word: "A", base: "a" }, { word: "happy", base: "happy" }, { word: "face", base: "face" }] }
+  - id: "en-2105"
+    target: "eye"
+    ipa: "aɪ"
+    pos: "noun"
+    tags: ["face"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I see with my eyes.", ipa: "aɪ siː wɪð maɪ aɪz", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "with", base: "with" }, { word: "my", base: "my" }, { word: "eyes", base: "eye" }] }
+      - { target: "This eye is small.", ipa: "ðɪs aɪ ɪz smɔːl", bases: [{ word: "This", base: "this" }, { word: "eye", base: "eye" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+  - id: "en-2106"
+    target: "ear"
+    ipa: "ɪə"
+    pos: "noun"
+    tags: ["face"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I hear with my ear.", ipa: "aɪ ˈhɪə wɪð maɪ ɪə", bases: [{ word: "I", base: "I" }, { word: "hear", base: "hear" }, { word: "with", base: "with" }, { word: "my", base: "my" }, { word: "ear", base: "ear" }] }
+      - { target: "Touch your ear.", ipa: "tʌtʃ jɔː ɪə", bases: [{ word: "Touch", base: "touch" }, { word: "your", base: "you" }, { word: "ear", base: "ear" }] }
+  - id: "en-2107"
+    target: "nose"
+    ipa: "nəʊz"
+    pos: "noun"
+    tags: ["face"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Smell with your nose.", ipa: "smɛl wɪð jɔː nəʊz", bases: [{ word: "Smell", base: "smell" }, { word: "with", base: "with" }, { word: "your", base: "you" }, { word: "nose", base: "nose" }] }
+      - { target: "This nose is small.", ipa: "ðɪs nəʊz ɪz smɔːl", bases: [{ word: "This", base: "this" }, { word: "nose", base: "nose" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+  - id: "en-2108"
+    target: "mouth"
+    ipa: "maʊθ"
+    pos: "noun"
+    tags: ["face"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Open your mouth.", ipa: "ˈəʊpən jɔː maʊθ", bases: [{ word: "Open", base: "open" }, { word: "your", base: "you" }, { word: "mouth", base: "mouth" }] }
+      - { target: "Wash your mouth.", ipa: "wɒʃ jɔː maʊθ", bases: [{ word: "Wash", base: "wash" }, { word: "your", base: "you" }, { word: "mouth", base: "mouth" }] }
+  - id: "en-2109"
+    target: "tooth"
+    ipa: "tuːθ"
+    pos: "noun"
+    tags: ["face"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have two teeth.", ipa: "aɪ hæv tuː ˈtiːθ", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "two", base: "two" }, { word: "teeth", base: "tooth" }] }
+      - { target: "This tooth is white.", ipa: "ðɪs tuːθ ɪz waɪt", bases: [{ word: "This", base: "this" }, { word: "tooth", base: "tooth" }, { word: "is", base: "be" }, { word: "white", base: "white" }] }
+  - id: "en-2110"
+    target: "tongue"
+    ipa: "tʌŋ"
+    pos: "noun"
+    tags: ["face"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Show your tongue.", ipa: "ʃəʊ jɔː tʌŋ", bases: [{ word: "Show", base: "show" }, { word: "your", base: "you" }, { word: "tongue", base: "tongue" }] }
+      - { target: "This tongue is red.", ipa: "ðɪs tʌŋ ɪz ɹɛd", bases: [{ word: "This", base: "this" }, { word: "tongue", base: "tongue" }, { word: "is", base: "be" }, { word: "red", base: "red" }] }
+  - id: "en-2111"
+    target: "lip"
+    ipa: "lɪp"
+    pos: "noun"
+    tags: ["face"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Touch your lip.", ipa: "tʌtʃ jɔː lɪp", bases: [{ word: "Touch", base: "touch" }, { word: "your", base: "you" }, { word: "lip", base: "lip" }] }
+      - { target: "My lip is red.", ipa: "maɪ lɪp ɪz ɹɛd", bases: [{ word: "My", base: "my" }, { word: "lip", base: "lip" }, { word: "is", base: "be" }, { word: "red", base: "red" }] }
+  - id: "en-2112"
+    target: "neck"
+    ipa: "ˈnɛk"
+    pos: "noun"
+    tags: ["body"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My neck is long.", ipa: "maɪ ˈnɛk ɪz lɒŋ", bases: [{ word: "My", base: "my" }, { word: "neck", base: "neck" }, { word: "is", base: "be" }, { word: "long", base: "long" }] }
+      - { target: "Touch your neck.", ipa: "tʌtʃ jɔː ˈnɛk", bases: [{ word: "Touch", base: "touch" }, { word: "your", base: "you" }, { word: "neck", base: "neck" }] }
+  - id: "en-2113"
+    target: "shoulder"
+    ipa: "ˈʃəʊldə"
+    pos: "noun"
+    tags: ["body"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Touch your shoulder.", ipa: "tʌtʃ jɔː ˈʃəʊldə", bases: [{ word: "Touch", base: "touch" }, { word: "your", base: "you" }, { word: "shoulder", base: "shoulder" }] }
+      - { target: "My shoulder is big.", ipa: "maɪ ˈʃəʊldə ɪz bɪɡ", bases: [{ word: "My", base: "my" }, { word: "shoulder", base: "shoulder" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2114"
+    target: "arm"
+    ipa: "ɑːm"
+    pos: "noun"
+    tags: ["limb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Lift your arm.", ipa: "lɪft jɔː ɑːm", bases: [{ word: "Lift", base: "lift" }, { word: "your", base: "you" }, { word: "arm", base: "arm" }] }
+      - { target: "My arm is long.", ipa: "maɪ ɑːm ɪz lɒŋ", bases: [{ word: "My", base: "my" }, { word: "arm", base: "arm" }, { word: "is", base: "be" }, { word: "long", base: "long" }] }
+  - id: "en-2115"
+    target: "hand"
+    ipa: "hænd"
+    pos: "noun"
+    tags: ["limb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Wash your hands.", ipa: "wɒʃ jɔː hændz", bases: [{ word: "Wash", base: "wash" }, { word: "your", base: "you" }, { word: "hands", base: "hand" }] }
+      - { target: "Give your hand.", ipa: "ˈɡɪv jɔː hænd", bases: [{ word: "Give", base: "give" }, { word: "your", base: "you" }, { word: "hand", base: "hand" }] }
+  - id: "en-2116"
+    target: "finger"
+    ipa: "ˈfɪŋɡə"
+    pos: "noun"
+    tags: ["limb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Five fingers.", ipa: "faɪv ˈfɪŋɡəz", bases: [{ word: "Five", base: "five" }, { word: "fingers", base: "finger" }] }
+      - { target: "This finger is small.", ipa: "ðɪs ˈfɪŋɡə ɪz smɔːl", bases: [{ word: "This", base: "this" }, { word: "finger", base: "finger" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+  - id: "en-2117"
+    target: "thumb"
+    ipa: "θʌm"
+    pos: "noun"
+    tags: ["limb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My thumb is big.", ipa: "maɪ θʌm ɪz bɪɡ", bases: [{ word: "My", base: "my" }, { word: "thumb", base: "thumb" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "Thumb up.", ipa: "θʌm ʌp", bases: [{ word: "Thumb", base: "thumb" }, { word: "up", base: "up" }] }
+  - id: "en-2118"
+    target: "nail"
+    ipa: "neɪl"
+    pos: "noun"
+    tags: ["limb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Cut your nails.", ipa: "kʌt jɔː neɪlz", bases: [{ word: "Cut", base: "cut" }, { word: "your", base: "you" }, { word: "nails", base: "nail" }] }
+      - { target: "This nail is long.", ipa: "ðɪs neɪl ɪz lɒŋ", bases: [{ word: "This", base: "this" }, { word: "nail", base: "nail" }, { word: "is", base: "be" }, { word: "long", base: "long" }] }
+  - id: "en-2119"
+    target: "chest"
+    ipa: "tʃɛst"
+    pos: "noun"
+    tags: ["body"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Touch your chest.", ipa: "tʌtʃ jɔː tʃɛst", bases: [{ word: "Touch", base: "touch" }, { word: "your", base: "you" }, { word: "chest", base: "chest" }] }
+      - { target: "This chest is wide.", ipa: "ðɪs tʃɛst ɪz waɪd", bases: [{ word: "This", base: "this" }, { word: "chest", base: "chest" }, { word: "is", base: "be" }, { word: "wide", base: "wide" }] }
+  - id: "en-2120"
+    target: "stomach"
+    ipa: "ˈstʌmək"
+    pos: "noun"
+    tags: ["body"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My stomach is empty.", ipa: "maɪ ˈstʌmək ɪz ˈɛmpti", bases: [{ word: "My", base: "my" }, { word: "stomach", base: "stomach" }, { word: "is", base: "be" }, { word: "empty", base: "empty" }] }
+      - { target: "Touch your stomach.", ipa: "tʌtʃ jɔː ˈstʌmək", bases: [{ word: "Touch", base: "touch" }, { word: "your", base: "you" }, { word: "stomach", base: "stomach" }] }
+  - id: "en-2121"
+    target: "waist"
+    ipa: "weɪst"
+    pos: "noun"
+    tags: ["body"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Hands on your waist.", ipa: "hændz ɒn jɔː weɪst", bases: [{ word: "Hands", base: "hand" }, { word: "on", base: "on" }, { word: "your", base: "you" }, { word: "waist", base: "waist" }] }
+      - { target: "My waist is small.", ipa: "maɪ weɪst ɪz smɔːl", bases: [{ word: "My", base: "my" }, { word: "waist", base: "waist" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+  - id: "en-2122"
+    target: "leg"
+    ipa: "lɛɡ"
+    pos: "noun"
+    tags: ["limb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My leg is long.", ipa: "maɪ lɛɡ ɪz lɒŋ", bases: [{ word: "My", base: "my" }, { word: "leg", base: "leg" }, { word: "is", base: "be" }, { word: "long", base: "long" }] }
+      - { target: "Touch your leg.", ipa: "tʌtʃ jɔː lɛɡ", bases: [{ word: "Touch", base: "touch" }, { word: "your", base: "you" }, { word: "leg", base: "leg" }] }
+  - id: "en-2123"
+    target: "knee"
+    ipa: "niː"
+    pos: "noun"
+    tags: ["limb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Touch your knee.", ipa: "tʌtʃ jɔː niː", bases: [{ word: "Touch", base: "touch" }, { word: "your", base: "you" }, { word: "knee", base: "knee" }] }
+      - { target: "This knee is big.", ipa: "ðɪs niː ɪz bɪɡ", bases: [{ word: "This", base: "this" }, { word: "knee", base: "knee" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2124"
+    target: "foot"
+    ipa: "fʊt"
+    pos: "noun"
+    tags: ["limb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My foot is small.", ipa: "maɪ fʊt ɪz smɔːl", bases: [{ word: "My", base: "my" }, { word: "foot", base: "foot" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+      - { target: "Wash your foot.", ipa: "wɒʃ jɔː fʊt", bases: [{ word: "Wash", base: "wash" }, { word: "your", base: "you" }, { word: "foot", base: "foot" }] }
+  - id: "en-2125"
+    target: "skin"
+    ipa: "skɪn"
+    pos: "noun"
+    tags: ["body"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My skin is dry.", ipa: "maɪ skɪn ɪz ˈdɹaɪ", bases: [{ word: "My", base: "my" }, { word: "skin", base: "skin" }, { word: "is", base: "be" }, { word: "dry", base: "dry" }] }
+      - { target: "Clean skin.", ipa: "kliːn skɪn", bases: [{ word: "Clean", base: "clean" }, { word: "skin", base: "skin" }] }
+  - id: "en-2126"
+    target: "heart"
+    ipa: "hɑːt"
+    pos: "noun"
+    tags: ["organ"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My heart is strong.", ipa: "maɪ hɑːt ɪz stɹɒŋ", bases: [{ word: "My", base: "my" }, { word: "heart", base: "heart" }, { word: "is", base: "be" }, { word: "strong", base: "strong" }] }
+      - { target: "Touch your heart.", ipa: "tʌtʃ jɔː hɑːt", bases: [{ word: "Touch", base: "touch" }, { word: "your", base: "you" }, { word: "heart", base: "heart" }] }
+  - id: "en-2127"
+    target: "blood"
+    ipa: "blʌd"
+    pos: "noun"
+    tags: ["organ"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Blood is red.", ipa: "blʌd ɪz ɹɛd", bases: [{ word: "Blood", base: "blood" }, { word: "is", base: "be" }, { word: "red", base: "red" }] }
+      - { target: "I see blood.", ipa: "aɪ siː blʌd", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "blood", base: "blood" }] }
+  - id: "en-2128"
+    target: "bone"
+    ipa: "bəʊn"
+    pos: "noun"
+    tags: ["organ"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have a bone.", ipa: "aɪ hæv ə bəʊn", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "bone", base: "bone" }] }
+      - { target: "This bone is big.", ipa: "ðɪs bəʊn ɪz bɪɡ", bases: [{ word: "This", base: "this" }, { word: "bone", base: "bone" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
