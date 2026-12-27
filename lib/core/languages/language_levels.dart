@@ -199,21 +199,26 @@ class LanguageStanding {
   /// scripts, only [scripts]' Read and Write are practised (null: all).
   /// [known] (skills read through another language, the Latin letters among
   /// them where the learner reads them) are known where nothing was said of
-  /// them. Where that leaves nothing to
+  /// them. The [locked] skills are known too, and never practised, though a
+  /// level already said of one is left as it is. Where that leaves nothing to
   /// practise, the chosen skills are practised from "I get by".
   LanguageStanding learning({
     required Iterable<SkillKey> shape,
     Set<String>? scripts,
     Set<SkillKey> known = const <SkillKey>{},
+    Set<SkillKey> locked = const <SkillKey>{},
   }) {
     bool chosen(SkillKey key) =>
-        !key.kind.isScript || scripts == null || scripts.contains(key.script);
+        !locked.contains(key) &&
+        (!key.kind.isScript || scripts == null || scripts.contains(key.script));
     final next = Map<SkillKey, int>.of(levels);
     final kept = <SkillKey>{};
     for (final key in shape) {
       final level = next.putIfAbsent(
         key,
-        () => known.contains(key) ? SkillLevel.well : SkillLevel.notYet,
+        () => known.contains(key) || locked.contains(key)
+            ? SkillLevel.well
+            : SkillLevel.notYet,
       );
       if (chosen(key) && level < SkillLevel.well) kept.add(key);
     }
@@ -238,6 +243,18 @@ class LanguageStanding {
 
   /// This standing with no lessons: the levels stay.
   LanguageStanding stopped() => LanguageStanding(levels: levels);
+
+  /// This standing as it is shown where [skills] are locked: each known well
+  /// and not practised. Only what is shown: what was said of them is kept.
+  LanguageStanding knowing(Set<SkillKey> skills) => skills.isEmpty
+      ? this
+      : LanguageStanding(
+          levels: <SkillKey, int>{
+            ...levels,
+            for (final key in skills) key: SkillLevel.well,
+          },
+          practised: practised.difference(skills),
+        );
 
   /// This standing with [key] at [level], the practice unchanged.
   LanguageStanding withLevel(
@@ -268,6 +285,27 @@ class LanguageStanding {
   Map<String, int> toLevels() => <String, int>{
     for (final MapEntry(:key, :value) in levels.entries) key.id: value,
   };
+}
+
+/// [assumed] less what [said], levels by skill id, says is not known: a skill
+/// given a level below "I get by", and with it the one that rides with it, as
+/// Speak never goes further than Understand nor Write than Read. A skill
+/// never asked about stays known.
+LanguageSkills assumedLess(LanguageSkills assumed, Map<String, int> said) {
+  bool low(SkillKey key) =>
+      (said[key.id] ?? SkillLevel.getBy) < SkillLevel.getBy;
+  var left = assumed;
+  for (final key in assumed.held) {
+    final lead = switch (key.kind) {
+      SkillKind.speak => _hear,
+      SkillKind.write => SkillKey(SkillKind.read, key.script),
+      _ => null,
+    };
+    if (low(key) || (lead != null && low(lead))) {
+      left = left.withState(key, SkillState.leave);
+    }
+  }
+  return left;
 }
 
 /// The level a finished check found: [reached] word decks of the course's

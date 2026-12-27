@@ -37,9 +37,59 @@ extension LanguageSkillsOnState on AppState {
   List<String> _answered(SpokenLanguage language) =>
       language.scripts.isEmpty ? const <String>[''] : language.scripts;
 
-  /// Whether [script] of [language] (null: speaking and listening) is locked:
-  /// the app's own language in its own script, which is known (owner,
-  /// 2026-12-27).
+  /// The skills of [language] shown as known and not to be changed or taught:
+  /// the app's own language in its own script ([lockedSkills]), with the app
+  /// in [app] (setup's choice; null: the app's own). A track a course already
+  /// practises is not locked, so that it can still be changed or stopped
+  /// (wiki, Plan-English-Course).
+  Set<SkillKey> lockedKeys(SpokenLanguage language, {String? app}) {
+    final own = lockedSkills(language.code, app ?? appLanguageCode);
+    if (own.isEmpty) return own;
+    final practised = learningCodes.contains(language.code)
+        ? _savedSkills(language)
+        : LanguageSkills();
+    return <SkillKey>{
+      for (final track in skillPairs(skillShape(language)))
+        if (track.every(
+          (key) =>
+              own.contains(key) && practised.stateOf(key) != SkillState.learn,
+        ))
+          ...track,
+    };
+  }
+
+  /// The skills of [language] whose knob does not go to Skip, with the app in
+  /// [app]: the Read of English where it is learnt from another language, as
+  /// its cards have no reading for a learner who skips the alphabet (wiki,
+  /// Plan-English-Course). Write may be skipped: the alphabet stays while Read
+  /// is in lessons.
+  Set<SkillKey> noSkipKeys(SpokenLanguage language, {String? app}) =>
+      language.code == englishCode && !assumesEnglish(app ?? appLanguageCode)
+      ? <SkillKey>{const SkillKey(SkillKind.read, latinScript)}
+      : const <SkillKey>{};
+
+  /// The scripts a course of [language] starts with where [asked] are picked:
+  /// those, else its first, or for Japanese both, as kana and kanji are each
+  /// part of it. A [locked] script, the app's own, is never one of them.
+  Set<String> startingScripts(
+    SpokenLanguage language,
+    Set<String>? asked,
+    Set<SkillKey> locked,
+  ) {
+    final open = <String>[
+      for (final script in language.scripts)
+        if (!locked.contains(SkillKey(SkillKind.read, script))) script,
+    ];
+    final picked = <String>{
+      for (final script in asked ?? const <String>{})
+        if (!locked.contains(SkillKey(SkillKind.read, script))) script,
+    };
+    if (asked != null && (locked.isEmpty || picked.isNotEmpty)) return picked;
+    return (language.code == 'ja' ? open : open.take(1)).toSet();
+  }
+
+  /// Whether [script] of [language] (null: speaking and listening) is locked
+  /// on the setup's pills: the app's own language in its own script.
   bool isLocked(SpokenLanguage language, [String? script]) =>
       language.code == appLanguageCode &&
       (script == null || script == language.script);
@@ -49,10 +99,21 @@ extension LanguageSkillsOnState on AppState {
   bool isWhollyLocked(SpokenLanguage language) =>
       language.code == appLanguageCode && language.scripts.length < 2;
 
+  /// [language]'s skills as they are shown: what the learner said of them
+  /// ([_savedSkills]), with the locked ones ([lockedKeys]) known whatever
+  /// was said.
+  LanguageSkills skillsOf(SpokenLanguage language) {
+    var skills = _savedSkills(language);
+    for (final key in lockedKeys(language)) {
+      skills = skills.withState(key, SkillState.know);
+    }
+    return skills;
+  }
+
   /// What the learner said about [language]'s skills: what they set on the
   /// Languages page, else the older lists read as skills, so that nobody
   /// sees a change before they edit.
-  LanguageSkills skillsOf(SpokenLanguage language) {
+  LanguageSkills _savedSkills(SpokenLanguage language) {
     final code = language.code;
     final app = appLanguageCode;
     final stored = settings.languageSkillsOf(code);
@@ -208,8 +269,28 @@ extension LanguageSkillsOnState on AppState {
   /// Write is Learn; one with Speak or Hear known is spoken; Read known is
   /// a script read, which alone does not make the language spoken (#2429). A language with every skill Leave is back in the pool.
   void applySkills(SpokenLanguage language, LanguageSkills next) {
-    _keepLevels(language, next);
-    _applyLists(language, next);
+    final locked = lockedKeys(language);
+    var shown = next;
+    for (final key in locked) {
+      shown = shown.withState(key, SkillState.know);
+    }
+    _keepLevels(language, shown, locked);
+    _applyLists(language, shown, locked);
+  }
+
+  /// [levels] to be saved for [language], with what was already said of its
+  /// [locked] skills left as it was: what is shown of them is never written
+  /// over it.
+  Map<String, int> keepingLocked(
+    SpokenLanguage language,
+    Map<String, int> levels,
+    Set<SkillKey> locked,
+  ) {
+    final kept = settings.languageLevelsOf(language.code);
+    return <String, int>{
+      ...levels,
+      for (final key in locked) key.id: ?kept?[key.id],
+    };
   }
 
   /// The levels [next] says of [language], keeping one already kept that says
@@ -218,7 +299,11 @@ extension LanguageSkillsOnState on AppState {
   /// "Not yet". A language never listed and left out of everything stays
   /// unlisted, but not one assumed known ([assumedSkills]), which would read
   /// as known again.
-  void _keepLevels(SpokenLanguage language, LanguageSkills next) {
+  void _keepLevels(
+    SpokenLanguage language,
+    LanguageSkills next,
+    Set<SkillKey> locked,
+  ) {
     final code = language.code;
     final kept = settings.languageLevelsOf(code);
     if (kept == null &&
@@ -240,18 +325,27 @@ extension LanguageSkillsOnState on AppState {
       };
     }
 
-    settings.setLanguageLevels(code, <String, int>{
-      for (final key in skillShape(language)) key.id: level(key),
-    });
+    settings.setLanguageLevels(
+      code,
+      keepingLocked(language, <String, int>{
+        for (final key in skillShape(language)) key.id: level(key),
+      }, locked),
+    );
   }
 
   /// How well [language]'s skills are known and which of them lessons
-  /// practise. A language nothing was ever said of starts with the scripts
-  /// known from another language known here too (#2427).
-  LanguageStanding standingOf(SpokenLanguage language) {
+  /// practise, as they are shown with the app in [app] (setup's choice; null:
+  /// the app's own): the locked ones ([lockedKeys]) known whatever was said.
+  LanguageStanding standingOf(SpokenLanguage language, {String? app}) =>
+      savedStandingOf(language).knowing(lockedKeys(language, app: app));
+
+  /// What the learner said of [language], with nothing locked laid over it.
+  /// A language nothing was ever said of starts with the scripts known from
+  /// another language known here too (#2427).
+  LanguageStanding savedStandingOf(SpokenLanguage language) {
     final code = language.code;
     final shape = skillShape(language);
-    var skills = skillsOf(language);
+    var skills = _savedSkills(language);
     final levels = settings.languageLevelsOf(code);
     if (levels == null &&
         settings.languageSkillsOf(code) == null &&
@@ -278,8 +372,14 @@ extension LanguageSkillsOnState on AppState {
   /// Saves [standing] as what the learner says of [language]: its levels,
   /// its skills, and the older lists in step.
   void applyStanding(SpokenLanguage language, LanguageStanding standing) {
-    settings.setLanguageLevels(language.code, standing.toLevels());
-    _applyLists(language, standing.toSkills());
+    // Read before anything is written: it follows what is practised now.
+    final locked = lockedKeys(language);
+    final shown = standing.knowing(locked);
+    settings.setLanguageLevels(
+      language.code,
+      keepingLocked(language, shown.toLevels(), locked),
+    );
+    _applyLists(language, shown.toSkills(), locked);
   }
 
   /// The Read of [language]'s first script: what says whether it can explain
@@ -310,30 +410,30 @@ extension LanguageSkillsOnState on AppState {
 
   /// Starts lessons in [language]: what they practised before the learner
   /// stopped, else every skill not known well, its scripts' Read and Write
-  /// only for [scripts] (null: its first, or for Japanese both, as kana and
-  /// kanji are each part of it).
+  /// only for [scripts] ([startingScripts]). A locked skill ([lockedKeys])
+  /// is never practised.
   void learnLanguage(SpokenLanguage language, {Set<String>? scripts}) {
     final shape = skillShape(language);
     final standing = standingOf(language);
+    final locked = lockedKeys(language);
     final stopped = <SkillKey>[
       for (final key in shape)
         if (settings.stoppedSkillsOf(language.code).contains(key.id) &&
+            !locked.contains(key) &&
             standing.level(key) < SkillLevel.well &&
             (key.script == null || (scripts?.contains(key.script) ?? true)))
           key,
     ];
     settings.setStoppedSkills(language.code, null);
-    final written = language.code == 'ja'
-        ? language.scripts
-        : language.scripts.take(1);
     applyStanding(
       language,
       stopped.isNotEmpty
           ? standing.practising(stopped)
           : standing.learning(
               shape: shape,
-              scripts: scripts ?? written.toSet(),
+              scripts: startingScripts(language, scripts, locked),
               known: autoKnownKeysOf(language.code, shape),
+              locked: locked,
             ),
     );
   }
@@ -355,7 +455,7 @@ extension LanguageSkillsOnState on AppState {
     final code = language.code;
     settings.setStoppedSkills(code, null);
     settings.setLevelClash(code, null);
-    _applyLists(language, LanguageSkills());
+    _applyLists(language, LanguageSkills(), const <SkillKey>{});
     settings.setLanguageLevels(code, null);
     if (assumedSkills(code, appLanguageCode) == null) {
       settings.setLanguageSkills(code, null);
@@ -377,9 +477,21 @@ extension LanguageSkillsOnState on AppState {
   }
 
   /// Saves [next] as [language]'s skills and brings the older lists in step.
-  void _applyLists(SpokenLanguage language, LanguageSkills next) {
+  /// The [locked] skills keep what was stored of them, where anything was.
+  void _applyLists(
+    SpokenLanguage language,
+    LanguageSkills next,
+    Set<SkillKey> locked,
+  ) {
     final code = language.code;
-    settings.setLanguageSkills(code, next.toStored());
+    var stored = next;
+    if (settings.languageSkillsOf(code) case final saved?) {
+      final said = LanguageSkills.fromStored(saved);
+      for (final key in locked) {
+        stored = stored.withState(key, said.stateOf(key));
+      }
+    }
+    settings.setLanguageSkills(code, stored.toStored());
 
     // Learned.
     final learning = learningCodes;

@@ -123,7 +123,9 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
         continue;
       }
       if (kept == null && !state.listsLanguage(language)) continue;
-      saved.known[code] = state.standingOf(language).toLevels();
+      // What was said, not what is shown: a locked skill is laid over it
+      // where it is drawn, and never saved over it.
+      saved.known[code] = state.savedStandingOf(language).toLevels();
     }
     final usual = redo
         ? state.usualExplaining
@@ -361,8 +363,9 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
   }
 
   /// Settles what follows from the app language, on leaving step 1: it is
-  /// known at "I get by" until said otherwise, and lessons follow it unless
-  /// another language was chosen. Nothing is written for a tile only tried.
+  /// known well, and in English at "I get by" until said otherwise, and lessons
+  /// follow it unless another language was chosen. Nothing is written for a
+  /// tile only tried.
   void leaveApp() {
     final app = draft.app;
     if (app == null || app == draft.settledApp) return;
@@ -376,13 +379,22 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
       draft.autoKnown = null;
     }
     final language = _byCode[app];
+    // A course of the app's language in its one script has nothing to teach,
+    // unless it was learned before this setup.
+    if (app != englishCode &&
+        language != null &&
+        language.scripts.length < 2 &&
+        !before.learn.contains(app) &&
+        draft.learn.contains(app)) {
+      unlearn(app);
+    }
     final held = draft.known[app] ?? const <String, int>{};
     if (language != null &&
         !draft.learn.contains(app) &&
         !held.values.any((level) => level > SkillLevel.notYet)) {
       draft.known[app] = <String, int>{
         for (final key in _spokenAndFirstScript(language))
-          key.id: SkillLevel.getBy,
+          key.id: app == englishCode ? SkillLevel.getBy : SkillLevel.well,
         ...held,
       };
       draft.removed.remove(app);
@@ -403,7 +415,7 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     _changed();
   }
 
-  /// The skills a language known starts with: speaking, listening, and its
+  /// The skills the app's language starts with: speaking, listening, and its
   /// first script's reading and writing.
   List<SkillKey> _spokenAndFirstScript(SpokenLanguage language) {
     final script = language.scripts.firstOrNull;
@@ -674,29 +686,40 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
   /// would start it with.
   LanguageStanding courseStanding(SpokenLanguage language) {
     final code = language.code;
+    final added = !before.learn.contains(code);
+    final locked = lockedKeys(language);
     if (draft.skills[code] case final set?) {
-      return _standing(set.levels, set.practised);
+      final said = _standing(set.levels, set.practised);
+      // The app's language may have changed since this was set.
+      return added ? said.knowing(locked) : said;
     }
-    if (before.learn.contains(code)) return state.standingOf(language);
+    if (!added) return state.standingOf(language, app: appLanguageCode);
     final shape = state.skillShape(language);
     final base = knownStanding(language);
     final stopped = <SkillKey>[
       for (final key in shape)
         if (state.settings.stoppedSkillsOf(code).contains(key.id) &&
+            !locked.contains(key) &&
             base.level(key) < SkillLevel.well)
           key,
     ];
-    if (stopped.isNotEmpty) return base.practising(stopped);
-    final scripts =
-        draft.scripts[code]?.toSet() ??
-        (code == 'ja' ? language.scripts : language.scripts.take(1)).toSet();
+    if (stopped.isNotEmpty) return base.practising(stopped).knowing(locked);
+    final scripts = state.startingScripts(
+      language,
+      draft.scripts[code]?.toSet(),
+      locked,
+    );
     final app = appLanguageCode;
     final others = <String, LanguageSkills>{
-      // English where it is assumed, unless something was said of it here.
-      if (assumesEnglish(app)) englishCode: englishKnownByDefault(),
       for (final other in draft.known.keys)
         if (_byCode[other] != null && draft.known[other]!.isNotEmpty)
           other: knownStanding(_byCode[other]!).toSkills(),
+      // Over what was said of English: a skill never asked about stays known.
+      if (assumesEnglish(app))
+        englishCode: assumedLess(englishKnownByDefault(), <String, int>{
+          ...?state.settings.languageLevelsOf(englishCode),
+          ...?draft.known[englishCode],
+        }),
       // The app's language is known whatever is said of it.
       app: assumedSkills(app, app)!,
     }..remove(code);
@@ -704,8 +727,20 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
       scripts: <String>{for (final key in shape) ?key.script},
       others: others,
     ).keys.toSet();
-    return base.learning(shape: shape, scripts: scripts, known: known);
+    return base
+        .learning(shape: shape, scripts: scripts, known: known, locked: locked)
+        .knowing(locked);
   }
+
+  /// The skills of [language] shown as known and not to be changed, with the
+  /// app as setup has it.
+  Set<SkillKey> lockedKeys(SpokenLanguage language) =>
+      state.lockedKeys(language, app: appLanguageCode);
+
+  /// What is shown of [language] as one known: what is said of it, the locked
+  /// skills known whatever that is.
+  LanguageStanding shownKnown(SpokenLanguage language) =>
+      knownStanding(language).knowing(lockedKeys(language));
 
   void setCourseSkills(String code, LanguageStanding next) {
     draft.skills[code] = (
@@ -798,7 +833,7 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     final set = draft.skills[code];
     final language = _byCode[code];
     if (set == null || language == null || courseAdded(code)) return false;
-    final was = state.standingOf(language);
+    final was = state.standingOf(language, app: appLanguageCode);
     return _standing(set.levels, set.practised).changedFrom(was).isNotEmpty;
   }
 
@@ -1022,7 +1057,10 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     final use = explaining(code, offered);
     // What was said of a course learned, such as how well it is read.
     if (draft.known[code] case final levels? when levels.isNotEmpty) {
-      settings.setLanguageLevels(code, levels);
+      settings.setLanguageLevels(
+        code,
+        state.keepingLocked(language, levels, state.lockedKeys(language)),
+      );
     }
     if (draft.natives[code] case final own?) {
       settings.setCourseNative(code, own, offered: offered);

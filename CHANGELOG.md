@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- **Learn English from Hindi or Bengali.** With the app in Hindi or Bengali you can now learn English, starting with its alphabet, and in any app language but English your own is greyed out as known.
+- **Learn English from Hindi or Bengali.** With the app in Hindi or Bengali you can now learn English, starting with its alphabet, and the language your app is in is greyed out as already known unless it is English.
 
 ### Fixed
 

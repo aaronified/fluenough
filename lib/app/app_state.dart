@@ -4527,13 +4527,15 @@ class AppState extends ChangeNotifier {
       readers.putIfAbsent(script, () => <String>[]).add(parts.first);
     }
     // The Latin script is read through English (#926), where that is assumed,
-    // and the app's own script through the app's language.
+    // and the app's own script through the app's language: an older answer
+    // that it is not read counts only while a course of that language goes.
     final app = appLanguageCode;
     if (assumesEnglish(app)) {
       readers.putIfAbsent(latinScript, () => <String>[englishCode]);
     }
     if (interfaceScripts[app] case final script?
-        when settings.scriptsRead[app] != false) {
+        when settings.scriptsRead[app] != false ||
+            !learningCodes.contains(app)) {
       readers.putIfAbsent(script, () => <String>[app]);
     }
     return readers;

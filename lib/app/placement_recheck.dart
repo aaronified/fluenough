@@ -1,3 +1,4 @@
+import '../core/languages/language_levels.dart';
 import '../core/languages/language_skills.dart';
 import '../core/models/drill_mode.dart';
 import '../core/placement/placement_check.dart';
@@ -155,8 +156,9 @@ extension PlacementRecheck on AppState {
 
   /// The keys a script known from another language started as Know in
   /// [code] (`autoKnownFrom`), over [shape]'s scripts and the learner's other
-  /// languages, with the app's and, where it is assumed, English. Worked out at
-  /// run time, never stored (point 17.6).
+  /// languages, with the app's and, where it is assumed, English, less what was
+  /// said not to be known of it ([assumedLess]). Worked out at run time, never
+  /// stored (point 17.6).
   Set<SkillKey> autoKnownKeysOf(String code, List<SkillKey> shape) {
     final scripts = <String>{
       for (final key in shape)
@@ -164,14 +166,16 @@ extension PlacementRecheck on AppState {
     };
     final app = appLanguageCode;
     final others = <String, LanguageSkills>{
-      // English where it is assumed and nothing was said of it, which what is
-      // saved of it replaces.
-      if (assumesEnglish(app) && settings.languageLevelsOf(englishCode) == null)
-        englishCode: englishKnownByDefault(),
       for (final other in settings.languagesWithSkills)
         if (settings.languageSkillsOf(other) case final stored?
             when stored.isNotEmpty)
           other: LanguageSkills.fromStored(stored),
+      // Over what is saved of English: a skill never asked about stays known.
+      if (assumesEnglish(app))
+        englishCode: assumedLess(
+          englishKnownByDefault(),
+          settings.languageLevelsOf(englishCode) ?? const <String, int>{},
+        ),
       // The app's language is known whatever is saved of it.
       app: assumedSkills(app, app)!,
     }..remove(code);

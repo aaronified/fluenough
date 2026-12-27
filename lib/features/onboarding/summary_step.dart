@@ -198,10 +198,7 @@ class SummaryContent extends StatelessWidget {
       for (final code in said)
         if (views[code] case final view?) ...<Widget>[
           Text(own(code)),
-          Text(switch (levelsSummary(
-            l10n,
-            setup.knownStanding(view.language),
-          )) {
+          Text(switch (levelsSummary(l10n, setup.shownKnown(view.language))) {
             '' => l10n.settingsAppLanguage,
             final summary => summary,
           }, style: muted),
@@ -616,8 +613,10 @@ class _SkillsState extends State<_Skills> {
     final language = view.language;
     final shape = state.skillShape(language);
     final standing = setup.courseStanding(language);
+    final locked = setup.lockedKeys(language);
 
     void move(SkillKey key, int stop) {
+      if (locked.contains(key)) return;
       final next = standing.atStop(key, stop, shape: shape, course: true);
       final moved = next.changedFrom(standing);
       if (moved.isEmpty) return;
@@ -653,6 +652,8 @@ class _SkillsState extends State<_Skills> {
           course: true,
           language: view.nameIn(l10n),
           notation: language.isNotation,
+          locked: locked,
+          noSkip: state.noSkipKeys(language, app: setup.appLanguageCode),
           onSet: move,
         ),
       ],

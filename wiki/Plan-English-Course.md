@@ -206,6 +206,22 @@ offers English to learn with its alphabet units; saying "I read the Latin
 script" drops them; app in English, nothing changes; the Hindi learner sees
 the Hindi script guide.
 
+As built (decided in the app pull request, the owner can change any of them):
+
+- **The lock** is on the sliders (the language page and its sheet, and setup's
+  "Languages I know" and summary) and on setup's pills: speaking, listening and
+  the reading and writing of the app's own script are greyed at Know it. What
+  was already saved of those skills is shown as known and not written over.
+  With the app in English the sliders lock nothing.
+- **A course already going** in the language the app is changed to is left as
+  it is: the tracks it practises keep their lessons and can be changed. A track
+  locks once it is stopped.
+- **Read of English** does not go to Skip with the app in Hindi or Bengali.
+  Write does: the alphabet stays in lessons while Read is in them.
+- **English said not to be read** (below "I get by") takes the Latin script's
+  Read and Write out of what is assumed. A skill never asked about stays
+  assumed.
+
 ## Follow-ups
 
 - Narrow IPA: an `en` entry in `tools/phonetic_languages.yaml`, then

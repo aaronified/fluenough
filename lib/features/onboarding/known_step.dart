@@ -131,12 +131,14 @@ class _KnownCard extends StatelessWidget {
     final app = setup.appLanguageCode;
     final standing = setup.knownStanding(language);
     final shape = state.skillShape(language);
-    final summary = levelsSummary(l10n, standing);
+    final locked = setup.lockedKeys(language);
+    final summary = levelsSummary(l10n, setup.shownKnown(language));
     final muted = theme.textTheme.bodySmall!.copyWith(
       color: scheme.onSurfaceVariant,
     );
 
     void move(SkillKey key, int stop) {
+      if (locked.contains(key)) return;
       final next = standing.atStop(key, stop, shape: shape, course: false);
       final moved = next.changedFrom(standing);
       if (moved.isEmpty) return;
@@ -263,6 +265,7 @@ class _KnownCard extends StatelessWidget {
                       language: view.nameIn(l10n),
                       notation: language.isNotation,
                       inCard: true,
+                      locked: locked,
                       onSet: move,
                     ),
                     if (code != app && setup.teaching.contains(code))

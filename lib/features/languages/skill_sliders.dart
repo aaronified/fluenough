@@ -1,7 +1,9 @@
 /// The skill sliders of the mockup `language-selection`: a card per pair of
 /// skills, Understand with Speak and each script's Read with Write, with one
 /// knob a skill on one shared track, the first above and the second below.
-/// Each level has its colour and icon ([LevelLook]).
+/// Each level has its colour and icon ([LevelLook]). A locked skill, one of
+/// the app's own language, is drawn greyed at Know it and does not move, as
+/// the mockup `skills-practise` draws it.
 library;
 
 import 'dart:math' as math;
@@ -80,7 +82,7 @@ String _offText(AppLocalizations l10n, int stop, {required bool course}) {
 }
 
 /// The sliders of [standing], one card per track. [onSet] is called with a
-/// skill and the stop its knob was put on.
+/// skill and the stop its knob was put on, never for a [locked] skill.
 class SkillSliders extends StatelessWidget {
   const SkillSliders({
     super.key,
@@ -91,6 +93,8 @@ class SkillSliders extends StatelessWidget {
     required this.onSet,
     this.notation = false,
     this.inCard = false,
+    this.locked = const <SkillKey>{},
+    this.noSkip = const <SkillKey>{},
   });
 
   final LanguageStanding standing;
@@ -106,6 +110,13 @@ class SkillSliders extends StatelessWidget {
   /// Drawn inside another card, so that each track's card takes the page's
   /// surface.
   final bool inCard;
+
+  /// The skills drawn greyed at Know it, with no way to move them, and a line
+  /// that says why ([lockedSkills]). Whole tracks: a skill and its partner.
+  final Set<SkillKey> locked;
+
+  /// The skills whose knob does not go to Skip on a course's track.
+  final Set<SkillKey> noSkip;
 
   final void Function(SkillKey key, int stop) onSet;
 
@@ -146,8 +157,22 @@ class SkillSliders extends StatelessWidget {
                     for (final key in pair) several ? key.script : null,
                   ],
                   language: language,
+                  locked: locked,
+                  noSkip: noSkip,
                   onSet: onSet,
                 ),
+              ),
+            ),
+          ),
+        if (locked.isNotEmpty)
+          Padding(
+            padding: const EdgeInsetsDirectional.fromSTEB(6, 0, 6, 8),
+            child: Text(
+              shape.every(locked.contains)
+                  ? l10n.languagesAppLocked(language)
+                  : l10n.languagesAppLockedSkills,
+              style: theme.textTheme.bodySmall!.copyWith(
+                color: scheme.onSurfaceVariant,
               ),
             ),
           ),
@@ -219,6 +244,8 @@ class _Track extends StatefulWidget {
     required this.names,
     required this.scripts,
     required this.language,
+    required this.locked,
+    required this.noSkip,
     required this.onSet,
   });
 
@@ -231,6 +258,8 @@ class _Track extends StatefulWidget {
   /// The script whose letter each name shows, where there are several.
   final List<String?> scripts;
   final String language;
+  final Set<SkillKey> locked;
+  final Set<SkillKey> noSkip;
   final void Function(SkillKey key, int stop) onSet;
 
   @override
@@ -246,6 +275,15 @@ class _TrackState extends State<_Track> {
 
   int get _stops => widget.course ? courseStops : knownStops;
 
+  bool _locked(SkillKey key) => widget.locked.contains(key);
+
+  /// Whether the whole track is locked, and so drawn with no colour.
+  bool get _greyed => widget.pair.every(_locked);
+
+  /// The furthest down [key]'s knob goes.
+  int _lowest(SkillKey key) =>
+      widget.course && widget.noSkip.contains(key) ? skipStop + 1 : 0;
+
   /// What the track shows: the standing, or what it would be with the dragged
   /// knob let go, so that its partner is pushed or pulled before the
   /// learner's eyes.
@@ -259,19 +297,26 @@ class _TrackState extends State<_Track> {
     null => widget.standing,
   };
 
-  int _stopOf(SkillKey key) =>
-      _drag?.$1 == key ? _drag!.$2 : _shown.stopOf(key, course: widget.course);
+  /// Where [key]'s knob is: on the last stop, "Know it" or "Well", where it is
+  /// locked.
+  int _stopOf(SkillKey key) => _locked(key)
+      ? _stops - 1
+      : _drag?.$1 == key
+      ? _drag!.$2
+      : _shown.stopOf(key, course: widget.course);
 
-  int _stopAt(double x, double width) {
+  /// The stop of [key]'s knob at [x].
+  int _stopAt(SkillKey key, double x, double width) {
     final stop = (x / (width / _stops)).floor().clamp(0, _stops - 1);
-    return Directionality.of(context) == TextDirection.rtl
+    final from = Directionality.of(context) == TextDirection.rtl
         ? _stops - 1 - stop
         : stop;
+    return math.max(from, _lowest(key));
   }
 
   void _set(SkillKey key, int stop) {
     setState(() => _drag = null);
-    widget.onSet(key, stop.clamp(0, _stops - 1));
+    widget.onSet(key, stop.clamp(_lowest(key), _stops - 1));
   }
 
   @override
@@ -310,6 +355,7 @@ class _TrackState extends State<_Track> {
                           stop: _stopOf(key),
                           course: widget.course,
                           pointsDown: i == 0,
+                          locked: _locked(key),
                         ),
                       ),
                     ),
@@ -342,7 +388,19 @@ class _TrackState extends State<_Track> {
       return off.isEmpty ? name : '$name, $off';
     }
 
-    final less = stop > 0 ? () => _set(key, stop - 1) : null;
+    if (_locked(key)) {
+      // A slider a screen reader reads and cannot move.
+      return Semantics(
+        container: true,
+        slider: true,
+        enabled: false,
+        label: widget.names[i],
+        value: stopName(l10n, stop, course: widget.course),
+        child: SizedBox.expand(key: ValueKey<String>('slider-${key.id}')),
+      );
+    }
+
+    final less = stop > _lowest(key) ? () => _set(key, stop - 1) : null;
     final more = stop < _stops - 1 ? () => _set(key, stop + 1) : null;
     final rtl = Directionality.of(context) == TextDirection.rtl;
     return Semantics(
@@ -382,12 +440,15 @@ class _TrackState extends State<_Track> {
               behavior: HitTestBehavior.opaque,
               excludeFromSemantics: true,
               onTapUp: (details) =>
-                  _set(key, _stopAt(details.localPosition.dx, width)),
+                  _set(key, _stopAt(key, details.localPosition.dx, width)),
               onHorizontalDragStart: (details) => setState(
-                () => _drag = (key, _stopAt(details.localPosition.dx, width)),
+                () => _drag = (
+                  key,
+                  _stopAt(key, details.localPosition.dx, width),
+                ),
               ),
               onHorizontalDragUpdate: (details) {
-                final at = _stopAt(details.localPosition.dx, width);
+                final at = _stopAt(key, details.localPosition.dx, width);
                 if (_drag?.$2 != at) setState(() => _drag = (key, at));
               },
               onHorizontalDragEnd: (_) {
@@ -411,10 +472,48 @@ class _TrackState extends State<_Track> {
     final modes = ModeColors.of(context);
     final key = widget.pair[i];
     final stop = _stopOf(key);
+    final locked = _locked(key);
     final skipped = widget.course && stop == skipStop;
     final known = widget.course && stop == knowItStop;
-    final off = _offText(l10n, stop, course: widget.course);
-    final ink = skipped ? modes.pillLeave.onContainer : scheme.onSurface;
+    final off = locked ? '' : _offText(l10n, stop, course: widget.course);
+    final ink = skipped
+        ? modes.pillLeave.onContainer
+        : locked
+        ? scheme.onSurfaceVariant
+        : scheme.onSurface;
+    final name = Wrap(
+      spacing: 8,
+      runSpacing: 2,
+      crossAxisAlignment: WrapCrossAlignment.center,
+      children: <Widget>[
+        Icon(key.kind.icon, size: 18, color: ink),
+        if (widget.scripts[i] case final script?)
+          ScriptMark(
+            script: script,
+            name: l10n.scriptNameOr(script, widget.language),
+            style: theme.textTheme.titleSmall!.copyWith(color: ink),
+          ),
+        Text(
+          widget.names[i],
+          style: theme.textTheme.titleSmall!.copyWith(color: ink),
+        ),
+        if (off.isNotEmpty)
+          Container(
+            padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
+            decoration: BoxDecoration(
+              color: known ? modes.levelKnow.container : scheme.error,
+              borderRadius: BorderRadius.circular(AppRadii.control),
+            ),
+            child: Text(
+              off,
+              style: theme.textTheme.labelSmall!.copyWith(
+                color: known ? modes.levelKnow.onContainer : scheme.onError,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ),
+      ],
+    );
     return ExcludeSemantics(
       child: Container(
         constraints: const BoxConstraints(minHeight: 30),
@@ -429,39 +528,14 @@ class _TrackState extends State<_Track> {
                 borderRadius: BorderRadius.circular(AppRadii.control),
               )
             : null,
-        child: Wrap(
-          spacing: 8,
-          runSpacing: 2,
-          crossAxisAlignment: WrapCrossAlignment.center,
-          children: <Widget>[
-            Icon(key.kind.icon, size: 18, color: ink),
-            if (widget.scripts[i] case final script?)
-              ScriptMark(
-                script: script,
-                name: l10n.scriptNameOr(script, widget.language),
-                style: theme.textTheme.titleSmall!.copyWith(color: ink),
+        child: !locked
+            ? name
+            : Row(
+                children: <Widget>[
+                  Expanded(child: name),
+                  Icon(Icons.lock, size: 18, color: ink),
+                ],
               ),
-            Text(
-              widget.names[i],
-              style: theme.textTheme.titleSmall!.copyWith(color: ink),
-            ),
-            if (off.isNotEmpty)
-              Container(
-                padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
-                decoration: BoxDecoration(
-                  color: known ? modes.levelKnow.container : scheme.error,
-                  borderRadius: BorderRadius.circular(AppRadii.control),
-                ),
-                child: Text(
-                  off,
-                  style: theme.textTheme.labelSmall!.copyWith(
-                    color: known ? modes.levelKnow.onContainer : scheme.onError,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-              ),
-          ],
-        ),
       ),
     );
   }
@@ -525,6 +599,14 @@ class _TrackState extends State<_Track> {
     final look = LevelLook.of(i, course: widget.course);
     final colors = look?.colours(modes);
     final (Color fill, Color ink) = switch (colors) {
+      _ when _greyed && selected => (_lockedFill(scheme), scheme.onSurface),
+      _ when _greyed => (
+        Color.alphaBlend(
+          scheme.onSurface.withValues(alpha: 0.08),
+          scheme.surface,
+        ),
+        scheme.onSurfaceVariant,
+      ),
       final level? when selected => (level.container, level.onContainer),
       final level? => (
         level.container.withValues(alpha: _tint),
@@ -575,20 +657,26 @@ class _TrackState extends State<_Track> {
   }
 }
 
+/// The grey of a locked knob and the stop it is on.
+Color _lockedFill(ColorScheme scheme) =>
+    Color.alphaBlend(scheme.onSurface.withValues(alpha: 0.26), scheme.surface);
+
 /// A knob: the skill's icon in a drop whose tip is on its stop, in the colour
-/// of the level there.
+/// of the level there, or grey where it is locked.
 class _Pin extends StatelessWidget {
   const _Pin({
     required this.icon,
     required this.stop,
     required this.course,
     required this.pointsDown,
+    required this.locked,
   });
 
   final IconData icon;
   final int stop;
   final bool course;
   final bool pointsDown;
+  final bool locked;
 
   @override
   Widget build(BuildContext context) {
@@ -598,6 +686,7 @@ class _Pin extends StatelessWidget {
       course: course,
     )?.colours(ModeColors.of(context));
     final (Color fill, Color ink) = switch (colors) {
+      _ when locked => (_lockedFill(scheme), scheme.onSurface),
       final level? => (level.container, level.onContainer),
       null when course => (scheme.error, scheme.onError),
       null => (scheme.primary, scheme.onPrimary),

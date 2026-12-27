@@ -13382,12 +13382,16 @@
   },
   "languagesAppLocked": "{language} is always known, so it cannot be changed.",
   "@languagesAppLocked": {
-    "description": "Note on the sheet of the app's own language: its skills are fixed as Know and the level found.",
+    "description": "Note under the skill sliders, and on the setup sheet, of the app's own language: its skills are fixed as Know.",
     "placeholders": {
       "language": {
         "type": "String"
       }
     }
+  },
+  "languagesAppLockedSkills": "The skills with a lock are in the app's own language, so they are always known and cannot be changed.",
+  "@languagesAppLockedSkills": {
+    "description": "Note under the skill sliders when only some skills are locked: those of the app's own language in its own script, marked with a lock."
   },
   "languagesAdd": "Add a language",
   "@languagesAdd": {
