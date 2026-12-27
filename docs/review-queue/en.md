@@ -9,7 +9,6 @@ Facets a deck builder doubts, for a bilingual reviewer (English with Hindi or Be
 | course-wide | all units | [meaning] The Hindi and Bengali glosses and notes are builders' translations, not checked by a speaker of each | EN-architect | 2026-12-27 |
 | unit-level | en-numbers-1-20 (en-0505 to en-0510) | [ipa] fourteen to nineteen carry Wiktionary's first UK form, stress on the first syllable, but thirteen is stressed on -teen: should they match? | Haiku builder | 2026-12-27 |
 | en-0322 | en-pronouns | [ipa] nobody is Wiktionary's ˈnəʊbədi with its dots removed: right for RP? | Haiku builder | 2026-12-27 |
-| en-0415 | en-family | [ipa] nephew is ˈnɛvju, without the length mark of the usual ˈnɛvjuː (and many now say ˈnɛfjuː): which should the card show? | Haiku builder | 2026-12-27 |
 | en-0418 | en-family | [ipa] Wiktionary has no sound for granddaughter; the form is built from grand and daughter: right? | Haiku builder | 2026-12-27 |
 | en-0419 | en-family | [ipa] Wiktionary has no sound for grandchildren; the form is built from grandchild and the plural of child: right? | Haiku builder | 2026-12-27 |
 | en-0605 | en-about-me | [ipa] student is the plain RP form, chosen over Wiktionary's first RP form, which blends the d with the y sound: right? | Haiku builder | 2026-12-27 |
@@ -36,6 +35,5 @@ Facets a deck builder doubts, for a bilingual reviewer (English with Hindi or Be
 | en-2214 | en-places | [ipa] Wiktionary has no pronunciation for gurdwara, so the card and its two sentences have no ipa: what should it be? | Sonnet wrap | 2026-12-27 |
 | en-2220 | en-places | [ipa] theatre takes the first UK form of Wiktionary's "theater" entry, ˈθiːətə: right? | Sonnet wrap | 2026-12-27 |
 | en-2507 | en-clothes | [ipa] Wiktionary has no pronunciation for kurta, so the card and its two sentences have no ipa: what should it be? | Sonnet wrap | 2026-12-27 |
-| unit-level | en-sound-differences (z-j: zip / gyp) | [meaning] "gyp" (to cheat) is widely taken as a slur on Romani people: swap the pair (for example zest / jest)? The plan lists zip / gyp | Haiku builder | 2026-12-27 |
 | unit-level | en-grammar-negation (like, want) | [meaning] The table's like and want rows take an object ("I don't like it"), unlike the other verbs: is that clear? | Haiku builder | 2026-12-27 |
 | en-4208 | en-grammar-present-simple-sentences | [meaning] The note groups "the baby" with he, she and it for the -s: will a learner read it as a rule about the word baby? | Haiku builder | 2026-12-27 |
