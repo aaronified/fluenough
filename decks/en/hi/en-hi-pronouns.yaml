@@ -1,0 +1,609 @@
+schema: 1
+id: "en-hi-pronouns"
+kind: "layer"
+core: "en-pronouns"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सर्वनाम"
+description: "मुझे, उसे, उन्हें, आपका, उसका, हमारा, उनका, मेरा, यह, वह, ये, वे, कोई, कुछ, सब, कोई नहीं, ख़ुद, लोग, व्यक्ति, दोस्त, लड़का और लड़की जैसे शब्द। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0301":
+    native: "मुझे"
+    notes:
+      "n1": "उच्चारण: मी। उच्चारण: मी। me क्रिया या शब्द के बाद आता है; कर्ता I है: Give me water।"
+    examples:
+      "Give me water.":
+        native: "मुझे पानी दीजिए।"
+        bases:
+          "Give": "देना"
+          "me": "मुझे"
+          "water": "पानी"
+      "Please help me.":
+        native: "कृपया मेरी मदद कीजिए।"
+        bases:
+          "Please": "कृपया"
+          "help": "मदद करना"
+          "me": "मुझे"
+  "en-0302":
+    native: "उसे (पुरुष को)"
+    notes:
+      "n1": "उच्चारण: हिम। उच्चारण: हिम। he का कर्म रूप: I know him।"
+    examples:
+      "I know him.":
+        native: "मैं उसे जानता हूँ।"
+        bases:
+          "I": "मैं"
+          "know": "जानना"
+          "him": "उसे (पुरुष को)"
+      "Give him water.":
+        native: "उसे पानी दीजिए।"
+        bases:
+          "Give": "देना"
+          "him": "उसे (पुरुष को)"
+          "water": "पानी"
+  "en-0303":
+    native: "उसे (महिला को), उसका"
+    notes:
+      "n1": "उच्चारण: हर। उच्चारण: हर। her कर्म भी है (I know her) और अधिकार भी (her house)।"
+    examples:
+      "I know her.":
+        native: "मैं उसे जानता हूँ।"
+        bases:
+          "I": "मैं"
+          "know": "जानना"
+          "her": "उसे (महिला को), उसका"
+      "This is her house.":
+        native: "यह उसका घर है।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "her": "उसे (महिला को), उसका"
+          "house": "घर"
+  "en-0304":
+    native: "हमें"
+    notes:
+      "n1": "उच्चारण: अस। उच्चारण: अस। we का कर्म रूप: Give us water।"
+    examples:
+      "Give us water.":
+        native: "हमें पानी दीजिए।"
+        bases:
+          "Give": "देना"
+          "us": "हमें"
+          "water": "पानी"
+      "Please help us.":
+        native: "कृपया हमारी मदद कीजिए।"
+        bases:
+          "Please": "कृपया"
+          "help": "मदद करना"
+          "us": "हमें"
+  "en-0305":
+    native: "उन्हें"
+    notes:
+      "n1": "उच्चारण: दैम। उच्चारण: दैम। they का कर्म रूप: I know them।"
+    examples:
+      "I know them.":
+        native: "मैं उन्हें जानता हूँ।"
+        bases:
+          "I": "मैं"
+          "know": "जानना"
+          "them": "उन्हें"
+      "Give them water.":
+        native: "उन्हें पानी दीजिए।"
+        bases:
+          "Give": "देना"
+          "them": "उन्हें"
+          "water": "पानी"
+  "en-0306":
+    native: "आपका"
+    notes:
+      "n1": "उच्चारण: यॉर। उच्चारण: यॉर। your का स्वर 'यॉ' जैसा है, you के 'यू' से अलग। संज्ञा से पहले आता है: your house।"
+    examples:
+      "What is your name?":
+        native: "आपका नाम क्या है?"
+        bases:
+          "What": "क्या"
+          "is": "है"
+          "your": "आपका"
+          "name": "नाम"
+      "Your house is good.":
+        native: "आपका घर अच्छा है।"
+        bases:
+          "Your": "आपका"
+          "house": "घर"
+          "is": "है"
+          "good": "अच्छा"
+  "en-0307":
+    native: "उसका (पुरुष के)"
+    notes:
+      "n1": "उच्चारण: हिज़। उच्चारण: हिज़। his का मतलब उसका तब है जब मालिक पुरुष हो। चीज़ का लिंग नहीं, मालिक का लिंग मायने रखता है।"
+    examples:
+      "His house is here.":
+        native: "उसका घर यहाँ है।"
+        bases:
+          "His": "उसका (पुरुष के)"
+          "house": "घर"
+          "is": "है"
+          "here": "यहाँ"
+      "Is this his?":
+        native: "क्या यह उसका है?"
+        bases:
+          "Is": "है"
+          "this": "यह"
+          "his": "उसका (पुरुष के)"
+  "en-0308":
+    native: "इसका, इसकी"
+    notes:
+      "n1": "उच्चारण: इट्स। उच्चारण: इट्स। its (apostrophe के बिना) इसका है; it's का मतलब it is है।"
+    examples:
+      "It is big; its door is red.":
+        native: "यह बड़ा है; इसका दरवाज़ा लाल है।"
+        bases:
+          "It": "इसे"
+          "is": "है"
+          "big": "बड़ा"
+          "its": "इसका, इसकी"
+          "door": "दरवाज़ा"
+          "red": "लाल"
+      "Its water is here.":
+        native: "इसका पानी यहाँ है।"
+        bases:
+          "Its": "इसका, इसकी"
+          "water": "पानी"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0309":
+    native: "हमारा"
+    notes:
+      "n1": "उच्चारण: आउअर। उच्चारण: आउअर। our के बाद संज्ञा आती है: our house। अकेला रूप ours है।"
+    examples:
+      "Our house is here.":
+        native: "हमारा घर यहाँ है।"
+        bases:
+          "Our": "हमारा"
+          "house": "घर"
+          "is": "है"
+          "here": "यहाँ"
+      "Our water is good.":
+        native: "हमारा पानी अच्छा है।"
+        bases:
+          "Our": "हमारा"
+          "water": "पानी"
+          "is": "है"
+          "good": "अच्छा"
+  "en-0310":
+    native: "उनका"
+    notes:
+      "n1": "उच्चारण: देअर। उच्चारण: देअर। there और they're की तरह बोला जाता है, पर लिखा their ही जाता है।"
+    examples:
+      "Their house is here.":
+        native: "उनका घर यहाँ है।"
+        bases:
+          "Their": "उनका"
+          "house": "घर"
+          "is": "है"
+          "here": "यहाँ"
+      "Their children are here.":
+        native: "उनके बच्चे यहाँ हैं।"
+        bases:
+          "Their": "उनका"
+          "children": "बच्चे"
+          "are": "हैं"
+          "here": "यहाँ"
+  "en-0311":
+    native: "मेरा (अकेला)"
+    notes:
+      "n1": "उच्चारण: माइन। उच्चारण: माइन। my के बाद संज्ञा आती है (my house); mine अकेला खड़ा होता है: That house is mine।"
+    examples:
+      "That house is mine.":
+        native: "वह घर मेरा है।"
+        bases:
+          "That": "वह (दूर का)"
+          "house": "घर"
+          "is": "है"
+          "mine": "मेरा (अकेला)"
+      "Is it mine?":
+        native: "क्या यह मेरा है?"
+        bases:
+          "Is": "है"
+          "it": "इसे"
+          "mine": "मेरा (अकेला)"
+  "en-0312":
+    native: "आपका (अकेला)"
+    notes:
+      "n1": "उच्चारण: यॉज़। उच्चारण: यॉज़। your के बाद संज्ञा, yours अकेला: Is this yours?"
+    examples:
+      "Is this yours?":
+        native: "क्या यह आपका है?"
+        bases:
+          "Is": "है"
+          "this": "यह"
+          "yours": "आपका (अकेला)"
+      "Yours is good.":
+        native: "आपका अच्छा है।"
+        bases:
+          "Yours": "आपका (अकेला)"
+          "is": "है"
+          "good": "अच्छा"
+  "en-0313":
+    native: "उसका (महिला के, अकेला)"
+    notes:
+      "n1": "उच्चारण: हर्ज़। उच्चारण: हर्ज़। her के बाद संज्ञा (her house), hers अकेला; इसमें apostrophe नहीं।"
+    examples:
+      "This house is hers.":
+        native: "यह घर उसका है।"
+        bases:
+          "This": "यह"
+          "house": "घर"
+          "is": "है"
+          "hers": "उसका (महिला के, अकेला)"
+      "Is it hers?":
+        native: "क्या यह उसका है?"
+        bases:
+          "Is": "है"
+          "it": "इसे"
+          "hers": "उसका (महिला के, अकेला)"
+  "en-0314":
+    native: "हमारा (अकेला)"
+    notes:
+      "n1": "उच्चारण: आउअर्ज़। उच्चारण: आउअर्ज़। our के बाद संज्ञा, ours अकेला: This is ours।"
+    examples:
+      "This house is ours.":
+        native: "यह घर हमारा है।"
+        bases:
+          "This": "यह"
+          "house": "घर"
+          "is": "है"
+          "ours": "हमारा (अकेला)"
+      "Is it ours?":
+        native: "क्या यह हमारा है?"
+        bases:
+          "Is": "है"
+          "it": "इसे"
+          "ours": "हमारा (अकेला)"
+  "en-0315":
+    native: "उनका (अकेला)"
+    notes:
+      "n1": "उच्चारण: देअर्ज़। उच्चारण: देअर्ज़। their के बाद संज्ञा, theirs अकेला: That house is theirs।"
+    examples:
+      "That house is theirs.":
+        native: "वह घर उनका है।"
+        bases:
+          "That": "वह (दूर का)"
+          "house": "घर"
+          "is": "है"
+          "theirs": "उनका (अकेला)"
+      "Is this theirs?":
+        native: "क्या यह उनका है?"
+        bases:
+          "Is": "है"
+          "this": "यह"
+          "theirs": "उनका (अकेला)"
+  "en-0316":
+    native: "वह (दूर का)"
+    notes:
+      "n1": "उच्चारण: दैट। उच्चारण: दैट। दूर की चीज़ के लिए that, पास की के लिए this।"
+    examples:
+      "That is my house.":
+        native: "वह मेरा घर है।"
+        bases:
+          "That": "वह (दूर का)"
+          "is": "है"
+          "my": "मेरा"
+          "house": "घर"
+      "Is that water?":
+        native: "क्या वह पानी है?"
+        bases:
+          "Is": "है"
+          "that": "वह (दूर का)"
+          "water": "पानी"
+  "en-0317":
+    native: "ये (पास के)"
+    notes:
+      "n1": "उच्चारण: दीज़। उच्चारण: दीज़। this का बहुवचन; अंत का s 'ज़' की तरह बोला जाता है।"
+    examples:
+      "These are my children.":
+        native: "ये मेरे बच्चे हैं।"
+        bases:
+          "These": "ये (पास के)"
+          "are": "हैं"
+          "my": "मेरा"
+          "children": "बच्चे"
+      "These are good.":
+        native: "ये अच्छे हैं।"
+        bases:
+          "These": "ये (पास के)"
+          "are": "हैं"
+          "good": "अच्छा"
+  "en-0318":
+    native: "वे (दूर के)"
+    notes:
+      "n1": "उच्चारण: दोज़। उच्चारण: दोज़। that का बहुवचन।"
+    examples:
+      "Those are my houses.":
+        native: "वे मेरे घर हैं।"
+        bases:
+          "Those": "वे (दूर के)"
+          "are": "हैं"
+          "my": "मेरा"
+          "houses": "घर (बहुवचन)"
+      "Who are those?":
+        native: "वे कौन हैं?"
+        bases:
+          "Who": "कौन"
+          "are": "हैं"
+          "those": "वे (दूर के)"
+  "en-0319":
+    native: "कोई (एक व्यक्ति)"
+    notes:
+      "n1": "उच्चारण: सम्वन। उच्चारण: सम्वन। एक व्यक्ति के लिए; someone के साथ क्रिया एकवचन में आती है: Someone is here।"
+    examples:
+      "Someone is here.":
+        native: "कोई यहाँ है।"
+        bases:
+          "Someone": "कोई (एक व्यक्ति)"
+          "is": "है"
+          "here": "यहाँ"
+      "Is someone there?":
+        native: "क्या वहाँ कोई है?"
+        bases:
+          "Is": "है"
+          "someone": "कोई (एक व्यक्ति)"
+          "there": "वहाँ"
+  "en-0320":
+    native: "कोई भी"
+    notes:
+      "n1": "उच्चारण: एनीवन। उच्चारण: एनीवन। प्रश्न और नकार में anyone आता है: Is anyone here?"
+    examples:
+      "Is anyone here?":
+        native: "क्या यहाँ कोई है?"
+        bases:
+          "Is": "है"
+          "anyone": "कोई भी"
+          "here": "यहाँ"
+      "Anyone can help.":
+        native: "कोई भी मदद कर सकता है।"
+        bases:
+          "Anyone": "कोई भी"
+          "can": "सकना"
+          "help": "मदद करना"
+  "en-0321":
+    native: "हर कोई, सब लोग"
+    notes:
+      "n1": "उच्चारण: एवरीवन। उच्चारण: एवरीवन। एक शब्द everyone (सब लोग) और दो शब्द every one (हर एक) अलग हैं।"
+    examples:
+      "Everyone is here.":
+        native: "सब यहाँ हैं।"
+        bases:
+          "Everyone": "हर कोई, सब लोग"
+          "is": "है"
+          "here": "यहाँ"
+      "Hello, everyone.":
+        native: "नमस्ते, सब लोग।"
+        bases:
+          "Hello": "नमस्ते"
+          "everyone": "हर कोई, सब लोग"
+  "en-0322":
+    native: "कोई नहीं"
+    notes:
+      "n1": "उच्चारण: नोबडी। उच्चारण: नोबडी। nobody के साथ अलग से not नहीं लगता: Nobody is here।"
+    examples:
+      "Nobody is here.":
+        native: "यहाँ कोई नहीं है।"
+        bases:
+          "Nobody": "कोई नहीं"
+          "is": "है"
+          "here": "यहाँ"
+      "Nobody knows.":
+        native: "कोई नहीं जानता।"
+        bases:
+          "Nobody": "कोई नहीं"
+          "knows": "जानता है"
+  "en-0323":
+    native: "कुछ"
+    notes:
+      "n1": "उच्चारण: समथिंग। उच्चारण: समथिंग। th के लिए जीभ दाँतों के बीच रखें।"
+    examples:
+      "Something is here.":
+        native: "यहाँ कुछ है।"
+        bases:
+          "Something": "कुछ"
+          "is": "है"
+          "here": "यहाँ"
+      "I want something.":
+        native: "मुझे कुछ चाहिए।"
+        bases:
+          "I": "मैं"
+          "want": "चाहना"
+          "something": "कुछ"
+  "en-0324":
+    native: "कुछ भी"
+    notes:
+      "n1": "उच्चारण: एनीथिंग। उच्चारण: एनीथिंग। प्रश्न और नकार में anything; हाँ वाले वाक्य में something।"
+    examples:
+      "Is there anything?":
+        native: "क्या कुछ है?"
+        bases:
+          "Is": "है"
+          "there": "वहाँ"
+          "anything": "कुछ भी"
+      "I don't want anything.":
+        native: "मुझे कुछ नहीं चाहिए।"
+        bases:
+          "I": "मैं"
+          "don't": "नहीं"
+          "want": "चाहना"
+          "anything": "कुछ भी"
+  "en-0325":
+    native: "सब कुछ"
+    notes:
+      "n1": "उच्चारण: एवरीथिंग। उच्चारण: एवरीथिंग। एकवचन है: Everything is fine।"
+    examples:
+      "Everything is fine.":
+        native: "सब कुछ ठीक है।"
+        bases:
+          "Everything": "सब कुछ"
+          "is": "है"
+          "fine": "ठीक"
+      "Thank you for everything.":
+        native: "सब कुछ के लिए धन्यवाद।"
+        bases:
+          "Thank": "धन्यवाद देना"
+          "you": "आप"
+          "for": "के लिए"
+          "everything": "सब कुछ"
+  "en-0326":
+    native: "कुछ नहीं"
+    notes:
+      "n1": "उच्चारण: नथिंग। उच्चारण: नथिंग। nothing ख़ुद नकार है: I know nothing; I don't know nothing नहीं लिखते।"
+    examples:
+      "I know nothing.":
+        native: "मैं कुछ नहीं जानता।"
+        bases:
+          "I": "मैं"
+          "know": "जानना"
+          "nothing": "कुछ नहीं"
+      "Nothing is here.":
+        native: "यहाँ कुछ नहीं है।"
+        bases:
+          "Nothing": "कुछ नहीं"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0327":
+    native: "मैं ख़ुद"
+    notes:
+      "n1": "उच्चारण: माइसेल्फ़। उच्चारण: माइसेल्फ़। जब कर्ता ख़ुद पर असर डाले या ज़ोर देना हो: I did it myself।"
+    examples:
+      "I did it myself.":
+        native: "मैंने यह ख़ुद किया।"
+        bases:
+          "I": "मैं"
+          "did": "किया"
+          "it": "इसे"
+          "myself": "मैं ख़ुद"
+      "I made it myself.":
+        native: "मैंने इसे ख़ुद बनाया।"
+        bases:
+          "I": "मैं"
+          "made": "बनाया"
+          "it": "इसे"
+          "myself": "मैं ख़ुद"
+  "en-0328":
+    native: "आप ख़ुद"
+    notes:
+      "n1": "उच्चारण: यॉरसेल्फ़। उच्चारण: यॉरसेल्फ़। आप के लिए yourself; बहुवचन में yourselves।"
+    examples:
+      "Do it yourself.":
+        native: "इसे ख़ुद कीजिए।"
+        bases:
+          "Do": "करना"
+          "it": "इसे"
+          "yourself": "आप ख़ुद"
+      "Please help yourself.":
+        native: "कृपया ख़ुद लीजिए।"
+        bases:
+          "Please": "कृपया"
+          "help": "मदद करना"
+          "yourself": "आप ख़ुद"
+  "en-0329":
+    native: "लोग"
+    notes:
+      "n1": "उच्चारण: पीपल। उच्चारण: पीपल। people का बहुवचन people ही है। peoples का मतलब अलग-अलग समुदाय।"
+    examples:
+      "Many people are here.":
+        native: "यहाँ बहुत लोग हैं।"
+        bases:
+          "Many": "बहुत-से"
+          "people": "लोग"
+          "are": "हैं"
+          "here": "यहाँ"
+      "Good people.":
+        native: "अच्छे लोग।"
+        bases:
+          "Good": "अच्छा"
+          "people": "लोग"
+  "en-0330":
+    native: "व्यक्ति"
+    notes:
+      "n1": "उच्चारण: पर्सन। उच्चारण: पर्सन। एक व्यक्ति के लिए; एक से अधिक के लिए आम तौर पर people।"
+    examples:
+      "He is a good person.":
+        native: "वह एक अच्छा व्यक्ति है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "a": "एक"
+          "good": "अच्छा"
+          "person": "व्यक्ति"
+      "Who is that person?":
+        native: "वह व्यक्ति कौन है?"
+        bases:
+          "Who": "कौन"
+          "is": "है"
+          "that": "वह (दूर का)"
+          "person": "व्यक्ति"
+  "en-0331":
+    native: "दोस्त"
+    notes:
+      "n1": "उच्चारण: फ़्रेंड। उच्चारण: फ़्रेंड। ie लिखा है पर आवाज़ 'ए' की है, 'फ्री' नहीं।"
+    examples:
+      "He is my friend.":
+        native: "वह मेरा दोस्त है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "friend": "दोस्त"
+      "You are my friend.":
+        native: "आप मेरे दोस्त हैं।"
+        bases:
+          "You": "आप"
+          "are": "हैं"
+          "my": "मेरा"
+          "friend": "दोस्त"
+  "en-0332":
+    native: "लड़का"
+    notes:
+      "n1": "उच्चारण: बॉय। उच्चारण: बॉय। oy की आवाज़ 'ऑय' है, joy और toy जैसी।"
+    examples:
+      "He is a boy.":
+        native: "वह एक लड़का है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "a": "एक"
+          "boy": "लड़का"
+      "That boy is my friend.":
+        native: "वह लड़का मेरा दोस्त है।"
+        bases:
+          "That": "वह (दूर का)"
+          "boy": "लड़का"
+          "is": "है"
+          "my": "मेरा"
+          "friend": "दोस्त"
+  "en-0333":
+    native: "लड़की"
+    notes:
+      "n1": "उच्चारण: गर्ल। उच्चारण: गर्ल। ir की आवाज़ लंबी 'अ' जैसी (ɜː) है, बीच में 'इ' नहीं।"
+    examples:
+      "She is a girl.":
+        native: "वह एक लड़की है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "a": "एक"
+          "girl": "लड़की"
+      "This girl is my friend.":
+        native: "यह लड़की मेरी दोस्त है।"
+        bases:
+          "This": "यह"
+          "girl": "लड़की"
+          "is": "है"
+          "my": "मेरा"
+          "friend": "दोस्त"
+  "en-0380":
+    native: "मुझे, उसे, उन्हें: कर्म सर्वनाम"
+    explanation: "अंग्रेज़ी के कर्म सर्वनाम (object) क्रिया या शब्द के बाद आते हैं: me, him, her, us, them। ये कर्ता I, he, she, we, they के अलग रूप हैं।"
+  "en-0381":
+    native: "मेरा, आपका, उसका: अधिकार बताने वाले शब्द"
+    explanation: "my, your, his, her, its, our, their संज्ञा से पहले आते हैं: my house। अकेले खड़े होने वाले रूप mine, yours, hers, ours, theirs हैं।"
