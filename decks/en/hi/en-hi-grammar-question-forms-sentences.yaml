@@ -1,0 +1,138 @@
+schema: 1
+id: "en-hi-grammar-question-forms-sentences"
+kind: "layer"
+core: "en-grammar-question-forms-sentences"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सवाल बनाना: वाक्य"
+description: "सोलह सवाल सामान्य वर्तमान काल में: हाँ या नहीं वाले सवाल do और does से, और what, where, who वाले सवाल। हर वाक्य के दो ग़लत शब्द और उनका कारण भी लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "en-4301":
+    native: "क्या तुम स्कूल जाते हो?"
+    notes:
+      "n1": "you के साथ सवाल Do से शुरू होता है। सवाल में क्रिया का सादा रूप रहता है: go।"
+    confusables:
+      "c1": { why: "you के साथ does नहीं, Do आता है।" }
+      "c2": { why: "Do के बाद क्रिया का रूप नहीं बदलता।" }
+    bases: {"Do": "(सवाल बनाने वाला शब्द)", "you": "आप", "go": "जाना", "to": "की ओर", "school": "स्कूल"}
+  "en-4302":
+    native: "क्या वह स्कूल जाता है?"
+    notes:
+      "n1": "he के साथ सवाल Does से शुरू होता है, और क्रिया का -s हट जाता है: go।"
+    confusables:
+      "c1": { why: "he के साथ do नहीं, Does आता है।" }
+      "c2": { why: "Does के बाद -s नहीं लगता, goes ग़लत है।" }
+    bases: {"Does": "(सवाल बनाने वाला शब्द)", "he": "वह (पुरुष)", "go": "जाना", "to": "की ओर", "school": "स्कूल"}
+  "en-4303":
+    native: "क्या वे चाय पीते हैं?"
+    notes:
+      "n1": "they के साथ Do आता है, और क्रिया सादी रहती है: drink।"
+    confusables:
+      "c1": { why: "they के साथ does नहीं, Do आता है।" }
+      "c2": { why: "Do के बाद क्रिया में -s नहीं लगता।" }
+    bases: {"Do": "(सवाल बनाने वाला शब्द)", "they": "वे", "drink": "पीना", "tea": "चाय"}
+  "en-4304":
+    native: "क्या उसे संगीत पसंद है?"
+    notes:
+      "n1": "she के साथ Does, और क्रिया का रूप like रहता है।"
+    confusables:
+      "c1": { why: "she के साथ do नहीं, Does आता है।" }
+      "c2": { why: "Does के बाद likes नहीं, like आता है।" }
+    bases: {"Does": "(सवाल बनाने वाला शब्द)", "she": "वह (महिला)", "like": "पसंद करना", "music": "संगीत"}
+  "en-4305":
+    native: "क्या तुम्हें जवाब पता है?"
+    notes:
+      "n1": "you के साथ Do, और know सादा रहता है।"
+    confusables:
+      "c1": { why: "you के साथ does नहीं, Do आता है।" }
+      "c2": { why: "Do के बाद knows नहीं, know आता है।" }
+    bases: {"Do": "(सवाल बनाने वाला शब्द)", "you": "आप", "know": "जानना", "the": "वह (ख़ास चीज़)", "answer": "जवाब"}
+  "en-4306":
+    native: "क्या तुम्हारी बहन अंग्रेज़ी बोलती है?"
+    notes:
+      "n1": "sister यानी she: सवाल Does से होता है, और speak सादा रहता है।"
+    confusables:
+      "c1": { why: "sister के साथ do नहीं, Does आता है।" }
+      "c2": { why: "Does के बाद speaks नहीं, speak आता है।" }
+    bases: {"Does": "(सवाल बनाने वाला शब्द)", "your": "आपका", "sister": "बहन", "speak": "बोलना", "English": "अंग्रेज़ी"}
+  "en-4307":
+    native: "क्या हम रविवार को फ़ुटबॉल खेलते हैं?"
+    notes:
+      "n1": "we के साथ Do, और play सादा रहता है।"
+    confusables:
+      "c1": { why: "we के साथ does नहीं, Do आता है।" }
+      "c2": { why: "Do के बाद plays नहीं, play आता है।" }
+    bases: {"Do": "(सवाल बनाने वाला शब्द)", "we": "हम", "play": "खेलना", "football": "फ़ुटबॉल", "on": "को (दिन पर)", "Sunday": "रविवार"}
+  "en-4308":
+    native: "क्या बच्चा रात को सोता है?"
+    notes:
+      "n1": "the baby के साथ Does आता है, और sleep सादा रहता है।"
+    confusables:
+      "c1": { why: "the baby के साथ do नहीं, Does आता है।" }
+      "c2": { why: "Does के बाद sleeps नहीं, sleep आता है।" }
+    bases: {"Does": "(सवाल बनाने वाला शब्द)", "the": "वह (ख़ास चीज़)", "baby": "बच्चा", "sleep": "सोना", "at": "पर", "night": "रात"}
+  "en-4309":
+    native: "क्या वे चिट्ठियाँ लिखते हैं?"
+    notes:
+      "n1": "they के साथ Do, और write सादा रहता है।"
+    confusables:
+      "c1": { why: "they के साथ does नहीं, Do आता है।" }
+      "c2": { why: "Do के बाद writes नहीं, write आता है।" }
+    bases: {"Do": "(सवाल बनाने वाला शब्द)", "they": "वे", "write": "लिखना", "letters": "चिट्ठियाँ"}
+  "en-4310":
+    native: "क्या वह किताब पढ़ता है?"
+    notes:
+      "n1": "he के साथ Does, और read सादा रहता है।"
+    confusables:
+      "c1": { why: "he के साथ do नहीं, Does आता है।" }
+      "c2": { why: "Does के बाद reads नहीं, read आता है।" }
+    bases: {"Does": "(सवाल बनाने वाला शब्द)", "he": "वह (पुरुष)", "read": "पढ़ना", "the": "वह (ख़ास चीज़)", "book": "किताब"}
+  "en-4311":
+    native: "तुम क्या चाहते हो?"
+    notes:
+      "n1": "what के बाद भी सवाल का नियम वही रहता है: do और सादी क्रिया।"
+    confusables:
+      "c1": { why: "Do के बाद wants नहीं, want आता है।" }
+      "c2": { why: "you के साथ does नहीं, do आता है।" }
+    bases: {"What": "क्या", "do": "(सवाल बनाने वाला शब्द)", "you": "आप", "want": "चाहना"}
+  "en-4312":
+    native: "वे कहाँ जाते हैं?"
+    notes:
+      "n1": "where के बाद सवाल का वही क्रम: do, फिर कर्ता, फिर सादी क्रिया।"
+    confusables:
+      "c1": { why: "Do के बाद goes नहीं, go आता है।" }
+      "c2": { why: "they के साथ does नहीं, do आता है।" }
+    bases: {"Where": "कहाँ", "do": "(सवाल बनाने वाला शब्द)", "they": "वे", "go": "जाना"}
+  "en-4313":
+    native: "वह किसे जानती है?"
+    notes:
+      "n1": "who के बाद भी Does आता है, क्योंकि कर्ता she है: she के साथ सवाल Does से।"
+    confusables:
+      "c1": { why: "she के साथ do नहीं, does आता है।" }
+      "c2": { why: "Does के बाद knows नहीं, know आता है।" }
+    bases: {"Who": "कौन", "does": "(सवाल बनाने वाला शब्द)", "she": "वह (महिला)", "know": "जानना"}
+  "en-4314":
+    native: "वह कहाँ से आता है?"
+    notes:
+      "n1": "he के साथ Does, और come सादा रहता है। from सवाल के अंत में भी आ सकता है।"
+    confusables:
+      "c1": { why: "he के साथ do नहीं, does आता है।" }
+      "c2": { why: "Does के बाद comes नहीं, come आता है।" }
+    bases: {"Where": "कहाँ", "does": "(सवाल बनाने वाला शब्द)", "he": "वह (पुरुष)", "come": "आना", "from": "से"}
+  "en-4315":
+    native: "वह क्या खाती है?"
+    notes:
+      "n1": "she के साथ Does, और eat सादा रहता है।"
+    confusables:
+      "c1": { why: "she के साथ do नहीं, does आता है।" }
+      "c2": { why: "Does के बाद eats नहीं, eat आता है।" }
+    bases: {"What": "क्या", "does": "(सवाल बनाने वाला शब्द)", "she": "वह (महिला)", "eat": "खाना"}
+  "en-4316":
+    native: "तुम किसके साथ खेलते हो?"
+    notes:
+      "n1": "you के साथ Do, और play सादा रहता है। सवाल के अंत में with आता है।"
+    confusables:
+      "c1": { why: "you के साथ does नहीं, do आता है।" }
+      "c2": { why: "Do के बाद plays नहीं, play आता है।" }
+    bases: {"Who": "कौन", "do": "(सवाल बनाने वाला शब्द)", "you": "आप", "play": "खेलना", "with": "के साथ"}

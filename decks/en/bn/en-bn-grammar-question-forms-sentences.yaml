@@ -1,0 +1,138 @@
+schema: 1
+id: "en-bn-grammar-question-forms-sentences"
+kind: "layer"
+core: "en-grammar-question-forms-sentences"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "প্রশ্ন বানানো: বাক্য"
+description: "সাধারণ বর্তমান কালে ষোলোটি প্রশ্ন: do আর does দিয়ে হ্যাঁ বা না-র প্রশ্ন, আর what, where, who দিয়ে প্রশ্ন। প্রতিটা বাক্যের দুটো ভুল শব্দ আর তার কারণও লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "en-4301":
+    native: "তুমি কি স্কুলে যাও?"
+    notes:
+      "n1": "you-এর সঙ্গে প্রশ্ন Do দিয়ে শুরু হয়। প্রশ্নে ক্রিয়ার সাদা রূপ থাকে: go।"
+    confusables:
+      "c1": { why: "you-এর সঙ্গে does নয়, Do বসে।" }
+      "c2": { why: "Do-এর পরে ক্রিয়ার রূপ বদলায় না।" }
+    bases: {"Do": "(প্রশ্ন বানানোর শব্দ)", "you": "আপনি", "go": "যাওয়া", "to": "-তে", "school": "স্কুল"}
+  "en-4302":
+    native: "সে কি স্কুলে যায়?"
+    notes:
+      "n1": "he-এর সঙ্গে প্রশ্ন Does দিয়ে শুরু হয়, আর ক্রিয়ার -s সরে যায়: go।"
+    confusables:
+      "c1": { why: "he-এর সঙ্গে do নয়, Does বসে।" }
+      "c2": { why: "Does-এর পরে -s বসে না, goes ভুল।" }
+    bases: {"Does": "(প্রশ্ন বানানোর শব্দ)", "he": "সে (পুরুষ)", "go": "যাওয়া", "to": "-তে", "school": "স্কুল"}
+  "en-4303":
+    native: "ওরা কি চা খায়?"
+    notes:
+      "n1": "they-এর সঙ্গে Do বসে, আর ক্রিয়া সাদা থাকে: drink।"
+    confusables:
+      "c1": { why: "they-এর সঙ্গে does নয়, Do বসে।" }
+      "c2": { why: "Do-এর পরে ক্রিয়ায় -s বসে না।" }
+    bases: {"Do": "(প্রশ্ন বানানোর শব্দ)", "they": "ওরা", "drink": "পান করা", "tea": "চা"}
+  "en-4304":
+    native: "সে কি গান পছন্দ করে?"
+    notes:
+      "n1": "she-এর সঙ্গে Does, আর ক্রিয়ার রূপ like থাকে।"
+    confusables:
+      "c1": { why: "she-এর সঙ্গে do নয়, Does বসে।" }
+      "c2": { why: "Does-এর পরে likes নয়, like বসে।" }
+    bases: {"Does": "(প্রশ্ন বানানোর শব্দ)", "she": "সে (মহিলা)", "like": "পছন্দ করা", "music": "গান"}
+  "en-4305":
+    native: "তুমি কি উত্তরটা জানো?"
+    notes:
+      "n1": "you-এর সঙ্গে Do, আর know সাদা থাকে।"
+    confusables:
+      "c1": { why: "you-এর সঙ্গে does নয়, Do বসে।" }
+      "c2": { why: "Do-এর পরে knows নয়, know বসে।" }
+    bases: {"Do": "(প্রশ্ন বানানোর শব্দ)", "you": "আপনি", "know": "জানা", "the": "নির্দিষ্ট (-টা)", "answer": "উত্তর"}
+  "en-4306":
+    native: "তোমার বোন কি ইংরেজি বলে?"
+    notes:
+      "n1": "sister মানে she: প্রশ্ন Does দিয়ে হয়, আর speak সাদা থাকে।"
+    confusables:
+      "c1": { why: "sister-এর সঙ্গে do নয়, Does বসে।" }
+      "c2": { why: "Does-এর পরে speaks নয়, speak বসে।" }
+    bases: {"Does": "(প্রশ্ন বানানোর শব্দ)", "your": "আপনার", "sister": "বোন", "speak": "বলা", "English": "ইংরেজি"}
+  "en-4307":
+    native: "আমরা কি রোববার ফুটবল খেলি?"
+    notes:
+      "n1": "we-এর সঙ্গে Do, আর play সাদা থাকে।"
+    confusables:
+      "c1": { why: "we-এর সঙ্গে does নয়, Do বসে।" }
+      "c2": { why: "Do-এর পরে plays নয়, play বসে।" }
+    bases: {"Do": "(প্রশ্ন বানানোর শব্দ)", "we": "আমরা", "play": "খেলা", "football": "ফুটবল", "on": "-তে", "Sunday": "রোববার"}
+  "en-4308":
+    native: "শিশুটি কি রাতে ঘুমায়?"
+    notes:
+      "n1": "the baby-র সঙ্গে Does বসে, আর sleep সাদা থাকে।"
+    confusables:
+      "c1": { why: "the baby-র সঙ্গে do নয়, Does বসে।" }
+      "c2": { why: "Does-এর পরে sleeps নয়, sleep বসে।" }
+    bases: {"Does": "(প্রশ্ন বানানোর শব্দ)", "the": "নির্দিষ্ট (-টা)", "baby": "শিশু", "sleep": "ঘুমানো", "at": "-তে", "night": "রাত"}
+  "en-4309":
+    native: "ওরা কি চিঠি লেখে?"
+    notes:
+      "n1": "they-এর সঙ্গে Do, আর write সাদা থাকে।"
+    confusables:
+      "c1": { why: "they-এর সঙ্গে does নয়, Do বসে।" }
+      "c2": { why: "Do-এর পরে writes নয়, write বসে।" }
+    bases: {"Do": "(প্রশ্ন বানানোর শব্দ)", "they": "ওরা", "write": "লেখা", "letters": "চিঠি"}
+  "en-4310":
+    native: "সে কি বইটা পড়ে?"
+    notes:
+      "n1": "he-এর সঙ্গে Does, আর read সাদা থাকে।"
+    confusables:
+      "c1": { why: "he-এর সঙ্গে do নয়, Does বসে।" }
+      "c2": { why: "Does-এর পরে reads নয়, read বসে।" }
+    bases: {"Does": "(প্রশ্ন বানানোর শব্দ)", "he": "সে (পুরুষ)", "read": "পড়া", "the": "নির্দিষ্ট (-টা)", "book": "বই"}
+  "en-4311":
+    native: "তুমি কী চাও?"
+    notes:
+      "n1": "what-এর পরেও প্রশ্নের নিয়ম একই: do আর সাদা ক্রিয়া।"
+    confusables:
+      "c1": { why: "Do-এর পরে wants নয়, want বসে।" }
+      "c2": { why: "you-এর সঙ্গে does নয়, do বসে।" }
+    bases: {"What": "কী", "do": "(প্রশ্ন বানানোর শব্দ)", "you": "আপনি", "want": "চাওয়া"}
+  "en-4312":
+    native: "ওরা কোথায় যায়?"
+    notes:
+      "n1": "where-এর পরেও একই ক্রম: do, তারপর কর্তা, তারপর সাদা ক্রিয়া।"
+    confusables:
+      "c1": { why: "Do-এর পরে goes নয়, go বসে।" }
+      "c2": { why: "they-এর সঙ্গে does নয়, do বসে।" }
+    bases: {"Where": "কোথায়", "do": "(প্রশ্ন বানানোর শব্দ)", "they": "ওরা", "go": "যাওয়া"}
+  "en-4313":
+    native: "সে কাকে চেনে?"
+    notes:
+      "n1": "who-এর পরেও Does বসে, কারণ কর্তা she: she-এর সঙ্গে প্রশ্ন Does দিয়ে।"
+    confusables:
+      "c1": { why: "she-এর সঙ্গে do নয়, does বসে।" }
+      "c2": { why: "Does-এর পরে knows নয়, know বসে।" }
+    bases: {"Who": "কে", "does": "(প্রশ্ন বানানোর শব্দ)", "she": "সে (মহিলা)", "know": "জানা"}
+  "en-4314":
+    native: "সে কোথা থেকে আসে?"
+    notes:
+      "n1": "he-এর সঙ্গে Does, আর come সাদা থাকে। from প্রশ্নের শেষেও বসতে পারে।"
+    confusables:
+      "c1": { why: "he-এর সঙ্গে do নয়, does বসে।" }
+      "c2": { why: "Does-এর পরে comes নয়, come বসে।" }
+    bases: {"Where": "কোথায়", "does": "(প্রশ্ন বানানোর শব্দ)", "he": "সে (পুরুষ)", "come": "আসা", "from": "থেকে"}
+  "en-4315":
+    native: "সে কী খায়?"
+    notes:
+      "n1": "she-এর সঙ্গে Does, আর eat সাদা থাকে।"
+    confusables:
+      "c1": { why: "she-এর সঙ্গে do নয়, does বসে।" }
+      "c2": { why: "Does-এর পরে eats নয়, eat বসে।" }
+    bases: {"What": "কী", "does": "(প্রশ্ন বানানোর শব্দ)", "she": "সে (মহিলা)", "eat": "খাওয়া"}
+  "en-4316":
+    native: "তুমি কার সঙ্গে খেলো?"
+    notes:
+      "n1": "you-এর সঙ্গে Do, আর play সাদা থাকে। প্রশ্নের শেষে with বসে।"
+    confusables:
+      "c1": { why: "you-এর সঙ্গে does নয়, do বসে।" }
+      "c2": { why: "Do-এর পরে plays নয়, play বসে।" }
+    bases: {"Who": "কে", "do": "(প্রশ্ন বানানোর শব্দ)", "you": "আপনি", "play": "খেলা", "with": "সঙ্গে"}
