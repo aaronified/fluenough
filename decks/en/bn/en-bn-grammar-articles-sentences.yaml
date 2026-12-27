@@ -1,0 +1,138 @@
+schema: 1
+id: "en-bn-grammar-articles-sentences"
+kind: "layer"
+core: "en-grammar-articles-sentences"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "a, an, the: বাক্য"
+description: "a, an, the আর বহুবচনের বাক্য: প্রতিটি বাক্যে একটি শব্দ ঠিক, আর দুটো ভুল শব্দ দেখানো হয়েছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "en-4101":
+    native: "এটা একটা ঘর।"
+    notes:
+      "n1": "house ব্যঞ্জনের আওয়াজে শুরু, তাই তার আগে a বসে।"
+    confusables:
+      "c1": { why: "house ব্যঞ্জনে শুরু, তাই an নয়।" }
+      "c2": { why: "জিনিসটা নতুন; the বসত যদি দুজনেই আগে থেকে জানতেন।" }
+    bases: {"This": "এটা", "is": "হয়", "a": "একটি", "house": "বাড়ি"}
+  "en-4102":
+    native: "এটা একজন কাকা।"
+    notes:
+      "n1": "uncle স্বরের আওয়াজে শুরু, তাই তার আগে an বসে।"
+    confusables:
+      "c1": { why: "uncle স্বরে শুরু, তাই a নয়, an।" }
+      "c2": { why: "নতুন মানুষ; the তখন বসত যখন দুজনেই চিনতেন।" }
+    bases: {"This": "এটা", "is": "হয়", "an": "একটি", "uncle": "কাকা"}
+  "en-4103":
+    native: "ওগুলো বড় ঘর।"
+    notes:
+      "n1": "একের বেশি জিনিসের সঙ্গে a বা an বসে না; house-কে houses করতে হয়।"
+    confusables:
+      "c1": { why: "বহুবচন, তাই a বসে না।" }
+      "c2": { why: "একের বেশির জন্য houses, house নয়।" }
+    bases: {"They": "ওরা", "are": "হন", "big": "বড়", "houses": "ঘরগুলো"}
+  "en-4104":
+    native: "আমার একটি বাচ্চা আছে।"
+    notes:
+      "n1": "child একটা, তাই a বসে। দুইয়ের বেশি হলে children।"
+    confusables:
+      "c1": { why: "child ব্যঞ্জনে শুরু।" }
+      "c2": { why: "একটার জন্য child, children নয়।" }
+    bases: {"I": "আমি", "have": "থাকা", "a": "একটি", "child": "বাচ্চা"}
+  "en-4105":
+    native: "আমার দুটো বাচ্চা আছে।"
+    notes:
+      "n1": "two-র সঙ্গে a বা the বসে না; বহুবচনে বাচ্চারা children।"
+    confusables:
+      "c1": { why: "two-র সঙ্গে a বসে না।" }
+      "c2": { why: "আমার বাচ্চারা কোনও নির্দিষ্ট দল নয়, তাই the নয়।" }
+    bases: {"I": "আমি", "have": "থাকা", "two": "দুই", "children": "বাচ্চারা"}
+  "en-4106":
+    native: "ওই মহিলা আমার কাকিমা।"
+    notes:
+      "n1": "the সেই মহিলার জন্য যাঁকে দুজনেই চেনেন। my aunt-এর my-র সঙ্গে a বা the বসে না।"
+    confusables:
+      "c1": { why: "the woman দুজনের চেনা, তাই a নয়।" }
+      "c2": { why: "my aunt-এর সঙ্গে an বসে না।" }
+    bases: {"The": "নির্দিষ্ট (-টা)", "woman": "মহিলা", "is": "হয়", "my": "আমার", "aunt": "কাকিমা"}
+  "en-4107":
+    native: "শিশুটি ছোট।"
+    notes:
+      "n1": "the সেই শিশুর জন্য যাঁকে দুজনেই জানেন। বিশেষণ small-এর আগে কোনও article বসে না।"
+    confusables:
+      "c1": { why: "the baby: কথাটা একটি নির্দিষ্ট শিশুর।" }
+      "c2": { why: "baby ব্যঞ্জনে শুরু।" }
+    bases: {"The": "নির্দিষ্ট (-টা)", "baby": "শিশু", "is": "হয়", "small": "ছোট"}
+  "en-4108":
+    native: "আমার বন্ধু ভালো।"
+    notes:
+      "n1": "my-র সঙ্গে a বা the বসে না: my friend, আমার বন্ধু।"
+    confusables:
+      "c1": { why: "my-র সঙ্গে a বসে না।" }
+      "c2": { why: "my-র সঙ্গে the বসে না।" }
+    bases: {"My": "আমার", "friend": "বন্ধু", "is": "হয়", "nice": "ভালো"}
+  "en-4109":
+    native: "এটা কি আপনার পরিবার?"
+    notes:
+      "n1": "প্রশ্নে is আগে বসে। your-এর সঙ্গে article বসে না।"
+    confusables:
+      "c1": { why: "family একটা, তাই is।" }
+      "c2": { why: "your-এর সঙ্গে a বসে না।" }
+    bases: {"Is": "হয়", "this": "এটা", "your": "আপনার", "family": "পরিবার"}
+  "en-4110":
+    native: "আপনার কি পরিবার আছে?"
+    notes:
+      "n1": "do দিয়ে প্রশ্ন হয়। সাধারণ পরিবারের জন্য a বসে।"
+    confusables:
+      "c1": { why: "পরিবারটি সাধারণ, কোনও নির্দিষ্ট নয়।" }
+      "c2": { why: "you-এর সঙ্গে has নয়, have বসে।" }
+    bases: {"Do": "(প্রশ্নের সহায়ক)", "you": "আপনি", "have": "থাকা", "a": "একটি", "family": "পরিবার"}
+  "en-4111":
+    native: "সে একটা মেয়ে।"
+    notes:
+      "n1": "girl ব্যঞ্জনে শুরু, তাই a বসে।"
+    confusables:
+      "c1": { why: "girl ব্যঞ্জনে শুরু।" }
+      "c2": { why: "নতুন কথা, তাই the নয়।" }
+    bases: {"She": "সে", "is": "হয়", "a": "একটি", "girl": "মেয়ে"}
+  "en-4112":
+    native: "সে সেই ছেলেটা।"
+    notes:
+      "n1": "the তখন বসে যখন কোনও নির্দিষ্ট ছেলের কথা হয়, যাকে দুজনেই জানেন।"
+    confusables:
+      "c1": { why: "the boy: কথাটা একটি নির্দিষ্ট ছেলের।" }
+      "c2": { why: "একটা ছেলের জন্য boy, boys নয়।" }
+    bases: {"He": "সে", "is": "হয়", "the": "নির্দিষ্ট (-টা)", "boy": "ছেলে"}
+  "en-4113":
+    native: "ওই লোকেরা এখানে।"
+    notes:
+      "n1": "men বহুবচন, তাই are বসে; the সেই লোকদের জন্য যাঁদের দুজনেই চেনেন।"
+    confusables:
+      "c1": { why: "men বহুবচন, তাই a নয়।" }
+      "c2": { why: "একের বেশির জন্য men।" }
+    bases: {"The": "নির্দিষ্ট (-টা)", "men": "লোকেরা", "are": "হন", "here": "এখানে"}
+  "en-4114":
+    native: "দুজন মহিলা এখানে।"
+    notes:
+      "n1": "two-র পরে women বহুবচনে বসে; the আর a বসে না।"
+    confusables:
+      "c1": { why: "two-র সঙ্গে a বসে না।" }
+      "c2": { why: "দুইয়ের জন্য women।" }
+    bases: {"Two": "দুই", "women": "মহিলারা", "are": "হন", "here": "এখানে"}
+  "en-4115":
+    native: "ওরা বন্ধু।"
+    notes:
+      "n1": "people, person-এর বহুবচন; তাই তার আগে a বসে না।"
+    confusables:
+      "c1": { why: "people বহুবচন, তাই a নয়।" }
+      "c2": { why: "একের বেশি মানুষের জন্য people।" }
+    bases: {"The": "নির্দিষ্ট (-টা)", "people": "মানুষ", "are": "হন", "friends": "বন্ধুরা"}
+  "en-4116":
+    native: "আমি এখানে একজন মানুষকে চিনি।"
+    notes:
+      "n1": "person ব্যঞ্জনে শুরু, তাই a বসে; here বাক্যের শেষে।"
+    confusables:
+      "c1": { why: "person ব্যঞ্জনে শুরু।" }
+      "c2": { why: "নতুন মানুষ, তাই the নয়।" }
+    bases: {"I": "আমি", "know": "জানা", "a": "একটি", "person": "মানুষ", "here": "এখানে"}

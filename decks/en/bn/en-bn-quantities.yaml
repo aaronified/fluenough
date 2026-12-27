@@ -1,0 +1,591 @@
+schema: 1
+id: "en-bn-quantities"
+kind: "layer"
+core: "en-quantities"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "পরিমাণের শব্দ"
+description: "সব, কিছু, অনেক, একটু, কম, যথেষ্ট, দুটোই, প্রতি, টুকরো, জোড়া, কিলো, গ্রাম, লিটার আর মিটার ইত্যাদি শব্দ। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0901":
+    native: "সব; সমস্ত"
+    notes:
+      "n1": "উচ্চারণ: অল। all মানে 'সব' বা 'পুরো': all of them (ওদের সবাই)। 'ও' আর 'অ'-র মাঝামাঝি।"
+    examples:
+      "All of them are here.":
+        native: "ওরা সবাই এখানে আছে।"
+        bases:
+          "All": "সব; সমস্ত"
+          "of": "-র"
+          "them": "ওদের"
+          "are": "হন"
+          "here": "এখানে"
+      "I want all of it.":
+        native: "আমার এর সবটাই চাই।"
+        bases:
+          "I": "আমি"
+          "want": "চাওয়া"
+          "all": "সব; সমস্ত"
+          "of": "-র"
+          "it": "এটা"
+  "en-0902":
+    native: "কিছু"
+    notes:
+      "n1": "উচ্চারণ: সাম। some সাধারণত হ্যাঁ-বাচক বাক্যে বসে; প্রশ্ন ও না-বাচকে any বসে।"
+    examples:
+      "I want some water.":
+        native: "আমার কিছু পানি চাই।"
+        bases:
+          "I": "আমি"
+          "want": "চাওয়া"
+          "some": "কিছু"
+          "water": "পানি"
+      "Some people are here.":
+        native: "কিছু লোক এখানে আছে।"
+        bases:
+          "Some": "কিছু"
+          "people": "মানুষ"
+          "are": "হন"
+          "here": "এখানে"
+  "en-0903":
+    native: "কোনও"
+    notes:
+      "n1": "উচ্চারণ: এনি। any প্রশ্ন ও না-বাচকে বসে: Do you have any? (আপনার কাছে কোনও আছে?)।"
+    examples:
+      "Do you have any water?":
+        native: "আপনার কাছে কি পানি আছে?"
+        bases:
+          "Do": "(প্রশ্ন/না-বাচক সহায়ক)"
+          "you": "আপনি"
+          "have": "থাকা"
+          "any": "কোনও"
+          "water": "পানি"
+      "I do not have any tea.":
+        native: "আমার কাছে চা নেই।"
+        bases:
+          "I": "আমি"
+          "do": "(প্রশ্ন/না-বাচক সহায়ক)"
+          "not": "না"
+          "have": "থাকা"
+          "any": "কোনও"
+          "tea": "চা"
+  "en-0904":
+    native: "অনেক"
+    notes:
+      "n1": "উচ্চারণ: মেনি। many গোনা যায় এমন জিনিসের সঙ্গে বসে: many books (অনেক বই)।"
+    examples:
+      "Many people come here.":
+        native: "এখানে অনেক লোক আসে।"
+        bases:
+          "Many": "অনেক"
+          "people": "মানুষ"
+          "come": "আসা"
+          "here": "এখানে"
+      "I have many books.":
+        native: "আমার অনেক বই আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "many": "অনেক"
+          "books": "বই"
+  "en-0905":
+    native: "অনেক (পরিমাণে)"
+    notes:
+      "n1": "উচ্চারণ: মাচ। much গোনা যায় না এমন জিনিসের সঙ্গে বসে: much water (অনেক পানি)।"
+    examples:
+      "How much is it?":
+        native: "এটা কত?"
+        bases:
+          "How": "কেমন; কত"
+          "much": "অনেক (পরিমাণে)"
+          "is": "হয়"
+          "it": "এটা"
+      "I do not need much.":
+        native: "আমার বেশি লাগে না।"
+        bases:
+          "I": "আমি"
+          "do": "(প্রশ্ন/না-বাচক সহায়ক)"
+          "not": "না"
+          "need": "লাগা"
+          "much": "অনেক (পরিমাণে)"
+  "en-0906":
+    native: "খুব কম (গোনায়)"
+    notes:
+      "n1": "উচ্চারণ: ফিউ। few গোনা যায় এমন জিনিসের সঙ্গে 'খুব কম'; a few মানে 'কয়েকটা'।"
+    examples:
+      "A few people came.":
+        native: "কয়েকজন লোক এসেছিল।"
+        bases:
+          "A": "একটি"
+          "few": "খুব কম (গোনায়)"
+          "people": "মানুষ"
+          "came": "এলাম"
+      "Few people know it.":
+        native: "খুব কম লোকই এটা জানে।"
+        bases:
+          "Few": "খুব কম (গোনায়)"
+          "people": "মানুষ"
+          "know": "জানা"
+          "it": "এটা"
+  "en-0907":
+    native: "সামান্য (পরিমাণে)"
+    notes:
+      "n1": "উচ্চারণ: লিটল। little গোনা যায় না এমন জিনিসের সঙ্গে 'খুব কম'; a little মানে 'একটু'।"
+    examples:
+      "I have a little time.":
+        native: "আমার একটু সময় আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "a": "একটি"
+          "little": "সামান্য (পরিমাণে)"
+          "time": "সময়"
+      "Add a little salt.":
+        native: "একটু লবণ দিন।"
+        bases:
+          "Add": "দেওয়া"
+          "a": "একটি"
+          "little": "সামান্য (পরিমাণে)"
+          "salt": "লবণ"
+  "en-0908":
+    native: "আরও"
+    notes:
+      "n1": "উচ্চারণ: মোর। more মানে 'আরও' বা 'বেশি': More tea, please (আরও চা, দয়া করে)।"
+    examples:
+      "I want more water.":
+        native: "আমার আরও পানি চাই।"
+        bases:
+          "I": "আমি"
+          "want": "চাওয়া"
+          "more": "আরও"
+          "water": "পানি"
+      "More tea, please.":
+        native: "আরও চা, দয়া করে।"
+        bases:
+          "More": "আরও"
+          "tea": "চা"
+          "please": "দয়া করে"
+  "en-0909":
+    native: "কম"
+    notes:
+      "n1": "উচ্চারণ: লেস। less গোনা যায় না এমন জিনিসের সঙ্গে; গোনা যায় এমনটার সঙ্গে fewer।"
+    examples:
+      "Less sugar, please.":
+        native: "কম চিনি, দয়া করে।"
+        bases:
+          "Less": "কম"
+          "sugar": "চিনি"
+          "please": "দয়া করে"
+      "I eat less rice.":
+        native: "আমি কম ভাত খাই।"
+        bases:
+          "I": "আমি"
+          "eat": "খাওয়া"
+          "less": "কম"
+          "rice": "চাল"
+  "en-0910":
+    native: "বেশিরভাগ"
+    notes:
+      "n1": "উচ্চারণ: মোস্ট। most মানে 'বেশিরভাগ': most people (বেশিরভাগ মানুষ)। the most মানে সবচেয়ে বেশি।"
+    examples:
+      "Most people are happy.":
+        native: "বেশিরভাগ মানুষ খুশি।"
+        bases:
+          "Most": "বেশিরভাগ"
+          "people": "মানুষ"
+          "are": "হন"
+          "happy": "খুশি"
+      "I like most fruit.":
+        native: "আমার বেশিরভাগ ফল পছন্দ।"
+        bases:
+          "I": "আমি"
+          "like": "পছন্দ করা"
+          "most": "বেশিরভাগ"
+          "fruit": "ফল"
+  "en-0911":
+    native: "যথেষ্ট"
+    notes:
+      "n1": "উচ্চারণ: ইনাফ। enough বিশেষ্যের আগে বসে: enough water; বিশেষণের পরে: good enough (যথেষ্ট ভালো)।"
+    examples:
+      "We have enough water.":
+        native: "আমাদের যথেষ্ট পানি আছে।"
+        bases:
+          "We": "আমরা"
+          "have": "থাকা"
+          "enough": "যথেষ্ট"
+          "water": "পানি"
+      "Is it good enough?":
+        native: "এটা কি যথেষ্ট ভালো?"
+        bases:
+          "Is": "হয়"
+          "it": "এটা"
+          "good": "ভালো"
+          "enough": "যথেষ্ট"
+  "en-0912":
+    native: "অনেক"
+    notes:
+      "n1": "উচ্চারণ: লট। a lot of মানে 'অনেক সারা'; lots of-ও বলা হয়।"
+    examples:
+      "I like it a lot.":
+        native: "আমার এটা খুব ভালো লাগে।"
+        bases:
+          "I": "আমি"
+          "like": "পছন্দ করা"
+          "it": "এটা"
+          "a": "একটি"
+          "lot": "অনেক"
+      "There is a lot of rice.":
+        native: "অনেক ভাত আছে।"
+        bases:
+          "There": "ওখানে"
+          "is": "হয়"
+          "a": "একটি"
+          "lot": "অনেক"
+          "of": "-র"
+          "rice": "চাল"
+  "en-0913":
+    native: "দুটোই"
+    notes:
+      "n1": "উচ্চারণ: বোথ। both দুটো জিনিসের জন্য: both of them (ওদের দুজনেই)। θ-র আওয়াজ 'থ'।"
+    examples:
+      "Both are good.":
+        native: "দুটোই ভালো।"
+        bases:
+          "Both": "দুটোই"
+          "are": "হন"
+          "good": "ভালো"
+      "I like both.":
+        native: "আমার দুটোই পছন্দ।"
+        bases:
+          "I": "আমি"
+          "like": "পছন্দ করা"
+          "both": "দুটোই"
+  "en-0914":
+    native: "প্রত্যেক"
+    notes:
+      "n1": "উচ্চারণ: ইচ। each আলাদা করে প্রত্যেককে বোঝায় এবং একবচন বিশেষ্যের সঙ্গে বসে: each child।"
+    examples:
+      "Each child has a pen.":
+        native: "প্রত্যেক বাচ্চার একটা কলম আছে।"
+        bases:
+          "Each": "প্রত্যেক"
+          "child": "বাচ্চা"
+          "has": "আছে"
+          "a": "একটি"
+          "pen": "কলম"
+      "Each day is good.":
+        native: "প্রতিদিন ভালো।"
+        bases:
+          "Each": "প্রত্যেক"
+          "day": "দিন"
+          "is": "হয়"
+          "good": "ভালো"
+  "en-0915":
+    native: "প্রতি"
+    notes:
+      "n1": "উচ্চারণ: এভরি। every-ও একবচন বিশেষ্যের সঙ্গে বসে: every day। এটা সবাইকে একসঙ্গে ধরে।"
+    examples:
+      "I eat every day.":
+        native: "আমি প্রতিদিন খাই।"
+        bases:
+          "I": "আমি"
+          "eat": "খাওয়া"
+          "every": "প্রতি"
+          "day": "দিন"
+      "Every child likes tea.":
+        native: "প্রত্যেক বাচ্চা চা পছন্দ করে।"
+        bases:
+          "Every": "প্রতি"
+          "child": "বাচ্চা"
+          "likes": "পছন্দ করে"
+          "tea": "চা"
+  "en-0916":
+    native: "কেউই না"
+    notes:
+      "n1": "উচ্চারণ: নান। none-এর সঙ্গে not লাগে না: I have none (আমার কাছে কিছুই নেই)।"
+    examples:
+      "None of them is here.":
+        native: "ওদের কেউই এখানে নেই।"
+        bases:
+          "None": "কেউই না"
+          "of": "-র"
+          "them": "ওদের"
+          "is": "হয়"
+          "here": "এখানে"
+      "I have none.":
+        native: "আমার কাছে কোনটাই নেই।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "none": "কেউই না"
+  "en-0917":
+    native: "পুরো"
+    notes:
+      "n1": "উচ্চারণ: হোল। whole আর hole (গর্ত) একইভাবে বলা হয়, অর্থ আলাদা। whole মানে 'পুরো'।"
+    examples:
+      "I ate the whole cake.":
+        native: "আমি পুরো কেকটা খেয়ে ফেললাম।"
+        bases:
+          "I": "আমি"
+          "ate": "খেলাম"
+          "the": "নির্দিষ্ট (-টা)"
+          "whole": "পুরো"
+          "cake": "কেক"
+      "The whole village came.":
+        native: "পুরো গ্রাম এসেছিল।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "whole": "পুরো"
+          "village": "গ্রাম"
+          "came": "এলাম"
+  "en-0918":
+    native: "অংশ"
+    notes:
+      "n1": "উচ্চারণ: পার্ট। part মানে 'অংশ': part of the cake (কেকের অংশ)।"
+    examples:
+      "Part of it is good.":
+        native: "এর কিছু অংশ ভালো।"
+        bases:
+          "Part": "অংশ"
+          "of": "-র"
+          "it": "এটা"
+          "is": "হয়"
+          "good": "ভালো"
+      "I know part of it.":
+        native: "আমি এর কিছুটা জানি।"
+        bases:
+          "I": "আমি"
+          "know": "জানা"
+          "part": "অংশ"
+          "of": "-র"
+          "it": "এটা"
+  "en-0919":
+    native: "টুকরো"
+    notes:
+      "n1": "উচ্চারণ: পিস। piece একটা টুকরো; of-এর সঙ্গে বসে: a piece of bread।"
+    examples:
+      "A piece of bread, please.":
+        native: "এক টুকরো রুটি, দয়া করে।"
+        bases:
+          "A": "একটি"
+          "piece": "টুকরো"
+          "of": "-র"
+          "bread": "রুটি"
+          "please": "দয়া করে"
+      "Give me a piece.":
+        native: "আমাকে এক টুকরো দিন।"
+        bases:
+          "Give": "দেওয়া"
+          "me": "আমাকে"
+          "a": "একটি"
+          "piece": "টুকরো"
+  "en-0920":
+    native: "জোড়া"
+    notes:
+      "n1": "উচ্চারণ: পেয়ার। pair (জোড়া) আর pear (নাশপাতি) একইভাবে বলা হয়; অর্থ আলাদা।"
+    examples:
+      "A pair of shoes.":
+        native: "এক জোড়া জুতো।"
+        bases:
+          "A": "একটি"
+          "pair": "জোড়া"
+          "of": "-র"
+          "shoes": "জুতো"
+      "I need a pair of socks.":
+        native: "আমার এক জোড়া মোজা লাগবে।"
+        bases:
+          "I": "আমি"
+          "need": "লাগা"
+          "a": "একটি"
+          "pair": "জোড়া"
+          "of": "-র"
+          "socks": "মোজা"
+  "en-0921":
+    native: "দল"
+    notes:
+      "n1": "উচ্চারণ: গ্রুপ। group একটা দল, যেমন a group of friends (বন্ধুদের একটা দল)।"
+    examples:
+      "A group of friends.":
+        native: "বন্ধুদের একটা দল।"
+        bases:
+          "A": "একটি"
+          "group": "দল"
+          "of": "-র"
+          "friends": "বন্ধু"
+      "We are a group.":
+        native: "আমরা একটা দল।"
+        bases:
+          "We": "আমরা"
+          "are": "হন"
+          "a": "একটি"
+          "group": "দল"
+  "en-0922":
+    native: "কিলো"
+    notes:
+      "n1": "উচ্চারণ: কিলো। kilo, kilogram-এর ছোট রূপ। k-এর আওয়াজ 'ক'।"
+    examples:
+      "One kilo of rice.":
+        native: "এক কিলো চাল।"
+        bases:
+          "One": "এক"
+          "kilo": "কিলো"
+          "of": "-র"
+          "rice": "চাল"
+      "Two kilos, please.":
+        native: "দুই কিলো, দয়া করে।"
+        bases:
+          "Two": "দুই"
+          "kilos": "কিলো"
+          "please": "দয়া করে"
+  "en-0923":
+    native: "গ্রাম"
+    notes:
+      "n1": "উচ্চারণ: গ্র্যাম। gram-এ a 'অ্যা'-র মতো। kilo আর gram: 1000 গ্রাম এক কিলো।"
+    examples:
+      "A gram of salt.":
+        native: "এক গ্রাম লবণ।"
+        bases:
+          "A": "একটি"
+          "gram": "গ্রাম"
+          "of": "-র"
+          "salt": "লবণ"
+      "One gram, please.":
+        native: "এক গ্রাম, দয়া করে।"
+        bases:
+          "One": "এক"
+          "gram": "গ্রাম"
+          "please": "দয়া করে"
+  "en-0924":
+    native: "লিটার"
+    notes:
+      "n1": "উচ্চারণ: লিটার। litre-এর শেষে -re 'আর'। আমেরিকায় এটা liter লেখা হয়।"
+    examples:
+      "One litre of milk.":
+        native: "এক লিটার দুধ।"
+        bases:
+          "One": "এক"
+          "litre": "লিটার"
+          "of": "-র"
+          "milk": "দুধ"
+      "A litre of water, please.":
+        native: "এক লিটার পানি, দয়া করে।"
+        bases:
+          "A": "একটি"
+          "litre": "লিটার"
+          "of": "-র"
+          "water": "পানি"
+          "please": "দয়া করে"
+  "en-0925":
+    native: "মিটার"
+    notes:
+      "n1": "উচ্চারণ: মিটার। metre-এর শেষে -re 'আর'। আমেরিকায় এটা meter লেখা হয়।"
+    examples:
+      "It is one metre long.":
+        native: "এটা এক মিটার লম্বা।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "one": "এক"
+          "metre": "মিটার"
+          "long": "লম্বা"
+      "One metre of cloth.":
+        native: "এক মিটার কাপড়।"
+        bases:
+          "One": "এক"
+          "metre": "মিটার"
+          "of": "-র"
+          "cloth": "কাপড়"
+  "en-0926":
+    native: "বোতল"
+    notes:
+      "n1": "উচ্চারণ: বটল। bottle-এর প্রথম অংশে জোর: BOT-tle। বোতল।"
+    examples:
+      "A bottle of water.":
+        native: "এক বোতল পানি।"
+        bases:
+          "A": "একটি"
+          "bottle": "বোতল"
+          "of": "-র"
+          "water": "পানি"
+      "Give me a bottle.":
+        native: "আমাকে একটা বোতল দিন।"
+        bases:
+          "Give": "দেওয়া"
+          "me": "আমাকে"
+          "a": "একটি"
+          "bottle": "বোতল"
+  "en-0927":
+    native: "প্যাকেট"
+    notes:
+      "n1": "উচ্চারণ: প্যাকেট। packet-এর প্রথম অংশে 'a' 'ঐ'-র মতো নয়: PAK-it।"
+    examples:
+      "A packet of tea.":
+        native: "এক প্যাকেট চা।"
+        bases:
+          "A": "একটি"
+          "packet": "প্যাকেট"
+          "of": "-র"
+          "tea": "চা"
+      "A packet of rice.":
+        native: "এক প্যাকেট চাল।"
+        bases:
+          "A": "একটি"
+          "packet": "প্যাকেট"
+          "of": "-র"
+          "rice": "চাল"
+  "en-0928":
+    native: "একটু"
+    notes:
+      "n1": "উচ্চারণ: বিট। a bit মানে 'একটু': a bit tired (একটু ক্লান্ত)। a bit of-ও বলা হয়।"
+    examples:
+      "I am a bit late.":
+        native: "আমার একটু দেরি হয়ে গেছে।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "a": "একটি"
+          "bit": "একটু"
+          "late": "দেরি"
+      "Wait a bit.":
+        native: "একটু অপেক্ষা করুন।"
+        bases:
+          "Wait": "অপেক্ষা করা"
+          "a": "একটি"
+          "bit": "একটু"
+  "en-0929":
+    native: "পরিমাণ; টাকা"
+    notes:
+      "n1": "উচ্চারণ: অ্যামাউন্ট। amount মানে 'পরিমাণ' বা 'টাকা'। প্রথম অংশ 'অ', জোর 'মাউন্ট'-এ।"
+    examples:
+      "What is the amount?":
+        native: "পরিমাণ কত?"
+        bases:
+          "What": "কী"
+          "is": "হয়"
+          "the": "নির্দিষ্ট (-টা)"
+          "amount": "পরিমাণ; টাকা"
+      "Pay the amount, please.":
+        native: "টাকাটা দিয়ে দিন, দয়া করে।"
+        bases:
+          "Pay": "দেওয়া"
+          "the": "নির্দিষ্ট (-টা)"
+          "amount": "পরিমাণ; টাকা"
+          "please": "দয়া করে"
+  "en-0930":
+    native: "দ্বিগুণ"
+    notes:
+      "n1": "উচ্চারণ: ডাবল। double মানে 'দ্বিগুণ': double the amount (পরিমাণের দ্বিগুণ)।"
+    examples:
+      "Double tea, please.":
+        native: "দ্বিগুণ চা, দয়া করে।"
+        bases:
+          "Double": "দ্বিগুণ"
+          "tea": "চা"
+          "please": "দয়া করে"
+      "Double the amount.":
+        native: "পরিমাণ দ্বিগুণ করুন।"
+        bases:
+          "Double": "দ্বিগুণ"
+          "the": "নির্দিষ্ট (-টা)"
+          "amount": "পরিমাণ; টাকা"

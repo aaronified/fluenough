@@ -1,0 +1,591 @@
+schema: 1
+id: "en-hi-quantities"
+kind: "layer"
+core: "en-quantities"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मात्रा के शब्द"
+description: "सब, कुछ, बहुत, थोड़ा, कम, काफ़ी, दोनों, हर, टुकड़ा, जोड़ी, किलो, ग्राम, लीटर और मीटर जैसे शब्द। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0901":
+    native: "सब; सारा"
+    notes:
+      "n1": "उच्चारण: ऑल। all का मतलब 'सब' या 'पूरा' है: all of them (उनमें से सब)। ऑ की आवाज़ 'ओ' और 'अ' के बीच है।"
+    examples:
+      "All of them are here.":
+        native: "वे सब यहाँ हैं।"
+        bases:
+          "All": "सब; सारा"
+          "of": "का"
+          "them": "उन्हें"
+          "are": "हैं"
+          "here": "यहाँ"
+      "I want all of it.":
+        native: "मुझे यह सब चाहिए।"
+        bases:
+          "I": "मैं"
+          "want": "चाहना"
+          "all": "सब; सारा"
+          "of": "का"
+          "it": "यह"
+  "en-0902":
+    native: "कुछ"
+    notes:
+      "n1": "उच्चारण: सम। some ज़्यादातर हाँ वाले वाक्यों में आता है; सवाल और नकार में any आता है।"
+    examples:
+      "I want some water.":
+        native: "मुझे कुछ पानी चाहिए।"
+        bases:
+          "I": "मैं"
+          "want": "चाहना"
+          "some": "कुछ"
+          "water": "पानी"
+      "Some people are here.":
+        native: "कुछ लोग यहाँ हैं।"
+        bases:
+          "Some": "कुछ"
+          "people": "लोग"
+          "are": "हैं"
+          "here": "यहाँ"
+  "en-0903":
+    native: "कोई भी; कुछ"
+    notes:
+      "n1": "उच्चारण: एनी। any सवाल और नकार में आता है: Do you have any? (क्या आपके पास कोई है?)।"
+    examples:
+      "Do you have any water?":
+        native: "क्या आपके पास पानी है?"
+        bases:
+          "Do": "(सवाल/नकार का सहायक)"
+          "you": "आप"
+          "have": "(के पास) होना"
+          "any": "कोई भी; कुछ"
+          "water": "पानी"
+      "I do not have any tea.":
+        native: "मेरे पास चाय नहीं है।"
+        bases:
+          "I": "मैं"
+          "do": "(सवाल/नकार का सहायक)"
+          "not": "नहीं"
+          "have": "(के पास) होना"
+          "any": "कोई भी; कुछ"
+          "tea": "चाय"
+  "en-0904":
+    native: "बहुत से"
+    notes:
+      "n1": "उच्चारण: मेनी। many गिनी जा सकने वाली चीज़ों के साथ आता है: many books (बहुत किताबें)।"
+    examples:
+      "Many people come here.":
+        native: "यहाँ बहुत लोग आते हैं।"
+        bases:
+          "Many": "बहुत से"
+          "people": "लोग"
+          "come": "आना"
+          "here": "यहाँ"
+      "I have many books.":
+        native: "मेरे पास बहुत किताबें हैं।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "many": "बहुत से"
+          "books": "किताबें"
+  "en-0905":
+    native: "बहुत (मात्रा में)"
+    notes:
+      "n1": "उच्चारण: मच। much न गिनी जा सकने वाली चीज़ों के साथ आता है: much water (बहुत पानी)।"
+    examples:
+      "How much is it?":
+        native: "यह कितने का है?"
+        bases:
+          "How": "कैसे; कितना"
+          "much": "बहुत (मात्रा में)"
+          "is": "है"
+          "it": "यह"
+      "I do not need much.":
+        native: "मुझे ज़्यादा नहीं चाहिए।"
+        bases:
+          "I": "मैं"
+          "do": "(सवाल/नकार का सहायक)"
+          "not": "नहीं"
+          "need": "चाहिए होना"
+          "much": "बहुत (मात्रा में)"
+  "en-0906":
+    native: "बहुत कम (गिनती में)"
+    notes:
+      "n1": "उच्चारण: फ्यू। few गिनी जा सकने वाली चीज़ों के साथ 'बहुत कम' है; a few का मतलब 'कुछ' है।"
+    examples:
+      "A few people came.":
+        native: "कुछ लोग आए।"
+        bases:
+          "A": "एक (कोई)"
+          "few": "बहुत कम (गिनती में)"
+          "people": "लोग"
+          "came": "आया"
+      "Few people know it.":
+        native: "बहुत कम लोग इसे जानते हैं।"
+        bases:
+          "Few": "बहुत कम (गिनती में)"
+          "people": "लोग"
+          "know": "जानना"
+          "it": "यह"
+  "en-0907":
+    native: "बहुत कम (मात्रा में)"
+    notes:
+      "n1": "उच्चारण: लिटल। little न गिनी जा सकने वाली चीज़ों के साथ 'बहुत कम' है; a little का मतलब 'थोड़ा' है।"
+    examples:
+      "I have a little time.":
+        native: "मेरे पास थोड़ा समय है।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "a": "एक (कोई)"
+          "little": "बहुत कम (मात्रा में)"
+          "time": "समय"
+      "Add a little salt.":
+        native: "थोड़ा नमक डालिए।"
+        bases:
+          "Add": "डालना"
+          "a": "एक (कोई)"
+          "little": "बहुत कम (मात्रा में)"
+          "salt": "नमक"
+  "en-0908":
+    native: "और"
+    notes:
+      "n1": "उच्चारण: मॉर। more का मतलब 'और' या 'ज़्यादा' है: More tea, please (और चाय, कृपया)।"
+    examples:
+      "I want more water.":
+        native: "मुझे और पानी चाहिए।"
+        bases:
+          "I": "मैं"
+          "want": "चाहना"
+          "more": "और"
+          "water": "पानी"
+      "More tea, please.":
+        native: "और चाय, कृपया।"
+        bases:
+          "More": "और"
+          "tea": "चाय"
+          "please": "कृपया"
+  "en-0909":
+    native: "कम"
+    notes:
+      "n1": "उच्चारण: लेस। less न गिनी जा सकने वाली चीज़ों के साथ आता है; गिनी जा सकने वाली के साथ fewer।"
+    examples:
+      "Less sugar, please.":
+        native: "कम चीनी, कृपया।"
+        bases:
+          "Less": "कम"
+          "sugar": "चीनी"
+          "please": "कृपया"
+      "I eat less rice.":
+        native: "मैं कम चावल खाता हूँ।"
+        bases:
+          "I": "मैं"
+          "eat": "खाना"
+          "less": "कम"
+          "rice": "चावल"
+  "en-0910":
+    native: "ज़्यादातर"
+    notes:
+      "n1": "उच्चारण: मोस्ट। most का मतलब 'ज़्यादातर' है: most people (ज़्यादातर लोग)। the most सबसे ज़्यादा।"
+    examples:
+      "Most people are happy.":
+        native: "ज़्यादातर लोग खुश हैं।"
+        bases:
+          "Most": "ज़्यादातर"
+          "people": "लोग"
+          "are": "हैं"
+          "happy": "खुश"
+      "I like most fruit.":
+        native: "मुझे ज़्यादातर फल पसंद हैं।"
+        bases:
+          "I": "मैं"
+          "like": "पसंद करना"
+          "most": "ज़्यादातर"
+          "fruit": "फल"
+  "en-0911":
+    native: "काफ़ी"
+    notes:
+      "n1": "उच्चारण: इनफ़। enough संज्ञा से पहले आता है: enough water; विशेषण के बाद: good enough (काफ़ी अच्छा)।"
+    examples:
+      "We have enough water.":
+        native: "हमारे पास काफ़ी पानी है।"
+        bases:
+          "We": "हम"
+          "have": "(के पास) होना"
+          "enough": "काफ़ी"
+          "water": "पानी"
+      "Is it good enough?":
+        native: "क्या यह काफ़ी अच्छा है?"
+        bases:
+          "Is": "है"
+          "it": "यह"
+          "good": "अच्छा"
+          "enough": "काफ़ी"
+  "en-0912":
+    native: "बहुत सारा"
+    notes:
+      "n1": "उच्चारण: लॉट। a lot of का मतलब 'बहुत सारा' है; lots of भी बोला जाता है।"
+    examples:
+      "I like it a lot.":
+        native: "मुझे यह बहुत पसंद है।"
+        bases:
+          "I": "मैं"
+          "like": "पसंद करना"
+          "it": "यह"
+          "a": "एक (कोई)"
+          "lot": "बहुत सारा"
+      "There is a lot of rice.":
+        native: "चावल बहुत सारा है।"
+        bases:
+          "There": "वहाँ"
+          "is": "है"
+          "a": "एक (कोई)"
+          "lot": "बहुत सारा"
+          "of": "का"
+          "rice": "चावल"
+  "en-0913":
+    native: "दोनों"
+    notes:
+      "n1": "उच्चारण: बोथ। both दो चीज़ों के लिए है: both of them (उन दोनों)। θ की आवाज़ 'थ' है।"
+    examples:
+      "Both are good.":
+        native: "दोनों अच्छे हैं।"
+        bases:
+          "Both": "दोनों"
+          "are": "हैं"
+          "good": "अच्छा"
+      "I like both.":
+        native: "मुझे दोनों पसंद हैं।"
+        bases:
+          "I": "मैं"
+          "like": "पसंद करना"
+          "both": "दोनों"
+  "en-0914":
+    native: "हर एक"
+    notes:
+      "n1": "उच्चारण: ईच। each हर एक को अलग से कहता है और एकवचन संज्ञा के साथ आता है: each child।"
+    examples:
+      "Each child has a pen.":
+        native: "हर बच्चे के पास एक कलम है।"
+        bases:
+          "Each": "हर एक"
+          "child": "बच्चा"
+          "has": "(के पास) है"
+          "a": "एक (कोई)"
+          "pen": "कलम"
+      "Each day is good.":
+        native: "हर दिन अच्छा है।"
+        bases:
+          "Each": "हर एक"
+          "day": "दिन"
+          "is": "है"
+          "good": "अच्छा"
+  "en-0915":
+    native: "हर"
+    notes:
+      "n1": "उच्चारण: एवरी। every भी एकवचन संज्ञा के साथ आता है: every day। यह सबको एक साथ लेता है।"
+    examples:
+      "I eat every day.":
+        native: "मैं हर दिन खाता हूँ।"
+        bases:
+          "I": "मैं"
+          "eat": "खाना"
+          "every": "हर"
+          "day": "दिन"
+      "Every child likes tea.":
+        native: "हर बच्चे को चाय पसंद है।"
+        bases:
+          "Every": "हर"
+          "child": "बच्चा"
+          "likes": "पसंद करता है"
+          "tea": "चाय"
+  "en-0916":
+    native: "कोई नहीं"
+    notes:
+      "n1": "उच्चारण: नन। none के साथ not नहीं लगता: I have none (मेरे पास कोई नहीं है)।"
+    examples:
+      "None of them is here.":
+        native: "उनमें से कोई यहाँ नहीं है।"
+        bases:
+          "None": "कोई नहीं"
+          "of": "का"
+          "them": "उन्हें"
+          "is": "है"
+          "here": "यहाँ"
+      "I have none.":
+        native: "मेरे पास कोई नहीं है।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "none": "कोई नहीं"
+  "en-0917":
+    native: "पूरा"
+    notes:
+      "n1": "उच्चारण: होल। whole और hole (छेद) एक जैसे बोले जाते हैं, पर अर्थ अलग है। whole का मतलब 'पूरा' है।"
+    examples:
+      "I ate the whole cake.":
+        native: "मैंने पूरा केक खा लिया।"
+        bases:
+          "I": "मैं"
+          "ate": "खाया"
+          "the": "वह (ख़ास चीज़)"
+          "whole": "पूरा"
+          "cake": "केक"
+      "The whole village came.":
+        native: "पूरा गाँव आया।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "whole": "पूरा"
+          "village": "गाँव"
+          "came": "आया"
+  "en-0918":
+    native: "हिस्सा"
+    notes:
+      "n1": "उच्चारण: पार्ट। part का मतलब 'हिस्सा' है: part of the cake (केक का हिस्सा)।"
+    examples:
+      "Part of it is good.":
+        native: "इसका कुछ हिस्सा अच्छा है।"
+        bases:
+          "Part": "हिस्सा"
+          "of": "का"
+          "it": "यह"
+          "is": "है"
+          "good": "अच्छा"
+      "I know part of it.":
+        native: "मैं इसका कुछ हिस्सा जानता हूँ।"
+        bases:
+          "I": "मैं"
+          "know": "जानना"
+          "part": "हिस्सा"
+          "of": "का"
+          "it": "यह"
+  "en-0919":
+    native: "टुकड़ा"
+    notes:
+      "n1": "उच्चारण: पीस। piece एक टुकड़ा है; के साथ of आता है: a piece of bread।"
+    examples:
+      "A piece of bread, please.":
+        native: "ब्रेड का एक टुकड़ा, कृपया।"
+        bases:
+          "A": "एक (कोई)"
+          "piece": "टुकड़ा"
+          "of": "का"
+          "bread": "ब्रेड"
+          "please": "कृपया"
+      "Give me a piece.":
+        native: "मुझे एक टुकड़ा दीजिए।"
+        bases:
+          "Give": "देना"
+          "me": "मुझे"
+          "a": "एक (कोई)"
+          "piece": "टुकड़ा"
+  "en-0920":
+    native: "जोड़ी"
+    notes:
+      "n1": "उच्चारण: पेअर। pair (जोड़ी) और pear (नाशपाती) एक जैसे बोले जाते हैं; अर्थ अलग है।"
+    examples:
+      "A pair of shoes.":
+        native: "एक जोड़ी जूते।"
+        bases:
+          "A": "एक (कोई)"
+          "pair": "जोड़ी"
+          "of": "का"
+          "shoes": "जूते"
+      "I need a pair of socks.":
+        native: "मुझे मोज़ों की एक जोड़ी चाहिए।"
+        bases:
+          "I": "मैं"
+          "need": "चाहिए होना"
+          "a": "एक (कोई)"
+          "pair": "जोड़ी"
+          "of": "का"
+          "socks": "मोज़े"
+  "en-0921":
+    native: "समूह"
+    notes:
+      "n1": "उच्चारण: ग्रूप। group एक समूह है, जैसे a group of friends (दोस्तों का एक समूह)।"
+    examples:
+      "A group of friends.":
+        native: "दोस्तों का एक समूह।"
+        bases:
+          "A": "एक (कोई)"
+          "group": "समूह"
+          "of": "का"
+          "friends": "दोस्त"
+      "We are a group.":
+        native: "हम एक समूह हैं।"
+        bases:
+          "We": "हम"
+          "are": "हैं"
+          "a": "एक (कोई)"
+          "group": "समूह"
+  "en-0922":
+    native: "किलो"
+    notes:
+      "n1": "उच्चारण: कीलो। kilo, kilogram का छोटा रूप है। k की आवाज़ 'क' है।"
+    examples:
+      "One kilo of rice.":
+        native: "एक किलो चावल।"
+        bases:
+          "One": "एक"
+          "kilo": "किलो"
+          "of": "का"
+          "rice": "चावल"
+      "Two kilos, please.":
+        native: "दो किलो, कृपया।"
+        bases:
+          "Two": "दो"
+          "kilos": "किलो"
+          "please": "कृपया"
+  "en-0923":
+    native: "ग्राम"
+    notes:
+      "n1": "उच्चारण: ग्रैम। gram में a 'ऐ' की तरह है: ग्राम, 'ग्रम' नहीं। kilo और gram का अंतर: 1000 ग्राम एक किलो।"
+    examples:
+      "A gram of salt.":
+        native: "नमक का एक ग्राम।"
+        bases:
+          "A": "एक (कोई)"
+          "gram": "ग्राम"
+          "of": "का"
+          "salt": "नमक"
+      "One gram, please.":
+        native: "एक ग्राम, कृपया।"
+        bases:
+          "One": "एक"
+          "gram": "ग्राम"
+          "please": "कृपया"
+  "en-0924":
+    native: "लीटर"
+    notes:
+      "n1": "उच्चारण: लीटर। litre में -re 'अर' की तरह बोला जाता है। American में इसे liter लिखा जाता है।"
+    examples:
+      "One litre of milk.":
+        native: "एक लीटर दूध।"
+        bases:
+          "One": "एक"
+          "litre": "लीटर"
+          "of": "का"
+          "milk": "दूध"
+      "A litre of water, please.":
+        native: "एक लीटर पानी, कृपया।"
+        bases:
+          "A": "एक (कोई)"
+          "litre": "लीटर"
+          "of": "का"
+          "water": "पानी"
+          "please": "कृपया"
+  "en-0925":
+    native: "मीटर"
+    notes:
+      "n1": "उच्चारण: मीटर। metre में -re 'अर' की तरह बोला जाता है। American में इसे meter लिखा जाता है।"
+    examples:
+      "It is one metre long.":
+        native: "यह एक मीटर लंबा है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "one": "एक"
+          "metre": "मीटर"
+          "long": "लंबा"
+      "One metre of cloth.":
+        native: "कपड़े का एक मीटर।"
+        bases:
+          "One": "एक"
+          "metre": "मीटर"
+          "of": "का"
+          "cloth": "कपड़ा"
+  "en-0926":
+    native: "बोतल"
+    notes:
+      "n1": "उच्चारण: बॉटल। bottle का पहला अक्षर ज़ोर वाला है: BOT-tle। बोतल।"
+    examples:
+      "A bottle of water.":
+        native: "पानी की एक बोतल।"
+        bases:
+          "A": "एक (कोई)"
+          "bottle": "बोतल"
+          "of": "का"
+          "water": "पानी"
+      "Give me a bottle.":
+        native: "मुझे एक बोतल दीजिए।"
+        bases:
+          "Give": "देना"
+          "me": "मुझे"
+          "a": "एक (कोई)"
+          "bottle": "बोतल"
+  "en-0927":
+    native: "पैकेट"
+    notes:
+      "n1": "उच्चारण: पैकेट। packet के पहले अक्षर में 'a' 'ऐ' जैसा नहीं, 'ै' की ध्वनि है: PAK-it।"
+    examples:
+      "A packet of tea.":
+        native: "चाय का एक पैकेट।"
+        bases:
+          "A": "एक (कोई)"
+          "packet": "पैकेट"
+          "of": "का"
+          "tea": "चाय"
+      "A packet of rice.":
+        native: "चावल का एक पैकेट।"
+        bases:
+          "A": "एक (कोई)"
+          "packet": "पैकेट"
+          "of": "का"
+          "rice": "चावल"
+  "en-0928":
+    native: "थोड़ा सा"
+    notes:
+      "n1": "उच्चारण: बिट। a bit का मतलब 'थोड़ा सा' है: a bit tired (थोड़ा थका)। a bit of भी बोला जाता है।"
+    examples:
+      "I am a bit late.":
+        native: "मुझे थोड़ी देर हो गई है।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "a": "एक (कोई)"
+          "bit": "थोड़ा सा"
+          "late": "देर"
+      "Wait a bit.":
+        native: "थोड़ा रुकिए।"
+        bases:
+          "Wait": "इंतज़ार करना"
+          "a": "एक (कोई)"
+          "bit": "थोड़ा सा"
+  "en-0929":
+    native: "मात्रा; रकम"
+    notes:
+      "n1": "उच्चारण: अमाउंट। amount का मतलब 'मात्रा' या 'रकम' है। पहला अक्षर 'अ' है, ज़ोर 'माउंट' पर।"
+    examples:
+      "What is the amount?":
+        native: "रकम कितनी है?"
+        bases:
+          "What": "क्या"
+          "is": "है"
+          "the": "वह (ख़ास चीज़)"
+          "amount": "मात्रा; रकम"
+      "Pay the amount, please.":
+        native: "रकम चुका दीजिए, कृपया।"
+        bases:
+          "Pay": "चुकाना"
+          "the": "वह (ख़ास चीज़)"
+          "amount": "मात्रा; रकम"
+          "please": "कृपया"
+  "en-0930":
+    native: "दुगुना"
+    notes:
+      "n1": "उच्चारण: डबल। double का मतलब 'दो गुना' है: double the amount (मात्रा का दुगुना)।"
+    examples:
+      "Double tea, please.":
+        native: "दुगनी चाय, कृपया।"
+        bases:
+          "Double": "दुगुना"
+          "tea": "चाय"
+          "please": "कृपया"
+      "Double the amount.":
+        native: "मात्रा दुगुनी कीजिए।"
+        bases:
+          "Double": "दुगुना"
+          "the": "वह (ख़ास चीज़)"
+          "amount": "मात्रा; रकम"

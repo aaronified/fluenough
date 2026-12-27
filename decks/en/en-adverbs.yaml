@@ -1,0 +1,562 @@
+# English adverbs: how often, when, where and how, and the everyday words
+# very, too, also, not and again. Each card's IPA is its Wiktionary broad
+# form; a sentence's is its words' forms joined.
+schema: 1
+id: "en-adverbs"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "adverbs"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-0801"
+    target: "very"
+    ipa: "ˈvɛɹi"
+    pos: "adv"
+    tags: ["degree"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Thank you very much.", ipa: "θæŋk juː ˈvɛɹi mʌtʃ", bases: [{ word: "Thank", base: "thank" }, { word: "you", base: "you" }, { word: "very", base: "very" }, { word: "much", base: "much" }] }
+      - { target: "It is very good.", ipa: "ɪt ɪz ˈvɛɹi ɡʊd", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "very", base: "very" }, { word: "good", base: "good" }] }
+  - id: "en-0802"
+    target: "too"
+    ipa: "tuː"
+    pos: "adv"
+    tags: ["degree"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Me too.", ipa: "miː tuː", bases: [{ word: "Me", base: "I" }, { word: "too", base: "too" }] }
+      - { target: "It is too much.", ipa: "ɪt ɪz tuː mʌtʃ", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "too", base: "too" }, { word: "much", base: "much" }] }
+  - id: "en-0803"
+    target: "also"
+    ipa: "ˈɔːlsəʊ"
+    pos: "adv"
+    tags: ["addition"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I also know her.", ipa: "aɪ ˈɔːlsəʊ nəʊ hɜː", bases: [{ word: "I", base: "I" }, { word: "also", base: "also" }, { word: "know", base: "know" }, { word: "her", base: "her" }] }
+      - { target: "We also want water.", ipa: "wiː ˈɔːlsəʊ wɒnt ˈwɔːtə", bases: [{ word: "We", base: "we" }, { word: "also", base: "also" }, { word: "want", base: "want" }, { word: "water", base: "water" }] }
+  - id: "en-0804"
+    target: "not"
+    ipa: "nɒt"
+    pos: "adv"
+    tags: ["negation"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I do not know.", ipa: "aɪ duː nɒt nəʊ", bases: [{ word: "I", base: "I" }, { word: "do", base: "do" }, { word: "not", base: "not" }, { word: "know", base: "know" }] }
+      - { target: "It is not good.", ipa: "ɪt ɪz nɒt ɡʊd", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "not", base: "not" }, { word: "good", base: "good" }] }
+  - id: "en-0805"
+    target: "again"
+    ipa: "əˈɡɛn"
+    pos: "adv"
+    tags: ["repeat"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Say it again.", ipa: "seɪ ɪt əˈɡɛn", bases: [{ word: "Say", base: "say" }, { word: "it", base: "it" }, { word: "again", base: "again" }] }
+      - { target: "See you again.", ipa: "siː juː əˈɡɛn", bases: [{ word: "See", base: "see" }, { word: "you", base: "you" }, { word: "again", base: "again" }] }
+  - id: "en-0806"
+    target: "now"
+    ipa: "naʊ"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Come now.", ipa: "kʌm naʊ", bases: [{ word: "Come", base: "come" }, { word: "now", base: "now" }] }
+      - { target: "I am here now.", ipa: "aɪ æm hɪə naʊ", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "here", base: "here" }, { word: "now", base: "now" }] }
+  - id: "en-0807"
+    target: "today"
+    ipa: "tʊˈdeɪ"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Come today.", ipa: "kʌm tʊˈdeɪ", bases: [{ word: "Come", base: "come" }, { word: "today", base: "today" }] }
+      - { target: "It is good today.", ipa: "ɪt ɪz ɡʊd tʊˈdeɪ", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "good", base: "good" }, { word: "today", base: "today" }] }
+  - id: "en-0808"
+    target: "tomorrow"
+    ipa: "təˈmɒɹəʊ"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "See you tomorrow.", ipa: "siː juː təˈmɒɹəʊ", bases: [{ word: "See", base: "see" }, { word: "you", base: "you" }, { word: "tomorrow", base: "tomorrow" }] }
+      - { target: "Come tomorrow.", ipa: "kʌm təˈmɒɹəʊ", bases: [{ word: "Come", base: "come" }, { word: "tomorrow", base: "tomorrow" }] }
+  - id: "en-0809"
+    target: "yesterday"
+    ipa: "ˈjɛstədeɪ"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I was here yesterday.", ipa: "aɪ wɒz hɪə ˈjɛstədeɪ", bases: [{ word: "I", base: "I" }, { word: "was", base: "be" }, { word: "here", base: "here" }, { word: "yesterday", base: "yesterday" }] }
+      - { target: "Yesterday was good.", ipa: "ˈjɛstədeɪ wɒz ɡʊd", bases: [{ word: "Yesterday", base: "yesterday" }, { word: "was", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-0810"
+    target: "always"
+    ipa: "ˈɔːlweɪz"
+    pos: "adv"
+    tags: ["frequency"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I always eat here.", ipa: "aɪ ˈɔːlweɪz iːt hɪə", bases: [{ word: "I", base: "I" }, { word: "always", base: "always" }, { word: "eat", base: "eat" }, { word: "here", base: "here" }] }
+      - { target: "You are always fine.", ipa: "juː ɑː ˈɔːlweɪz faɪn", bases: [{ word: "You", base: "you" }, { word: "are", base: "be" }, { word: "always", base: "always" }, { word: "fine", base: "fine" }] }
+  - id: "en-0811"
+    target: "often"
+    ipa: "ˈɒfən"
+    pos: "adv"
+    tags: ["frequency"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I often walk.", ipa: "aɪ ˈɒfən wɔːk", bases: [{ word: "I", base: "I" }, { word: "often", base: "often" }, { word: "walk", base: "walk" }] }
+      - { target: "We often meet here.", ipa: "wiː ˈɒfən miːt hɪə", bases: [{ word: "We", base: "we" }, { word: "often", base: "often" }, { word: "meet", base: "meet" }, { word: "here", base: "here" }] }
+  - id: "en-0812"
+    target: "sometimes"
+    ipa: "ˈsʌmtaɪmz"
+    pos: "adv"
+    tags: ["frequency"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Sometimes I sleep here.", ipa: "ˈsʌmtaɪmz aɪ sliːp hɪə", bases: [{ word: "Sometimes", base: "sometimes" }, { word: "I", base: "I" }, { word: "sleep", base: "sleep" }, { word: "here", base: "here" }] }
+      - { target: "Sometimes she is busy.", ipa: "ˈsʌmtaɪmz ʃiː ɪz ˈbɪzi", bases: [{ word: "Sometimes", base: "sometimes" }, { word: "she", base: "she" }, { word: "is", base: "be" }, { word: "busy", base: "busy" }] }
+  - id: "en-0813"
+    target: "never"
+    ipa: "ˈnɛvə"
+    pos: "adv"
+    tags: ["frequency"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I never drink tea.", ipa: "aɪ ˈnɛvə dɹɪŋk tiː", bases: [{ word: "I", base: "I" }, { word: "never", base: "never" }, { word: "drink", base: "drink" }, { word: "tea", base: "tea" }] }
+      - { target: "She never sleeps late.", ipa: "ʃiː ˈnɛvə sliːps leɪt", bases: [{ word: "She", base: "she" }, { word: "never", base: "never" }, { word: "sleeps", base: "sleep" }, { word: "late", base: "late" }] }
+  - id: "en-0814"
+    target: "usually"
+    ipa: "ˈjuːʒʊəli"
+    pos: "adv"
+    tags: ["frequency"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I usually sleep early.", ipa: "aɪ ˈjuːʒʊəli sliːp ˈɜːli", bases: [{ word: "I", base: "I" }, { word: "usually", base: "usually" }, { word: "sleep", base: "sleep" }, { word: "early", base: "early" }] }
+      - { target: "She usually reads here.", ipa: "ʃiː ˈjuːʒʊəli ɹiːdz hɪə", bases: [{ word: "She", base: "she" }, { word: "usually", base: "usually" }, { word: "reads", base: "read" }, { word: "here", base: "here" }] }
+  - id: "en-0815"
+    target: "soon"
+    ipa: "suːn"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "See you soon.", ipa: "siː juː suːn", bases: [{ word: "See", base: "see" }, { word: "you", base: "you" }, { word: "soon", base: "soon" }] }
+      - { target: "Come soon.", ipa: "kʌm suːn", bases: [{ word: "Come", base: "come" }, { word: "soon", base: "soon" }] }
+  - id: "en-0816"
+    target: "later"
+    ipa: "ˈleɪtə"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "See you later.", ipa: "siː juː ˈleɪtə", bases: [{ word: "See", base: "see" }, { word: "you", base: "you" }, { word: "later", base: "later" }] }
+      - { target: "I eat later.", ipa: "aɪ iːt ˈleɪtə", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "later", base: "later" }] }
+  - id: "en-0817"
+    target: "early"
+    ipa: "ˈɜːli"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I wake up early.", ipa: "aɪ weɪk ʌp ˈɜːli", bases: [{ word: "I", base: "I" }, { word: "wake", base: "wake" }, { word: "up", base: "up" }, { word: "early", base: "early" }] }
+      - { target: "Come early, please.", ipa: "kʌm ˈɜːli pliːz", bases: [{ word: "Come", base: "come" }, { word: "early", base: "early" }, { word: "please", base: "please" }] }
+  - id: "en-0818"
+    target: "late"
+    ipa: "leɪt"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I come late today.", ipa: "aɪ kʌm leɪt tʊˈdeɪ", bases: [{ word: "I", base: "I" }, { word: "come", base: "come" }, { word: "late", base: "late" }, { word: "today", base: "today" }] }
+      - { target: "He is late.", ipa: "hiː ɪz leɪt", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "late", base: "late" }] }
+  - id: "en-0819"
+    target: "already"
+    ipa: "ɔːlˈɹɛdi"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have already eaten.", ipa: "aɪ hæv ɔːlˈɹɛdi ˈiːtn̩", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "already", base: "already" }, { word: "eaten", base: "eat" }] }
+      - { target: "It is already late.", ipa: "ɪt ɪz ɔːlˈɹɛdi leɪt", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "already", base: "already" }, { word: "late", base: "late" }] }
+  - id: "en-0820"
+    target: "still"
+    ipa: "stɪl"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am still here.", ipa: "aɪ æm stɪl hɪə", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "still", base: "still" }, { word: "here", base: "here" }] }
+      - { target: "She is still here.", ipa: "ʃiː ɪz stɪl hɪə", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "still", base: "still" }, { word: "here", base: "here" }] }
+  - id: "en-0821"
+    target: "yet"
+    ipa: "jɛt"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Not yet.", ipa: "nɒt jɛt", bases: [{ word: "Not", base: "not" }, { word: "yet", base: "yet" }] }
+      - { target: "Have you eaten yet?", ipa: "hæv juː ˈiːtn̩ jɛt", bases: [{ word: "Have", base: "have" }, { word: "you", base: "you" }, { word: "eaten", base: "eat" }, { word: "yet", base: "yet" }] }
+  - id: "en-0822"
+    target: "just"
+    ipa: "dʒʌst"
+    pos: "adv"
+    tags: ["emphasis"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I just ate.", ipa: "aɪ dʒʌst eɪt", bases: [{ word: "I", base: "I" }, { word: "just", base: "just" }, { word: "ate", base: "eat" }] }
+      - { target: "Just water, please.", ipa: "dʒʌst ˈwɔːtə pliːz", bases: [{ word: "Just", base: "just" }, { word: "water", base: "water" }, { word: "please", base: "please" }] }
+  - id: "en-0823"
+    target: "only"
+    ipa: "ˈəʊnli"
+    pos: "adv"
+    tags: ["emphasis"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Only one, please.", ipa: "ˈəʊnli wʌn pliːz", bases: [{ word: "Only", base: "only" }, { word: "one", base: "one" }, { word: "please", base: "please" }] }
+      - { target: "I only know you.", ipa: "aɪ ˈəʊnli nəʊ juː", bases: [{ word: "I", base: "I" }, { word: "only", base: "only" }, { word: "know", base: "know" }, { word: "you", base: "you" }] }
+  - id: "en-0824"
+    target: "really"
+    ipa: "ˈɹɪəli"
+    pos: "adv"
+    tags: ["emphasis"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Really?", ipa: "ˈɹɪəli", bases: [{ word: "Really", base: "really" }] }
+      - { target: "It is really good.", ipa: "ɪt ɪz ˈɹɪəli ɡʊd", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "really", base: "really" }, { word: "good", base: "good" }] }
+  - id: "en-0825"
+    target: "quite"
+    ipa: "kwaɪt"
+    pos: "adv"
+    tags: ["degree"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "It is quite good.", ipa: "ɪt ɪz kwaɪt ɡʊd", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "quite", base: "quite" }, { word: "good", base: "good" }] }
+      - { target: "I am quite fine.", ipa: "aɪ æm kwaɪt faɪn", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "quite", base: "quite" }, { word: "fine", base: "fine" }] }
+  - id: "en-0826"
+    target: "almost"
+    ipa: "ˈɔːlməʊst"
+    pos: "adv"
+    tags: ["degree"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "It is almost one.", ipa: "ɪt ɪz ˈɔːlməʊst wʌn", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "almost", base: "almost" }, { word: "one", base: "one" }] }
+      - { target: "I almost forgot.", ipa: "aɪ ˈɔːlməʊst fəˈɡɒt", bases: [{ word: "I", base: "I" }, { word: "almost", base: "almost" }, { word: "forgot", base: "forget" }] }
+  - id: "en-0827"
+    target: "together"
+    ipa: "tʊˈɡɛðə"
+    pos: "adv"
+    tags: ["manner"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "We eat together.", ipa: "wiː iːt tʊˈɡɛðə", bases: [{ word: "We", base: "we" }, { word: "eat", base: "eat" }, { word: "together", base: "together" }] }
+      - { target: "They sleep together.", ipa: "ðeɪ sliːp tʊˈɡɛðə", bases: [{ word: "They", base: "they" }, { word: "sleep", base: "sleep" }, { word: "together", base: "together" }] }
+  - id: "en-0828"
+    target: "alone"
+    ipa: "əˈləʊn"
+    pos: "adv"
+    tags: ["manner"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I live alone.", ipa: "aɪ ˈlɪv əˈləʊn", bases: [{ word: "I", base: "I" }, { word: "live", base: "live" }, { word: "alone", base: "alone" }] }
+      - { target: "Leave me alone.", ipa: "ˈliːv miː əˈləʊn", bases: [{ word: "Leave", base: "leave" }, { word: "me", base: "I" }, { word: "alone", base: "alone" }] }
+  - id: "en-0829"
+    target: "quickly"
+    ipa: "ˈkwɪkli"
+    pos: "adv"
+    tags: ["manner"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Come quickly.", ipa: "kʌm ˈkwɪkli", bases: [{ word: "Come", base: "come" }, { word: "quickly", base: "quickly" }] }
+      - { target: "I eat quickly.", ipa: "aɪ iːt ˈkwɪkli", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "quickly", base: "quickly" }] }
+  - id: "en-0830"
+    target: "slowly"
+    ipa: "ˈsləʊli"
+    pos: "adv"
+    tags: ["manner"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Please speak slowly.", ipa: "pliːz spiːk ˈsləʊli", bases: [{ word: "Please", base: "please" }, { word: "speak", base: "speak" }, { word: "slowly", base: "slowly" }] }
+      - { target: "I walk slowly.", ipa: "aɪ wɔːk ˈsləʊli", bases: [{ word: "I", base: "I" }, { word: "walk", base: "walk" }, { word: "slowly", base: "slowly" }] }
+  - id: "en-0831"
+    target: "well"
+    ipa: "wɛl"
+    pos: "adv"
+    tags: ["manner"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "She cooks well.", ipa: "ʃiː kʊks wɛl", bases: [{ word: "She", base: "she" }, { word: "cooks", base: "cook" }, { word: "well", base: "well" }] }
+      - { target: "You speak well.", ipa: "juː spiːk wɛl", bases: [{ word: "You", base: "you" }, { word: "speak", base: "speak" }, { word: "well", base: "well" }] }
+  - id: "en-0832"
+    target: "badly"
+    ipa: "ˈbædli"
+    pos: "adv"
+    tags: ["manner"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "He eats badly.", ipa: "hiː iːts ˈbædli", bases: [{ word: "He", base: "he" }, { word: "eats", base: "eat" }, { word: "badly", base: "badly" }] }
+      - { target: "I sleep badly.", ipa: "aɪ sliːp ˈbædli", bases: [{ word: "I", base: "I" }, { word: "sleep", base: "sleep" }, { word: "badly", base: "badly" }] }
+  - id: "en-0833"
+    target: "easily"
+    ipa: "ˈiːzɪli"
+    pos: "adv"
+    tags: ["manner"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "You can do it easily.", ipa: "juː kæn duː ɪt ˈiːzɪli", bases: [{ word: "You", base: "you" }, { word: "can", base: "can" }, { word: "do", base: "do" }, { word: "it", base: "it" }, { word: "easily", base: "easily" }] }
+      - { target: "I learn easily.", ipa: "aɪ lɜːn ˈiːzɪli", bases: [{ word: "I", base: "I" }, { word: "learn", base: "learn" }, { word: "easily", base: "easily" }] }
+  - id: "en-0834"
+    target: "carefully"
+    ipa: "ˈkɛːfəli"
+    pos: "adv"
+    tags: ["manner"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Walk carefully.", ipa: "wɔːk ˈkɛːfəli", bases: [{ word: "Walk", base: "walk" }, { word: "carefully", base: "carefully" }] }
+      - { target: "Read it carefully.", ipa: "ɹiːd ɪt ˈkɛːfəli", bases: [{ word: "Read", base: "read" }, { word: "it", base: "it" }, { word: "carefully", base: "carefully" }] }
+  - id: "en-0835"
+    target: "suddenly"
+    ipa: "ˈsʌdənli"
+    pos: "adv"
+    tags: ["manner"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Suddenly, he stops.", ipa: "ˈsʌdənli hiː stɒps", bases: [{ word: "Suddenly", base: "suddenly" }, { word: "he", base: "he" }, { word: "stops", base: "stop" }] }
+      - { target: "It is suddenly hot.", ipa: "ɪt ɪz ˈsʌdənli hɒt", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "suddenly", base: "suddenly" }, { word: "hot", base: "hot" }] }
+  - id: "en-0836"
+    target: "then"
+    ipa: "ðɛn"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I came, then I ate.", ipa: "aɪ keɪm ðɛn aɪ eɪt", bases: [{ word: "I", base: "I" }, { word: "came", base: "come" }, { word: "then", base: "then" }, { word: "ate", base: "eat" }] }
+      - { target: "Then what?", ipa: "ðɛn wɒt", bases: [{ word: "Then", base: "then" }, { word: "what", base: "what" }] }
+  - id: "en-0837"
+    target: "inside"
+    ipa: "ˌɪnˈsaɪd"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Come inside.", ipa: "kʌm ˌɪnˈsaɪd", bases: [{ word: "Come", base: "come" }, { word: "inside", base: "inside" }] }
+      - { target: "The water is inside.", ipa: "ðə ˈwɔːtə ɪz ˌɪnˈsaɪd", bases: [{ word: "The", base: "the" }, { word: "water", base: "water" }, { word: "is", base: "be" }, { word: "inside", base: "inside" }] }
+  - id: "en-0838"
+    target: "outside"
+    ipa: "aʊtˈsaɪd"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Wait outside.", ipa: "weɪt aʊtˈsaɪd", bases: [{ word: "Wait", base: "wait" }, { word: "outside", base: "outside" }] }
+      - { target: "It is cold outside.", ipa: "ɪt ɪz kəʊld aʊtˈsaɪd", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "cold", base: "cold" }, { word: "outside", base: "outside" }] }
+  - id: "en-0839"
+    target: "up"
+    ipa: "ʌp"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Stand up, please.", ipa: "stænd ʌp pliːz", bases: [{ word: "Stand", base: "stand" }, { word: "up", base: "up" }, { word: "please", base: "please" }] }
+      - { target: "Come up here.", ipa: "kʌm ʌp hɪə", bases: [{ word: "Come", base: "come" }, { word: "up", base: "up" }, { word: "here", base: "here" }] }
+  - id: "en-0840"
+    target: "down"
+    ipa: "daʊn"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Sit down, please.", ipa: "sɪt daʊn pliːz", bases: [{ word: "Sit", base: "sit" }, { word: "down", base: "down" }, { word: "please", base: "please" }] }
+      - { target: "Come down here.", ipa: "kʌm daʊn hɪə", bases: [{ word: "Come", base: "come" }, { word: "down", base: "down" }, { word: "here", base: "here" }] }
+  - id: "en-0841"
+    target: "away"
+    ipa: "əˈweɪ"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Go away!", ipa: "ɡəʊ əˈweɪ", bases: [{ word: "Go", base: "go" }, { word: "away", base: "away" }] }
+      - { target: "He is away today.", ipa: "hiː ɪz əˈweɪ tʊˈdeɪ", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "away", base: "away" }, { word: "today", base: "today" }] }
+  - id: "en-0842"
+    target: "back"
+    ipa: "bæk"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Come back soon.", ipa: "kʌm bæk suːn", bases: [{ word: "Come", base: "come" }, { word: "back", base: "back" }, { word: "soon", base: "soon" }] }
+      - { target: "I am back.", ipa: "aɪ æm bæk", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "back", base: "back" }] }
+  - id: "en-0843"
+    target: "everywhere"
+    ipa: "ˈɛvɹiweə"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I look everywhere.", ipa: "aɪ lʊk ˈɛvɹiweə", bases: [{ word: "I", base: "I" }, { word: "look", base: "look" }, { word: "everywhere", base: "everywhere" }] }
+      - { target: "It is everywhere.", ipa: "ɪt ɪz ˈɛvɹiweə", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "everywhere", base: "everywhere" }] }
+  - id: "en-0844"
+    target: "somewhere"
+    ipa: "ˈsʌmwɛə"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My book is somewhere.", ipa: "maɪ bʊk ɪz ˈsʌmwɛə", bases: [{ word: "My", base: "I" }, { word: "book", base: "book" }, { word: "is", base: "be" }, { word: "somewhere", base: "somewhere" }] }
+      - { target: "I want to go somewhere.", ipa: "aɪ wɒnt tə ɡəʊ ˈsʌmwɛə", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "to", base: "to" }, { word: "go", base: "go" }, { word: "somewhere", base: "somewhere" }] }
+  - id: "en-0845"
+    target: "nowhere"
+    ipa: "ˈnəʊwɛə"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "There is nowhere to sit.", ipa: "ðɛə ɪz ˈnəʊwɛə tə sɪt", bases: [{ word: "There", base: "there" }, { word: "is", base: "be" }, { word: "nowhere", base: "nowhere" }, { word: "to", base: "to" }, { word: "sit", base: "sit" }] }
+      - { target: "The key is nowhere.", ipa: "ðə kiː ɪz ˈnəʊwɛə", bases: [{ word: "The", base: "the" }, { word: "key", base: "key" }, { word: "is", base: "be" }, { word: "nowhere", base: "nowhere" }] }
+  - id: "en-0846"
+    target: "anywhere"
+    ipa: "ˈɛnɪwɛə"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "You can sit anywhere.", ipa: "juː kæn sɪt ˈɛnɪwɛə", bases: [{ word: "You", base: "you" }, { word: "can", base: "can" }, { word: "sit", base: "sit" }, { word: "anywhere", base: "anywhere" }] }
+      - { target: "Is it here or anywhere?", ipa: "ɪz ɪt hɪə ɔː ˈɛnɪwɛə", bases: [{ word: "Is", base: "be" }, { word: "it", base: "it" }, { word: "here", base: "here" }, { word: "or", base: "or" }, { word: "anywhere", base: "anywhere" }] }
+  - id: "en-0847"
+    target: "exactly"
+    ipa: "ɪɡˈzæktli"
+    pos: "adv"
+    tags: ["emphasis"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Exactly, that is it.", ipa: "ɪɡˈzæktli ðæt ɪz ɪt", bases: [{ word: "Exactly", base: "exactly" }, { word: "that", base: "that" }, { word: "is", base: "be" }, { word: "it", base: "it" }] }
+      - { target: "That is exactly right.", ipa: "ðæt ɪz ɪɡˈzæktli ɹaɪt", bases: [{ word: "That", base: "that" }, { word: "is", base: "be" }, { word: "exactly", base: "exactly" }, { word: "right", base: "right" }] }
+  - id: "en-0848"
+    target: "certainly"
+    ipa: "ˈsɜːtn̩li"
+    pos: "adv"
+    tags: ["emphasis"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Certainly, sir.", ipa: "ˈsɜːtn̩li sɜː", bases: [{ word: "Certainly", base: "certainly" }, { word: "sir", base: "sir" }] }
+      - { target: "Certainly, I will come.", ipa: "ˈsɜːtn̩li aɪ wɪl kʌm", bases: [{ word: "Certainly", base: "certainly" }, { word: "I", base: "I" }, { word: "will", base: "will" }, { word: "come", base: "come" }] }
+  - id: "en-0849"
+    target: "finally"
+    ipa: "ˈfaɪnəli"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Finally, we are here.", ipa: "ˈfaɪnəli wiː ɑː hɪə", bases: [{ word: "Finally", base: "finally" }, { word: "we", base: "we" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "Finally, it is done.", ipa: "ˈfaɪnəli ɪt ɪz dʌn", bases: [{ word: "Finally", base: "finally" }, { word: "it", base: "it" }, { word: "is", base: "be" }, { word: "done", base: "do" }] }
+  - id: "en-0850"
+    target: "instead"
+    ipa: "ɪnˈstɛd"
+    pos: "adv"
+    tags: ["manner"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Have tea instead.", ipa: "hæv tiː ɪnˈstɛd", bases: [{ word: "Have", base: "have" }, { word: "tea", base: "tea" }, { word: "instead", base: "instead" }] }
+      - { target: "I want tea instead of coffee.", ipa: "aɪ wɒnt tiː ɪnˈstɛd əv ˈkɒfi", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "tea", base: "tea" }, { word: "instead", base: "instead" }, { word: "of", base: "of" }, { word: "coffee", base: "coffee" }] }

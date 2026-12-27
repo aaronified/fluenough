@@ -1,0 +1,342 @@
+# English quantity words: all, some, many, much, few and little, the units
+# kilo, gram, litre and metre, and the words for parts and groups. Each
+# card's IPA is its Wiktionary broad form; a sentence's is its words' joined.
+schema: 1
+id: "en-quantities"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "quantities"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-0901"
+    target: "all"
+    ipa: "ɔːl"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "All of them are here.", ipa: "ɔːl əv ðɛm ɑː hɪə", bases: [{ word: "All", base: "all" }, { word: "of", base: "of" }, { word: "them", base: "they" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "I want all of it.", ipa: "aɪ wɒnt ɔːl əv ɪt", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "all", base: "all" }, { word: "of", base: "of" }, { word: "it", base: "it" }] }
+  - id: "en-0902"
+    target: "some"
+    ipa: "sʌm"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I want some water.", ipa: "aɪ wɒnt sʌm ˈwɔːtə", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "some", base: "some" }, { word: "water", base: "water" }] }
+      - { target: "Some people are here.", ipa: "sʌm ˈpiːpəl ɑː hɪə", bases: [{ word: "Some", base: "some" }, { word: "people", base: "people" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+  - id: "en-0903"
+    target: "any"
+    ipa: "ˈɛni"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Do you have any water?", ipa: "duː juː hæv ˈɛni ˈwɔːtə", bases: [{ word: "Do", base: "do" }, { word: "you", base: "you" }, { word: "have", base: "have" }, { word: "any", base: "any" }, { word: "water", base: "water" }] }
+      - { target: "I do not have any tea.", ipa: "aɪ duː nɒt hæv ˈɛni tiː", bases: [{ word: "I", base: "I" }, { word: "do", base: "do" }, { word: "not", base: "not" }, { word: "have", base: "have" }, { word: "any", base: "any" }, { word: "tea", base: "tea" }] }
+  - id: "en-0904"
+    target: "many"
+    ipa: "ˈmɛni"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Many people come here.", ipa: "ˈmɛni ˈpiːpəl kʌm hɪə", bases: [{ word: "Many", base: "many" }, { word: "people", base: "people" }, { word: "come", base: "come" }, { word: "here", base: "here" }] }
+      - { target: "I have many books.", ipa: "aɪ hæv ˈmɛni bʊks", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "many", base: "many" }, { word: "books", base: "book" }] }
+  - id: "en-0905"
+    target: "much"
+    ipa: "mʌtʃ"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "How much is it?", ipa: "haʊ mʌtʃ ɪz ɪt", bases: [{ word: "How", base: "how" }, { word: "much", base: "much" }, { word: "is", base: "be" }, { word: "it", base: "it" }] }
+      - { target: "I do not need much.", ipa: "aɪ duː nɒt niːd mʌtʃ", bases: [{ word: "I", base: "I" }, { word: "do", base: "do" }, { word: "not", base: "not" }, { word: "need", base: "need" }, { word: "much", base: "much" }] }
+  - id: "en-0906"
+    target: "few"
+    ipa: "fjuː"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A few people came.", ipa: "ə fjuː ˈpiːpəl keɪm", bases: [{ word: "A", base: "a" }, { word: "few", base: "few" }, { word: "people", base: "people" }, { word: "came", base: "come" }] }
+      - { target: "Few people know it.", ipa: "fjuː ˈpiːpəl nəʊ ɪt", bases: [{ word: "Few", base: "few" }, { word: "people", base: "people" }, { word: "know", base: "know" }, { word: "it", base: "it" }] }
+  - id: "en-0907"
+    target: "little"
+    ipa: "ˈlɪtl̩"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have a little time.", ipa: "aɪ hæv ə ˈlɪtl̩ taɪm", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "little", base: "little" }, { word: "time", base: "time" }] }
+      - { target: "Add a little salt.", ipa: "æd ə ˈlɪtl̩ sɒlt", bases: [{ word: "Add", base: "add" }, { word: "a", base: "a" }, { word: "little", base: "little" }, { word: "salt", base: "salt" }] }
+  - id: "en-0908"
+    target: "more"
+    ipa: "mɔː"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I want more water.", ipa: "aɪ wɒnt mɔː ˈwɔːtə", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "more", base: "more" }, { word: "water", base: "water" }] }
+      - { target: "More tea, please.", ipa: "mɔː tiː pliːz", bases: [{ word: "More", base: "more" }, { word: "tea", base: "tea" }, { word: "please", base: "please" }] }
+  - id: "en-0909"
+    target: "less"
+    ipa: "lɛs"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Less sugar, please.", ipa: "lɛs ˈʃʊɡə pliːz", bases: [{ word: "Less", base: "less" }, { word: "sugar", base: "sugar" }, { word: "please", base: "please" }] }
+      - { target: "I eat less rice.", ipa: "aɪ iːt lɛs ɹaɪs", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "less", base: "less" }, { word: "rice", base: "rice" }] }
+  - id: "en-0910"
+    target: "most"
+    ipa: "məʊst"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Most people are happy.", ipa: "məʊst ˈpiːpəl ɑː ˈhæpi", bases: [{ word: "Most", base: "most" }, { word: "people", base: "people" }, { word: "are", base: "be" }, { word: "happy", base: "happy" }] }
+      - { target: "I like most fruit.", ipa: "aɪ laɪk məʊst fɹuːt", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "most", base: "most" }, { word: "fruit", base: "fruit" }] }
+  - id: "en-0911"
+    target: "enough"
+    ipa: "ɪˈnʌf"
+    pos: "other"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "We have enough water.", ipa: "wiː hæv ɪˈnʌf ˈwɔːtə", bases: [{ word: "We", base: "we" }, { word: "have", base: "have" }, { word: "enough", base: "enough" }, { word: "water", base: "water" }] }
+      - { target: "Is it good enough?", ipa: "ɪz ɪt ɡʊd ɪˈnʌf", bases: [{ word: "Is", base: "be" }, { word: "it", base: "it" }, { word: "good", base: "good" }, { word: "enough", base: "enough" }] }
+  - id: "en-0912"
+    target: "lot"
+    ipa: "lɒt"
+    pos: "noun"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like it a lot.", ipa: "aɪ laɪk ɪt ə lɒt", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "it", base: "it" }, { word: "a", base: "a" }, { word: "lot", base: "lot" }] }
+      - { target: "There is a lot of rice.", ipa: "ðɛə ɪz ə lɒt əv ɹaɪs", bases: [{ word: "There", base: "there" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "lot", base: "lot" }, { word: "of", base: "of" }, { word: "rice", base: "rice" }] }
+  - id: "en-0913"
+    target: "both"
+    ipa: "bəʊθ"
+    pos: "other"
+    tags: ["number-of"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Both are good.", ipa: "bəʊθ ɑː ɡʊd", bases: [{ word: "Both", base: "both" }, { word: "are", base: "be" }, { word: "good", base: "good" }] }
+      - { target: "I like both.", ipa: "aɪ laɪk bəʊθ", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "both", base: "both" }] }
+  - id: "en-0914"
+    target: "each"
+    ipa: "iːtʃ"
+    pos: "other"
+    tags: ["number-of"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Each child has a pen.", ipa: "iːtʃ tʃaɪld hæz ə pɛn", bases: [{ word: "Each", base: "each" }, { word: "child", base: "child" }, { word: "has", base: "have" }, { word: "a", base: "a" }, { word: "pen", base: "pen" }] }
+      - { target: "Each day is good.", ipa: "iːtʃ deɪ ɪz ɡʊd", bases: [{ word: "Each", base: "each" }, { word: "day", base: "day" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-0915"
+    target: "every"
+    ipa: "ˈɛvəɹi"
+    pos: "other"
+    tags: ["number-of"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I eat every day.", ipa: "aɪ iːt ˈɛvəɹi deɪ", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "every", base: "every" }, { word: "day", base: "day" }] }
+      - { target: "Every child likes tea.", ipa: "ˈɛvəɹi tʃaɪld laɪks tiː", bases: [{ word: "Every", base: "every" }, { word: "child", base: "child" }, { word: "likes", base: "like" }, { word: "tea", base: "tea" }] }
+  - id: "en-0916"
+    target: "none"
+    ipa: "nʌn"
+    pos: "pronoun"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "None of them is here.", ipa: "nʌn əv ðɛm ɪz hɪə", bases: [{ word: "None", base: "none" }, { word: "of", base: "of" }, { word: "them", base: "they" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "I have none.", ipa: "aɪ hæv nʌn", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "none", base: "none" }] }
+  - id: "en-0917"
+    target: "whole"
+    ipa: "həʊl"
+    pos: "adj"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I ate the whole cake.", ipa: "aɪ eɪt ðə həʊl keɪk", bases: [{ word: "I", base: "I" }, { word: "ate", base: "eat" }, { word: "the", base: "the" }, { word: "whole", base: "whole" }, { word: "cake", base: "cake" }] }
+      - { target: "The whole village came.", ipa: "ðə həʊl ˈvɪlɪdʒ keɪm", bases: [{ word: "The", base: "the" }, { word: "whole", base: "whole" }, { word: "village", base: "village" }, { word: "came", base: "come" }] }
+  - id: "en-0918"
+    target: "part"
+    ipa: "pɑːt"
+    pos: "noun"
+    tags: ["number-of"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Part of it is good.", ipa: "pɑːt əv ɪt ɪz ɡʊd", bases: [{ word: "Part", base: "part" }, { word: "of", base: "of" }, { word: "it", base: "it" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+      - { target: "I know part of it.", ipa: "aɪ nəʊ pɑːt əv ɪt", bases: [{ word: "I", base: "I" }, { word: "know", base: "know" }, { word: "part", base: "part" }, { word: "of", base: "of" }, { word: "it", base: "it" }] }
+  - id: "en-0919"
+    target: "piece"
+    ipa: "piːs"
+    pos: "noun"
+    tags: ["measure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A piece of bread, please.", ipa: "ə piːs əv bɹɛd pliːz", bases: [{ word: "A", base: "a" }, { word: "piece", base: "piece" }, { word: "of", base: "of" }, { word: "bread", base: "bread" }, { word: "please", base: "please" }] }
+      - { target: "Give me a piece.", ipa: "ɡɪv miː ə piːs", bases: [{ word: "Give", base: "give" }, { word: "me", base: "I" }, { word: "a", base: "a" }, { word: "piece", base: "piece" }] }
+  - id: "en-0920"
+    target: "pair"
+    ipa: "pɛə"
+    pos: "noun"
+    tags: ["number-of"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A pair of shoes.", ipa: "ə pɛə əv ʃuːz", bases: [{ word: "A", base: "a" }, { word: "pair", base: "pair" }, { word: "of", base: "of" }, { word: "shoes", base: "shoe" }] }
+      - { target: "I need a pair of socks.", ipa: "aɪ niːd ə pɛə əv sɒks", bases: [{ word: "I", base: "I" }, { word: "need", base: "need" }, { word: "a", base: "a" }, { word: "pair", base: "pair" }, { word: "of", base: "of" }, { word: "socks", base: "sock" }] }
+  - id: "en-0921"
+    target: "group"
+    ipa: "ɡɹuːp"
+    pos: "noun"
+    tags: ["number-of"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A group of friends.", ipa: "ə ɡɹuːp əv fɹɛndz", bases: [{ word: "A", base: "a" }, { word: "group", base: "group" }, { word: "of", base: "of" }, { word: "friends", base: "friend" }] }
+      - { target: "We are a group.", ipa: "wiː ɑː ə ɡɹuːp", bases: [{ word: "We", base: "we" }, { word: "are", base: "be" }, { word: "a", base: "a" }, { word: "group", base: "group" }] }
+  - id: "en-0922"
+    target: "kilo"
+    ipa: "ˈkiːləʊ"
+    pos: "noun"
+    tags: ["measure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "One kilo of rice.", ipa: "wʌn ˈkiːləʊ əv ɹaɪs", bases: [{ word: "One", base: "one" }, { word: "kilo", base: "kilo" }, { word: "of", base: "of" }, { word: "rice", base: "rice" }] }
+      - { target: "Two kilos, please.", ipa: "tuː ˈkiːləʊz pliːz", bases: [{ word: "Two", base: "two" }, { word: "kilos", base: "kilo" }, { word: "please", base: "please" }] }
+  - id: "en-0923"
+    target: "gram"
+    ipa: "ɡɹæm"
+    pos: "noun"
+    tags: ["measure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A gram of salt.", ipa: "ə ɡɹæm əv sɒlt", bases: [{ word: "A", base: "a" }, { word: "gram", base: "gram" }, { word: "of", base: "of" }, { word: "salt", base: "salt" }] }
+      - { target: "One gram, please.", ipa: "wʌn ɡɹæm pliːz", bases: [{ word: "One", base: "one" }, { word: "gram", base: "gram" }, { word: "please", base: "please" }] }
+  - id: "en-0924"
+    target: "litre"
+    ipa: "ˈliːtə"
+    pos: "noun"
+    tags: ["measure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "One litre of milk.", ipa: "wʌn ˈliːtə əv mɪlk", bases: [{ word: "One", base: "one" }, { word: "litre", base: "litre" }, { word: "of", base: "of" }, { word: "milk", base: "milk" }] }
+      - { target: "A litre of water, please.", ipa: "ə ˈliːtə əv ˈwɔːtə pliːz", bases: [{ word: "A", base: "a" }, { word: "litre", base: "litre" }, { word: "of", base: "of" }, { word: "water", base: "water" }, { word: "please", base: "please" }] }
+  - id: "en-0925"
+    target: "metre"
+    ipa: "ˈmiːtə"
+    pos: "noun"
+    tags: ["measure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "It is one metre long.", ipa: "ɪt ɪz wʌn ˈmiːtə lɒŋ", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "one", base: "one" }, { word: "metre", base: "metre" }, { word: "long", base: "long" }] }
+      - { target: "One metre of cloth.", ipa: "wʌn ˈmiːtə əv klɒθ", bases: [{ word: "One", base: "one" }, { word: "metre", base: "metre" }, { word: "of", base: "of" }, { word: "cloth", base: "cloth" }] }
+  - id: "en-0926"
+    target: "bottle"
+    ipa: "ˈbɒtəl"
+    pos: "noun"
+    tags: ["measure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A bottle of water.", ipa: "ə ˈbɒtəl əv ˈwɔːtə", bases: [{ word: "A", base: "a" }, { word: "bottle", base: "bottle" }, { word: "of", base: "of" }, { word: "water", base: "water" }] }
+      - { target: "Give me a bottle.", ipa: "ɡɪv miː ə ˈbɒtəl", bases: [{ word: "Give", base: "give" }, { word: "me", base: "I" }, { word: "a", base: "a" }, { word: "bottle", base: "bottle" }] }
+  - id: "en-0927"
+    target: "packet"
+    ipa: "ˈpækɪt"
+    pos: "noun"
+    tags: ["measure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A packet of tea.", ipa: "ə ˈpækɪt əv tiː", bases: [{ word: "A", base: "a" }, { word: "packet", base: "packet" }, { word: "of", base: "of" }, { word: "tea", base: "tea" }] }
+      - { target: "A packet of rice.", ipa: "ə ˈpækɪt əv ɹaɪs", bases: [{ word: "A", base: "a" }, { word: "packet", base: "packet" }, { word: "of", base: "of" }, { word: "rice", base: "rice" }] }
+  - id: "en-0928"
+    target: "bit"
+    ipa: "bɪt"
+    pos: "noun"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am a bit late.", ipa: "aɪ æm ə bɪt leɪt", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "a", base: "a" }, { word: "bit", base: "bit" }, { word: "late", base: "late" }] }
+      - { target: "Wait a bit.", ipa: "weɪt ə bɪt", bases: [{ word: "Wait", base: "wait" }, { word: "a", base: "a" }, { word: "bit", base: "bit" }] }
+  - id: "en-0929"
+    target: "amount"
+    ipa: "əˈmaʊnt"
+    pos: "noun"
+    tags: ["amount"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "What is the amount?", ipa: "wɒt ɪz ði əˈmaʊnt", bases: [{ word: "What", base: "what" }, { word: "is", base: "be" }, { word: "the", base: "the" }, { word: "amount", base: "amount" }] }
+      - { target: "Pay the amount, please.", ipa: "peɪ ði əˈmaʊnt pliːz", bases: [{ word: "Pay", base: "pay" }, { word: "the", base: "the" }, { word: "amount", base: "amount" }, { word: "please", base: "please" }] }
+  - id: "en-0930"
+    target: "double"
+    ipa: "ˈdʌbəl"
+    pos: "adj"
+    tags: ["number-of"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Double tea, please.", ipa: "ˈdʌbəl tiː pliːz", bases: [{ word: "Double", base: "double" }, { word: "tea", base: "tea" }, { word: "please", base: "please" }] }
+      - { target: "Double the amount.", ipa: "ˈdʌbəl ði əˈmaʊnt", bases: [{ word: "Double", base: "double" }, { word: "the", base: "the" }, { word: "amount", base: "amount" }] }

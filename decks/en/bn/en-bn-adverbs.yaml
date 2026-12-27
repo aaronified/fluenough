@@ -1,0 +1,900 @@
+schema: 1
+id: "en-bn-adverbs"
+kind: "layer"
+core: "en-adverbs"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রিয়াবিশেষণ"
+description: "খুব, ও, না, আবার, এখন, আজ, কাল, সবসময়, মাঝে মাঝে, কোথাও আর কীভাবে ইত্যাদি ক্রিয়াবিশেষণ। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0801":
+    native: "খুব"
+    notes:
+      "n1": "উচ্চারণ: ভেরি। very-র পরে বিশেষণ বসে: very good। শেষের y 'ই' আওয়াজ দেয়।"
+    examples:
+      "Thank you very much.":
+        native: "অনেক ধন্যবাদ।"
+        bases:
+          "Thank": "ধন্যবাদ দেওয়া"
+          "you": "আপনি"
+          "very": "খুব"
+          "much": "অনেক"
+      "It is very good.":
+        native: "এটা খুব ভালো।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "very": "খুব"
+          "good": "ভালো"
+  "en-0802":
+    native: "ও; বড্ড বেশি"
+    notes:
+      "n1": "উচ্চারণ: টু। too-র উচ্চারণ two আর to-র মতো। 'ও' অর্থে বাক্যের শেষে বসে: Me too।"
+    examples:
+      "Me too.":
+        native: "আমিও।"
+        bases:
+          "Me": "আমাকে"
+          "too": "ও"
+      "It is too much.":
+        native: "এটা খুব বেশি।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "too": "ও"
+          "much": "অনেক"
+  "en-0803":
+    native: "এছাড়াও"
+    notes:
+      "n1": "উচ্চারণ: অলসো। also ক্রিয়ার আগে বসে: I also know। 'অ' ও 'ও'-র মাঝামাঝি আওয়াজ।"
+    examples:
+      "I also know her.":
+        native: "আমি ওকেও জানি।"
+        bases:
+          "I": "আমি"
+          "also": "এছাড়াও"
+          "know": "জানা"
+          "her": "ওকে"
+      "We also want water.":
+        native: "আমাদেরও পানি চাই।"
+        bases:
+          "We": "আমরা"
+          "also": "এছাড়াও"
+          "want": "চাওয়া"
+          "water": "পানি"
+  "en-0804":
+    native: "না"
+    notes:
+      "n1": "উচ্চারণ: নট। not সাধারণত do, is, am বা are-র পরে বসে: I do not know। Don't এরই ছোট রূপ।"
+    examples:
+      "I do not know.":
+        native: "আমি জানি না।"
+        bases:
+          "I": "আমি"
+          "do": "(না-বাচক সহায়ক)"
+          "not": "না"
+          "know": "জানা"
+      "It is not good.":
+        native: "এটা ভালো না।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "not": "না"
+          "good": "ভালো"
+  "en-0805":
+    native: "আবার"
+    notes:
+      "n1": "উচ্চারণ: আগেন। again-এর প্রথম a হালকা 'অ'; জোর দ্বিতীয় অংশে, 'গেন'-এ।"
+    examples:
+      "Say it again.":
+        native: "এটা আবার বলুন।"
+        bases:
+          "Say": "বলা"
+          "it": "এটা"
+          "again": "আবার"
+      "See you again.":
+        native: "আবার দেখা হবে।"
+        bases:
+          "See": "দেখা"
+          "you": "আপনি"
+          "again": "আবার"
+  "en-0806":
+    native: "এখন"
+    notes:
+      "n1": "উচ্চারণ: নাউ। now-তে 'আউ' ধ্বনি। এখন-র জন্য now, আজ-র জন্য today।"
+    examples:
+      "Come now.":
+        native: "এখন আসুন।"
+        bases:
+          "Come": "আসা"
+          "now": "এখন"
+      "I am here now.":
+        native: "আমি এখন এখানে।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "here": "এখানে"
+          "now": "এখন"
+  "en-0807":
+    native: "আজ"
+    notes:
+      "n1": "উচ্চারণ: টুডে। today একটা শব্দ, to day নয়। জোর 'ডে'-তে, প্রথম অংশ হালকা।"
+    examples:
+      "Come today.":
+        native: "আজ আসুন।"
+        bases:
+          "Come": "আসা"
+          "today": "আজ"
+      "It is good today.":
+        native: "আজ ভালো।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "good": "ভালো"
+          "today": "আজ"
+  "en-0808":
+    native: "কাল (আগামীকাল)"
+    notes:
+      "n1": "উচ্চারণ: টুমরো। tomorrow আগামী কাল; বিগত কাল yesterday। শেষের -row 'রো' বলা হয়।"
+    examples:
+      "See you tomorrow.":
+        native: "কাল দেখা হবে।"
+        bases:
+          "See": "দেখা"
+          "you": "আপনি"
+          "tomorrow": "কাল"
+      "Come tomorrow.":
+        native: "কাল আসুন।"
+        bases:
+          "Come": "আসা"
+          "tomorrow": "কাল"
+  "en-0809":
+    native: "গতকাল"
+    notes:
+      "n1": "উচ্চারণ: ইয়েস্টারডে। yesterday-র জোর প্রথম অংশে: YES-ter-day। আজের আগের দিন।"
+    examples:
+      "I was here yesterday.":
+        native: "আমি গতকাল এখানে ছিলাম।"
+        bases:
+          "I": "আমি"
+          "was": "ছিলাম"
+          "here": "এখানে"
+          "yesterday": "গতকাল"
+      "Yesterday was good.":
+        native: "গতকাল ভালো ছিল।"
+        bases:
+          "Yesterday": "গতকাল"
+          "was": "ছিলাম"
+          "good": "ভালো"
+  "en-0810":
+    native: "সবসময়"
+    notes:
+      "n1": "উচ্চারণ: অলওয়েজ। always ক্রিয়ার আগে বসে: I always eat। শেষের s-এর আওয়াজ 'জ়'-র মতো।"
+    examples:
+      "I always eat here.":
+        native: "আমি সবসময় এখানে খাই।"
+        bases:
+          "I": "আমি"
+          "always": "সবসময়"
+          "eat": "খাওয়া"
+          "here": "এখানে"
+      "You are always fine.":
+        native: "আপনি সবসময় ভালো আছেন।"
+        bases:
+          "You": "আপনি"
+          "are": "হন"
+          "always": "সবসময়"
+          "fine": "ভালো"
+  "en-0811":
+    native: "প্রায়ই"
+    notes:
+      "n1": "উচ্চারণ: অফন। often-এ t সাধারণত বলা হয় না: 'অফন'। ক্রিয়ার আগে বসে।"
+    examples:
+      "I often walk.":
+        native: "আমি প্রায়ই হাঁটি।"
+        bases:
+          "I": "আমি"
+          "often": "প্রায়ই"
+          "walk": "হাঁটা"
+      "We often meet here.":
+        native: "আমরা প্রায়ই এখানে দেখা করি।"
+        bases:
+          "We": "আমরা"
+          "often": "প্রায়ই"
+          "meet": "দেখা করা"
+          "here": "এখানে"
+  "en-0812":
+    native: "মাঝে মাঝে"
+    notes:
+      "n1": "উচ্চারণ: সামটাইমজ়। sometimes (মাঝে মাঝে) আর sometime (কোনও এক সময়) আলাদা; sometimes-এ s আছে।"
+    examples:
+      "Sometimes I sleep here.":
+        native: "মাঝে মাঝে আমি এখানে ঘুমাই।"
+        bases:
+          "Sometimes": "মাঝে মাঝে"
+          "I": "আমি"
+          "sleep": "ঘুমানো"
+          "here": "এখানে"
+      "Sometimes she is busy.":
+        native: "মাঝে মাঝে সে ব্যস্ত থাকে।"
+        bases:
+          "Sometimes": "মাঝে মাঝে"
+          "she": "সে"
+          "is": "হয়"
+          "busy": "ব্যস্ত"
+  "en-0813":
+    native: "কখনও না"
+    notes:
+      "n1": "উচ্চারণ: নেভার। never নিজেই না-বাচক: I never go (আমি কখনও যাই না)। সঙ্গে not লাগে না।"
+    examples:
+      "I never drink tea.":
+        native: "আমি কখনও চা খাই না।"
+        bases:
+          "I": "আমি"
+          "never": "কখনও না"
+          "drink": "পান করা"
+          "tea": "চা"
+      "She never sleeps late.":
+        native: "সে কখনও দেরিতে ঘুমায় না।"
+        bases:
+          "She": "সে"
+          "never": "কখনও না"
+          "sleeps": "ঘুমায়"
+          "late": "দেরিতে"
+  "en-0814":
+    native: "সাধারণত"
+    notes:
+      "n1": "উচ্চারণ: ইউজ়ুয়ালি। usually ক্রিয়ার আগে বসে: I usually walk। মাঝের আওয়াজ 'জ়', 'জ' নয়।"
+    examples:
+      "I usually sleep early.":
+        native: "আমি সাধারণত তাড়াতাড়ি ঘুমাই।"
+        bases:
+          "I": "আমি"
+          "usually": "সাধারণত"
+          "sleep": "ঘুমানো"
+          "early": "তাড়াতাড়ি"
+      "She usually reads here.":
+        native: "সে সাধারণত এখানে পড়ে।"
+        bases:
+          "She": "সে"
+          "usually": "সাধারণত"
+          "reads": "পড়ে"
+          "here": "এখানে"
+  "en-0815":
+    native: "শিগগিরই"
+    notes:
+      "n1": "উচ্চারণ: সুন। soon-এ oo লম্বা 'ঊ'; sun (সূর্য)-এ ছোট 'অ'।"
+    examples:
+      "See you soon.":
+        native: "শিগগিরই দেখা হবে।"
+        bases:
+          "See": "দেখা"
+          "you": "আপনি"
+          "soon": "শিগগিরই"
+      "Come soon.":
+        native: "শিগগির আসুন।"
+        bases:
+          "Come": "আসা"
+          "soon": "শিগগিরই"
+  "en-0816":
+    native: "পরে"
+    notes:
+      "n1": "উচ্চারণ: লেটার। later-এর শেষ -er 'আর'। late (দেরিতে) আর later (পরে) আলাদা শব্দ।"
+    examples:
+      "See you later.":
+        native: "পরে দেখা হবে।"
+        bases:
+          "See": "দেখা"
+          "you": "আপনি"
+          "later": "পরে"
+      "I eat later.":
+        native: "আমি পরে খাই।"
+        bases:
+          "I": "আমি"
+          "eat": "খাওয়া"
+          "later": "পরে"
+  "en-0817":
+    native: "তাড়াতাড়ি"
+    notes:
+      "n1": "উচ্চারণ: আর্লি। early-তে 'আর্' লম্বা ধ্বনি। early-র উল্টো late।"
+    examples:
+      "I wake up early.":
+        native: "আমি তাড়াতাড়ি ওঠি।"
+        bases:
+          "I": "আমি"
+          "wake": "ওঠা"
+          "up": "উপরে"
+          "early": "তাড়াতাড়ি"
+      "Come early, please.":
+        native: "দয়া করে তাড়াতাড়ি আসুন।"
+        bases:
+          "Come": "আসা"
+          "early": "তাড়াতাড়ি"
+          "please": "দয়া করে"
+  "en-0818":
+    native: "দেরিতে"
+    notes:
+      "n1": "উচ্চারণ: লেট। late মানে দেরিতে; later (পরে) আর early (তাড়াতাড়ি) থেকে আলাদা।"
+    examples:
+      "I come late today.":
+        native: "আমি আজ দেরিতে আসি।"
+        bases:
+          "I": "আমি"
+          "come": "আসা"
+          "late": "দেরিতে"
+          "today": "আজ"
+      "He is late.":
+        native: "সে দেরিতে এসেছে।"
+        bases:
+          "He": "সে"
+          "is": "হয়"
+          "late": "দেরিতে"
+  "en-0819":
+    native: "আগেই"
+    notes:
+      "n1": "উচ্চারণ: অলরেডি। already মানে 'আগেই'। have-এর পরে বসে: I have already eaten।"
+    examples:
+      "I have already eaten.":
+        native: "আমি আগেই খেয়েছি।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "already": "আগেই"
+          "eaten": "খেয়েছি"
+      "It is already late.":
+        native: "দেরি হয়ে গেছে।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "already": "আগেই"
+          "late": "দেরিতে"
+  "en-0820":
+    native: "এখনও"
+    notes:
+      "n1": "উচ্চারণ: স্টিল। still মানে 'এখনও, আগের মতোই'। ক্রিয়ার আগে বসে: I still live here।"
+    examples:
+      "I am still here.":
+        native: "আমি এখনও এখানে আছি।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "still": "এখনও"
+          "here": "এখানে"
+      "She is still here.":
+        native: "সে এখনও এখানে।"
+        bases:
+          "She": "সে"
+          "is": "হয়"
+          "still": "এখনও"
+          "here": "এখানে"
+  "en-0821":
+    native: "এখনও"
+    notes:
+      "n1": "উচ্চারণ: ইয়েট। yet নেতিবাচক বা প্রশ্নে বসে, প্রায়ই শেষে: not yet (এখনও না)।"
+    examples:
+      "Not yet.":
+        native: "এখনও না।"
+        bases:
+          "Not": "না"
+          "yet": "এখনও"
+      "Have you eaten yet?":
+        native: "আপনি কি এখনও খেয়েছেন?"
+        bases:
+          "Have": "থাকা"
+          "you": "আপনি"
+          "eaten": "খেয়েছি"
+          "yet": "এখনও"
+  "en-0822":
+    native: "এইমাত্র; শুধু"
+    notes:
+      "n1": "উচ্চারণ: জাস্ট। just-এর দুই অর্থ: এইমাত্র (I just ate) আর শুধু (just water)। 'অ' ধ্বনি।"
+    examples:
+      "I just ate.":
+        native: "আমি এইমাত্র খেলাম।"
+        bases:
+          "I": "আমি"
+          "just": "শুধু"
+          "ate": "খেলাম"
+      "Just water, please.":
+        native: "শুধু পানি, দয়া করে।"
+        bases:
+          "Just": "শুধু"
+          "water": "পানি"
+          "please": "দয়া করে"
+  "en-0823":
+    native: "শুধু"
+    notes:
+      "n1": "উচ্চারণ: ওনলি। only-র প্রথম অংশ লম্বা 'ও'। যে শব্দকে সীমিত করে তার আগে বসে: only one।"
+    examples:
+      "Only one, please.":
+        native: "শুধু একটা, দয়া করে।"
+        bases:
+          "Only": "শুধু"
+          "one": "এক"
+          "please": "দয়া করে"
+      "I only know you.":
+        native: "আমি শুধু আপনাকে জানি।"
+        bases:
+          "I": "আমি"
+          "only": "শুধু"
+          "know": "জানা"
+          "you": "আপনি"
+  "en-0824":
+    native: "সত্যিই; খুব"
+    notes:
+      "n1": "উচ্চারণ: রিয়ালি। really মানে 'সত্যিই' বা 'খুব'। Really? বলে অবাক হওয়া বোঝানো হয়।"
+    examples:
+      "Really?":
+        native: "সত্যি?"
+        bases:
+          "Really": "সত্যিই"
+      "It is really good.":
+        native: "এটা সত্যিই ভালো।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "really": "সত্যিই"
+          "good": "ভালো"
+  "en-0825":
+    native: "বেশ"
+    notes:
+      "n1": "উচ্চারণ: কুয়াইট। quite (বেশ) আর quit (ছাড়া) আলাদা শব্দ। quite মানে 'বেশ খানিকটা'।"
+    examples:
+      "It is quite good.":
+        native: "এটা বেশ ভালো।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "quite": "বেশ"
+          "good": "ভালো"
+      "I am quite fine.":
+        native: "আমি বেশ ভালো আছি।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "quite": "বেশ"
+          "fine": "ভালো"
+  "en-0826":
+    native: "প্রায়"
+    notes:
+      "n1": "উচ্চারণ: অলমোস্ট। almost মানে প্রায়, পুরো নয়: almost done = প্রায় হয়ে গেছে।"
+    examples:
+      "It is almost one.":
+        native: "প্রায় একটা বাজে।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "almost": "প্রায়"
+          "one": "এক"
+      "I almost forgot.":
+        native: "আমি প্রায় ভুলে গিয়েছিলাম।"
+        bases:
+          "I": "আমি"
+          "almost": "প্রায়"
+          "forgot": "ভুলে গিয়েছিলাম"
+  "en-0827":
+    native: "একসাথে"
+    notes:
+      "n1": "উচ্চারণ: টুগেদার। together-তে জোর 'গে'-তে; শেষের -er 'আর'।"
+    examples:
+      "We eat together.":
+        native: "আমরা একসাথে খাই।"
+        bases:
+          "We": "আমরা"
+          "eat": "খাওয়া"
+          "together": "একসাথে"
+      "They sleep together.":
+        native: "ওরা একসাথে ঘুমায়।"
+        bases:
+          "They": "তারা"
+          "sleep": "ঘুমানো"
+          "together": "একসাথে"
+  "en-0828":
+    native: "একা"
+    notes:
+      "n1": "উচ্চারণ: অলোন। alone মানে 'একা'। lonely (একাকী লাগা) আলাদা শব্দ।"
+    examples:
+      "I live alone.":
+        native: "আমি একা থাকি।"
+        bases:
+          "I": "আমি"
+          "live": "থাকা"
+          "alone": "একা"
+      "Leave me alone.":
+        native: "আমাকে একা থাকতে দিন।"
+        bases:
+          "Leave": "ছাড়া"
+          "me": "আমাকে"
+          "alone": "একা"
+  "en-0829":
+    native: "তাড়াতাড়ি"
+    notes:
+      "n1": "উচ্চারণ: কুইকলি। quickly-র শেষে -ly 'লি'। quick বিশেষণ, quickly ক্রিয়াবিশেষণ।"
+    examples:
+      "Come quickly.":
+        native: "তাড়াতাড়ি আসুন।"
+        bases:
+          "Come": "আসা"
+          "quickly": "তাড়াতাড়ি"
+      "I eat quickly.":
+        native: "আমি তাড়াতাড়ি খাই।"
+        bases:
+          "I": "আমি"
+          "eat": "খাওয়া"
+          "quickly": "তাড়াতাড়ি"
+  "en-0830":
+    native: "ধীরে"
+    notes:
+      "n1": "উচ্চারণ: স্লোলি। slowly মানে ধীরে; slow (ধীর) বিশেষণ, slowly ক্রিয়াবিশেষণ।"
+    examples:
+      "Please speak slowly.":
+        native: "দয়া করে ধীরে বলুন।"
+        bases:
+          "Please": "দয়া করে"
+          "speak": "বলা"
+          "slowly": "ধীরে"
+      "I walk slowly.":
+        native: "আমি ধীরে হাঁটি।"
+        bases:
+          "I": "আমি"
+          "walk": "হাঁটা"
+          "slowly": "ধীরে"
+  "en-0831":
+    native: "ভালোভাবে"
+    notes:
+      "n1": "উচ্চারণ: ওয়েল। well মানে 'ভালোভাবে'। বিশেষণ 'ভালো' good। w-এর আওয়াজ 'ওয়'।"
+    examples:
+      "She cooks well.":
+        native: "সে ভালো রাঁধে।"
+        bases:
+          "She": "সে"
+          "cooks": "রাঁধে"
+          "well": "ভালোভাবে"
+      "You speak well.":
+        native: "আপনি ভালো বলেন।"
+        bases:
+          "You": "আপনি"
+          "speak": "বলা"
+          "well": "ভালোভাবে"
+  "en-0832":
+    native: "খারাপভাবে"
+    notes:
+      "n1": "উচ্চারণ: ব্যাডলি। badly মানে 'খারাপভাবে'। bad (খারাপ) বিশেষণ, badly ক্রিয়াবিশেষণ।"
+    examples:
+      "He eats badly.":
+        native: "সে খারাপভাবে খায়।"
+        bases:
+          "He": "সে"
+          "eats": "খায়"
+          "badly": "খারাপভাবে"
+      "I sleep badly.":
+        native: "আমার ভালো ঘুম হয় না।"
+        bases:
+          "I": "আমি"
+          "sleep": "ঘুমানো"
+          "badly": "খারাপভাবে"
+  "en-0833":
+    native: "সহজে"
+    notes:
+      "n1": "উচ্চারণ: ঈজ়িলি। easily-তে লম্বা 'ঈ'। easy (সহজ) বিশেষণ, easily ক্রিয়াবিশেষণ।"
+    examples:
+      "You can do it easily.":
+        native: "আপনি এটা সহজে করতে পারেন।"
+        bases:
+          "You": "আপনি"
+          "can": "পারা"
+          "do": "(না-বাচক সহায়ক)"
+          "it": "এটা"
+          "easily": "সহজে"
+      "I learn easily.":
+        native: "আমি সহজে শিখি।"
+        bases:
+          "I": "আমি"
+          "learn": "শেখা"
+          "easily": "সহজে"
+  "en-0834":
+    native: "সাবধানে"
+    notes:
+      "n1": "উচ্চারণ: কেয়ারফুলি। carefully-তে care (যত্ন) আছে: careful সাবধান, carefully সাবধানে।"
+    examples:
+      "Walk carefully.":
+        native: "সাবধানে হাঁটুন।"
+        bases:
+          "Walk": "হাঁটা"
+          "carefully": "সাবধানে"
+      "Read it carefully.":
+        native: "এটা সাবধানে পড়ুন।"
+        bases:
+          "Read": "পড়া"
+          "it": "এটা"
+          "carefully": "সাবধানে"
+  "en-0835":
+    native: "হঠাৎ"
+    notes:
+      "n1": "উচ্চারণ: সাডনলি। suddenly মানে 'হঠাৎ'। বাক্যের শুরুতেও বসে: Suddenly, he stops।"
+    examples:
+      "Suddenly, he stops.":
+        native: "হঠাৎ সে থামল।"
+        bases:
+          "Suddenly": "হঠাৎ"
+          "he": "সে"
+          "stops": "থামে"
+      "It is suddenly hot.":
+        native: "হঠাৎ গরম হয়ে গেল।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "suddenly": "হঠাৎ"
+          "hot": "গরম"
+  "en-0836":
+    native: "তখন; তারপর"
+    notes:
+      "n1": "উচ্চারণ: ডেন। then মানে 'তখন' বা 'তারপর'। than (-র চেয়ে) আলাদা শব্দ।"
+    examples:
+      "I came, then I ate.":
+        native: "আমি এলাম, তারপর খেলাম।"
+        bases:
+          "I": "আমি"
+          "came": "এলাম"
+          "then": "তখন; তারপর"
+          "ate": "খেলাম"
+      "Then what?":
+        native: "তারপর কী?"
+        bases:
+          "Then": "তখন; তারপর"
+          "what": "কী"
+  "en-0837":
+    native: "ভেতরে"
+    notes:
+      "n1": "উচ্চারণ: ইনসাইড। inside = in + side: ভেতরের দিক। outside (বাইরে) উল্টো।"
+    examples:
+      "Come inside.":
+        native: "ভেতরে আসুন।"
+        bases:
+          "Come": "আসা"
+          "inside": "ভেতরে"
+      "The water is inside.":
+        native: "পানি ভেতরে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "water": "পানি"
+          "is": "হয়"
+          "inside": "ভেতরে"
+  "en-0838":
+    native: "বাইরে"
+    notes:
+      "n1": "উচ্চারণ: আউটসাইড। outside = out + side: বাইরের দিক। inside (ভেতরে) উল্টো।"
+    examples:
+      "Wait outside.":
+        native: "বাইরে অপেক্ষা করুন।"
+        bases:
+          "Wait": "অপেক্ষা করা"
+          "outside": "বাইরে"
+      "It is cold outside.":
+        native: "বাইরে ঠান্ডা।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "cold": "ঠান্ডা"
+          "outside": "বাইরে"
+  "en-0839":
+    native: "উপরে"
+    notes:
+      "n1": "উচ্চারণ: আপ। up মানে 'উপরে'। ক্রিয়ার সঙ্গেও বসে: get up (ওঠা)।"
+    examples:
+      "Stand up, please.":
+        native: "দয়া করে উঠে দাঁড়ান।"
+        bases:
+          "Stand": "দাঁড়ানো"
+          "up": "উপরে"
+          "please": "দয়া করে"
+      "Come up here.":
+        native: "এখানে উপরে আসুন।"
+        bases:
+          "Come": "আসা"
+          "up": "উপরে"
+          "here": "এখানে"
+  "en-0840":
+    native: "নিচে"
+    notes:
+      "n1": "উচ্চারণ: ডাউন। down মানে 'নিচে'; up-র উল্টো। 'ow' ধ্বনি 'আউ'-র মতো।"
+    examples:
+      "Sit down, please.":
+        native: "দয়া করে বসুন।"
+        bases:
+          "Sit": "বসা"
+          "down": "নিচে"
+          "please": "দয়া করে"
+      "Come down here.":
+        native: "এখানে নিচে আসুন।"
+        bases:
+          "Come": "আসা"
+          "down": "নিচে"
+          "here": "এখানে"
+  "en-0841":
+    native: "দূরে"
+    notes:
+      "n1": "উচ্চারণ: অওয়ে। away মানে 'দূরে' বা 'অন্য কোথাও': Go away (চলে যাও)।"
+    examples:
+      "Go away!":
+        native: "চলে যাও!"
+        bases:
+          "Go": "যাওয়া"
+          "away": "দূরে"
+      "He is away today.":
+        native: "সে আজ বাইরে।"
+        bases:
+          "He": "সে"
+          "is": "হয়"
+          "away": "দূরে"
+          "today": "আজ"
+  "en-0842":
+    native: "ফিরে"
+    notes:
+      "n1": "উচ্চারণ: ব্যাক। back মানে 'ফিরে'। come back (ফিরে আসা)-তেও বসে।"
+    examples:
+      "Come back soon.":
+        native: "শিগগির ফিরে আসুন।"
+        bases:
+          "Come": "আসা"
+          "back": "ফিরে"
+          "soon": "শিগগিরই"
+      "I am back.":
+        native: "আমি ফিরে এসেছি।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "back": "ফিরে"
+  "en-0843":
+    native: "সব জায়গায়"
+    notes:
+      "n1": "উচ্চারণ: এভরিওয়্যার। everywhere = every + where: সব জায়গায়। every (প্রতি) আর where (কোথায়) থেকে।"
+    examples:
+      "I look everywhere.":
+        native: "আমি সব জায়গায় খুঁজি।"
+        bases:
+          "I": "আমি"
+          "look": "তাকানো"
+          "everywhere": "সব জায়গায়"
+      "It is everywhere.":
+        native: "এটা সব জায়গায়।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "everywhere": "সব জায়গায়"
+  "en-0844":
+    native: "কোথাও"
+    notes:
+      "n1": "উচ্চারণ: সামওয়্যার। somewhere = some + where: কোথাও। nowhere (কোথাও না) আর anywhere (যেকোনও জায়গায়) একইভাবে।"
+    examples:
+      "My book is somewhere.":
+        native: "আমার বই কোথাও আছে।"
+        bases:
+          "My": "আমার"
+          "book": "বই"
+          "is": "হয়"
+          "somewhere": "কোথাও"
+      "I want to go somewhere.":
+        native: "আমি কোথাও যেতে চাই।"
+        bases:
+          "I": "আমি"
+          "want": "চাওয়া"
+          "to": "(ক্রিয়ার আগে) -তে"
+          "go": "যাওয়া"
+          "somewhere": "কোথাও"
+  "en-0845":
+    native: "কোথাও না"
+    notes:
+      "n1": "উচ্চারণ: নোওয়্যার। nowhere-র সঙ্গে not লাগে না: The key is nowhere (চাবি কোথাও নেই)।"
+    examples:
+      "There is nowhere to sit.":
+        native: "বসার কোনও জায়গা নেই।"
+        bases:
+          "There": "ওখানে"
+          "is": "হয়"
+          "nowhere": "কোথাও না"
+          "to": "(ক্রিয়ার আগে) -তে"
+          "sit": "বসা"
+      "The key is nowhere.":
+        native: "চাবি কোথাও নেই।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "key": "চাবি"
+          "is": "হয়"
+          "nowhere": "কোথাও না"
+  "en-0846":
+    native: "যেকোনও জায়গায়"
+    notes:
+      "n1": "উচ্চারণ: এনিওয়্যার। anywhere = any + where: যেকোনও জায়গায়। প্রশ্ন ও না-বাচকে বসে।"
+    examples:
+      "You can sit anywhere.":
+        native: "আপনি যেকোনও জায়গায় বসতে পারেন।"
+        bases:
+          "You": "আপনি"
+          "can": "পারা"
+          "sit": "বসা"
+          "anywhere": "যেকোনও জায়গায়"
+      "Is it here or anywhere?":
+        native: "এটা কি এখানে না অন্য কোথাও?"
+        bases:
+          "Is": "হয়"
+          "it": "এটা"
+          "here": "এখানে"
+          "or": "অথবা"
+          "anywhere": "যেকোনও জায়গায়"
+  "en-0847":
+    native: "ঠিক ঠিক; একদম"
+    notes:
+      "n1": "উচ্চারণ: ইগজ়্যাক্টলি। exactly-এ x-এর আওয়াজ 'গ্জ়'। Exactly! মানে 'একদম ঠিক'।"
+    examples:
+      "Exactly, that is it.":
+        native: "ঠিক, ওটাই।"
+        bases:
+          "Exactly": "একদম"
+          "that": "সেটা"
+          "is": "হয়"
+          "it": "এটা"
+      "That is exactly right.":
+        native: "ওটা একদম ঠিক।"
+        bases:
+          "That": "সেটা"
+          "is": "হয়"
+          "exactly": "একদম"
+          "right": "ঠিক"
+  "en-0848":
+    native: "নিশ্চয়ই"
+    notes:
+      "n1": "উচ্চারণ: সার্টেনলি। certainly-তে 'সার্' ধ্বনি। Certainly! মানে 'নিশ্চয়ই'।"
+    examples:
+      "Certainly, sir.":
+        native: "নিশ্চয়ই, স্যার।"
+        bases:
+          "Certainly": "নিশ্চয়ই"
+          "sir": "স্যার"
+      "Certainly, I will come.":
+        native: "নিশ্চয়ই আমি আসব।"
+        bases:
+          "Certainly": "নিশ্চয়ই"
+          "I": "আমি"
+          "will": "(ভবিষ্যতের শব্দ)"
+          "come": "আসা"
+  "en-0849":
+    native: "অবশেষে"
+    notes:
+      "n1": "উচ্চারণ: ফাইনালি। finally মানে 'অবশেষে'। ক্রমে 'শেষে' অর্থেও: first, then, finally।"
+    examples:
+      "Finally, we are here.":
+        native: "অবশেষে আমরা এখানে।"
+        bases:
+          "Finally": "অবশেষে"
+          "we": "আমরা"
+          "are": "হন"
+          "here": "এখানে"
+      "Finally, it is done.":
+        native: "শেষে এটা হয়ে গেল।"
+        bases:
+          "Finally": "অবশেষে"
+          "it": "এটা"
+          "is": "হয়"
+          "done": "হয়ে গেছে"
+  "en-0850":
+    native: "তার বদলে"
+    notes:
+      "n1": "উচ্চারণ: ইনস্টেড। instead মানে 'তার বদলে'। instead of (-র বদলে) রূপে of-এর সঙ্গে বসে।"
+    examples:
+      "Have tea instead.":
+        native: "তার বদলে চা নিন।"
+        bases:
+          "Have": "থাকা"
+          "tea": "চা"
+          "instead": "তার বদলে"
+      "I want tea instead of coffee.":
+        native: "আমি কফির বদলে চা চাই।"
+        bases:
+          "I": "আমি"
+          "want": "চাওয়া"
+          "tea": "চা"
+          "instead": "তার বদলে"
+          "of": "-র"
+          "coffee": "কফি"

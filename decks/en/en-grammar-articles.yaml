@@ -1,0 +1,142 @@
+schema: 1
+id: "en-grammar-articles"
+part: "core"
+kind: "grammar"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["a / an", "the", "more than one"]
+  entries:
+    - lemma: "house"
+      key: "house"
+      ipa: "haʊs"
+      forms:
+        "a / an": "This is a house."
+        "the": "This is the house."
+        "more than one": "These are houses."
+      ipas:
+        "a / an": "ðɪs ɪz ə haʊs"
+        "the": "ðɪs ɪz ðə haʊs"
+        "more than one": "ðiːz ɑː ˈhaʊzɪz"
+    - lemma: "child"
+      key: "child"
+      ipa: "tʃaɪld"
+      forms:
+        "a / an": "This is a child."
+        "the": "This is the child."
+        "more than one": "These are children."
+      ipas:
+        "a / an": "ðɪs ɪz ə tʃaɪld"
+        "the": "ðɪs ɪz ðə tʃaɪld"
+        "more than one": "ðiːz ɑː ˈtʃɪldɹən"
+    - lemma: "man"
+      key: "man"
+      ipa: "mæn"
+      forms:
+        "a / an": "This is a man."
+        "the": "This is the man."
+        "more than one": "These are men."
+      ipas:
+        "a / an": "ðɪs ɪz ə mæn"
+        "the": "ðɪs ɪz ðə mæn"
+        "more than one": "ðiːz ɑː mɛn"
+    - lemma: "woman"
+      key: "woman"
+      ipa: "ˈwʊmən"
+      forms:
+        "a / an": "This is a woman."
+        "the": "This is the woman."
+        "more than one": "These are women."
+      ipas:
+        "a / an": "ðɪs ɪz ə ˈwʊmən"
+        "the": "ðɪs ɪz ðə ˈwʊmən"
+        "more than one": "ðiːz ɑː ˈwɪmɪn"
+    - lemma: "uncle"
+      key: "uncle"
+      ipa: "ˈʌŋkl̩"
+      forms:
+        "a / an": "This is an uncle."
+        "the": "This is the uncle."
+        "more than one": "These are uncles."
+      ipas:
+        "a / an": "ðɪs ɪz ən ˈʌŋkl̩"
+        "the": "ðɪs ɪz ði ˈʌŋkl̩"
+        "more than one": "ðiːz ɑː ˈʌŋkl̩z"
+    - lemma: "aunt"
+      key: "aunt"
+      ipa: "ɑːnt"
+      forms:
+        "a / an": "This is an aunt."
+        "the": "This is the aunt."
+        "more than one": "These are aunts."
+      ipas:
+        "a / an": "ðɪs ɪz ən ɑːnt"
+        "the": "ðɪs ɪz ði ɑːnt"
+        "more than one": "ðiːz ɑː ɑːnts"
+    - lemma: "family"
+      key: "family"
+      ipa: "ˈfæmɪli"
+      forms:
+        "a / an": "This is a family."
+        "the": "This is the family."
+        "more than one": "These are families."
+      ipas:
+        "a / an": "ðɪs ɪz ə ˈfæmɪli"
+        "the": "ðɪs ɪz ðə ˈfæmɪli"
+        "more than one": "ðiːz ɑː ˈfæmɪliz"
+    - lemma: "baby"
+      key: "baby"
+      ipa: "ˈbeɪbi"
+      forms:
+        "a / an": "This is a baby."
+        "the": "This is the baby."
+        "more than one": "These are babies."
+      ipas:
+        "a / an": "ðɪs ɪz ə ˈbeɪbi"
+        "the": "ðɪs ɪz ðə ˈbeɪbi"
+        "more than one": "ðiːz ɑː ˈbeɪbiz"
+    - lemma: "person"
+      key: "person"
+      ipa: "ˈpɜːsən"
+      forms:
+        "a / an": "This is a person."
+        "the": "This is the person."
+        "more than one": "These are people."
+      ipas:
+        "a / an": "ðɪs ɪz ə ˈpɜːsən"
+        "the": "ðɪs ɪz ðə ˈpɜːsən"
+        "more than one": "ðiːz ɑː ˈpiːpəl"
+    - lemma: "friend"
+      key: "friend"
+      ipa: "fɹɛnd"
+      forms:
+        "a / an": "This is a friend."
+        "the": "This is the friend."
+        "more than one": "These are friends."
+      ipas:
+        "a / an": "ðɪs ɪz ə fɹɛnd"
+        "the": "ðɪs ɪz ðə fɹɛnd"
+        "more than one": "ðiːz ɑː fɹɛndz"
+    - lemma: "boy"
+      key: "boy"
+      ipa: "bɔɪ"
+      forms:
+        "a / an": "This is a boy."
+        "the": "This is the boy."
+        "more than one": "These are boys."
+      ipas:
+        "a / an": "ðɪs ɪz ə bɔɪ"
+        "the": "ðɪs ɪz ðə bɔɪ"
+        "more than one": "ðiːz ɑː bɔɪz"
+    - lemma: "girl"
+      key: "girl"
+      ipa: "ˈɡɜːl"
+      forms:
+        "a / an": "This is a girl."
+        "the": "This is the girl."
+        "more than one": "These are girls."
+      ipas:
+        "a / an": "ðɪs ɪz ə ˈɡɜːl"
+        "the": "ðɪs ɪz ðə ˈɡɜːl"
+        "more than one": "ðiːz ɑː ɡɜːlz"

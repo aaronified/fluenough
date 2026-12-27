@@ -1,0 +1,213 @@
+# English time words: time, the parts of the day, the week and its seven days,
+# month, hour and minute, and weekend. Set card en-1180 teaches the seven days.
+# Each card's IPA is its Wiktionary broad form; a sentence's is its words' joined.
+schema: 1
+id: "en-time"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "time"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-1101"
+    target: "time"
+    ipa: "taɪm"
+    pos: "noun"
+    tags: ["time-span"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "What time is it?", ipa: "wɒt taɪm ɪz ɪt", bases: [{ word: "What", base: "what" }, { word: "time", base: "time" }, { word: "is", base: "be" }, { word: "it", base: "it" }] }
+      - { target: "I have no time.", ipa: "aɪ hæv nəʊ taɪm", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "no", base: "no" }, { word: "time", base: "time" }] }
+  - id: "en-1102"
+    target: "day"
+    ipa: "deɪ"
+    pos: "noun"
+    tags: ["time-span"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Have a good day.", ipa: "hæv ə ɡʊd deɪ", bases: [{ word: "Have", base: "have" }, { word: "a", base: "a" }, { word: "good", base: "good" }, { word: "day", base: "day" }] }
+      - { target: "Today is a good day.", ipa: "tʊˈdeɪ ɪz ə ɡʊd deɪ", bases: [{ word: "Today", base: "today" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "good", base: "good" }, { word: "day", base: "day" }] }
+  - id: "en-1103"
+    target: "morning"
+    ipa: "ˈmɔːnɪŋ"
+    pos: "noun"
+    tags: ["time-of-day"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Good morning.", ipa: "ɡʊd ˈmɔːnɪŋ", bases: [{ word: "Good", base: "good" }, { word: "morning", base: "morning" }] }
+      - { target: "I wake up in the morning.", ipa: "aɪ ˈweɪk ʌp ɪn ðə ˈmɔːnɪŋ", bases: [{ word: "I", base: "I" }, { word: "wake", base: "wake" }, { word: "up", base: "up" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "morning", base: "morning" }] }
+  - id: "en-1104"
+    target: "afternoon"
+    ipa: "ˌɑːftəˈnuːn"
+    pos: "noun"
+    tags: ["time-of-day"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Good afternoon.", ipa: "ɡʊd ˌɑːftəˈnuːn", bases: [{ word: "Good", base: "good" }, { word: "afternoon", base: "afternoon" }] }
+      - { target: "See you this afternoon.", ipa: "siː juː ðɪs ˌɑːftəˈnuːn", bases: [{ word: "See", base: "see" }, { word: "you", base: "you" }, { word: "this", base: "this" }, { word: "afternoon", base: "afternoon" }] }
+  - id: "en-1105"
+    target: "evening"
+    ipa: "ˈiːvnɪŋ"
+    pos: "noun"
+    tags: ["time-of-day"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Good evening.", ipa: "ɡʊd ˈiːvnɪŋ", bases: [{ word: "Good", base: "good" }, { word: "evening", base: "evening" }] }
+      - { target: "We eat in the evening.", ipa: "wiː iːt ɪn ði ˈiːvnɪŋ", bases: [{ word: "We", base: "we" }, { word: "eat", base: "eat" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "evening", base: "evening" }] }
+  - id: "en-1106"
+    target: "night"
+    ipa: "naɪt"
+    pos: "noun"
+    tags: ["time-of-day"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Good night.", ipa: "ɡʊd naɪt", bases: [{ word: "Good", base: "good" }, { word: "night", base: "night" }] }
+      - { target: "I sleep at night.", ipa: "aɪ sliːp æt naɪt", bases: [{ word: "I", base: "I" }, { word: "sleep", base: "sleep" }, { word: "at", base: "at" }, { word: "night", base: "night" }] }
+  - id: "en-1107"
+    target: "week"
+    ipa: "wiːk"
+    pos: "noun"
+    tags: ["time-span"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "See you next week.", ipa: "siː juː nɛkst wiːk", bases: [{ word: "See", base: "see" }, { word: "you", base: "you" }, { word: "next", base: "next" }, { word: "week", base: "week" }] }
+      - { target: "This week is busy.", ipa: "ðɪs wiːk ɪz ˈbɪzi", bases: [{ word: "This", base: "this" }, { word: "week", base: "week" }, { word: "is", base: "be" }, { word: "busy", base: "busy" }] }
+  - id: "en-1108"
+    target: "month"
+    ipa: "mʌnθ"
+    pos: "noun"
+    tags: ["time-span"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "One month.", ipa: "wʌn mʌnθ", bases: [{ word: "One", base: "one" }, { word: "month", base: "month" }] }
+      - { target: "I pay the rent every month.", ipa: "aɪ peɪ ðə ˈɹɛnt ˈɛvəɹi mʌnθ", bases: [{ word: "I", base: "I" }, { word: "pay", base: "pay" }, { word: "the", base: "the" }, { word: "rent", base: "rent" }, { word: "every", base: "every" }, { word: "month", base: "month" }] }
+  - id: "en-1109"
+    target: "hour"
+    ipa: "aʊə"
+    pos: "noun"
+    tags: ["time-span"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Wait one hour.", ipa: "weɪt wʌn aʊə", bases: [{ word: "Wait", base: "wait" }, { word: "one", base: "one" }, { word: "hour", base: "hour" }] }
+      - { target: "One hour, please.", ipa: "wʌn aʊə pliːz", bases: [{ word: "One", base: "one" }, { word: "hour", base: "hour" }, { word: "please", base: "please" }] }
+  - id: "en-1110"
+    target: "minute"
+    ipa: "ˈmɪnɪt"
+    pos: "noun"
+    tags: ["time-span"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Wait a minute.", ipa: "weɪt ə ˈmɪnɪt", bases: [{ word: "Wait", base: "wait" }, { word: "a", base: "a" }, { word: "minute", base: "minute" }] }
+      - { target: "One minute, please.", ipa: "wʌn ˈmɪnɪt pliːz", bases: [{ word: "One", base: "one" }, { word: "minute", base: "minute" }, { word: "please", base: "please" }] }
+  - id: "en-1111"
+    target: "Monday"
+    ipa: "ˈmʌndeɪ"
+    pos: "noun"
+    tags: ["weekday"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Today is Monday.", ipa: "tʊˈdeɪ ɪz ˈmʌndeɪ", bases: [{ word: "Today", base: "today" }, { word: "is", base: "be" }, { word: "Monday", base: "Monday" }] }
+      - { target: "See you on Monday.", ipa: "siː juː ɒn ˈmʌndeɪ", bases: [{ word: "See", base: "see" }, { word: "you", base: "you" }, { word: "on", base: "on" }, { word: "Monday", base: "Monday" }] }
+  - id: "en-1112"
+    target: "Tuesday"
+    ipa: "ˈtjuːzdeɪ"
+    pos: "noun"
+    tags: ["weekday"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Today is Tuesday.", ipa: "tʊˈdeɪ ɪz ˈtjuːzdeɪ", bases: [{ word: "Today", base: "today" }, { word: "is", base: "be" }, { word: "Tuesday", base: "Tuesday" }] }
+      - { target: "I meet him on Tuesday.", ipa: "aɪ miːt hɪm ɒn ˈtjuːzdeɪ", bases: [{ word: "I", base: "I" }, { word: "meet", base: "meet" }, { word: "him", base: "he" }, { word: "on", base: "on" }, { word: "Tuesday", base: "Tuesday" }] }
+  - id: "en-1113"
+    target: "Wednesday"
+    ipa: "ˈwɛnzdeɪ"
+    pos: "noun"
+    tags: ["weekday"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "It is Wednesday.", ipa: "ɪt ɪz ˈwɛnzdeɪ", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "Wednesday", base: "Wednesday" }] }
+      - { target: "Come on Wednesday.", ipa: "kʌm ɒn ˈwɛnzdeɪ", bases: [{ word: "Come", base: "come" }, { word: "on", base: "on" }, { word: "Wednesday", base: "Wednesday" }] }
+  - id: "en-1114"
+    target: "Thursday"
+    ipa: "ˈθɜːzdeɪ"
+    pos: "noun"
+    tags: ["weekday"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Thursday is my day off.", ipa: "ˈθɜːzdeɪ ɪz maɪ deɪ ɒf", bases: [{ word: "Thursday", base: "Thursday" }, { word: "is", base: "be" }, { word: "my", base: "I" }, { word: "day", base: "day" }, { word: "off", base: "off" }] }
+      - { target: "Come on Thursday, please.", ipa: "kʌm ɒn ˈθɜːzdeɪ pliːz", bases: [{ word: "Come", base: "come" }, { word: "on", base: "on" }, { word: "Thursday", base: "Thursday" }, { word: "please", base: "please" }] }
+  - id: "en-1115"
+    target: "Friday"
+    ipa: "ˈfɹaɪdeɪ"
+    pos: "noun"
+    tags: ["weekday"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Today is Friday.", ipa: "tʊˈdeɪ ɪz ˈfɹaɪdeɪ", bases: [{ word: "Today", base: "today" }, { word: "is", base: "be" }, { word: "Friday", base: "Friday" }] }
+      - { target: "See you on Friday.", ipa: "siː juː ɒn ˈfɹaɪdeɪ", bases: [{ word: "See", base: "see" }, { word: "you", base: "you" }, { word: "on", base: "on" }, { word: "Friday", base: "Friday" }] }
+  - id: "en-1116"
+    target: "Saturday"
+    ipa: "ˈsætədeɪ"
+    pos: "noun"
+    tags: ["weekday"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saturday is a holiday.", ipa: "ˈsætədeɪ ɪz ə ˈhɒlɪˌdeɪ", bases: [{ word: "Saturday", base: "Saturday" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "holiday", base: "holiday" }] }
+      - { target: "I go home on Saturday.", ipa: "aɪ ɡəʊ həʊm ɒn ˈsætədeɪ", bases: [{ word: "I", base: "I" }, { word: "go", base: "go" }, { word: "home", base: "home" }, { word: "on", base: "on" }, { word: "Saturday", base: "Saturday" }] }
+  - id: "en-1117"
+    target: "Sunday"
+    ipa: "ˈsʌndeɪ"
+    pos: "noun"
+    tags: ["weekday"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Today is Sunday.", ipa: "tʊˈdeɪ ɪz ˈsʌndeɪ", bases: [{ word: "Today", base: "today" }, { word: "is", base: "be" }, { word: "Sunday", base: "Sunday" }] }
+      - { target: "We rest on Sunday.", ipa: "wiː ɹɛst ɒn ˈsʌndeɪ", bases: [{ word: "We", base: "we" }, { word: "rest", base: "rest" }, { word: "on", base: "on" }, { word: "Sunday", base: "Sunday" }] }
+  - id: "en-1118"
+    target: "weekend"
+    ipa: "wiːˈkɛnd"
+    pos: "noun"
+    tags: ["time-span"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Have a good weekend.", ipa: "hæv ə ɡʊd wiːˈkɛnd", bases: [{ word: "Have", base: "have" }, { word: "a", base: "a" }, { word: "good", base: "good" }, { word: "weekend", base: "weekend" }] }
+      - { target: "I rest at the weekend.", ipa: "aɪ ɹɛst æt ðə wiːˈkɛnd", bases: [{ word: "I", base: "I" }, { word: "rest", base: "rest" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "weekend", base: "weekend" }] }
+  - id: "en-1180"
+    kind: "set"
+    members: [{ ref: "en-1111" }, { ref: "en-1112" }, { ref: "en-1113" }, { ref: "en-1114" }, { ref: "en-1115" }, { ref: "en-1116" }, { ref: "en-1117" }]
