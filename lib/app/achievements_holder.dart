@@ -19,8 +19,8 @@ import '../core/scheduling/fsrs.dart';
 import 'app_state.dart';
 import 'course_explaining.dart';
 import 'deck_catalog.dart';
+import 'language_skills.dart';
 import 'memory_progress.dart' show dateOnly;
-import 'skill.dart';
 
 /// The scope the app-wide badges (streaks, answer counts) are kept under in
 /// the settings, beside the language codes of the course badges.
@@ -362,11 +362,7 @@ AchievementFacts? achievementFactsOf(AppState state, String code) {
 /// Whether [skill] is Understand or Speak switched off for [code], and not
 /// known well enough to count without practice.
 bool _switchedOff(AppState state, String code, SkillKey skill) {
-  final setting = switch (skill.kind) {
-    SkillKind.hear => Skill.listening,
-    SkillKind.speak => Skill.speaking,
-    _ => null,
-  };
+  final setting = switchSkillOf(skill);
   if (setting == null || !state.settings.isOffFor(setting, code)) return false;
   final level = state.settings.languageLevelsOf(code)?[skill.id];
   return (level ?? SkillLevel.notYet) < SkillLevel.getBy;

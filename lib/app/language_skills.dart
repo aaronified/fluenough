@@ -16,6 +16,15 @@ import 'skill.dart';
 /// language's skills, kept in Settings, and the older lists they stay in
 /// step with, so that everything that reads "languages learned" or "languages
 /// known" goes on working.
+/// The per-language switch in Settings that [key]'s practice is kept in:
+/// Understand's and Speak's. Null for every other skill, whose practice is
+/// kept with what was said of it.
+Skill? switchSkillOf(SkillKey key) => switch (key.kind) {
+  SkillKind.hear => Skill.listening,
+  SkillKind.speak => Skill.speaking,
+  _ => null,
+};
+
 extension LanguageSkillsOnState on AppState {
   /// The scripts [language] has skills for, as decks name them: its own
   /// first. A sign language names none, so it has no Read or Write.
@@ -148,16 +157,8 @@ extension LanguageSkillsOnState on AppState {
         : <String>[...spoken, app];
   }
 
-  /// The Understand and Speak switches are the ones Settings keeps for each
-  /// language, so that both say the same thing.
-  static Skill? _settingOf(SkillKey key) => switch (key.kind) {
-    SkillKind.hear => Skill.listening,
-    SkillKind.speak => Skill.speaking,
-    _ => null,
-  };
-
   bool _switchedOff(String code, SkillKey key) {
-    final skill = _settingOf(key);
+    final skill = switchSkillOf(key);
     return skill != null && settings.isOffFor(skill, code);
   }
 
@@ -180,7 +181,7 @@ extension LanguageSkillsOnState on AppState {
     if (!learningCodes.contains(code) || !skills.anyLearn) return skills;
     final levels = settings.languageLevelsOf(code);
     for (final key in skillShape(language)) {
-      if (_settingOf(key) == null) continue;
+      if (switchSkillOf(key) == null) continue;
       skills = skills.withState(
         key,
         !_switchedOff(code, key)
@@ -415,7 +416,8 @@ extension LanguageSkillsOnState on AppState {
         auto: <SkillKey>{
           ...before.auto.difference(practised),
           for (final key in before.practised.difference(practised))
-            if (_settingOf(key) != null && levels[key] == SkillLevel.well) key,
+            if (switchSkillOf(key) != null && levels[key] == SkillLevel.well)
+              key,
         },
       ),
       writeLevels: !unlisted,
@@ -683,7 +685,8 @@ extension LanguageSkillsOnState on AppState {
             said ??
             (course || untaught.contains(key) ? known : SkillState.leave);
         if (state == SkillState.learn) state = SkillState.know;
-      } else if (course && (_settingOf(key) != null || shown.practises(key))) {
+      } else if (course &&
+          (switchSkillOf(key) != null || shown.practises(key))) {
         state = SkillState.learn;
       } else {
         state = known;
@@ -713,14 +716,14 @@ extension LanguageSkillsOnState on AppState {
     );
     if (course) {
       for (final key in shape) {
-        final skill = _settingOf(key);
+        final skill = switchSkillOf(key);
         if (skill == null || untaught.contains(key)) continue;
         settings.setOffFor(skill, code, !shown.practises(key));
       }
     }
     settings.setAutoOff(code, <String>{
       for (final key in shown.auto)
-        if (_settingOf(key) != null) key.id,
+        if (switchSkillOf(key) != null) key.id,
     });
     settings.setLanguageSkills(code, stored.toStored());
 
