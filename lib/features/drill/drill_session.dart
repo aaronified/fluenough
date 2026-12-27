@@ -891,6 +891,8 @@ class DrillSession extends ChangeNotifier {
           )
         : g;
     for (final other in _state.sameMeaningAs(item.card)) {
+      // A small letter may be explained as its capital is, and is not one.
+      if (_needsCapital && other.target == other.target.toLowerCase()) continue;
       final answers = <String>[
         other.targetIn(inputScript, firstScript: deck.language.script) ??
             other.target,
@@ -2174,11 +2176,13 @@ class DrillSession extends ChangeNotifier {
     }
     final learned = _state.learnedScripts(language);
     if (!learned.contains(script)) return null;
-    // Latin letters have no reading to go by, but where an alphabet deck
-    // teaches them (English), a letter learnt there counts.
+    // Latin letters have no reading to go by, but where an alphabet deck of a
+    // course written in them teaches them (English), a letter learnt there
+    // counts.
     final taught =
         language.inScript(script).needsReading ||
         (script == latinScript &&
+            language.script == latinScript &&
             _state.needsAlphabet(_state.deckOf(entry.card)!));
     return taught ? script : null;
   }
