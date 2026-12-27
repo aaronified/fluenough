@@ -163,6 +163,9 @@ void main() {
   testWidgets('one who speaks it and cannot yet read it is told that lessons '
       'start with the script', (tester) async {
     await _pump(tester);
+    // Tall enough that the whole page is built, so that the line is found
+    // wherever it is.
+    tester.view.physicalSize = const Size(390 * 3, 4000 * 3);
     await _tap(tester, 'language-hi');
     final line = find.text(_l10n(tester).startsWithScript);
     expect(line, findsNothing);

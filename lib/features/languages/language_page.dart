@@ -885,7 +885,12 @@ class _LanguagePageState extends State<LanguagePage>
     if (!mounted) return;
     final standing = state.standingOf(language);
     final built = _builtLevel;
-    final top = standing.practised.map(standing.level).fold(0, math.max);
+    // Read's and Write's levels say how well the letters are known, not the
+    // language, so they declare nothing.
+    final top = standing.practised
+        .where((key) => !key.kind.isScript)
+        .map(standing.level)
+        .fold(0, math.max);
     await startFindLevel(
       context,
       state: state,

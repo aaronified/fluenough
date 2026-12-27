@@ -297,7 +297,8 @@ class _SkillCard extends StatelessWidget {
     final known = pair.every(
       (key) => cards.standing.level(key) == SkillLevel.well,
     );
-    if (_facts.english) {
+    // Only a course starts with the alphabet.
+    if (_facts.english && cards.course) {
       return known ? l10n.lettersAlphabetKnown : l10n.lettersAlphabet;
     }
     if (known) return l10n.lettersKnown;
@@ -462,8 +463,8 @@ class _SkillCard extends StatelessWidget {
       final flip = dead || held ? null : () => cards.onFlip!(key);
       rows.add(
         MergeSemantics(
+          // hint-ok: shows text
           child: InkWell(
-            // hint-ok: shows text
             onTap: flip,
             child: ConstrainedBox(
               constraints: const BoxConstraints(minHeight: 48),
