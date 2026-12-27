@@ -201,6 +201,20 @@ html[data-mk=off] .gone{display:none}
 .pill.lv-new{background:var(--new);color:var(--onNew)}.pill.lv-lit{background:var(--lit);color:var(--onLit)}.pill.lv-get{background:var(--get);color:var(--onGet)}.pill.lv-knw{background:var(--knw);color:var(--onKnw)}
 .pill.lang{background:var(--sec);color:var(--onSec)}
 .pill.no{background:transparent;color:var(--onS);border:1px dashed var(--ol)}
+/* the app's own language: Know it, greyed and locked */
+.ph .locked .names{color:var(--onSv)}
+.ph .locked .st>b{background:color-mix(in srgb,var(--onS) 8%,transparent);color:var(--onSv)}
+.ph .locked .st.sel>b{background:color-mix(in srgb,var(--onS) 26%,var(--s));color:var(--onS)}
+.ph .locked .pin .d{fill:color-mix(in srgb,var(--onS) 26%,var(--s))}
+.ph .locked .pin{color:var(--onS)}
+.ph .ctl[aria-disabled=true]{cursor:default}
+.lock{flex:none;color:var(--onSv);margin-inline-start:auto}
+.why{display:flex;gap:8px;align-items:flex-start;padding:0 2px 10px;color:var(--onSv)}
+.why span{flex:1;min-width:0;overflow-wrap:break-word}
+.why+.explain{margin-top:2px}
+.pill.locked{background:var(--sHighest);color:var(--onSv)}
+.glyph.off{background:var(--sHighest);color:var(--onSv)}
+.kcard .hd .tx>.off2{color:var(--onSv)}
 /* sheet */
 .under{flex:1;min-height:0;display:flex;flex-direction:column;position:relative}
 .scrim{position:absolute;inset:0;background:#00000052;z-index:10}
@@ -252,7 +266,7 @@ html[data-th=dark][data-col=phone] .sheet{background:var(--sLow)}
  <div role="group" aria-label="Learner"><b>Learner</b><span class="seg"><button data-o="ex|now">As in the screenshot</button><button data-o="ex|app">From another app</button></span></div>
  <div role="group" aria-label="Switches in Settings, for all languages (A and B)"><b>Settings switches</b><span class="seg"><button data-o="gs|inst">As installed</button><button data-o="gs|all">All on</button><button data-o="gs|off">All off</button></span></div>
  <div role="group" aria-label="One-time update note (A)"><b>Update note (A)</b><span class="seg"><button data-o="nt|off">Off</button><button data-o="nt|on">On</button></span></div>
- <div role="group" aria-label="App language"><b>App in</b><span class="seg"><button data-o="ui|en">English</button><button data-o="ui|hi" lang="hi">हिन्दी</button><button data-o="ui|bn" lang="bn">বাংলা</button></span></div>
+ <div role="group" aria-label="App language"><b>App language</b><span class="seg"><button data-o="ui|en">English</button><button data-o="ui|hi" lang="hi">हिन्दी</button><button data-o="ui|bn" lang="bn">বাংলা</button></span></div>
  <div role="group" aria-label="Colours"><b>Colours</b><span class="seg"><button data-o="col|phone">Your phone</button><button data-o="col|forest">Forest</button></span></div>
  <div role="group" aria-label="Mark changes"><b>Mark changes</b><span class="seg"><button data-o="mk|on">On</button><button data-o="mk|off">Off</button></span></div>
 </div>
@@ -270,6 +284,7 @@ html[data-th=dark][data-col=phone] .sheet{background:var(--sLow)}
 const P={
 back:'<path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>',
 chev:'<path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>',
+info:'<path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>',
 close:'<path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>',
 drop:'<path d="M7 10l5 5 5-5z"/>',
 less:'<path d="M12 8l-6 6 1.41 1.41L12 10.83l4.59 4.58L18 14z"/>',
@@ -292,6 +307,7 @@ tune:'<path d="M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3
 bin:'<path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zm2-10h8v10H8V9zm7.5-5-1-1h-5l-1 1H5v2h14V4z"/>',
 grad:'<path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/>',
 timer:'<path d="M15 1H9v2h6V1zm-4 13h2V8h-2v6zm8.03-6.61 1.42-1.42c-.43-.51-.9-.99-1.41-1.41l-1.42 1.42C16.07 4.74 14.12 4 12 4a9 9 0 1 0 9 9c0-2.12-.74-4.07-1.97-5.61zM12 20c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/>',
+lock:'<path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>',
 more:'<path d="M12 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/>'
 };
 const I=(n,s=24)=>`<svg class="i" width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true">${P[n]}</svg>`;
@@ -310,7 +326,7 @@ en:{explainedIn:'Lessons explained in',yourSkills:'Your skills',howWell:'How wel
  close:'Close',back:'Back',skillsIn:s=>`Skills in ${s}`,languages:'Languages',learning:'Learning',
  explained:'Explained in',minutes:'Minutes a day',mins:'10 min',skills:'Skills',
  setupKnown:'What languages do you know?',setupKnownSub:'Check the levels, then add any other language you know, even a little.',
- others:'Any others?',another:'Another language',next:'Next',step:'Step 3 of 5',knownAt:'Understand, Speak, Read, Write: Well',appLang:'App language',readHint:'Only a language you read can explain lessons.',remove:'Remove from languages I know',
+ others:'Any others?',another:'Another language',next:'Next',step:'Step 3 of 5',knownAt:'Understand, Speak, Read, Write: I get by',appLang:'App language',readHint:'Only a language you read can explain lessons.',remove:'Remove from languages I know',
  /* new */
  practise:'Practise',inLessons:'In lessons',
  intro:'Set how well you know each skill. Switch off what you don’t want to practise.',
@@ -319,8 +335,8 @@ en:{explainedIn:'Lessons explained in',yourSkills:'Your skills',howWell:'How wel
  aLine:(lang,sc)=>`${sc} letters and ${lang} words, together.`,
  aRead:l=>`Read ${l}`,aWrite:l=>`Write ${l}`,aReadIn:(l,sc)=>`Read ${l} in ${sc}`,aWriteIn:(l,sc)=>`Write ${l} in ${sc}`,
  a2Head:l=>`${l}, read and written`,a2HeadIn:(l,sc)=>`${l} in ${sc}`,a2Line:sc=>`${sc} letters included.`,
- b1Head:sc=>`${sc} letters`,b1Eng:'You know them, from English.',b1Know:'You know them, so lessons skip the letter decks.',b1Not:'Lessons teach them until you know them.',
- b2Head:sc=>`The ${sc} alphabet`,b2Eng:'You know it from English.',b2Know:'You know it, so lessons skip it.',b2Not:'Lessons teach it until you know it.',
+ b1Head:sc=>`${sc} letters`,b1Know:'You know them, so lessons skip the letter decks.',b1Not:'Lessons teach them until you know them.',
+ b2Head:sc=>`The ${sc} alphabet`,b2Know:'You know it, so lessons skip it.',b2Not:'Lessons teach it until you know it.',
  b1R:'Read the letters',b1W:'Write the letters',b2R:'Read letters',b2W:'Write letters',
  b2Read:l=>`Reading ${l}`,b2Write:l=>`Writing ${l}`,
  lettersPill:sc=>`${sc} letters`,
@@ -330,7 +346,13 @@ en:{explainedIn:'Lessons explained in',yourSkills:'Your skills',howWell:'How wel
  b1None:l=>`${l} has no letter lessons.`,b2None:l=>`${l} has no alphabet lessons.`,
  offIn:{h:'Heard words are off in Settings.',s:'Spoken words are off in Settings.',r:'Passages are off in Settings.',w:'Written words are off in Settings.'},
  turnOn:'Turn on',offInSay:'off in Settings',
- turnedOn:{h:'Heard words are now on for every language.',s:'The phone asks for the microphone, then Spoken words are on for every language.',r:'Passages are now on for every language.',w:'Written words are now on for every language.'}},
+ turnedOn:{h:'Heard words are now on for every language.',s:'The phone asks for the microphone, then Spoken words are on for every language.',r:'Passages are now on for every language.',w:'Written words are now on for every language.'},
+ noCourse:'There is no English course yet. You can mark what you already know.',
+ why:'The app is in English, so you know it. This cannot be changed.',
+ app1:'The app is in English, so you know them.',app2:'The app is in English, so you know it.',
+ appIn:'The app is in this language',knownLocked:'Understand, Speak, Read, Write: Know it',lockedSay:'locked',
+ alpha:'Lessons start with the alphabet: small letters, capitals, then reading.',
+ alphaSkip:'You read Latin letters, so lessons skip the alphabet.',iRead:'I already read Latin letters'},
 hi:{explainedIn:'पाठ समझाने की भाषा',yourSkills:'आपके स्किल',howWell:'अभी कितनी आती है?',
  skip:'छोड़ें',nw:'नया',little:'थोड़ा',getBy:'ठीक',know:'पक्का',notYet:'अभी नहीं',well:'अच्छे से',
  offHint:'नहीं सीखेंगे',knownOff:'नहीं सीखेंगे: आता है',legendOn:'पाठ में',
@@ -342,7 +364,7 @@ hi:{explainedIn:'पाठ समझाने की भाषा',yourSkills:'�
  close:'बंद करें',back:'वापस',skillsIn:s=>`${s} के स्किल`,languages:'भाषाएँ',learning:'सीखना है',
  explained:'समझाने की भाषा',minutes:'रोज़ के मिनट',mins:'10 मिनट',skills:'स्किल',
  setupKnown:'कौन-सी भाषाएँ आती हैं?',setupKnownSub:'लेवल देख लें, फिर जो भी और भाषा थोड़ी-बहुत आती हो, उसे जोड़ दें।',
- others:'और कोई भाषा?',another:'दूसरी भाषा',next:'आगे',step:'चरण 3 / 5',knownAt:'समझना, बोलना, पढ़ना, लिखना: अच्छे से',appLang:'ऐप की भाषा',readHint:'पाठ वही भाषा समझा सकती है जो पढ़नी आती हो।',remove:'आने वाली भाषाओं से हटाएँ',
+ others:'और कोई भाषा?',another:'दूसरी भाषा',next:'आगे',step:'चरण 3 / 5',knownAt:'समझना, बोलना, पढ़ना, लिखना: ठीक',appLang:'ऐप की भाषा',readHint:'पाठ वही भाषा समझा सकती है जो पढ़नी आती हो।',remove:'जानी हुई भाषाओं से हटाएँ',
  practise:'अभ्यास',inLessons:'पाठ में',
  intro:'हर स्किल कितनी आती है, चुनें। जिसका अभ्यास नहीं चाहिए, उसे बंद करें।',
  intro2:'हर स्किल कितनी आती है, चुनें। पाठ में किसका अभ्यास हो, यह स्विच से तय करें।',
@@ -350,8 +372,8 @@ hi:{explainedIn:'पाठ समझाने की भाषा',yourSkills:'�
  aLine:(lang,sc)=>`${sc} के अक्षर और ${lang} के शब्द, दोनों साथ।`,
  aRead:l=>`${l} पढ़ना`,aWrite:l=>`${l} लिखना`,aReadIn:(l,sc)=>`${sc} में ${l} पढ़ना`,aWriteIn:(l,sc)=>`${sc} में ${l} लिखना`,
  a2Head:l=>`${l} पढ़ना-लिखना`,a2HeadIn:(l,sc)=>`${sc} में ${l}`,a2Line:sc=>`${sc} के अक्षर भी इसी में हैं।`,
- b1Head:sc=>`${sc} के अक्षर`,b1Eng:'अंग्रेज़ी से आपको ये आते हैं।',b1Know:'ये आपको आते हैं, इसलिए अक्षरों वाले डेक नहीं आएँगे।',b1Not:'जब तक न आएँ, पाठ ये सिखाएँगे।',
- b2Head:sc=>`${sc} वर्णमाला`,b2Eng:'अंग्रेज़ी से आपको यह आती है।',b2Know:'यह आपको आती है, इसलिए पाठ में नहीं आएगी।',b2Not:'जब तक न आए, पाठ इसे सिखाएँगे।',
+ b1Head:sc=>`${sc} के अक्षर`,b1Know:'ये आपको आते हैं, इसलिए अक्षरों वाले डेक नहीं आएँगे।',b1Not:'जब तक न आएँ, पाठ ये सिखाएँगे।',
+ b2Head:sc=>`${sc} वर्णमाला`,b2Know:'यह आपको आती है, इसलिए पाठ में नहीं आएगी।',b2Not:'जब तक न आए, पाठ इसे सिखाएँगे।',
  b1R:'अक्षर पढ़ना',b1W:'अक्षर लिखना',b2R:'अक्षर पढ़ना',b2W:'अक्षर लिखना',
  b2Read:l=>`${l} पढ़ना`,b2Write:l=>`${l} लिखना`,
  lettersPill:sc=>`${sc} अक्षर`,
@@ -361,7 +383,13 @@ hi:{explainedIn:'पाठ समझाने की भाषा',yourSkills:'�
  b1None:l=>`${l} में अक्षरों के पाठ नहीं हैं।`,b2None:l=>`${l} में वर्णमाला के पाठ नहीं हैं।`,
  offIn:{h:'सेटिंग में “सुनने वाले शब्द” बंद हैं।',s:'सेटिंग में “बोलने वाले शब्द” बंद हैं।',r:'सेटिंग में “पैसेज पढ़ना” बंद है।',w:'सेटिंग में “लिखने वाले शब्द” बंद हैं।'},
  turnOn:'चालू करें',offInSay:'सेटिंग में बंद',
- turnedOn:{h:'“सुनने वाले शब्द” अब हर भाषा में चालू हैं।',s:'फ़ोन माइक की अनुमति माँगता है, फिर “बोलने वाले शब्द” हर भाषा में चालू होते हैं।',r:'“पैसेज पढ़ना” अब हर भाषा में चालू है।',w:'“लिखने वाले शब्द” अब हर भाषा में चालू हैं।'}},
+ turnedOn:{h:'“सुनने वाले शब्द” अब हर भाषा में चालू हैं।',s:'फ़ोन माइक की अनुमति माँगता है, फिर “बोलने वाले शब्द” हर भाषा में चालू होते हैं।',r:'“पैसेज पढ़ना” अब हर भाषा में चालू है।',w:'“लिखने वाले शब्द” अब हर भाषा में चालू हैं।'},
+ noCourse:'अंग्रेज़ी का कोर्स अभी नहीं है। जो पहले से आता है, उस पर निशान लगाया जा सकता है।',
+ why:'ऐप हिंदी में है, इसलिए बोलना-समझना और देवनागरी आपको आती है। इन्हें बदला नहीं जा सकता।',
+ app1:'ऐप हिंदी में है, इसलिए ये अक्षर आपको आते हैं।',app2:'ऐप हिंदी में है, इसलिए यह वर्णमाला आपको आती है।',
+ appIn:'ऐप इसी भाषा में है',knownLocked:'समझना, बोलना, पढ़ना, लिखना: पक्का',lockedSay:'बदला नहीं जा सकता',
+ alpha:'पाठ वर्णमाला से शुरू होंगे: छोटे अक्षर, बड़े अक्षर, फिर पढ़ना।',
+ alphaSkip:'रोमन अक्षर आपको आते हैं, इसलिए पाठ में वर्णमाला नहीं आएगी।',iRead:'रोमन अक्षर पढ़ना पहले से आता है'},
 bn:{explainedIn:'যে ভাষায় পাঠ বোঝানো হয়',yourSkills:'আপনার দক্ষতা',howWell:'এখন কতটা জানেন?',
  skip:'বাদ',nw:'নতুন',little:'একটু',getBy:'মোটামুটি',know:'জানি',notYet:'এখনও না',well:'ভালোই',
  offHint:'শিখবেন না',knownOff:'শিখবেন না: জানেন',legendOn:'পাঠে আছে',
@@ -373,7 +401,7 @@ bn:{explainedIn:'যে ভাষায় পাঠ বোঝানো হয�
  close:'বন্ধ করুন',back:'ফিরে যান',skillsIn:s=>`${s}: দক্ষতা`,languages:'ভাষা',learning:'শেখা চলছে',
  explained:'বোঝানো হয়',minutes:'দিনে কত মিনিট',mins:'10 মিনিট',skills:'দক্ষতা',
  setupKnown:'কোন কোন ভাষা জানেন?',setupKnownSub:'লেভেলগুলো দেখে নিন। তারপর আর যে ভাষা একটু হলেও জানেন, যোগ করুন।',
- others:'আর কোনও ভাষা?',another:'অন্য ভাষা',next:'পরের',step:'ধাপ 3 / 5',knownAt:'বোঝা, বলা, পড়া, লেখা: ভালোই',appLang:'অ্যাপের ভাষা',readHint:'যে ভাষা পড়তে পারেন, শুধু সেটাতেই পাঠ বোঝানো যায়।',remove:'জানা ভাষা থেকে সরান',
+ others:'আর কোনও ভাষা?',another:'অন্য ভাষা',next:'পরের',step:'ধাপ 3 / 5',knownAt:'বোঝা, বলা, পড়া, লেখা: মোটামুটি',appLang:'অ্যাপের ভাষা',readHint:'যে ভাষা পড়তে পারেন, শুধু সেটাতেই পাঠ বোঝানো যায়।',remove:'জানা ভাষা থেকে সরান',
  practise:'অভ্যাস',inLessons:'পাঠে আছে',
  intro:'প্রতিটি দক্ষতা কতটা জানেন বাছুন। যেটার অভ্যাস চান না, বন্ধ করুন।',
  intro2:'প্রতিটি দক্ষতা কতটা জানেন বাছুন। পাঠে কীসের অভ্যাস হবে, সুইচে ঠিক করুন।',
@@ -381,8 +409,8 @@ bn:{explainedIn:'যে ভাষায় পাঠ বোঝানো হয�
  aLine:(lang,sc)=>`${sc} হরফ আর ${lang} শব্দ, দুটোই একসঙ্গে।`,
  aRead:l=>`${l} পড়া`,aWrite:l=>`${l} লেখা`,aReadIn:(l,sc)=>`${sc} লিপিতে ${l} পড়া`,aWriteIn:(l,sc)=>`${sc} লিপিতে ${l} লেখা`,
  a2Head:l=>`${l} পড়া ও লেখা`,a2HeadIn:(l,sc)=>`${sc} লিপিতে ${l}`,a2Line:sc=>`${sc} হরফও এর মধ্যে।`,
- b1Head:sc=>`${sc} হরফ`,b1Eng:'ইংরেজি থেকে আপনি এগুলো জানেন।',b1Know:'এগুলো আপনি জানেন, তাই হরফের ডেক আসবে না।',b1Not:'না জানা পর্যন্ত পাঠ এগুলো শেখাবে।',
- b2Head:sc=>`${sc} বর্ণমালা`,b2Eng:'ইংরেজি থেকে আপনি এটি জানেন।',b2Know:'এটি আপনি জানেন, তাই পাঠে আসবে না।',b2Not:'না জানা পর্যন্ত পাঠ এটি শেখাবে।',
+ b1Head:sc=>`${sc} হরফ`,b1Know:'এগুলো আপনি জানেন, তাই হরফের ডেক আসবে না।',b1Not:'না জানা পর্যন্ত পাঠ এগুলো শেখাবে।',
+ b2Head:sc=>`${sc} বর্ণমালা`,b2Know:'এটি আপনি জানেন, তাই পাঠে আসবে না।',b2Not:'না জানা পর্যন্ত পাঠ এটি শেখাবে।',
  b1R:'হরফ পড়া',b1W:'হরফ লেখা',b2R:'হরফ পড়া',b2W:'হরফ লেখা',
  b2Read:l=>`${l} পড়া`,b2Write:l=>`${l} লেখা`,
  lettersPill:sc=>`${sc} হরফ`,
@@ -392,13 +420,25 @@ bn:{explainedIn:'যে ভাষায় পাঠ বোঝানো হয�
  b1None:l=>`${l}-এ হরফের কোনও পাঠ নেই।`,b2None:l=>`${l}-এ বর্ণমালার কোনও পাঠ নেই।`,
  offIn:{h:'সেটিংসে “শোনার শব্দ” বন্ধ আছে।',s:'সেটিংসে “বলার শব্দ” বন্ধ আছে।',r:'সেটিংসে “অনুচ্ছেদ পড়া” বন্ধ আছে।',w:'সেটিংসে “লেখার শব্দ” বন্ধ আছে।'},
  turnOn:'চালু করুন',offInSay:'সেটিংসে বন্ধ',
- turnedOn:{h:'“শোনার শব্দ” এখন সব ভাষায় চালু।',s:'ফোন মাইক্রোফোনের অনুমতি চায়, তারপর “বলার শব্দ” সব ভাষায় চালু হয়।',r:'“অনুচ্ছেদ পড়া” এখন সব ভাষায় চালু।',w:'“লেখার শব্দ” এখন সব ভাষায় চালু।'}}
+ turnedOn:{h:'“শোনার শব্দ” এখন সব ভাষায় চালু।',s:'ফোন মাইক্রোফোনের অনুমতি চায়, তারপর “বলার শব্দ” সব ভাষায় চালু হয়।',r:'“অনুচ্ছেদ পড়া” এখন সব ভাষায় চালু।',w:'“লেখার শব্দ” এখন সব ভাষায় চালু।'},
+ noCourse:'ইংরেজি কোর্স এখনও নেই। কতটা জানেন, তা জানিয়ে রাখতে পারেন।',
+ why:'অ্যাপ বাংলায় আছে, তাই এটি আপনার জানা। এটি বদলানো যায় না।',
+ app1:'অ্যাপ বাংলায় আছে, তাই এই হরফ আপনার জানা।',app2:'অ্যাপ বাংলায় আছে, তাই এই বর্ণমালা আপনার জানা।',
+ appIn:'অ্যাপ এই ভাষাতেই আছে',knownLocked:'বোঝা, বলা, পড়া, লেখা: জানি',lockedSay:'বদলানো যায় না',
+ alpha:'পাঠ শুরু হবে বর্ণমালা দিয়ে: ছোট হাতের অক্ষর, বড় হাতের অক্ষর, তারপর পড়া।',
+ alphaSkip:'রোমান হরফ আপনি জানেন, তাই পাঠে বর্ণমালা আসবে না।',iRead:'রোমান হরফ আগে থেকেই পড়তে পারি'}
 };
 const LN={en:{es:'Spanish',bn:'Bengali',hi:'Hindustani',fr:'French',en:'English'},hi:{es:'स्पेनिश',bn:'बांग्ला',hi:'हिंदुस्तानी',fr:'फ़्रेंच',en:'अंग्रेज़ी'},bn:{es:'স্প্যানিশ',bn:'বাংলা',hi:'হিন্দুস্তানি',fr:'ফরাসি',en:'ইংরেজি'}};
 const SC={en:{latin:'Latin',beng:'Eastern Nagari',deva:'Devanagari',perso:'Perso-Arabic'},hi:{latin:'रोमन',beng:'पूर्वी नागरी',deva:'देवनागरी',perso:'फ़ारसी-अरबी'},bn:{latin:'রোমান',beng:'পূর্ব নাগরী',deva:'দেবনাগরী',perso:'ফার্সি-আরবি'}};
 const MARKS={deva:'अ',perso:'ا',latin:'A',beng:'অ'};
-/* letters: the course has letter decks (Spanish and French have none) */
-const LANG={es:{scripts:['latin'],glyph:'E',own:'Español'},bn:{scripts:['beng'],glyph:'ব',own:'বাংলা',letters:true},hi:{scripts:['deva','perso'],glyph:'ह',letters:true},fr:{scripts:['latin'],glyph:'F',own:'Français'}};
+/* letters: the course has letter decks (Spanish and French have none). en is
+   taught from Hindi and Bengali only */
+const LANG={en:{scripts:['latin'],glyph:'En',own:'English',letters:true},es:{scripts:['latin'],glyph:'E',own:'Español'},bn:{scripts:['beng'],glyph:'ব',own:'বাংলা',letters:true},hi:{scripts:['deva','perso'],glyph:'ह',letters:true},fr:{scripts:['latin'],glyph:'F',own:'Français'}};
+
+/* The app's language, in its own script, is Know it and locked. APPNAME is the
+   app's own name for itself (localeOwnName) */
+const APP={en:{script:'latin',glyph:'E'},hi:{script:'deva',glyph:'ह'},bn:{script:'beng',glyph:'ব'}};
+const APPNAME={en:'English',hi:'हिंदी',bn:'বাংলা'};
 
 /* The learner. Present keeps a course's stops as the app does (0 Skip, 1 New,
    2 A little, 3 I get by, 4 Know it). A and B keep the level (0 New .. 3 Know
@@ -407,15 +447,16 @@ const LANG={es:{scripts:['latin'],glyph:'E',own:'Español'},bn:{scripts:['beng']
 const PRE={
  now:{
   now:{es:{h:2,s:2,'r:latin':4,'w:latin':4},bn:{h:2,s:1,'r:beng':1,'w:beng':1},hi:{h:3,s:2,'r:deva':2,'w:deva':1,'r:perso':1,'w:perso':0}},
-  a:{es:{h:[1,1],s:[1,1],'r:latin':[0,1],'w:latin':[0,1]},bn:{h:[1,1],s:[0,1],'r:beng':[0,1],'w:beng':[0,1]},hi:{h:[2,1],s:[1,1],'r:deva':[1,1],'w:deva':[0,1],'r:perso':[0,1],'w:perso':[0,0]}},
-  letters:{es:{'r:latin':3,'w:latin':3},bn:{'r:beng':0,'w:beng':0},hi:{'r:deva':1,'w:deva':0,'r:perso':0,'w:perso':0},fr:{'r:latin':3,'w:latin':3}},
-  known:{fr:{h:2,s:1,'r:latin':1,'w:latin':0}}
+  a:{en:{h:[0,1],s:[0,1],'r:latin':[0,1],'w:latin':[0,1]},es:{h:[1,1],s:[1,1],'r:latin':[0,1],'w:latin':[0,1]},bn:{h:[1,1],s:[0,1],'r:beng':[0,1],'w:beng':[0,1]},hi:{h:[2,1],s:[1,1],'r:deva':[1,1],'w:deva':[0,1],'r:perso':[0,1],'w:perso':[0,0]}},
+  /* B: Latin letters start at New, as nothing but the app's script is assumed */
+  letters:{en:{'r:latin':0,'w:latin':0},es:{'r:latin':0,'w:latin':0},bn:{'r:beng':0,'w:beng':0},hi:{'r:deva':1,'w:deva':0,'r:perso':0,'w:perso':0},fr:{'r:latin':0,'w:latin':0}},
+  known:{en:{h:3,s:3,'r:latin':3,'w:latin':3},fr:{h:2,s:1,'r:latin':1,'w:latin':0}}
  },
  app:{
   now:{es:{h:3,s:1,'r:latin':4,'w:latin':2},bn:{h:4,s:3,'r:beng':2,'w:beng':1},hi:{h:4,s:3,'r:deva':3,'w:deva':2,'r:perso':1,'w:perso':0}},
-  a:{es:{h:[2,1],s:[0,1],'r:latin':[3,0],'w:latin':[1,1]},bn:{h:[3,0],s:[2,1],'r:beng':[1,1],'w:beng':[0,1]},hi:{h:[3,0],s:[2,1],'r:deva':[2,1],'w:deva':[1,1],'r:perso':[0,1],'w:perso':[0,0]}},
-  letters:{es:{'r:latin':3,'w:latin':3},bn:{'r:beng':2,'w:beng':1},hi:{'r:deva':3,'w:deva':2,'r:perso':0,'w:perso':0},fr:{'r:latin':3,'w:latin':3}},
-  known:{fr:{h:2,s:1,'r:latin':1,'w:latin':0}}
+  a:{en:{h:[2,1],s:[1,1],'r:latin':[0,1],'w:latin':[0,1]},es:{h:[2,1],s:[0,1],'r:latin':[3,0],'w:latin':[1,1]},bn:{h:[3,0],s:[2,1],'r:beng':[1,1],'w:beng':[0,1]},hi:{h:[3,0],s:[2,1],'r:deva':[2,1],'w:deva':[1,1],'r:perso':[0,1],'w:perso':[0,0]}},
+  letters:{en:{'r:latin':0,'w:latin':0},es:{'r:latin':0,'w:latin':0},bn:{'r:beng':2,'w:beng':1},hi:{'r:deva':3,'w:deva':2,'r:perso':0,'w:perso':0},fr:{'r:latin':0,'w:latin':0}},
+  known:{en:{h:3,s:3,'r:latin':3,'w:latin':3},fr:{h:2,s:1,'r:latin':1,'w:latin':0}}
  }
 };
 const st={d:'a',s:'es',th:'dark',tx:'1',col:'phone',w:'1',sw:'prac',ex:'now',gs:'inst',nt:'off',ui:'en',mk:'on'};
@@ -429,7 +470,7 @@ function reset(){const p=PRE[st.ex];M={now:copy(p.now),a:copy(p.a),b:copy(p.a),l
  for(const m of Object.values(M.b))for(const k in m)if(k.includes(':'))m[k][1]=1;
  /* the switches "Know it" turned off, and so may turn on again */
  M.auto={};for(const d of ['a','b']){M.auto[d]={};for(const c in M[d])M.auto[d][c]=Object.fromEntries(Object.keys(M[d][c]).filter(k=>M[d][c][k][0]===3&&!M[d][c][k][1]).map(k=>[k,1]));}
- M.global=globalsFor(st.gs);msg={};noteGone={};}
+ M.global=globalsFor(st.gs);M.iread={a:false,b:false};msg={};noteGone={};}
 reset();
 
 const L=()=>T[st.ui];
@@ -441,9 +482,20 @@ const script=k=>k.includes(':')?k.split(':')[1]:null;
 const kIcon=k=>({h:'ear',s:'mic',r:'eye',w:'kbd'})[kind(k)];
 const several=c=>LANG[c].scripts.length>1;
 
+/* ---- what is locked ---- */
+const appScript=()=>APP[st.ui].script;
+/* the app's language, in its own script */
+const appSkill=(c,k)=>c===st.ui&&(!script(k)||script(k)===appScript());
+/* a slider that cannot move. Present: none, as today's sliders lock nothing.
+   B's Read and Write sliders are about letters, so the app's alphabet locks
+   them in any course */
+const locked=(d,c,k)=>d==='now'?false:d==='b'&&script(k)?script(k)===appScript():appSkill(c,k);
+/* a page about the language that is locked, not only a course */
+const lockedPage=(d,c)=>d!=='now'&&c===st.ui;
+
 /* ---- what a model says ---- */
-const stopOf=(d,c,k)=>d==='now'?M.now[c][k]:M[d][c][k][0];
-const pracOf=(d,c,k)=>d==='now'?M.now[c][k]>0&&M.now[c][k]<4:!!M[d][c][k][1];
+const stopOf=(d,c,k)=>d==='now'?M.now[c][k]:appSkill(c,k)?3:M[d][c][k][0];
+const pracOf=(d,c,k)=>d==='now'?M.now[c][k]>0&&M.now[c][k]<4:!appSkill(c,k)&&!!M[d][c][k][1];
 
 /* ---- level names, colours and icons (level_look.dart) ---- */
 const NOW_LOOK=['skip','new','lit','get','knw'],NEW_LOOK=['new','lit','get','knw'],KN_LOOK=['not','lit','get','knw'];
@@ -483,7 +535,7 @@ function rail(sc,vals){const n=sc.names.length;return `<div class="rail" aria-hi
 /* one track: two knobs (the first above, the second below) */
 function track(o){
  const {keys,sc,vals,names,c,group}=o,n=sc.names.length;
- const ctl=(i,k)=>`<div class="ctl ${i?'b':'a'}" role="slider" tabindex="0" aria-label="${esc(names[i])}" aria-valuemin="0" aria-valuemax="${n-1}" aria-valuenow="${vals[i]}" aria-valuetext="${esc(o.say(i))}" data-k="${k}" data-c="${c}" data-g="${group}" data-i="${i}"></div>`;
+ const ctl=(i,k)=>`<div class="ctl ${i?'b':'a'}" role="slider" tabindex="${o.locked?-1:0}" ${o.locked?'aria-disabled="true" ':''}aria-label="${esc(names[i])}" aria-valuemin="0" aria-valuemax="${n-1}" aria-valuenow="${vals[i]}" aria-valuetext="${esc(o.say(i)+(o.locked?', '+L().lockedSay:''))}" data-k="${k}" data-c="${c}" data-g="${group}" data-i="${i}"></div>`;
  return `<div class="tw two" data-n="${n}">${rail(sc,vals)}${keys.map((k,i)=>pin(i?'b':'a',sc.look[vals[i]],k,vals[i],n)).join('')}${keys.map((k,i)=>ctl(i,k)).join('')}</div>`;
 }
 const namePart=(k,name,c,row1)=>`<span class="names ${row1?'row1':''}">${I(kIcon(k),18)}${several(c)&&script(k)?`<span class="mark ts" aria-hidden="true">${MARKS[script(k)]}</span>`:''}<span class="nm ts">${name}</span></span>`;
@@ -497,30 +549,39 @@ function nowCard(c,pair){
 }
 function newCard(d,c,pair){
  const t=L(),isScript=!!script(pair[0]),letters=d==='b'&&isScript,sc=scales.lv();
- const vals=letters?pair.map(k=>M.letters[c][k]):pair.map(k=>stopOf(d,c,k));
+ const lock=locked(d,c,pair[0]),alpha=c==='en'&&isScript&&!lock;
+ const vals=lock?pair.map(()=>3):letters?pair.map(k=>M.letters[c][k]):pair.map(k=>stopOf(d,c,k));
  const names=pair.map(k=>sliderName(d,c,k));
  const say=i=>sc.names[vals[i]];
  const lab=i=>{const k=pair[i];
-  return `<div class="lab">${namePart(k,names[i],c,true)}${letters?'':`<span class="prac nu">${switchBtn(d,c,k,t.pracSay(names[i]))}<span class="cap ls" aria-hidden="true">${swWord()}</span></span>`}</div>`;};
+  return `<div class="lab">${namePart(k,names[i],c,true)}${lock?`<span class="lock">${I('lock',18)}</span>`:letters?'':`<span class="prac nu">${switchBtn(d,c,k,t.pracSay(names[i]))}<span class="cap ls" aria-hidden="true">${swWord()}</span></span>`}</div>`;};
  let head='',tail='';
  if(d==='a'&&isScript){
   const s=script(pair[0]);
+  /* no letter lessons for one who reads Latin, or practises neither */
+  const skip=alpha&&(M.iread[d]||vals[0]===3),teach=alpha&&pair.some(k=>pracOf(d,c,k));
+  const said=skip||teach?`<p class="bs sv">${skip?t.alphaSkip:t.alpha}</p>`:'';
   head=st.w==='1'
-   ?`<p class="cardh bs sv nu">${t.aLine(langName(c),scName(s))}</p>`
-   :`<div class="cardh nu"><h3 class="ts">${several(c)?t.a2HeadIn(langName(c),scName(s)):t.a2Head(langName(c))}</h3><p class="bs sv">${t.a2Line(scName(s))}</p></div>`;
+   ?`<div class="cardh nu"><p class="bs sv">${t.aLine(langName(c),scName(s))}</p>${said}</div>`
+   :`<div class="cardh nu"><h3 class="ts">${several(c)?t.a2HeadIn(langName(c),scName(s)):t.a2Head(langName(c))}</h3><p class="bs sv">${t.a2Line(scName(s))}</p>${said}</div>`;
+  /* a learner who reads Latin but no English says so here */
+  /* Read at Know it says the same: the switch then shows it, and cannot move */
+  const read=vals[0]===3;
+  if(alpha)tail=`<div class="sub nu" style="display:block"><div class="swrow" style="padding-inline:0"><span class="nm ts">${t.iRead}</span><button class="sw" role="switch" aria-checked="${read||M.iread[d]}" ${read?'aria-disabled="true" ':''}aria-label="${esc(t.iRead)}" data-iread="1"><i></i></button></div></div>`;
  }
  if(letters){
-  const s=script(pair[0]),all=vals.every(v=>v===3),latin=s==='latin';
-  const line=all?(latin?(st.w==='1'?t.b1Eng:t.b2Eng):(st.w==='1'?t.b1Know:t.b2Know)):LANG[c].letters?(st.w==='1'?t.b1Not:t.b2Not):(st.w==='1'?t.b1None:t.b2None)(langName(c));
-  head=`<div class="cardh nu"><h3 class="ts">${(st.w==='1'?t.b1Head:t.b2Head)(scName(s))}</h3><p class="bs sv">${line}</p></div>`;
-  tail=`<div class="nu"><h3 class="sub ll">${swWord()}</h3>${pair.map(k=>`<div class="swrow">${I(kIcon(k),18)}<span class="nm ts">${langSwitchName(c,k)}</span>${switchBtn(d,c,k,t.pracSay(langSwitchName(c,k)))}</div>${offLine(k)}`).join('')}</div>`;
+  const s=script(pair[0]),all=vals.every(v=>v===3),one=st.w==='1';
+  const line=lock?(one?t.app1:t.app2):alpha?(all?t.alphaSkip:t.alpha):all?(one?t.b1Know:t.b2Know):LANG[c].letters?(one?t.b1Not:t.b2Not):(one?t.b1None:t.b2None)(langName(c));
+  head=`<div class="cardh nu"><h3 class="ts">${(one?t.b1Head:t.b2Head)(scName(s))}</h3><p class="bs sv">${line}</p></div>`;
+  /* nothing practises the app's own language */
+  if(!appSkill(c,pair[0]))tail=`<div class="nu"><h3 class="sub ll">${swWord()}</h3>${pair.map(k=>`<div class="swrow">${I(kIcon(k),18)}<span class="nm ts">${langSwitchName(c,k)}</span>${switchBtn(d,c,k,t.pracSay(langSwitchName(c,k)))}</div>${offLine(k)}`).join('')}</div>`;
  }
- const off=i=>letters?'':offLine(pair[i]);
- return `<div class="pair">${head}${lab(0)}${off(0)}${track({keys:pair,sc,vals,names,c,group:letters?'letters':d,say})}${lab(1)}${off(1)}${tail}</div>`;
+ const off=i=>letters||lock?'':offLine(pair[i]);
+ return `<div class="pair ${lock?'locked nu':''}">${head}${lab(0)}${off(0)}${track({keys:pair,sc,vals,names,c,group:letters?'letters':d,say,locked:lock})}${lab(1)}${off(1)}${tail}</div>`;
 }
 function sliders(d,c){
  const t=L();
- let h=pairs(c).map(p=>d==='now'?nowCard(c,p):newCard(d,c,p)).join('');
+ let h=pairs(c).map(p=>d!=='now'?newCard(d,c,p):nowCard(c,p)).join('');
  if(d==='now')h+=`<div class="legend bs" aria-hidden="true"><span class="swt"><u style="background:var(--new)"></u><u style="background:var(--lit)"></u><u style="background:var(--get)"></u></span><span>${t.legendOn}</span><span class="dsh"></span><span>${t.offHint}</span></div>`;
  if(d==='now'&&msg[d])h+=`<p class="msg bm" role="status">${msg[d]}</p>`;
  return h;
@@ -530,11 +591,17 @@ const introLine=d=>d==='now'?'':`<p class="explain bm sv nu">${st.sw==='prac'?L(
 /* ---- titles ---- */
 function ownFor(d,c){
  if(c!=='hi')return LANG[c].own;
+ if(d!=='now'&&c===st.ui)return 'हिन्दुस्तानी · ہندوستانی';
  const has=x=>['r:'+x,'w:'+x].some(k=>pracOf(d,c,k));
  const deva=has('deva'),perso=has('perso');
  return deva&&!perso?'हिन्दुस्तानी':perso&&!deva?'ہندوستانی':'हिन्दुस्तानी · ہندوستانی';
 }
-function titleFor(d,c){const own=ownFor(d,c),named=LN.en[c];return st.ui===c||own===named?own:own+' · '+named;}
+/* what a course's lessons are in: the app's language where the course has a
+   layer in it (English; Bengali and Hindustani from each other), else English */
+const lessonsIn=c=>c==='en'||(st.ui==='hi'&&c==='bn')||(st.ui==='bn'&&c==='hi')?st.ui:'en';
+const explainedBy=c=>APPNAME[lessonsIn(c)];
+/* courseTitle: its own name, then its name in the lessons' language */
+function titleFor(d,c){const own=ownFor(d,c),named=LN[lessonsIn(c)][c];return st.ui===c||own===named?own:own+' · '+named;}
 
 /* ---- screens ---- */
 const status=()=>`<div class="status" aria-hidden="true"><span>9:41</span><span>▾ ▮</span></div>`;
@@ -543,39 +610,65 @@ const bar=(title,back=true,end='',cls='tl')=>`<header class="abar">${back?`<butt
 const body=(inner,cls='page')=>`<div class="bwrap"><div class="scroll"><div class="${cls}">${inner}</div></div><div class="more" aria-hidden="true" hidden></div></div>`;
 const rowBtn=(icon,title,sub='',chev=true)=>`<li><button class="row">${I(icon)}<span class="tx"><span class="tm">${title}</span>${sub?`<span class="bm sv">${sub}</span>`:''}</span>${chev?`<span class="sv">${I('chev')}</span>`:''}</button></li>`;
 
-/* language_page.dart: speaks it ("I get by" or more) and reads it less. A
-   leaves it out for a script already read through another language */
+/* language_page.dart: speaks it ("I get by" or more) and reads it less. A and
+   B leave it out for Latin: Spanish and French have no letter lessons */
 function startsWithScript(d,c){
- const s=LANG[c].scripts[0],r='r:'+s,level=v=>Math.max(0,v-1);
- const speak=d==='now'?level(M.now[c].s):M[d][c].s[0];
+ /* English says its alphabet on its card; a locked page has no script to start,
+    but for Hindustani's other one */
+ const s=LANG[c].scripts.find(x=>!locked(d,c,'r:'+x));
+ if(c==='en'||!s)return false;
+ const r='r:'+s,level=v=>Math.max(0,v-1);
+ const speak=d==='now'?level(M.now[c].s):stopOf(d,c,'s');
  const read=d==='now'?level(M.now[c][r]):d==='a'?M.a[c][r][0]:M.letters[c][r];
  if(speak<2||read>=2)return false;
  if(d==='now')return true;
  if(s==='latin')return false;
  return d==='b'||pracOf(d,c,r)||pracOf(d,c,'w:'+s);
 }
+/* today the released app has no English course, so English is a language only
+   known: nothing is locked, and only one that is not the app's can be removed
+   (language_page.dart) */
+function englishNowPage(){
+ const t=L(),c='en',sc=scales.known(),other=st.ui!=='en';
+ const card=pair=>{const vals=pair.map(k=>M.knownNow[c][k]),names=pair.map(k=>sliderName('now',c,k));
+  const lab=i=>`<div class="lab">${namePart(pair[i],names[i],c,true)}</div>`;
+  return `<div class="pair">${lab(0)}${track({keys:pair,sc,vals,names,c,group:'known-now',say:i=>sc.names[vals[i]]})}${lab(1)}</div>`;};
+ return status()+bar(APPNAME.en,true,'','ts')+body(`
+  <p class="why bm">${I('info',20)}<span>${t.noCourse}</span></p>
+  <h2 class="head tm first">${t.howWell}</h2>
+  <div class="outer">${pairs(c).map(card).join('')}${other?`<p class="hint bm sv">${t.readHint}</p>`:''}</div>
+  ${other?`<ul class="group" style="margin-top:16px">${rowBtn('close',t.remove,'',false)}</ul>`:''}`)+gbar();
+}
 function langPage(d,c){
- const t=L(),es=c==='es';
+ if(d==='now'&&c==='en')return englishNowPage();
+ const t=L(),es=c==='es',fixed=lockedPage(d,c);
+ /* a locked page with something left to learn: Hindustani's Urdu script */
+ const live=pairs(c).flat().some(k=>!locked(d,c,k));
  /* only the learner whose Read and Write were reset sees the note */
  const note=d==='a'&&es&&st.nt==='on'&&st.ex==='now'&&!noteGone[c]?`<div class="note nu" role="note"><p class="bm">${t.noteT}</p><button class="txtbtn bm" data-note="${c}">${t.ok}</button></div>`:'';
- return status()+bar(titleFor(d,c),true,'','ts')+body(`
-  <ul class="group"><li><button class="row">${I('school')}<span class="tx"><span class="bs sv">${t.explainedIn}</span><span class="tm val">English</span></span><span class="sv">${I('chev')}</span></button></li></ul>
-  ${note}
-  <h2 class="head tm">${t.yourSkills}</h2>
-  ${introLine(d)}
-  <div class="outer">${sliders(d,c)}</div>
-  ${startsWithScript(d,c)?`<p class="starts bm sv">${t.starts}</p>`:''}
-  <h2 class="vh">${titleFor(d,c)}</h2>
+ const explained=`<ul class="group"><li><button class="row">${I('school')}<span class="tx"><span class="bs sv">${t.explainedIn}</span><span class="tm val">${explainedBy(c)}</span></span><span class="sv">${I('chev')}</span></button></li></ul>`;
+ const why=fixed?`<p class="why bm nu">${I('lock',20)}<span>${t.why}</span></p>`:'';
+ const rows=!live?'':`<h2 class="vh">${titleFor(d,c)}</h2>
   <ul class="group" style="margin-top:16px">
    ${rowBtn('chart',es?t.fit:t.find,es?t.fitSub:t.checkSub)}
    ${rowBtn('tune',t.more)}
    ${rowBtn('bin',t.stop,t.stopBody,false)}
-  </ul>`)+gbar();
+  </ul>`;
+ return status()+bar(titleFor(d,c),true,'','ts')+body(`
+  ${live?explained:''}
+  ${note}
+  <h2 class="head tm ${live?'':'first'}">${live?t.yourSkills:t.howWell}</h2>
+  ${why}
+  ${live?introLine(d):''}
+  <div class="outer">${sliders(d,c)}</div>
+  ${startsWithScript(d,c)?`<p class="starts bm sv">${t.starts}</p>`:''}
+  ${rows}`)+gbar();
 }
 
 /* course cards, as the Languages page and setup's last step draw them */
 function pillsFor(d,c){
  const t=L(),out=[];
+ const lockPill=(m,text)=>add('locked nu','lock',m,text,text+': '+scales.lv().names[3]+', '+t.lockedSay);
  const short=k=>{const kd=kind(k),sc=script(k);
   if(kd==='h')return t.sHear;if(kd==='s')return t.sSpeak;
   if(several(c))return (kd==='r'?t.readIn:t.writeIn)(scName(sc));
@@ -584,6 +677,10 @@ function pillsFor(d,c){
  const add=(cls,icon,m,text,say)=>out.push(`<li class="pill ${cls}">${icon?I(icon,16):''}${m}<span aria-hidden="true">${text}</span><span class="vh">${say}</span></li>`);
  const lvNames=scales.lv().names,letterScripts=[];
  for(const k of pairs(c).flat()){
+  if(d!=='now'&&appSkill(c,k)){
+   if(d==='b'&&script(k)){if(!letterScripts.includes(script(k)))letterScripts.push(script(k));continue;}
+   lockPill(mark(k),short(k));continue;
+  }
   if(d==='now'){const v=M.now[c][k];if(v===0)continue;const look=NOW_LOOK[v];add('lv-'+look,ICON[look],mark(k),short(k),short(k)+': '+scales.now().names[v]);continue;}
   const on=pracOf(d,c,k);
   if(d==='b'&&script(k)){
@@ -595,19 +692,24 @@ function pillsFor(d,c){
   add((on?'lv-'+look:'no nu'),ICON[look],mark(k),short(k),short(k)+': '+lvNames[v]+(on?'':', '+t.offSay));
  }
  for(const s of letterScripts){
+  const m=several(c)?`<span aria-hidden="true">${MARKS[s]}</span>`:'';
+  if(s===appScript()){lockPill(m,t.lettersPill(scName(s)));continue;}
   const v=Math.min(M.letters[c]['r:'+s],M.letters[c]['w:'+s]),look=NEW_LOOK[v];
-  add('lv-'+look+' nu',ICON[look],several(c)?`<span aria-hidden="true">${MARKS[s]}</span>`:'',t.lettersPill(scName(s)),t.lettersPill(scName(s))+': '+lvNames[v]);
+  add('lv-'+look+' nu',ICON[look],m,t.lettersPill(scName(s)),t.lettersPill(scName(s))+': '+lvNames[v]);
  }
  return `<ul class="pills">${out.join('')}</ul>`;
 }
 function courseCard(d,c){
  const t=L(),own=ownFor(d,c);
- const others=[...new Set([LN.en[c],langName(c)])].filter(x=>x!==own).join(' · ');
+ const others=[...new Set([LN[lessonsIn(c)][c],langName(c)])].filter(x=>x!==own).join(' · ');
  const tile=(icon,label,value,wide)=>`<button class="tile ${wide?'wide':''}" data-open="${wide?c:''}"><span class="l">${I(icon,16)}<span>${label}</span></span><span class="v"><span class="ts">${value}</span>${I('drop',18)}</span></button>`;
  const skills=`<div class="tile wide"><span class="l">${I('tune',16)}<span>${t.skills}</span></span><div class="v"><span>${pillsFor(d,c)}</span>${I('drop',18)}</div></div>`;
- return `<article class="hcard"><div class="band"><span class="glyph" aria-hidden="true">${LANG[c].glyph}</span><span class="h"><span class="tm">${own}</span>${others?`<span class="bs">${others}</span>`:''}</span>${I('chev')}</div><div class="tiles">${tile('grad',t.explained,'English')}${tile('timer',t.minutes,t.mins)}${skills}</div></article>`;
+ return `<article class="hcard ${c==='en'?'nu':''}"><div class="band"><span class="glyph" aria-hidden="true">${LANG[c].glyph}</span><span class="h"><span class="tm">${own}</span>${others?`<span class="bs">${others}</span>`:''}</span>${I('chev')}</div><div class="tiles">${tile('grad',t.explained,explainedBy(c))}${tile('timer',t.minutes,t.mins)}${skills}</div></article>`;
 }
-function cardsInner(d){const t=L();return `<h2 class="head first tm">${t.learning}</h2>${['es','bn','hi'].map(c=>courseCard(d,c)).join('')}`;}
+/* the app in Hindi or Bengali: English is a course; Bengali, all known, is not
+   one any more, and Hindustani stays for its Urdu script */
+const learning=d=>d==='now'||st.ui==='en'?['es','bn','hi']:st.ui==='hi'?['en','es','bn','hi']:['en','es','hi'];
+function cardsInner(d){const t=L();return `<h2 class="head first tm">${t.learning}</h2>${learning(d).map(c=>courseCard(d,c)).join('')}`;}
 function cardsPage(d){return status()+bar(L().languages,true,`<button class="ib" aria-label="⋮">${I('more')}</button>`)+body(cardsInner(d))+gbar();}
 
 function sheetPage(d){
@@ -623,35 +725,43 @@ function sheetPage(d){
 function knownCard(d){
  const t=L(),c='fr',model=d==='now'?M.knownNow[c]:d==='a'?M.knownA[c]:M.knownB[c],sc=scales.known();
  return pairs(c).map(pair=>{
-  const isScript=!!script(pair[0]),letters=d==='b'&&isScript;
+  const isScript=!!script(pair[0]),letters=d==='b'&&isScript,lock=letters&&locked(d,c,pair[0]);
   const sck=letters?scales.lv():sc;
-  const vals=letters?pair.map(k=>M.letters[c][k]):pair.map(k=>model[k]);
+  const vals=lock?pair.map(()=>3):letters?pair.map(k=>M.letters[c][k]):pair.map(k=>model[k]);
   const names=pair.map(k=>d==='b'&&isScript?sliderName('b',c,k):sliderName(d,c,k));
-  const lab=i=>`<div class="lab">${namePart(pair[i],names[i],c,d!=='now')}</div>`;
+  const lab=i=>`<div class="lab">${namePart(pair[i],names[i],c,d!=='now')}${lock?`<span class="lock">${I('lock',18)}</span>`:''}</div>`;
   let head='';
   if(d==='a'&&isScript)head=st.w==='1'?`<p class="cardh bs sv nu">${t.aLine(langName(c),scName('latin'))}</p>`:`<div class="cardh nu"><h3 class="ts">${t.a2Head(langName(c))}</h3><p class="bs sv">${t.a2Line(scName('latin'))}</p></div>`;
-  if(letters){const all=vals.every(v=>v===3);head=`<div class="cardh nu"><h3 class="ts">${(st.w==='1'?t.b1Head:t.b2Head)(scName('latin'))}</h3><p class="bs sv">${all?(st.w==='1'?t.b1Eng:t.b2Eng):LANG[c].letters?(st.w==='1'?t.b1Not:t.b2Not):(st.w==='1'?t.b1None:t.b2None)(langName(c))}</p></div>`;}
-  return `<div class="pair">${head}${lab(0)}${track({keys:pair,sc:sck,vals,names,c,group:letters?'letters':'known-'+d,say:i=>sck.names[vals[i]]})}${lab(1)}</div>`;
+  if(letters){const all=vals.every(v=>v===3),one=st.w==='1';head=`<div class="cardh nu"><h3 class="ts">${(st.w==='1'?t.b1Head:t.b2Head)(scName('latin'))}</h3><p class="bs sv">${lock?(one?t.app1:t.app2):all?(one?t.b1Know:t.b2Know):LANG[c].letters?(st.w==='1'?t.b1Not:t.b2Not):(st.w==='1'?t.b1None:t.b2None)(langName(c))}</p></div>`;}
+  return `<div class="pair ${lock?'locked nu':''}">${head}${lab(0)}${track({keys:pair,sc:sck,vals,names,c,group:letters?'letters':'known-'+d,say:i=>sck.names[vals[i]],locked:lock})}${lab(1)}</div>`;
  }).join('')+(msg[d]?`<p class="msg bm" role="status">${msg[d]}</p>`:'');
 }
+/* the app's own language is listed first and cannot be removed: today at "I
+   get by" and open to change, in A and B at Know it and locked. English under
+   another app language is only a chip to add */
 function knownPage(d){
- const t=L();
+ const t=L(),mine=APP[st.ui];
+ const first=d==='now'
+  ?`<div class="kcard"><div class="khead"><button class="hd" aria-expanded="false"><span class="glyph sm" aria-hidden="true">${mine.glyph}</span><span class="tx"><span class="tm">${APPNAME[st.ui]}</span><span class="bs sv">${t.knownAt}</span></span><span class="sv">${I('drop')}</span></button></div></div>`
+  :`<div class="kcard nu"><div class="khead"><div class="hd"><span class="glyph sm off" aria-hidden="true">${mine.glyph}</span><span class="tx"><span class="tm off2">${APPNAME[st.ui]}</span><span class="bs sv">${t.knownLocked}</span><span class="bs sv">${t.appIn}</span></span><span class="sv">${I('lock')}</span></div></div></div>`;
+ const add=st.ui==='en'?['हिन्दुस्तानी','বাংলা']:['English',st.ui==='hi'?'বাংলা':'हिन्दुस्तानी'];
  return status()+`<div class="stop"><button class="ib" aria-label="${t.back}">${I('back')}</button><div class="steps" role="img" aria-label="${t.step}"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><span style="width:48px"></span></div>`
  +body(`<div class="sh"><h1 class="hs">${t.setupKnown}</h1><button class="ib" aria-label="${t.setupKnown}" style="color:var(--p)">${I('speaker')}</button></div>
    <p class="snote bm">${t.setupKnownSub}</p>
-   <div class="kcard"><div class="khead"><button class="hd" aria-expanded="false"><span class="glyph sm" aria-hidden="true">E</span><span class="tx"><span class="tm">English</span><span class="bs sv">${t.knownAt}</span></span><span class="sv">${I('drop')}</span></button></div></div>
+   ${first}
    <div class="kcard open"><div class="khead"><button class="hd" aria-expanded="true"><span class="glyph sm" aria-hidden="true">F</span><span class="tx"><span class="tm">Français</span></span><span class="sv">${I('less')}</span></button><button class="ib" aria-label="${t.remove}: Français">${I('close')}</button></div>
     <div class="kbody">${knownCard(d)}<p class="bs sv" style="padding:0 6px 8px">${t.readHint}</p></div></div>
    <h2 class="oth tm">${t.others}</h2>
-   <div class="chips"><button class="chip bm">${I('plus',18)}<span>हिन्दुस्तानी</span></button><button class="chip bm">${I('plus',18)}<span>বাংলা</span></button><button class="chip bm">${I('search',18)}<span>${t.another}</span></button></div>`,'')
+   <div class="chips">${add.map(x=>`<button class="chip bm">${I('plus',18)}<span>${x}</span></button>`).join('')}<button class="chip bm">${I('search',18)}<span>${t.another}</span></button></div>`,'')
  +`<div class="bbar"><button class="btn">${t.next}</button></div>`+gbar();
 }
 
-const SCREENS=[['es','Spanish: the skills page (your screenshot)'],['bn','Bengali: another script'],['hi','Hindustani: two scripts'],['sheet','Skills sheet, from a course card'],['cards','Course cards (Languages, setup’s last step)'],['known','Setup: languages you know (French)']];
+const SCREENS=[['es','Spanish: the skills page (your screenshot)'],['bn','Bengali: another script'],['hi','Hindustani: two scripts'],['sheet','Skills sheet, from a course card'],['cards','Course cards (Languages, setup’s last step)'],['known','Setup: languages you know (French)'],['app','The app’s own language'],['en','English, from Hindi or Bengali']];
 function screen(d){
  if(st.s==='cards')return cardsPage(d);
  if(st.s==='sheet')return sheetPage(d);
  if(st.s==='known')return knownPage(d);
+ if(st.s==='app')return langPage(d,st.ui);
  return langPage(d,st.s);
 }
 
@@ -676,7 +786,7 @@ function move(d,c,k,group,to){
   const auto=M.auto[d][c];
   if(v===3&&was!==3&&m[key][1]){
    /* Know it turns practise off, unless it is the last one on */
-   if(allKeys(c).some(x=>x!==key&&m[x][1])){m[key][1]=0;auto[key]=1;}else msg[d]=t.keptOn;
+   if(allKeys(c).some(x=>x!==key&&pracOf(d,c,x))){m[key][1]=0;auto[key]=1;}else msg[d]=t.keptOn;
   }else if(v<3&&was===3&&auto[key]){
    /* only a switch Know it turned off comes back, never one set by hand */
    m[key][1]=1;delete auto[key];
@@ -686,7 +796,7 @@ function move(d,c,k,group,to){
 function flip(d,c,k){
  const m=M[d][c];msg[d]='';
  if(dead(k))return;
- if(m[k][1]&&!allKeys(c).some(x=>x!==k&&m[x][1])){msg[d]=L().needOne;return;}
+ if(m[k][1]&&!allKeys(c).some(x=>x!==k&&pracOf(d,c,x))){msg[d]=L().needOne;return;}
  m[k][1]=m[k][1]?0:1;
  delete M.auto[d][c][k];
 }
@@ -730,11 +840,13 @@ all('[data-o]').forEach(b=>b.onclick=()=>{const [k,v]=b.dataset.o.split('|');st[
 $('.gear').innerHTML=I('gear',22);
 $('.gear').onclick=e=>{const o=$('.opts'),on=o.classList.toggle('on');e.currentTarget.setAttribute('aria-expanded',String(on));fit();show(st.d,true);};
 
-/* switches, "Turn on", the note */
+/* switches, "I already read Latin letters", "Turn on", the note */
 pg.addEventListener('click',e=>{
  const d=e.target.closest('.panel')?.dataset.d;if(!d)return;
  const sw=e.target.closest('[data-sw]');
  if(sw){const [c,k]=sw.dataset.sw.split('|');flip(d,c,k);const ph=phoneOf(d);draw(d);ph.querySelector(`[data-sw="${c}|${k}"]`)?.focus({preventScroll:true});return;}
+ const iread=e.target.closest('[data-iread]');
+ if(iread){if(iread.ariaDisabled)return;M.iread[d]=!M.iread[d];draw(d);phoneOf(d).querySelector('[data-iread]')?.focus({preventScroll:true});return;}
  const on=e.target.closest('[data-on]');
  if(on){const kd=on.dataset.on;M.global[kd]=1;msg={[d]:L().turnedOn[kd]};['a','b'].forEach(draw);return;}
  const n=e.target.closest('[data-note]');if(n){noteGone[n.dataset.note]=1;draw(d);}
@@ -748,14 +860,14 @@ function preview(el,to){
  all('.st',tw).forEach((s,i)=>s.classList.toggle('sel',vals.includes(i)));
  all('.pin',tw).forEach((p,i)=>{const s=all('.st',tw)[vals[i]];p.style.setProperty('--i',vals[i]);p.className=`pin ${i?'b':'a'} ${[...s.classList].find(x=>x.startsWith('lv-'))}`;});
 }
-pg.addEventListener('pointerdown',e=>{const el=e.target.closest('.ctl');if(!el||e.button)return;drag={el,to:stopAt(el,e.clientX)};el.setPointerCapture(e.pointerId);preview(el,drag.to);});
+pg.addEventListener('pointerdown',e=>{const el=e.target.closest('.ctl');if(!el||e.button||el.ariaDisabled)return;drag={el,to:stopAt(el,e.clientX)};el.setPointerCapture(e.pointerId);preview(el,drag.to);});
 pg.addEventListener('pointermove',e=>{if(!drag)return;const to=stopAt(drag.el,e.clientX);if(to!==drag.to){drag.to=to;preview(drag.el,to);}});
 /* the page took the swipe to scroll: put the knobs back without a redraw,
    which would drop the element being scrolled */
 pg.addEventListener('pointercancel',()=>{if(!drag)return;const el=drag.el;drag=null;preview(el,+el.getAttribute('aria-valuenow'));});
 pg.addEventListener('pointerup',()=>{if(!drag)return;commit(drag.el,drag.to);drag=null;});
 function commit(el,to){const d=el.closest('.panel').dataset.d,{c,k,g}=el.dataset;move(d,c,k,g,to);draw(d);phoneOf(d).querySelector(`.ctl[data-c="${c}"][data-k="${k}"]`)?.focus({preventScroll:true});}
-pg.addEventListener('keydown',e=>{const el=e.target.closest('.ctl');if(!el)return;const step=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!step)return;e.preventDefault();const n=+el.parentElement.dataset.n,to=Math.max(0,Math.min(n-1,+el.getAttribute('aria-valuenow')+step));commit(el,to);});
+pg.addEventListener('keydown',e=>{const el=e.target.closest('.ctl');if(!el||el.ariaDisabled)return;const step=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!step)return;e.preventDefault();const n=+el.parentElement.dataset.n,to=Math.max(0,Math.min(n-1,+el.getAttribute('aria-valuenow')+step));commit(el,to);});
 
 let sto;pg.addEventListener('scroll',()=>{clearTimeout(sto);sto=setTimeout(()=>{if(pg.scrollWidth<=pg.clientWidth+4)return;const m=pg.scrollLeft+pg.clientWidth/2;mark(all('.panel').map(p=>[Math.abs(p.offsetLeft-pg.offsetLeft+p.offsetWidth/2-m),p.dataset.d]).sort((a,b)=>a[0]-b[0])[0][1]);},80);},{passive:true});
 document.addEventListener('keydown',e=>{if(e.defaultPrevented||!/^Arrow(Left|Right)$/.test(e.key)||e.target.closest('select,.ctl'))return;const D=['now','a','b'],d=D[D.indexOf(st.d)+(e.key==='ArrowRight'?1:-1)];if(d){e.preventDefault();show(d);}});

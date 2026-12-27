@@ -4,9 +4,11 @@ Companion to `skills-practise.html`. Awaiting approval. No app code is changed.
 
 Owner, 2026-12-27: "Spanish says i read and write it. But i read and write latin script. Not spanish!"
 
+Owner, 2026-12-27, added: "The ui language will determine which language and alphabet is greyed out with know it." and "And we need english from hindi and bengali as well. Build that too." See [The app's language](#the-apps-language).
+
 Then, on the suggestions: "Yes, mock it up. I don't want to separate read and write from alphabet here. Just the wording in the card should make that clear. And no single level with optional skill bifurcation. A learner rarely will have equal skill in each, especially if they have been using duolingo to learn, for example. The other suggestions are worth looking into".
 
-Swipe, or tap a tab, to go between Present, A and B. The list under the tabs picks the screen: the Spanish skills page (the screenshot), Bengali, Hindustani (two scripts), the skills sheet, the course cards, and setup's "What languages do you know?". A dashed outline marks what is new or changed, and a struck-through "Skip · Not learning" marks what goes. The knobs and switches work. Under the gear: theme, text 1x or 1.4x, card wording 1 or 2, the switch's word, a second learner ("From another app", with four different levels), the switches in Settings (as installed, where Spoken words are off; all on; all off), the one-time update note, the app's language, and the colours (those of the screenshot, or Forest).
+Swipe, or tap a tab, to go between Present, A and B. The list under the tabs picks the screen: the Spanish skills page (the screenshot), Bengali, Hindustani (two scripts), the skills sheet, the course cards, setup's "What languages do you know?", the app's own language, and English as a course from Hindi or Bengali. A dashed outline marks what is new or changed, and a struck-through "Skip · Not learning" marks what goes. The knobs and switches work. Under the gear: theme, text 1x or 1.4x, card wording 1 or 2, the switch's word, a second learner ("From another app", with four different levels), the switches in Settings (as installed, where Spoken words are off; all on; all off), the one-time update note, "App language" (English, Hindi or Bengali: the phone's strings and what is greyed), and the colours (those of the screenshot, or Forest).
 
 ## Why Spanish says you read and write it
 
@@ -21,7 +23,47 @@ Read and Write are kept per script, and a rule of 2026-10-31 sets them to "Know 
 - **The pair rule stays:** Speak is never further along than Understand, nor Write than Read. So moving one knob can move its partner, and that can switch the partner.
 - **Four level controls, no overall level.** Colours, icons, drag handles and the two-knob track are the app's.
 - **Languages you only know** keep their four stops (Not yet to Well) and have no switches: nothing practises them.
-- **"You already speak it, so lessons start with the script."** is the app's line under the sliders, shown when Speak is "I get by" or better and Read is below it (in B, the letters' Read). Present shows it where the app does ("From another app", Bengali). A and B leave it out for a script already read through another language, such as Latin for Spanish, since no letter decks come then. A also needs Read or Write switched on.
+- **"You already speak it, so lessons start with the script."** is the app's line under the sliders, shown when Speak is "I get by" or better and Read is below it (in B, the letters' Read). Present shows it where the app does ("From another app", Bengali). A and B leave it out for a script already read through another language, and for Latin, since Spanish and French have no letter lessons (English says its alphabet on its own card). A also needs Read or Write switched on.
+
+## The app's language
+
+The rule, in A and B:
+
+- The app's language, in its own script, is Know it in every skill, greyed out and locked.
+- With the app in Hindi or Bengali, English and the Latin alphabet are not assumed known.
+- With the app in any other language, English and Latin stay marked known but can be changed. Not drawn: "App language" offers only English, Hindi and Bengali. `wiki/Plan-English-Course.md` disagrees: there, nothing but the app's language is assumed (open question 11).
+
+Present is the app as it is today, from reading the code at release 0.18.0. It locks nothing, whatever its language:
+
+- English is a language only known, at Well until the learner says otherwise, and can be changed. The released app has no English course. Where English is not the app's language, it can also be removed.
+- The app's own language has the ordinary page: a course's if it is being learned.
+- Setup, on a first run, lists the app's language first, at I get by, open to change and not removable. English is listed only where it is the app's language or the learner adds it.
+- By default, lessons follow the app's language where the course is made in it, else English.
+
+The app has the line "English is always known, so it cannot be changed.", in the skills sheet's setup form, which nothing opens today. So the greyed pages of A and B are new, the English app's included.
+
+In A and B:
+
+| Screen | App in English | App in Hindi | App in Bengali |
+|---|---|---|---|
+| The app's own language | English: all greyed | Hindustani: Understand, Speak and Devanagari greyed; the Urdu script (Perso-Arabic) stays open | Bengali: all greyed |
+| English | the same greyed page | a course, at New | a course, at New |
+| Course cards | Spanish, Bengali, Hindustani | English, Spanish, Bengali, Hindustani (for the Urdu script) | English, Spanish, Hindustani (Bengali is not learned any more) |
+| Setup, languages you know | English listed first, greyed | Hindi listed first, greyed; English is a chip to add | Bengali listed first, greyed; English is a chip to add |
+
+- **Greyed** means: no colour on the track, a lock beside each skill and no switch there, a knob that does not move (taps, drags and arrow keys do nothing), and a short line saying why.
+- The app's own language is drawn on the New to Know it scale, not on a known language's Not yet to Well, so that it reads "Know it".
+- **A:** only the app's own language has anything greyed, since A has no control for letters. For other Latin courses, a known alphabet only means no letter lessons.
+- **B:** the letter sliders are about the alphabet, so the app's alphabet is greyed in every course: with the app in English, the Latin letters of Spanish and French too. The switches under them, which practise reading and writing that language, stay. With the app in Hindi or Bengali the Latin letters start at New and can be moved.
+
+### English as a course
+
+- Understand, Speak, Read and Write start at New, with their switches on.
+- The Read and Write card says lessons start with the alphabet (small letters, capital letters, reading).
+- A learner who reads Latin skips those lessons:
+  - **A** needs one more control, a switch on that card: "I already read Latin letters". Without it, someone who reads Latin but little English would have to say "Know it" for reading English, which also stops the reading practice. "Know it" on Read skips the lessons too. The other way: skip them from "I get by".
+  - **B** needs nothing new: the Latin letters slider at Know it.
+- Lessons are explained in the app's language, and the course card shows it.
 
 ## Options
 
@@ -64,7 +106,7 @@ The scale under Read and Write is about the script, and says so ("Latin letters.
 
 ## Letter decks (A)
 
-Today "Read: Know it" is also what keeps letter decks out of lessons, for example the Devanagari letters for a Hindustani reader starting Marathi. In A, Read starts at New, so the app must decide this itself: **letter decks are skipped for a script you already read through another language (English for Latin)**, worked out as it is today, with no control and no question. Where Read and Write are both off, there are no letter decks, as today.
+Today "Read: Know it" is also what keeps letter decks out of lessons, for example the Devanagari letters for a Hindustani reader starting Marathi. In A, Read starts at New, so the app must decide this itself: **letter decks are skipped for a script you already read through another language, or the app's own**, worked out as it is today, with no control and no question. The one exception is the switch on the English course, above: with the app in Hindi or Bengali, nothing else says whether you read Latin. Where Read and Write are both off, there are no letter decks, as today.
 
 Not drawn: the card line for that case. A suggestion: "You know Devanagari from Hindustani. Read and Write are about Marathi."
 
@@ -81,12 +123,13 @@ The app cannot tell whether a learner chose "Know it" or the app filled it in. A
 
 | Stored | Becomes | Why |
 |---|---|---|
+| The app's own language, in its own script, whatever is stored (setup saves it at "I get by") | Know it, locked, switch off. Proposed: the stored level and switch are kept underneath, and come back if the app's language changes | the rule for the app's language |
 | Read or Write "Know it" that the app could have set (Latin, or a script another of your languages reads), in a course being learned, not verified by Fit my level | New, switch on | it matches today's lessons, so no reading drill disappears |
 | Any other "Know it", and Fit my level's verified ones | Know it, switch off | the learner said it, or showed it, and the card said "Not learning" |
 | "Skip" | its level if one is kept, else New; switch off | the card said "Not learning" |
 | New, A little, I get by | the same, switch on | |
 | Understand or Speak already off in Settings for that language | switch off | it is the same setting |
-| Languages only known, and English | unchanged | they decide what can explain lessons |
+| Other languages only known, and English where it is not the app's | unchanged | they decide what can explain lessons, and the app cannot tell whether the learner said it |
 
 Where a language's Read and Write were reset, its page shows the note once (gear, "Update note"): what changed, and that the knobs can be moved. It is not shown to anyone else, so the gear's control is greyed for "From another app". A learner who did choose "Know it" for Latin reading sets it again.
 
@@ -101,18 +144,18 @@ B needs no migration of levels: the Latin "Know it" then means letters, which is
 - **Skills sheet** (from a course card, and setup's last step): the same cards and line.
 - **Course cards** (Languages, and setup's last step): pills as described under A and B.
 - **Setup, "What languages do you know?":** A changes the row names and adds the letters line; levels still start at Not yet. B shows the letters scale there too, with the problem listed above.
-- **A new course:** Latin letters and scripts you know no longer set Read and Write to Know it (A). They only keep the letter decks out.
+- **A new course:** Latin letters and scripts you know no longer set Read and Write to Know it (A). They only keep the letter decks out, and Latin counts as known only as [The app's language](#the-apps-language) says.
 - **The list of languages you know** ("Understand, Speak, Read, Write: Well"): no change.
 
 ## Height of the skills block
 
-Logical px at 384 wide, English, from the intro line to the end of the cards. Flutter will differ by a few px.
+Logical px at 384 wide, app and page in English, from the intro line to the end of the cards. Flutter will differ by a few px.
 
 As installed (Spoken words off in Settings, so A and B carry that line under Speak):
 
 | Screen | 1x now / A / B | 1.4x now / A / B |
 |---|---|---|
-| Spanish | 430 / 615 / 721 | 444 / 735 / 823 |
+| Spanish | 430 / 615 / 721 | 444 / 735 / 846 |
 | Bengali | 430 / 615 / 721 | 444 / 735 / 846 |
 | Hindustani | 628 / 883 / 1095 | 671 / 1051 / 1314 |
 
@@ -120,7 +163,7 @@ With every switch in Settings on:
 
 | Screen | 1x now / A / B | 1.4x now / A / B |
 |---|---|---|
-| Spanish | 430 / 568 / 674 | 444 / 666 / 754 |
+| Spanish | 430 / 568 / 674 | 444 / 666 / 776 |
 | Bengali | 430 / 568 / 674 | 444 / 666 / 776 |
 | Hindustani | 628 / 836 / 1048 | 671 / 982 / 1244 |
 
@@ -129,6 +172,8 @@ With every switch in Settings on:
 ## New strings (drafts)
 
 English: "Practise" (or "In lessons"); "Set how well you know each skill. Switch off what you don't want to practise."; "Lessons need at least one skill, so this one stays on."; "{script} letters and {language} words, together."; "Read {language}", "Write {language}", "Read {language} in {script}", "Write {language} in {script}"; "Heard words are off in Settings." (and the same for Spoken words, Passages and Written words), "Turn on", and what is said once it is on; the update note. B's strings ("{language} has no letter lessons." among them) and wording 2 are in the page.
+
+For the app's language: "The app is in English, so you know it. This cannot be changed." (and, in B, "so you know them" for the letters), "The app is in this language", "Understand, Speak, Read, Write: Know it"; "Lessons start with the alphabet: small letters, capitals, then reading."; "You read Latin letters, so lessons skip the alphabet."; "I already read Latin letters". The Hindi one for Hindustani names spoken Hindustani and Devanagari, since the Urdu script stays open.
 
 The Hindi and Bengali versions in the page are drafts by the mockup builder and need a reader's check.
 
@@ -141,6 +186,11 @@ The Hindi and Bengali versions in the page are drafts by the mockup builder and 
 5. Keep the pair rule (Speak not above Understand, Write not above Read)?
 6. Should Settings, Activities gain the per-language Read and Write switches too?
 7. Where a skill is off in Settings, should the card turn it on for every language ("Turn on", as drawn), or only send the learner to Settings? And does such a skill count as the one that stays on? As drawn, it does.
+8. **Only the English course teaches Latin letters to someone who reads Hindi or Bengali.** Hungarian and Old English have letter decks too, but like Spanish and French they are explained only in English (no Hindi or Bengali layer on decks-live). Spanish and French have no letter lessons at all. So a Hindi or Bengali learner who cannot read Latin gets no alphabet in Spanish or French, and could not read their explanations either. Should they learn English first, or should Spanish and French be told to teach the alphabet?
+9. In A, is the "I already read Latin letters" switch wanted, or should the alphabet be skipped from "I get by" on Read?
+10. Installs that already have English saved as known, with the app in Hindi or Bengali: keep it (as drawn in the migration table), or clear it?
+11. With the app in a language other than English, Hindi or Bengali (Tamil, Telugu, Gujarati), are English and the Latin alphabet assumed known? "The app's language" above says they stay marked known but can be changed. `wiki/Plan-English-Course.md` says nothing but the app's language is assumed. It also has an English app behave as today, where English can be changed, while A and B grey it.
+12. What happens to a course when the app is switched to its language? In A and B a Bengali app drops Bengali from Learning, and a Hindi app locks the Devanagari half of Hindustani. Nothing yet says what becomes of the progress and reviews. Proposed: keep levels, switches and progress as stored, give no lessons for what is locked, and bring them back if the app's language changes again. The page only lays the lock over the stored values.
 
 ## Assumptions
 
@@ -148,14 +198,22 @@ The Hindi and Bengali versions in the page are drafts by the mockup builder and 
 - The screenshot draws the language page's title at about 14 px, while the theme at 0.18.0 says 22 px. The page follows the screenshot; the reason was not found.
 - The names, levels and minutes on the screens are examples. "Fit my level"'s line is the screenshot's.
 - Which courses have letter decks is as on decks-live on 2026-12-27. The switches in Settings start as the app installs them; the owner's own were not known.
+- English's alphabet units are as on the branch `decks/en-a1`, not yet on decks-live.
+- "Explained in": Bengali from a Hindi app and Hindustani from a Bengali app show that language (decks-live has both layers), in Present too. Every other course but English shows English; there is no Hindi layer for Hindustani. Titles and course cards name a course in that language, as the app does.
+- Setup is drawn as a first run. Changing the answers later shows the levels saved.
+- The example learner is the same whatever the app's language, so the pages compare. Changing "App language" changes what is greyed, not what the learner had set.
 
 ## Self-checks
 
 Checked in Chromium with Playwright:
 
-- Every design, screen, text size, app language, wording, switch word, learner, note and Settings setting (5184 renders), at phone widths 384 and 360: nothing outside the phone or its card, no sideways overflow, no clipped stop name, no word broken across lines, no knob over a label, switch or line.
+- Every design, screen, text size, app language, wording, switch word, learner, note and Settings setting (6912 renders), at phone widths 384 and 360: nothing outside the phone or its card, no sideways overflow, no clipped stop name, no word broken across lines, no knob over a label, switch, lock or line. The English page and the course cards were also checked with "I already read Latin letters" on and with everything at Know it.
 - No console errors and no network requests.
 - Taps, a drag and arrow keys on the knobs, and the switches: Know it switches off; moving down switches on only what Know it switched off; the last switch stays on and the message is on screen at 1x and 1.4x; "Turn on" clears the line.
+- Greyed knobs do not move by tap, drag or arrow keys and are out of the tab order. On the Hindi app's Hindustani page, the greyed skills do not count as the one that stays on. "I already read Latin letters", Read at Know it, and B's letters at Know it each change the alphabet line.
+- With Read at Know it, "I already read Latin letters" shows on and greyed, and taps and keys leave it as it is.
+- On Present's English page the knobs move by tap and arrow keys.
+- Present's six earlier screens, compared with the earlier file in all three app languages (72 renders), differ only in course names and "Explained in" (Bengali from Hindi, Hindustani from Bengali) and in setup's first card.
 - With touch at 390 wide, an upward swipe that starts on a slider scrolls the page and leaves the knobs where they were.
 
 Not checked: the Flutter app, a real device, a screen reader. Fonts are the machine's Roboto and Noto, not embedded.
@@ -181,5 +239,11 @@ Contrast (WCAG ratios, computed from the page's colours):
 | Switch off: thumb on track | 3 | 3.91 | 3.47 | 3.89 | 3.48 |
 | Switch off: outline against card | 3 | 5.43 | 4.06 | 5.40 | 4.06 |
 | Knob fill against card | 3 | 7.18 | **1.15** | 7.17 | **1.15** |
+| Greyed: skill names, the why line, the lock | 4.5 | 12.28 | 8.89 | 10.88 | 8.90 |
+| Greyed: stop name under a knob, knob icon | 4.5 | 8.69 | 9.39 | 6.95 | 9.39 |
+| Greyed: other stop names | 4.5 | 10.95 | 7.58 | 9.12 | 7.60 |
+| Greyed pill and glyph | 4.5 | 7.23 | 7.22 | 7.25 | 7.24 |
+| Greyed card in setup | 4.5 | 10.04 | 8.45 | 10.08 | 8.45 |
+| Greyed knob fill against card (inactive, so exempt) | 3 | 1.87 | 1.74 | 2.06 | 1.74 |
 
-The one failure is today's: in light, the yellow "New" knob barely stands out from the card. Its shadow and dark icon help. It is not changed here. A greyed (disabled) switch is left out of the table; the line under it says the same in text.
+Apart from the greyed knob, which cannot be used, the one failure is today's: in light, the yellow "New" knob barely stands out from the card. Its shadow and dark icon help. It is not changed here. A greyed (disabled) switch is left out of the table; a line near it says the same in text.

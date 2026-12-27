@@ -22,8 +22,10 @@ The wiki is the source of truth for documentation: https://github.com/aaronified
   2026-12-27: "Spanish says i read and write it. But i read and write latin
   script. Not spanish!"). A (recommended): Read and Write mean the language,
   letters included. B: they mean the letters. Includes the skills sheet, the
-  course cards and setup, and what happens to stored "Know it" values. Open
-  questions are listed in `skills-practise.md`.
+  course cards and setup, and what happens to stored "Know it" values. In A
+  and B the app's language is greyed at Know it, and with the app in Hindi or
+  Bengali, English is a course (owner, 2026-12-27). Open questions are listed
+  in `skills-practise.md`.
 
 ## Current and approved
 
