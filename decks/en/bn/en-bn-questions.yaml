@@ -1,0 +1,204 @@
+schema: 1
+id: "en-bn-questions"
+kind: "layer"
+core: "en-questions"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "প্রশ্নের শব্দ"
+description: "ইংরেজির প্রশ্ন করার শব্দ: কে, কোথায়, কখন, কেন, কেমন, কোনটা, কার, কতগুলো, কত, না কি আর হয়তো। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0201":
+    native: "কে"
+    notes:
+      "n1": "উচ্চারণ: হু। উচ্চারণ: হু। who-তে w নয়, h-এর আওয়াজ হয়।"
+    examples:
+      "Who is he?":
+        native: "সে কে?"
+        bases:
+          "Who": "কে"
+          "is": "হয়"
+          "he": "সে (পুরুষ)"
+      "Who are you?":
+        native: "আপনি কে?"
+        bases:
+          "Who": "কে"
+          "are": "হন"
+          "you": "আপনি"
+  "en-0202":
+    native: "কোথায়"
+    notes:
+      "n1": "উচ্চারণ: ওয়েয়ার। উচ্চারণ: ওয়েয়ার। শেষের -ere-এর ধ্বনি here আর there-এর মতো।"
+    examples:
+      "Where is it?":
+        native: "এটা কোথায়?"
+        bases:
+          "Where": "কোথায়"
+          "is": "হয়"
+          "it": "এটা"
+      "Where are you?":
+        native: "আপনি কোথায়?"
+        bases:
+          "Where": "কোথায়"
+          "are": "হন"
+          "you": "আপনি"
+  "en-0203":
+    native: "কখন"
+    notes:
+      "n1": "উচ্চারণ: ওয়েন। উচ্চারণ: ওয়েন। w-এর জন্য ঠোঁট গোল করুন; দাঁত দিয়ে ঠোঁট ছুঁলে সেটা v হয়ে যায়।"
+    examples:
+      "When is it?":
+        native: "এটা কখন?"
+        bases:
+          "When": "কখন"
+          "is": "হয়"
+          "it": "এটা"
+      "When are you here?":
+        native: "আপনি এখানে কখন?"
+        bases:
+          "When": "কখন"
+          "are": "হন"
+          "you": "আপনি"
+          "here": "এখানে"
+  "en-0204":
+    native: "কেন"
+    notes:
+      "n1": "উচ্চারণ: ওয়াই। উচ্চারণ: ওয়াই। my-এর সঙ্গে মেলে; শেষে 'ই' নয়, 'আই' ধ্বনি।"
+    examples:
+      "Why are you here?":
+        native: "আপনি এখানে কেন?"
+        bases:
+          "Why": "কেন"
+          "are": "হন"
+          "you": "আপনি"
+          "here": "এখানে"
+      "Why not?":
+        native: "কেন না?"
+        bases:
+          "Why": "কেন"
+          "not": "না"
+  "en-0205":
+    native: "কেমন"
+    notes:
+      "n1": "উচ্চারণ: হাউ। উচ্চারণ: হাউ। now আর cow-এর সঙ্গে মেলে; 'হো' নয়।"
+    examples:
+      "How are you?":
+        native: "আপনি কেমন আছেন?"
+        bases:
+          "How": "কেমন"
+          "are": "হন"
+          "you": "আপনি"
+      "How is it?":
+        native: "এটা কেমন?"
+        bases:
+          "How": "কেমন"
+          "is": "হয়"
+          "it": "এটা"
+  "en-0206":
+    native: "কোনটা"
+    notes:
+      "n1": "উচ্চারণ: উইচ। উচ্চারণ: উইচ। w এখানে বলা হয়। which আর witch (ডাইনি) প্রায় একই শোনায়।"
+    examples:
+      "Which one?":
+        native: "কোনটা?"
+        bases:
+          "Which": "কোনটা"
+          "one": "এক"
+      "Which is it?":
+        native: "এটা কোনটা?"
+        bases:
+          "Which": "কোনটা"
+          "is": "হয়"
+          "it": "এটা"
+  "en-0207":
+    native: "কার"
+    notes:
+      "n1": "উচ্চারণ: হুজ। উচ্চারণ: হুজ। who's (who is)-এর মতো শোনায়, কিন্তু whose মানে 'কার'।"
+    examples:
+      "Whose is this?":
+        native: "এটা কার?"
+        bases:
+          "Whose": "কার"
+          "is": "হয়"
+          "this": "এই"
+      "Whose is that?":
+        native: "ওটা কার?"
+        bases:
+          "Whose": "কার"
+          "is": "হয়"
+          "that": "ওটা"
+  "en-0208":
+    native: "কতগুলো"
+    notes:
+      "n1": "উচ্চারণ: হাউ মেনি। উচ্চারণ: হাউ মেনি। many-র e ছোট। how many গোনা যায় এমন জিনিসের জন্য।"
+    bases: {"how": "কেমন", "many": "কতগুলো"}
+    examples:
+      "How many are there?":
+        native: "ওখানে কতগুলো?"
+        bases:
+          "How": "কেমন"
+          "many": "কতগুলো"
+          "are": "হন"
+          "there": "ওখানে"
+      "How many children?":
+        native: "কতগুলো বাচ্চা?"
+        bases:
+          "How": "কেমন"
+          "many": "কতগুলো"
+          "children": "বাচ্চারা"
+  "en-0209":
+    native: "কত"
+    notes:
+      "n1": "উচ্চারণ: হাউ মাচ। উচ্চারণ: হাউ মাচ। much-এর u ছোট, but-এর মতো। how much গোনা যায় না এমন জিনিস আর দামের জন্য।"
+    bases: {"how": "কেমন", "much": "কতটা"}
+    examples:
+      "How much is this?":
+        native: "এটা কত?"
+        bases:
+          "How": "কেমন"
+          "much": "কতটা"
+          "is": "হয়"
+          "this": "এই"
+      "How much water?":
+        native: "কত জল?"
+        bases:
+          "How": "কেমন"
+          "much": "কতটা"
+          "water": "জল"
+  "en-0210":
+    native: "না কি"
+    notes:
+      "n1": "উচ্চারণ: অর। উচ্চারণ: অর। awe-এর মতো লম্বা আওয়াজ। দুটোর মধ্যে বাছতে or বসে।"
+    examples:
+      "Yes or no?":
+        native: "হ্যাঁ, না কি?"
+        bases:
+          "Yes": "হ্যাঁ"
+          "or": "না কি"
+          "no": "না"
+      "One or two?":
+        native: "এক না দুই?"
+        bases:
+          "One": "এক"
+          "or": "না কি"
+          "two": "দুই"
+  "en-0211":
+    native: "হয়তো"
+    notes:
+      "n1": "উচ্চারণ: মেবি। উচ্চারণ: মেবি। এক শব্দ maybe মানে হয়তো। দুই শব্দের may be (হতে পারে) আলাদা: It may be true।"
+    examples:
+      "Maybe later.":
+        native: "হয়তো পরে।"
+        bases:
+          "Maybe": "হয়তো"
+          "later": "পরে"
+      "Maybe, I don't know.":
+        native: "হয়তো, আমি জানি না।"
+        bases:
+          "Maybe": "হয়তো"
+          "I": "আমি"
+          "don't": "না"
+          "know": "জানা"
+  "en-0280":
+    native: "প্রশ্নের শব্দ: কে, কোথায়, কখন, কেন"
+    explanation: "এগুলো প্রশ্ন করার শব্দ। who, where, when, why, which, whose, what-এর শুরুতে wh লেখা, how আলাদা। who আর whose-এ w বলা হয় না।"

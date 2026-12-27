@@ -1,0 +1,22 @@
+schema: 1
+id: "en-hi-grammar-be-and-have"
+kind: "layer"
+core: "en-grammar-be-and-have"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "होना और पास होना"
+description: "अंग्रेज़ी में होना (be) और पास होना (have) की क्रियाएँ कर्ता के हिसाब से बदलती हैं। यहाँ पाँच कर्ता हैं: I, you, he / she / it, we और they, और हर एक के साथ एक वाक्य। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "होना और पास होना"
+  slot_name: "कर्ता"
+  slots:
+    "I": "मैं (I)"
+    "you": "आप (you)"
+    "he / she / it": "वह या यह (he, she, it)"
+    "we": "हम (we)"
+    "they": "वे (they)"
+  entries:
+    "be": "होना (be). I am fine = मैं ठीक हूँ; You are here = आप यहाँ हैं; He is here = वह यहाँ है; We are here = हम यहाँ हैं; They are there = वे वहाँ हैं।"
+    "have": "पास होना (have). I have water = मेरे पास पानी है; You have water = आपके पास पानी है; She has two children = उसके दो बच्चे हैं; We have water = हमारे पास पानी है; They have two children = उनके दो बच्चे हैं।"
+  notes: "अंग्रेज़ी में होना के तीन रूप हैं: am सिर्फ़ I के साथ, is he, she, it के साथ, और are you, we, they के साथ। इसलिए क्रिया कर्ता से तय होती है, वाक्य से नहीं। पास होना के दो रूप हैं: have ज़्यादातर कर्ताओं के साथ, और he, she, it के साथ has, जिसके अंत में s लगता है। have का मतलब पास होना है, होना नहीं; होने के लिए be आता है। Sources: Wiktionary entries be, have, am, is, are, has."

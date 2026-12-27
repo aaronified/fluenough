@@ -1,0 +1,485 @@
+schema: 1
+id: "en-bn-family"
+kind: "layer"
+core: "en-family"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "পরিবার"
+description: "পরিবার, বাবা-মা, ছেলে, মেয়ে, ভাই, বোন, স্বামী, স্ত্রী, শিশু, দিদা-ঠাকুমা, দাদু-ঠাকুরদা, কাকা, কাকিমা, খুড়তুতো-মাসতুতো ভাই-বোন, ভাইপো, ভাইঝি, নাতি, নাতনি, বিবাহিত, বড়, ছোট, আত্মীয়, মা আর বাবা জাতীয় শব্দ। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0401":
+    native: "পরিবার"
+    notes:
+      "n1": "উচ্চারণ: ফ্যামিলি। উচ্চারণ: ফ্যামিলি। মাঝের a 'অ্যা' (æ), 'আ' নয়। family একবচন।"
+    examples:
+      "My family is here.":
+        native: "আমার পরিবার এখানে।"
+        bases:
+          "My": "আমার"
+          "family": "পরিবার"
+          "is": "হয়"
+          "here": "এখানে"
+      "Family is good.":
+        native: "পরিবার ভালো।"
+        bases:
+          "Family": "পরিবার"
+          "is": "হয়"
+          "good": "ভালো"
+  "en-0402":
+    native: "বাবা-মা"
+    notes:
+      "n1": "উচ্চারণ: প্যারেন্টস। উচ্চারণ: প্যারেন্টস। parent (মা বা বাবা)-এর বহুবচন; একজনের জন্য parent।"
+    examples:
+      "My parents are good.":
+        native: "আমার বাবা-মা ভালো।"
+        bases:
+          "My": "আমার"
+          "parents": "বাবা-মা"
+          "are": "হন"
+          "good": "ভালো"
+      "Where are your parents?":
+        native: "আপনার বাবা-মা কোথায়?"
+        bases:
+          "Where": "কোথায়"
+          "are": "হন"
+          "your": "আপনার"
+          "parents": "বাবা-মা"
+  "en-0403":
+    native: "ছেলে (সন্তান)"
+    notes:
+      "n1": "উচ্চারণ: সান। উচ্চারণ: সান। sun (সূর্য)-এর সঙ্গে মেলে; 'সোন' নয়।"
+    examples:
+      "He is my son.":
+        native: "সে আমার ছেলে।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "son": "ছেলে (সন্তান)"
+      "My son is here.":
+        native: "আমার ছেলে এখানে।"
+        bases:
+          "My": "আমার"
+          "son": "ছেলে (সন্তান)"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0404":
+    native: "মেয়ে (সন্তান)"
+    notes:
+      "n1": "উচ্চারণ: ডটার। উচ্চারণ: ডটার। এখানে gh নীরব; লম্বা 'অ' (ɔː)-এর মতো।"
+    examples:
+      "She is my daughter.":
+        native: "সে আমার মেয়ে।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "my": "আমার"
+          "daughter": "মেয়ে (সন্তান)"
+      "My daughter is good.":
+        native: "আমার মেয়ে ভালো।"
+        bases:
+          "My": "আমার"
+          "daughter": "মেয়ে (সন্তান)"
+          "is": "হয়"
+          "good": "ভালো"
+  "en-0405":
+    native: "ভাই"
+    notes:
+      "n1": "উচ্চারণ: ব্রাদার। উচ্চারণ: ব্রাদার। th এখানে 'দ'-এর মতো (ð), 'থ' নয়।"
+    examples:
+      "He is my brother.":
+        native: "সে আমার ভাই।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "brother": "ভাই"
+      "My brother is here.":
+        native: "আমার ভাই এখানে।"
+        bases:
+          "My": "আমার"
+          "brother": "ভাই"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0406":
+    native: "বোন"
+    notes:
+      "n1": "উচ্চারণ: সিস্টার। উচ্চারণ: সিস্টার। প্রথম i ছোট (ɪ), 'সীস্টার' নয়।"
+    examples:
+      "She is my sister.":
+        native: "সে আমার বোন।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "my": "আমার"
+          "sister": "বোন"
+      "My sister is here.":
+        native: "আমার বোন এখানে।"
+        bases:
+          "My": "আমার"
+          "sister": "বোন"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0407":
+    native: "স্বামী"
+    notes:
+      "n1": "উচ্চারণ: হাজব্যান্ড। উচ্চারণ: হাজব্যান্ড। s-এর আওয়াজ 'জ' (z), 'স' নয়।"
+    examples:
+      "He is my husband.":
+        native: "সে আমার স্বামী।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "husband": "স্বামী"
+      "My husband is here.":
+        native: "আমার স্বামী এখানে।"
+        bases:
+          "My": "আমার"
+          "husband": "স্বামী"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0408":
+    native: "স্ত্রী"
+    notes:
+      "n1": "উচ্চারণ: ওয়াইফ। উচ্চারণ: ওয়াইফ। শেষের f-এর আওয়াজ 'ফ'; wife আর life মেলে।"
+    examples:
+      "She is my wife.":
+        native: "উনি আমার স্ত্রী।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "my": "আমার"
+          "wife": "স্ত্রী"
+      "My wife is here.":
+        native: "আমার স্ত্রী এখানে।"
+        bases:
+          "My": "আমার"
+          "wife": "স্ত্রী"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0409":
+    native: "শিশু"
+    notes:
+      "n1": "উচ্চারণ: বেবি। উচ্চারণ: বেবি। প্রথমটা 'এ' (eɪ), শেষের y ছোট 'ই'।"
+    examples:
+      "This is my baby.":
+        native: "এটা আমার শিশু।"
+        bases:
+          "This": "এই"
+          "is": "হয়"
+          "my": "আমার"
+          "baby": "শিশু"
+      "Our baby is here.":
+        native: "আমাদের শিশু এখানে।"
+        bases:
+          "Our": "আমাদের"
+          "baby": "শিশু"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0410":
+    native: "ঠাকুমা বা দিদা"
+    notes:
+      "n1": "উচ্চারণ: গ্র্যান্ডমাদার। উচ্চারণ: গ্র্যান্ডমাদার। grand আর mother; বাবার বা মায়ের মা, দুজনের জন্যই।"
+    examples:
+      "My grandmother is here.":
+        native: "আমার ঠাকুমা এখানে।"
+        bases:
+          "My": "আমার"
+          "grandmother": "ঠাকুমা বা দিদা"
+          "is": "হয়"
+          "here": "এখানে"
+      "She is my grandmother.":
+        native: "উনি আমার ঠাকুমা।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "my": "আমার"
+          "grandmother": "ঠাকুমা বা দিদা"
+  "en-0411":
+    native: "দাদু বা ঠাকুরদা"
+    notes:
+      "n1": "উচ্চারণ: গ্র্যান্ডফাদার। উচ্চারণ: গ্র্যান্ডফাদার। th এখানে 'দ'-এর মতো (ð)।"
+    examples:
+      "He is my grandfather.":
+        native: "উনি আমার দাদু।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "grandfather": "দাদু বা ঠাকুরদা"
+      "My grandfather is here.":
+        native: "আমার দাদু এখানে।"
+        bases:
+          "My": "আমার"
+          "grandfather": "দাদু বা ঠাকুরদা"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0412":
+    native: "কাকা, মামা"
+    notes:
+      "n1": "উচ্চারণ: আংকল। উচ্চারণ: আংকল। uncle মা বা বাবার ভাই; বড়দের সম্মানে সম্বোধনও এটা।"
+    examples:
+      "My uncle is here.":
+        native: "আমার কাকা এখানে।"
+        bases:
+          "My": "আমার"
+          "uncle": "কাকা, মামা"
+          "is": "হয়"
+          "here": "এখানে"
+      "He is my uncle.":
+        native: "উনি আমার মামা।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "uncle": "কাকা, মামা"
+  "en-0413":
+    native: "কাকিমা, মাসি, পিসি"
+    notes:
+      "n1": "উচ্চারণ: আন্ট। উচ্চারণ: আন্ট। a লম্বা 'আ' (ɑː); ant (পিঁপড়ে)-এর a ছোট 'অ্যা'।"
+    examples:
+      "She is my aunt.":
+        native: "উনি আমার মাসি।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "my": "আমার"
+          "aunt": "কাকিমা, মাসি, পিসি"
+      "My aunt is here.":
+        native: "আমার পিসি এখানে।"
+        bases:
+          "My": "আমার"
+          "aunt": "কাকিমা, মাসি, পিসি"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0414":
+    native: "খুড়তুতো, মাসতুতো ভাই-বোন"
+    notes:
+      "n1": "উচ্চারণ: কাজিন। উচ্চারণ: কাজিন। s-এর আওয়াজ 'জ' (z)। কাকা, মামা, মাসি বা পিসির ছেলেমেয়ে, সবার জন্য cousin।"
+    examples:
+      "He is my cousin.":
+        native: "উনি আমার কাজিন।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "cousin": "খুড়তুতো, মাসতুতো ভাই-বোন"
+      "My cousin is here.":
+        native: "আমার কাজিন এখানে।"
+        bases:
+          "My": "আমার"
+          "cousin": "খুড়তুতো, মাসতুতো ভাই-বোন"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0415":
+    native: "ভাইপো, ভাগ্নে"
+    notes:
+      "n1": "উচ্চারণ: নেফিউ। উচ্চারণ: নেফিউ। ph এখানে 'ভ'-এর মতো (v), 'ফ' নয়; ew 'ইউ' (juː)।"
+    examples:
+      "He is my nephew.":
+        native: "সে আমার ভাইপো।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "nephew": "ভাইপো, ভাগ্নে"
+      "My nephew is here.":
+        native: "আমার ভাগ্নে এখানে।"
+        bases:
+          "My": "আমার"
+          "nephew": "ভাইপো, ভাগ্নে"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0416":
+    native: "ভাইঝি, ভাগ্নি"
+    notes:
+      "n1": "উচ্চারণ: নিস। উচ্চারণ: নিস। ie লম্বা 'ই' (iː); s 'স'-এর মতো।"
+    examples:
+      "She is my niece.":
+        native: "উনি আমার ভাইঝি।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "my": "আমার"
+          "niece": "ভাইঝি, ভাগ্নি"
+      "My niece is here.":
+        native: "আমার ভাগ্নি এখানে।"
+        bases:
+          "My": "আমার"
+          "niece": "ভাইঝি, ভাগ্নি"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0417":
+    native: "নাতি"
+    notes:
+      "n1": "উচ্চারণ: গ্র্যান্ডসন। উচ্চারণ: গ্র্যান্ডসন। ছেলে বা মেয়ের ছেলে; son-এর o 'অ'-এর মতো।"
+    examples:
+      "He is my grandson.":
+        native: "উনি আমার নাতি।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "grandson": "নাতি"
+      "My grandson is here.":
+        native: "আমার নাতি এখানে।"
+        bases:
+          "My": "আমার"
+          "grandson": "নাতি"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0418":
+    native: "নাতনি"
+    notes:
+      "n1": "উচ্চারণ: গ্র্যান্ডডটার। উচ্চারণ: গ্র্যান্ডডটার। ছেলে বা মেয়ের মেয়ে; gh এখানেও নীরব।"
+    examples:
+      "She is my granddaughter.":
+        native: "উনি আমার নাতনি।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "my": "আমার"
+          "granddaughter": "নাতনি"
+      "My granddaughter is here.":
+        native: "আমার নাতনি এখানে।"
+        bases:
+          "My": "আমার"
+          "granddaughter": "নাতনি"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0419":
+    native: "নাতি বা নাতনি"
+    notes:
+      "n1": "উচ্চারণ: গ্র্যান্ডচাইল্ড। উচ্চারণ: গ্র্যান্ডচাইল্ড। একজনের জন্য grandchild; বহুবচন grandchildren।"
+    examples:
+      "I have two grandchildren.":
+        native: "আমার দুটি নাতি-নাতনি।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "two": "দুই"
+          "grandchildren": "নাতি-নাতনি"
+      "My grandchild is here.":
+        native: "আমার নাতি বা নাতনি এখানে।"
+        bases:
+          "My": "আমার"
+          "grandchild": "নাতি বা নাতনি"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0420":
+    native: "বিবাহিত"
+    notes:
+      "n1": "উচ্চারণ: ম্যারিড। উচ্চারণ: ম্যারিড। প্রথম a 'অ্যা' (æ); শেষের -ied 'ইড'-এর মতো।"
+    examples:
+      "I am married.":
+        native: "আমার বিয়ে হয়ে গেছে।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "married": "বিবাহিত"
+      "Are you married?":
+        native: "আপনার কি বিয়ে হয়েছে?"
+        bases:
+          "Are": "হন"
+          "you": "আপনি"
+          "married": "বিবাহিত"
+  "en-0421":
+    native: "বড় (বয়সে)"
+    notes:
+      "n1": "উচ্চারণ: এল্ডার। উচ্চারণ: এল্ডার। পরিবারে বড় ভাই-বোনের জন্য; শেষের -er 'অ'-এর মতো।"
+    examples:
+      "My elder brother is here.":
+        native: "আমার বড় ভাই এখানে।"
+        bases:
+          "My": "আমার"
+          "elder": "বড় (বয়সে)"
+          "brother": "ভাই"
+          "is": "হয়"
+          "here": "এখানে"
+      "She is my elder sister.":
+        native: "উনি আমার বড় বোন।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "my": "আমার"
+          "elder": "বড় (বয়সে)"
+          "sister": "বোন"
+  "en-0422":
+    native: "ছোট (বয়সে)"
+    notes:
+      "n1": "উচ্চারণ: ইয়াঙ্গার। উচ্চারণ: ইয়াঙ্গার। ng-এর আওয়াজ 'ঙ্গ'; young থেকে এসেছে।"
+    examples:
+      "My younger brother is here.":
+        native: "আমার ছোট ভাই এখানে।"
+        bases:
+          "My": "আমার"
+          "younger": "ছোট (বয়সে)"
+          "brother": "ভাই"
+          "is": "হয়"
+          "here": "এখানে"
+      "She is my younger sister.":
+        native: "উনি আমার ছোট বোন।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "my": "আমার"
+          "younger": "ছোট (বয়সে)"
+          "sister": "বোন"
+  "en-0423":
+    native: "আত্মীয়"
+    notes:
+      "n1": "উচ্চারণ: রিলেটিভ। উচ্চারণ: রিলেটিভ। প্রথম e ছোট (ɛ)। যে কোনও আত্মীয়, দূর সম্পর্কেরও।"
+    examples:
+      "He is my relative.":
+        native: "উনি আমার আত্মীয়।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "relative": "আত্মীয়"
+      "Are you a relative?":
+        native: "আপনি কি আত্মীয়?"
+        bases:
+          "Are": "হন"
+          "you": "আপনি"
+          "a": "একটি"
+          "relative": "আত্মীয়"
+  "en-0424":
+    native: "মা"
+    notes:
+      "n1": "উচ্চারণ: মাম। উচ্চারণ: মাম। ব্রিটিশ ইংরেজিতে মায়ের জন্য কথ্য শব্দ; আমেরিকায় mom।"
+    examples:
+      "This is my mum.":
+        native: "ইনি আমার মা।"
+        bases:
+          "This": "এই"
+          "is": "হয়"
+          "my": "আমার"
+          "mum": "মা"
+      "Mum is here.":
+        native: "মা এখানে।"
+        bases:
+          "Mum": "মা"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0425":
+    native: "বাবা"
+    notes:
+      "n1": "উচ্চারণ: ড্যাড। উচ্চারণ: ড্যাড। a 'অ্যা' (æ)। father-এর চেয়ে কথ্য শব্দ।"
+    examples:
+      "This is my dad.":
+        native: "ইনি আমার বাবা।"
+        bases:
+          "This": "এই"
+          "is": "হয়"
+          "my": "আমার"
+          "dad": "বাবা"
+      "My dad is here.":
+        native: "আমার বাবা এখানে।"
+        bases:
+          "My": "আমার"
+          "dad": "বাবা"
+          "is": "হয়"
+          "here": "এখানে"

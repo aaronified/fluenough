@@ -1,0 +1,609 @@
+schema: 1
+id: "en-bn-pronouns"
+kind: "layer"
+core: "en-pronouns"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সর্বনাম"
+description: "আমাকে, তাকে, তাদের, আপনার, তার, আমাদের, মালিকানা বোঝানো শব্দ, এটা, ওটা, এগুলো, ওগুলো, কেউ, কিছু, সবাই, কেউ না, নিজে, মানুষ, ব্যক্তি, বন্ধু, ছেলে আর মেয়ে। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0301":
+    native: "আমাকে"
+    notes:
+      "n1": "উচ্চারণ: মি। উচ্চারণ: মি। me ক্রিয়া বা শব্দের পরে বসে; কর্তা I: Give me water।"
+    examples:
+      "Give me water.":
+        native: "আমাকে জল দিন।"
+        bases:
+          "Give": "দেওয়া"
+          "me": "আমাকে"
+          "water": "জল"
+      "Please help me.":
+        native: "দয়া করে আমাকে সাহায্য করুন।"
+        bases:
+          "Please": "দয়া করে"
+          "help": "সাহায্য করা"
+          "me": "আমাকে"
+  "en-0302":
+    native: "তাকে (পুরুষকে)"
+    notes:
+      "n1": "উচ্চারণ: হিম। উচ্চারণ: হিম। he-এর কর্ম রূপ: I know him।"
+    examples:
+      "I know him.":
+        native: "আমি তাকে চিনি।"
+        bases:
+          "I": "আমি"
+          "know": "জানা"
+          "him": "তাকে (পুরুষকে)"
+      "Give him water.":
+        native: "তাকে জল দিন।"
+        bases:
+          "Give": "দেওয়া"
+          "him": "তাকে (পুরুষকে)"
+          "water": "জল"
+  "en-0303":
+    native: "তাকে (মহিলাকে), তার"
+    notes:
+      "n1": "উচ্চারণ: হ্যার। উচ্চারণ: হ্যার। her কর্মও হয় (I know her), মালিকানাও বোঝায় (her house)।"
+    examples:
+      "I know her.":
+        native: "আমি তাকে চিনি।"
+        bases:
+          "I": "আমি"
+          "know": "জানা"
+          "her": "তাকে (মহিলাকে), তার"
+      "This is her house.":
+        native: "এটা তার বাড়ি।"
+        bases:
+          "This": "এই"
+          "is": "হয়"
+          "her": "তাকে (মহিলাকে), তার"
+          "house": "বাড়ি"
+  "en-0304":
+    native: "আমাদের"
+    notes:
+      "n1": "উচ্চারণ: আস। উচ্চারণ: আস। we-এর কর্ম রূপ: Give us water।"
+    examples:
+      "Give us water.":
+        native: "আমাদের জল দিন।"
+        bases:
+          "Give": "দেওয়া"
+          "us": "আমাদের"
+          "water": "জল"
+      "Please help us.":
+        native: "দয়া করে আমাদের সাহায্য করুন।"
+        bases:
+          "Please": "দয়া করে"
+          "help": "সাহায্য করা"
+          "us": "আমাদের"
+  "en-0305":
+    native: "তাদের"
+    notes:
+      "n1": "উচ্চারণ: দেম। উচ্চারণ: দেম। they-এর কর্ম রূপ: I know them।"
+    examples:
+      "I know them.":
+        native: "আমি তাদের চিনি।"
+        bases:
+          "I": "আমি"
+          "know": "জানা"
+          "them": "তাদের"
+      "Give them water.":
+        native: "তাদের জল দিন।"
+        bases:
+          "Give": "দেওয়া"
+          "them": "তাদের"
+          "water": "জল"
+  "en-0306":
+    native: "আপনার"
+    notes:
+      "n1": "উচ্চারণ: ইয়োর। উচ্চারণ: ইয়োর। your-এর স্বর 'ইয়ো', you-এর 'ইউ' থেকে আলাদা। বিশেষ্যের আগে বসে: your house।"
+    examples:
+      "What is your name?":
+        native: "আপনার নাম কী?"
+        bases:
+          "What": "কী"
+          "is": "হয়"
+          "your": "আপনার"
+          "name": "নাম"
+      "Your house is good.":
+        native: "আপনার বাড়ি ভালো।"
+        bases:
+          "Your": "আপনার"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "good": "ভালো"
+  "en-0307":
+    native: "তার (পুরুষের)"
+    notes:
+      "n1": "উচ্চারণ: হিজ। উচ্চারণ: হিজ। his মানে তার, মালিক পুরুষ হলে। জিনিসের নয়, মালিকের লিঙ্গ গোনে।"
+    examples:
+      "His house is here.":
+        native: "তার বাড়ি এখানে।"
+        bases:
+          "His": "তার (পুরুষের)"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "here": "এখানে"
+      "Is this his?":
+        native: "এটা কি তার?"
+        bases:
+          "Is": "হয়"
+          "this": "এই"
+          "his": "তার (পুরুষের)"
+  "en-0308":
+    native: "এর"
+    notes:
+      "n1": "উচ্চারণ: ইটস। উচ্চারণ: ইটস। its (apostrophe ছাড়া) মানে এটার; it's মানে it is।"
+    examples:
+      "It is big; its door is red.":
+        native: "এটা বড়; এর দরজা লাল।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "big": "বড়"
+          "its": "এর"
+          "door": "দরজা"
+          "red": "লাল"
+      "Its water is here.":
+        native: "এর জল এখানে।"
+        bases:
+          "Its": "এর"
+          "water": "জল"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0309":
+    native: "আমাদের"
+    notes:
+      "n1": "উচ্চারণ: আওয়ার। উচ্চারণ: আওয়ার। our-এর পরে বিশেষ্য বসে: our house। একা রূপ ours।"
+    examples:
+      "Our house is here.":
+        native: "আমাদের বাড়ি এখানে।"
+        bases:
+          "Our": "আমাদের"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "here": "এখানে"
+      "Our water is good.":
+        native: "আমাদের জল ভালো।"
+        bases:
+          "Our": "আমাদের"
+          "water": "জল"
+          "is": "হয়"
+          "good": "ভালো"
+  "en-0310":
+    native: "তাদের"
+    notes:
+      "n1": "উচ্চারণ: দেয়ার। উচ্চারণ: দেয়ার। there আর they're-এর মতো শোনায়, কিন্তু লেখা হয় their।"
+    examples:
+      "Their house is here.":
+        native: "তাদের বাড়ি এখানে।"
+        bases:
+          "Their": "তাদের"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "here": "এখানে"
+      "Their children are here.":
+        native: "তাদের বাচ্চারা এখানে।"
+        bases:
+          "Their": "তাদের"
+          "children": "বাচ্চারা"
+          "are": "হন"
+          "here": "এখানে"
+  "en-0311":
+    native: "আমারটা"
+    notes:
+      "n1": "উচ্চারণ: মাইন। উচ্চারণ: মাইন। my-এর পরে বিশেষ্য বসে (my house); mine একা দাঁড়ায়: That house is mine।"
+    examples:
+      "That house is mine.":
+        native: "ওই বাড়িটা আমার।"
+        bases:
+          "That": "ওটা"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "mine": "আমারটা"
+      "Is it mine?":
+        native: "এটা কি আমার?"
+        bases:
+          "Is": "হয়"
+          "it": "এটা"
+          "mine": "আমারটা"
+  "en-0312":
+    native: "আপনারটা"
+    notes:
+      "n1": "উচ্চারণ: ইয়োজ। উচ্চারণ: ইয়োজ। your-এর পরে বিশেষ্য, yours একা: Is this yours?"
+    examples:
+      "Is this yours?":
+        native: "এটা কি আপনার?"
+        bases:
+          "Is": "হয়"
+          "this": "এই"
+          "yours": "আপনারটা"
+      "Yours is good.":
+        native: "আপনারটা ভালো।"
+        bases:
+          "Yours": "আপনারটা"
+          "is": "হয়"
+          "good": "ভালো"
+  "en-0313":
+    native: "তার (মহিলার, একা)"
+    notes:
+      "n1": "উচ্চারণ: হার্জ। উচ্চারণ: হার্জ। her-এর পরে বিশেষ্য (her house), hers একা; apostrophe নেই।"
+    examples:
+      "This house is hers.":
+        native: "এই বাড়িটা তার।"
+        bases:
+          "This": "এই"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "hers": "তার (মহিলার, একা)"
+      "Is it hers?":
+        native: "এটা কি তার?"
+        bases:
+          "Is": "হয়"
+          "it": "এটা"
+          "hers": "তার (মহিলার, একা)"
+  "en-0314":
+    native: "আমাদেরটা"
+    notes:
+      "n1": "উচ্চারণ: আওয়ার্জ। উচ্চারণ: আওয়ার্জ। our-এর পরে বিশেষ্য, ours একা: This is ours।"
+    examples:
+      "This house is ours.":
+        native: "এই বাড়িটা আমাদের।"
+        bases:
+          "This": "এই"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "ours": "আমাদেরটা"
+      "Is it ours?":
+        native: "এটা কি আমাদের?"
+        bases:
+          "Is": "হয়"
+          "it": "এটা"
+          "ours": "আমাদেরটা"
+  "en-0315":
+    native: "তাদেরটা"
+    notes:
+      "n1": "উচ্চারণ: দেয়ার্জ। উচ্চারণ: দেয়ার্জ। their-এর পরে বিশেষ্য, theirs একা: That house is theirs।"
+    examples:
+      "That house is theirs.":
+        native: "ওই বাড়িটা তাদের।"
+        bases:
+          "That": "ওটা"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "theirs": "তাদেরটা"
+      "Is this theirs?":
+        native: "এটা কি তাদের?"
+        bases:
+          "Is": "হয়"
+          "this": "এই"
+          "theirs": "তাদেরটা"
+  "en-0316":
+    native: "ওটা"
+    notes:
+      "n1": "উচ্চারণ: দ্যাট। উচ্চারণ: দ্যাট। দূরের জিনিসের জন্য that, কাছের জন্য this।"
+    examples:
+      "That is my house.":
+        native: "ওটা আমার বাড়ি।"
+        bases:
+          "That": "ওটা"
+          "is": "হয়"
+          "my": "আমার"
+          "house": "বাড়ি"
+      "Is that water?":
+        native: "ওটা কি জল?"
+        bases:
+          "Is": "হয়"
+          "that": "ওটা"
+          "water": "জল"
+  "en-0317":
+    native: "এগুলো (কাছের)"
+    notes:
+      "n1": "উচ্চারণ: দিজ। উচ্চারণ: দিজ। this-এর বহুবচন; শেষের s 'জ' আওয়াজের মতো।"
+    examples:
+      "These are my children.":
+        native: "এগুলো আমার বাচ্চা।"
+        bases:
+          "These": "এগুলো (কাছের)"
+          "are": "হন"
+          "my": "আমার"
+          "children": "বাচ্চারা"
+      "These are good.":
+        native: "এগুলো ভালো।"
+        bases:
+          "These": "এগুলো (কাছের)"
+          "are": "হন"
+          "good": "ভালো"
+  "en-0318":
+    native: "ওগুলো (দূরের)"
+    notes:
+      "n1": "উচ্চারণ: দোজ। উচ্চারণ: দোজ। that-এর বহুবচন।"
+    examples:
+      "Those are my houses.":
+        native: "ওগুলো আমার বাড়ি।"
+        bases:
+          "Those": "ওগুলো (দূরের)"
+          "are": "হন"
+          "my": "আমার"
+          "houses": "বাড়িগুলো"
+      "Who are those?":
+        native: "ওরা কে?"
+        bases:
+          "Who": "কে"
+          "are": "হন"
+          "those": "ওগুলো (দূরের)"
+  "en-0319":
+    native: "কেউ একজন"
+    notes:
+      "n1": "উচ্চারণ: সামওয়ান। উচ্চারণ: সামওয়ান। একজন মানুষ; someone-এর সঙ্গে ক্রিয়া একবচনে: Someone is here।"
+    examples:
+      "Someone is here.":
+        native: "কেউ একজন এখানে আছে।"
+        bases:
+          "Someone": "কেউ একজন"
+          "is": "হয়"
+          "here": "এখানে"
+      "Is someone there?":
+        native: "ওখানে কেউ আছে?"
+        bases:
+          "Is": "হয়"
+          "someone": "কেউ একজন"
+          "there": "ওখানে"
+  "en-0320":
+    native: "যে কেউ"
+    notes:
+      "n1": "উচ্চারণ: এনিওয়ান। উচ্চারণ: এনিওয়ান। প্রশ্ন আর না-বোধক বাক্যে anyone: Is anyone here?"
+    examples:
+      "Is anyone here?":
+        native: "এখানে কেউ আছে?"
+        bases:
+          "Is": "হয়"
+          "anyone": "যে কেউ"
+          "here": "এখানে"
+      "Anyone can help.":
+        native: "যে কেউ সাহায্য করতে পারে।"
+        bases:
+          "Anyone": "যে কেউ"
+          "can": "পারা"
+          "help": "সাহায্য করা"
+  "en-0321":
+    native: "সবাই"
+    notes:
+      "n1": "উচ্চারণ: এভরিওয়ান। উচ্চারণ: এভরিওয়ান। একটা শব্দ everyone (সবাই), দুটো শব্দ every one (প্রত্যেকে) আলাদা।"
+    examples:
+      "Everyone is here.":
+        native: "সবাই এখানে।"
+        bases:
+          "Everyone": "সবাই"
+          "is": "হয়"
+          "here": "এখানে"
+      "Hello, everyone.":
+        native: "হ্যালো, সবাই।"
+        bases:
+          "Hello": "হ্যালো"
+          "everyone": "সবাই"
+  "en-0322":
+    native: "কেউ না"
+    notes:
+      "n1": "উচ্চারণ: নোবডি। উচ্চারণ: নোবডি। nobody-র সঙ্গে আলাদা not বসে না: Nobody is here।"
+    examples:
+      "Nobody is here.":
+        native: "এখানে কেউ নেই।"
+        bases:
+          "Nobody": "কেউ না"
+          "is": "হয়"
+          "here": "এখানে"
+      "Nobody knows.":
+        native: "কেউ জানে না।"
+        bases:
+          "Nobody": "কেউ না"
+          "knows": "জানে"
+  "en-0323":
+    native: "কিছু"
+    notes:
+      "n1": "উচ্চারণ: সামথিং। উচ্চারণ: সামথিং। th-এর জন্য জিভ দাঁতের মাঝে রাখুন।"
+    examples:
+      "Something is here.":
+        native: "এখানে কিছু আছে।"
+        bases:
+          "Something": "কিছু"
+          "is": "হয়"
+          "here": "এখানে"
+      "I want something.":
+        native: "আমার কিছু চাই।"
+        bases:
+          "I": "আমি"
+          "want": "চাওয়া"
+          "something": "কিছু"
+  "en-0324":
+    native: "যা-ই হোক, কিছু"
+    notes:
+      "n1": "উচ্চারণ: এনিথিং। উচ্চারণ: এনিথিং। প্রশ্ন আর না-বোধক বাক্যে anything; হ্যাঁ-বাক্যে something।"
+    examples:
+      "Is there anything?":
+        native: "কিছু আছে?"
+        bases:
+          "Is": "হয়"
+          "there": "ওখানে"
+          "anything": "যা-ই হোক, কিছু"
+      "I don't want anything.":
+        native: "আমার কিছু চাই না।"
+        bases:
+          "I": "আমি"
+          "don't": "না"
+          "want": "চাওয়া"
+          "anything": "যা-ই হোক, কিছু"
+  "en-0325":
+    native: "সব কিছু"
+    notes:
+      "n1": "উচ্চারণ: এভরিথিং। উচ্চারণ: এভরিথিং। একবচন: Everything is fine।"
+    examples:
+      "Everything is fine.":
+        native: "সব কিছু ঠিক আছে।"
+        bases:
+          "Everything": "সব কিছু"
+          "is": "হয়"
+          "fine": "ভালো"
+      "Thank you for everything.":
+        native: "সবকিছুর জন্য ধন্যবাদ।"
+        bases:
+          "Thank": "ধন্যবাদ দেওয়া"
+          "you": "আপনি"
+          "for": "জন্য"
+          "everything": "সব কিছু"
+  "en-0326":
+    native: "কিছু না"
+    notes:
+      "n1": "উচ্চারণ: নাথিং। উচ্চারণ: নাথিং। nothing নিজেই না-বোধক: I know nothing; I don't know nothing লেখা ভুল।"
+    examples:
+      "I know nothing.":
+        native: "আমি কিছুই জানি না।"
+        bases:
+          "I": "আমি"
+          "know": "জানা"
+          "nothing": "কিছু না"
+      "Nothing is here.":
+        native: "এখানে কিছু নেই।"
+        bases:
+          "Nothing": "কিছু না"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0327":
+    native: "আমি নিজে"
+    notes:
+      "n1": "উচ্চারণ: মাইসেলফ। উচ্চারণ: মাইসেলফ। কর্তা নিজের ওপর কাজ করলে বা জোর দিতে: I did it myself।"
+    examples:
+      "I did it myself.":
+        native: "আমি এটা নিজে করেছি।"
+        bases:
+          "I": "আমি"
+          "did": "করেছি"
+          "it": "এটা"
+          "myself": "আমি নিজে"
+      "I made it myself.":
+        native: "আমি এটা নিজে বানিয়েছি।"
+        bases:
+          "I": "আমি"
+          "made": "বানিয়েছি"
+          "it": "এটা"
+          "myself": "আমি নিজে"
+  "en-0328":
+    native: "আপনি নিজে"
+    notes:
+      "n1": "উচ্চারণ: ইয়োরসেলফ। উচ্চারণ: ইয়োরসেলফ। আপনার জন্য yourself; বহুবচনে yourselves।"
+    examples:
+      "Do it yourself.":
+        native: "এটা নিজে করুন।"
+        bases:
+          "Do": "করা"
+          "it": "এটা"
+          "yourself": "আপনি নিজে"
+      "Please help yourself.":
+        native: "দয়া করে নিজে নিন।"
+        bases:
+          "Please": "দয়া করে"
+          "help": "সাহায্য করা"
+          "yourself": "আপনি নিজে"
+  "en-0329":
+    native: "মানুষ"
+    notes:
+      "n1": "উচ্চারণ: পিপল। উচ্চারণ: পিপল। people-এর বহুবচনও people; peoples মানে আলাদা জাতি।"
+    examples:
+      "Many people are here.":
+        native: "এখানে অনেক মানুষ আছে।"
+        bases:
+          "Many": "অনেক"
+          "people": "মানুষ"
+          "are": "হন"
+          "here": "এখানে"
+      "Good people.":
+        native: "ভালো মানুষ।"
+        bases:
+          "Good": "ভালো"
+          "people": "মানুষ"
+  "en-0330":
+    native: "ব্যক্তি"
+    notes:
+      "n1": "উচ্চারণ: পার্সন। উচ্চারণ: পার্সন। একজনের জন্য; একাধিকের জন্য সাধারণত people।"
+    examples:
+      "He is a good person.":
+        native: "সে একজন ভালো মানুষ।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "a": "একটি"
+          "good": "ভালো"
+          "person": "ব্যক্তি"
+      "Who is that person?":
+        native: "ওই ব্যক্তি কে?"
+        bases:
+          "Who": "কে"
+          "is": "হয়"
+          "that": "ওটা"
+          "person": "ব্যক্তি"
+  "en-0331":
+    native: "বন্ধু"
+    notes:
+      "n1": "উচ্চারণ: ফ্রেন্ড। উচ্চারণ: ফ্রেন্ড। ie লেখা, কিন্তু আওয়াজ 'এ'; 'ফ্রি' নয়।"
+    examples:
+      "He is my friend.":
+        native: "সে আমার বন্ধু।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "friend": "বন্ধু"
+      "You are my friend.":
+        native: "আপনি আমার বন্ধু।"
+        bases:
+          "You": "আপনি"
+          "are": "হন"
+          "my": "আমার"
+          "friend": "বন্ধু"
+  "en-0332":
+    native: "ছেলে"
+    notes:
+      "n1": "উচ্চারণ: বয়। উচ্চারণ: বয়। oy-র আওয়াজ 'অয়', joy আর toy-এর মতো।"
+    examples:
+      "He is a boy.":
+        native: "সে একটি ছেলে।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "a": "একটি"
+          "boy": "ছেলে"
+      "That boy is my friend.":
+        native: "ওই ছেলেটি আমার বন্ধু।"
+        bases:
+          "That": "ওটা"
+          "boy": "ছেলে"
+          "is": "হয়"
+          "my": "আমার"
+          "friend": "বন্ধু"
+  "en-0333":
+    native: "মেয়ে"
+    notes:
+      "n1": "উচ্চারণ: গার্ল। উচ্চারণ: গার্ল। ir-এর আওয়াজ লম্বা 'অ' (ɜː), মাঝে 'ই' নয়।"
+    examples:
+      "She is a girl.":
+        native: "সে একটি মেয়ে।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "a": "একটি"
+          "girl": "মেয়ে"
+      "This girl is my friend.":
+        native: "এই মেয়েটি আমার বন্ধু।"
+        bases:
+          "This": "এই"
+          "girl": "মেয়ে"
+          "is": "হয়"
+          "my": "আমার"
+          "friend": "বন্ধু"
+  "en-0380":
+    native: "আমাকে, তাকে, তাদের: কর্ম সর্বনাম"
+    explanation: "ইংরেজির কর্ম সর্বনাম (object) ক্রিয়া বা শব্দের পরে বসে: me, him, her, us, them। এগুলো কর্তা I, he, she, we, they-এর আলাদা রূপ।"
+  "en-0381":
+    native: "আমার, আপনার, তার: মালিকানা বোঝানো শব্দ"
+    explanation: "my, your, his, her, its, our, their বিশেষ্যের আগে বসে: my house। একা দাঁড়ানো রূপ: mine, yours, hers, ours, theirs।"

@@ -1,0 +1,515 @@
+schema: 1
+id: "en-bn-clothes"
+kind: "layer"
+core: "en-clothes"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "পোশাক আর রং"
+description: "পোশাক, শার্ট, প্যান্ট, স্কার্ট, পোশাক (ড্রেস), শাড়ি, কুর্তা, সোয়েটার, কোট, জুতো, মোজা, স্লিপার, টুপি, হ্যাট, দস্তানা, বেল্ট, স্কার্ফ আর রং, লাল, নীল, সবুজ, হলুদ, কালো, সাদা, বাদামি, গোলাপি মতো শব্দ। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-2501":
+    native: "কাপড়চোপড়"
+    notes:
+      "n1": "উচ্চারণ: ক্লোদজ। th-এর আওয়াজ 'দ' (ð), জিভ দাঁতের ফাঁকে; শেষের s 'জ'।"
+    examples:
+      "I wash my clothes.":
+        native: "আমি আমার কাপড় ধুই।"
+        bases:
+          "I": "আমি"
+          "wash": "ধোওয়া"
+          "my": "আমার"
+          "clothes": "কাপড়চোপড়"
+      "These clothes are new.":
+        native: "এই কাপড়গুলো নতুন।"
+        bases:
+          "These": "এগুলো"
+          "clothes": "কাপড়চোপড়"
+          "are": "হয়"
+          "new": "নতুন"
+  "en-2502":
+    native: "শার্ট"
+    notes:
+      "n1": "উচ্চারণ: শার্ট। sh 'শ'; ir-এর আওয়াজ দীর্ঘ 'অ', মাঝে r।"
+    examples:
+      "My shirt is white.":
+        native: "আমার শার্টটা সাদা।"
+        bases:
+          "My": "আমার"
+          "shirt": "শার্ট"
+          "is": "হয়"
+          "white": "সাদা"
+      "I wear a blue shirt.":
+        native: "আমি নীল শার্ট পরি।"
+        bases:
+          "I": "আমি"
+          "wear": "পরা"
+          "a": "একটি"
+          "blue": "নীল"
+          "shirt": "শার্ট"
+  "en-2503":
+    native: "প্যান্ট"
+    notes:
+      "n1": "উচ্চারণ: ট্রাউজার্জ। বানানে t আছে, আওয়াজ 'ট্রাউজ়ার্জ'; শেষের -s 'জ'।"
+    examples:
+      "My trousers are black.":
+        native: "আমার প্যান্টটা কালো।"
+        bases:
+          "My": "আমার"
+          "trousers": "প্যান্ট"
+          "are": "হয়"
+          "black": "কালো"
+      "Wear the trousers.":
+        native: "প্যান্টটা পরো।"
+        bases:
+          "Wear": "পরা"
+          "the": "নির্দিষ্ট (-টা)"
+          "trousers": "প্যান্ট"
+  "en-2504":
+    native: "স্কার্ট"
+    notes:
+      "n1": "উচ্চারণ: স্কার্ট। শুরুতে sk 'স্ক'; ir দীর্ঘ 'অ'।"
+    examples:
+      "The skirt is green.":
+        native: "স্কার্টটা সবুজ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "skirt": "স্কার্ট"
+          "is": "হয়"
+          "green": "সবুজ"
+      "She has a new skirt.":
+        native: "তার একটা নতুন স্কার্ট আছে।"
+        bases:
+          "She": "সে (মহিলা)"
+          "has": "আছে"
+          "a": "একটি"
+          "new": "নতুন"
+          "skirt": "স্কার্ট"
+  "en-2505":
+    native: "পোশাক; ড্রেস"
+    notes:
+      "n1": "উচ্চারণ: ড্রেস। dr 'ড্র'; e ছোট 'এ'; ss 'স'।"
+    examples:
+      "This dress is red.":
+        native: "এই পোশাকটা লাল।"
+        bases:
+          "This": "এটা"
+          "dress": "পোশাক"
+          "is": "হয়"
+          "red": "লাল"
+      "I like the dress.":
+        native: "আমার পোশাকটা পছন্দ।"
+        bases:
+          "I": "আমি"
+          "like": "পছন্দ করা"
+          "the": "নির্দিষ্ট (-টা)"
+          "dress": "পোশাক"
+  "en-2506":
+    native: "শাড়ি"
+    notes:
+      "n1": "উচ্চারণ: শাড़ি। ভারতীয় শব্দ; s 'স', a দীর্ঘ 'আ'; জোর প্রথমে।"
+    examples:
+      "She wears a sari.":
+        native: "তিনি শাড়ি পরেন।"
+        bases:
+          "She": "সে (মহিলা)"
+          "wears": "পরে"
+          "a": "একটি"
+          "sari": "শাড়ি"
+      "This sari is blue.":
+        native: "এই শাড়িটা নীল।"
+        bases:
+          "This": "এটা"
+          "sari": "শাড়ি"
+          "is": "হয়"
+          "blue": "নীল"
+  "en-2507":
+    native: "কুর্তা"
+    notes:
+      "n1": "উচ্চারণ: কুর্তা। হিন্দির 'কুর্তা'-র মতোই; জোর প্রথমে; শেষের a 'আ'-র মতো নয়, 'অ'।"
+    examples:
+      "My father wears a kurta.":
+        native: "আমার বাবা কুর্তা পরেন।"
+        bases:
+          "My": "আমার"
+          "father": "বাবা"
+          "wears": "পরে"
+          "a": "একটি"
+          "kurta": "কুর্তা"
+      "The kurta is white.":
+        native: "কুর্তাটা সাদা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "kurta": "কুর্তা"
+          "is": "হয়"
+          "white": "সাদা"
+  "en-2508":
+    native: "সোয়েটার"
+    notes:
+      "n1": "উচ্চারণ: সোয়েটার। sw 'স্ব'; প্রথম e ছোট 'এ'; জোর প্রথমে।"
+    examples:
+      "Wear a sweater, it is cold.":
+        native: "সোয়েটার পরো, ঠান্ডা।"
+        bases:
+          "Wear": "পরা"
+          "a": "একটি"
+          "sweater": "সোয়েটার"
+          "it": "এটা"
+          "is": "হয়"
+          "cold": "ঠান্ডা"
+      "My sweater is warm.":
+        native: "আমার সোয়েটারটা গরম।"
+        bases:
+          "My": "আমার"
+          "sweater": "সোয়েটার"
+          "is": "হয়"
+          "warm": "গরম"
+  "en-2509":
+    native: "কোট"
+    notes:
+      "n1": "উচ্চারণ: কোট। oa 'ও'-র আওয়াজ; শেষের t হালকা 'ট'।"
+    examples:
+      "Wear a coat in the rain.":
+        native: "বৃষ্টিতে কোট পরো।"
+        bases:
+          "Wear": "পরা"
+          "a": "একটি"
+          "coat": "কোট"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "rain": "বৃষ্টি"
+      "This coat is new.":
+        native: "এই কোটটা নতুন।"
+        bases:
+          "This": "এটা"
+          "coat": "কোট"
+          "is": "হয়"
+          "new": "নতুন"
+  "en-2510":
+    native: "জুতো"
+    notes:
+      "n1": "উচ্চারণ: শু। sh 'শ'; oe দীর্ঘ 'ঊ'।"
+    examples:
+      "Wear your shoes.":
+        native: "তোমার জুতো পরো।"
+        bases:
+          "Wear": "পরা"
+          "your": "আপনার"
+          "shoes": "জুতো"
+      "My shoe is old.":
+        native: "আমার জুতোটা পুরনো।"
+        bases:
+          "My": "আমার"
+          "shoe": "জুতো"
+          "is": "হয়"
+          "old": "পুরনো"
+  "en-2511":
+    native: "মোজা"
+    notes:
+      "n1": "উচ্চারণ: সক। o 'অ'-র মতো; ck 'ক'।"
+    examples:
+      "Put on your socks.":
+        native: "তোমার মোজা পরো।"
+        bases:
+          "Put": "রাখা"
+          "on": "উপরে"
+          "your": "আপনার"
+          "socks": "মোজা"
+      "The sock is white.":
+        native: "মোজাটা সাদা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "sock": "মোজা"
+          "is": "হয়"
+          "white": "সাদা"
+  "en-2512":
+    native: "স্লিপার"
+    notes:
+      "n1": "উচ্চারণ: স্লিপার। sl 'স্ল'; i ছোট 'ই'; pp একবার 'প'।"
+    examples:
+      "Wear your slippers.":
+        native: "তোমার স্লিপার পরো।"
+        bases:
+          "Wear": "পরা"
+          "your": "আপনার"
+          "slippers": "স্লিপার"
+      "The slipper is wet.":
+        native: "স্লিপারটা ভেজা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "slipper": "স্লিপার"
+          "is": "হয়"
+          "wet": "ভেজা"
+  "en-2513":
+    native: "টুপি"
+    notes:
+      "n1": "উচ্চারণ: ক্যাপ। a 'অ্যা'-র মতো; p-র সঙ্গে হালকা বাতাস।"
+    examples:
+      "He wears a cap.":
+        native: "সে টুপি পরে।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "wears": "পরে"
+          "a": "একটি"
+          "cap": "টুপি"
+      "My cap is red.":
+        native: "আমার টুপিটা লাল।"
+        bases:
+          "My": "আমার"
+          "cap": "টুপি"
+          "is": "হয়"
+          "red": "লাল"
+  "en-2514":
+    native: "হ্যাট; টুপি"
+    notes:
+      "n1": "উচ্চারণ: হ্যাট। a 'অ্যা'-র মতো; t হালকা 'ট'।"
+    examples:
+      "Wear a hat in the sun.":
+        native: "রোদে টুপি পরো।"
+        bases:
+          "Wear": "পরা"
+          "a": "একটি"
+          "hat": "হ্যাট; টুপি"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "sun": "রোদ; সূর্য"
+      "The hat is black.":
+        native: "টুপিটা কালো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "hat": "হ্যাট; টুপি"
+          "is": "হয়"
+          "black": "কালো"
+  "en-2515":
+    native: "দস্তানা"
+    notes:
+      "n1": "উচ্চারণ: গ্লাভ। gl 'গ্ল'; e নীরব; v 'ভ' নয়, নিচের ঠোঁট ওপরের দাঁত ছোঁবে।"
+    examples:
+      "Wear gloves in the cold.":
+        native: "ঠান্ডায় দস্তানা পরো।"
+        bases:
+          "Wear": "পরা"
+          "gloves": "দস্তানা"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "cold": "ঠান্ডা"
+      "My glove is blue.":
+        native: "আমার দস্তানাটা নীল।"
+        bases:
+          "My": "আমার"
+          "glove": "দস্তানা"
+          "is": "হয়"
+          "blue": "নীল"
+  "en-2516":
+    native: "বেল্ট"
+    notes:
+      "n1": "উচ্চারণ: বেল্ট। e ছোট 'এ'; lt 'ল্ট'।"
+    examples:
+      "Wear your belt.":
+        native: "তোমার বেল্ট পরো।"
+        bases:
+          "Wear": "পরা"
+          "your": "আপনার"
+          "belt": "বেল্ট"
+      "This belt is brown.":
+        native: "এই বেল্টটা বাদামি।"
+        bases:
+          "This": "এটা"
+          "belt": "বেল্ট"
+          "is": "হয়"
+          "brown": "বাদামি"
+  "en-2517":
+    native: "স্কার্ফ; গলার কাপড়"
+    notes:
+      "n1": "উচ্চারণ: স্কার্ফ। sc 'স্ক'; ar দীর্ঘ 'আ'; শেষে f 'ফ়'।"
+    examples:
+      "Wear a scarf in winter.":
+        native: "শীতে স্কার্ফ পরো।"
+        bases:
+          "Wear": "পরা"
+          "a": "একটি"
+          "scarf": "স্কার্ফ; গলার কাপড়"
+          "in": "মধ্যে"
+          "winter": "শীত"
+      "The scarf is green.":
+        native: "স্কার্ফটা সবুজ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "scarf": "স্কার্ফ; গলার কাপড়"
+          "is": "হয়"
+          "green": "সবুজ"
+  "en-2518":
+    native: "রং"
+    notes:
+      "n1": "উচ্চারণ: কালার। ou উচ্চারিত হয় না; জোর প্রথমে; আমেরিকান বানান color।"
+    examples:
+      "What colour is it?":
+        native: "এটা কোন রঙের?"
+        bases:
+          "What": "কী"
+          "colour": "রং"
+          "is": "হয়"
+          "it": "এটা"
+      "My favourite colour is blue.":
+        native: "আমার পছন্দের রং নীল।"
+        bases:
+          "My": "আমার"
+          "favourite": "পছন্দের"
+          "colour": "রং"
+          "is": "হয়"
+          "blue": "নীল"
+  "en-2519":
+    native: "লাল"
+    notes:
+      "n1": "উচ্চারণ: রেড। e ছোট 'এ'; শুরুর r জিভ একটু মুড়ে বলুন।"
+    examples:
+      "The rose is red.":
+        native: "গোলাপটা লাল।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "rose": "গোলাপ"
+          "is": "হয়"
+          "red": "লাল"
+      "This shirt is red.":
+        native: "এই শার্টটা লাল।"
+        bases:
+          "This": "এটা"
+          "shirt": "শার্ট"
+          "is": "হয়"
+          "red": "লাল"
+  "en-2520":
+    native: "নীল"
+    notes:
+      "n1": "উচ্চারণ: ব্লু। oo দীর্ঘ 'ঊ'; শুরুতে bl 'ব্ল'।"
+    examples:
+      "The sky is blue.":
+        native: "আকাশ নীল।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "sky": "আকাশ"
+          "is": "হয়"
+          "blue": "নীল"
+      "I have a blue pen.":
+        native: "আমার একটা নীল কলম আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "a": "একটি"
+          "blue": "নীল"
+          "pen": "কলম"
+  "en-2521":
+    native: "সবুজ"
+    notes:
+      "n1": "উচ্চারণ: গ্রিন। ee দীর্ঘ 'ঈ'; শুরুতে gr 'গ্র'।"
+    examples:
+      "The grass is green.":
+        native: "ঘাস সবুজ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "grass": "ঘাস"
+          "is": "হয়"
+          "green": "সবুজ"
+      "My bag is green.":
+        native: "আমার ব্যাগটা সবুজ।"
+        bases:
+          "My": "আমার"
+          "bag": "ব্যাগ"
+          "is": "হয়"
+          "green": "সবুজ"
+  "en-2522":
+    native: "হলুদ"
+    notes:
+      "n1": "উচ্চারণ: ইয়েলো। y 'ইয়'; ow 'ও'; ll 'ল'।"
+    examples:
+      "The sun is yellow.":
+        native: "সূর্যটা হলুদ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "sun": "রোদ; সূর্য"
+          "is": "হয়"
+          "yellow": "হলুদ"
+      "My shirt is yellow.":
+        native: "আমার শার্টটা হলুদ।"
+        bases:
+          "My": "আমার"
+          "shirt": "শার্ট"
+          "is": "হয়"
+          "yellow": "হলুদ"
+  "en-2523":
+    native: "কালো"
+    notes:
+      "n1": "উচ্চারণ: ব্ল্যাক। a 'অ্যা'-র মতো; ck 'ক'।"
+    examples:
+      "The cat is black.":
+        native: "বিড়ালটা কালো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "cat": "বিড়াল"
+          "is": "হয়"
+          "black": "কালো"
+      "My shoes are black.":
+        native: "আমার জুতো কালো।"
+        bases:
+          "My": "আমার"
+          "shoes": "জুতো"
+          "are": "হয়"
+          "black": "কালো"
+  "en-2524":
+    native: "সাদা"
+    notes:
+      "n1": "উচ্চারণ: হোয়াইট। wh-এর আওয়াজ 'ও'-র মতো; ite 'আইট'।"
+    examples:
+      "The milk is white.":
+        native: "দুধ সাদা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "milk": "দুধ"
+          "is": "হয়"
+          "white": "সাদা"
+      "This sari is white.":
+        native: "এই শাড়িটা সাদা।"
+        bases:
+          "This": "এটা"
+          "sari": "শাড়ি"
+          "is": "হয়"
+          "white": "সাদা"
+  "en-2525":
+    native: "বাদামি"
+    notes:
+      "n1": "উচ্চারণ: ব্রাউন। ow 'আউ'-র আওয়াজ; শুরুতে br 'ব্র'।"
+    examples:
+      "The bread is brown.":
+        native: "পাউরুটিটা বাদামি।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bread": "পাউরুটি"
+          "is": "হয়"
+          "brown": "বাদামি"
+      "My bag is brown.":
+        native: "আমার ব্যাগটা বাদামি।"
+        bases:
+          "My": "আমার"
+          "bag": "ব্যাগ"
+          "is": "হয়"
+          "brown": "বাদামি"
+  "en-2526":
+    native: "গোলাপি"
+    notes:
+      "n1": "উচ্চারণ: পিংক। nk 'ংক'; i ছোট 'ই'।"
+    examples:
+      "The flower is pink.":
+        native: "ফুলটা গোলাপি।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "flower": "ফুল"
+          "is": "হয়"
+          "pink": "গোলাপি"
+      "I like pink.":
+        native: "আমার গোলাপি পছন্দ।"
+        bases:
+          "I": "আমি"
+          "like": "পছন্দ করা"
+          "pink": "গোলাপি"
+  "en-2580":
+    native: "রং: লাল, নীল, সবুজ, হলুদ, কালো, সাদা, বাদামি, গোলাপি"
+    explanation: "এগুলো আট রঙের শব্দ: প্রতিটাকে আলাদা করে শিখুন। colour দিয়ে ব্যবহার: What colour is it? এটা কোন রঙের?"
