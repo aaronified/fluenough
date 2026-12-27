@@ -1,22 +1,33 @@
-/// The skill sliders of the mockup `language-selection`: a card per pair of
-/// skills, Understand with Speak and each script's Read with Write, with one
-/// knob a skill on one shared track, the first above and the second below.
-/// Each level has its colour and icon ([LevelLook]). A locked skill, one of
-/// the app's own language, is drawn greyed at Know it and does not move, as
-/// the mockup `skills-practise` draws it.
+/// The skill cards of the mockup `skills-practise`, design B: a [HeaderCard]
+/// for Understand with Speak, one for Sign, and one for the letters of each
+/// script. A card has one knob a skill on a track of four stops, the first
+/// above and the second below; each level has its colour and icon
+/// ([LevelLook]). A course's cards also have the switches of what lessons
+/// practise. A locked skill, one of the app's own language, is drawn greyed
+/// at Know it and does not move.
 library;
 
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart';
 import 'package:flutter/services.dart';
 
+import '../../app/app_scope.dart';
+import '../../app/app_state.dart';
+import '../../app/browser_words.dart';
+import '../../app/language_skills.dart';
+import '../../app/skill.dart';
+import '../../core/data/spoken_languages.dart';
 import '../../core/languages/language_levels.dart';
 import '../../core/languages/language_skills.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/header_card.dart';
+import '../../ui/widgets/snack.dart';
+import 'language_names.dart';
 import 'language_views.dart';
 import 'level_look.dart';
 import 'skill_widgets.dart';
@@ -26,8 +37,28 @@ import 'skill_widgets.dart';
 bool hasSeveralScripts(List<SkillKey> shape) =>
     <String>{for (final key in shape) ?key.script}.length > 1;
 
-/// The name of [key]'s slider: "Understand it spoken", "Read it", or "Read
-/// Devanagari" where [language] has more than one script to read.
+/// The activity in Settings that asks what [kind] practises; null where
+/// Settings has none. Read's is Passages, which is not all that Read asks.
+Skill? _activityOf(SkillKind kind) => switch (kind) {
+  SkillKind.hear => Skill.listening,
+  SkillKind.speak => Skill.speaking,
+  SkillKind.read => Skill.reading,
+  SkillKind.write => Skill.production,
+  SkillKind.gesture => null,
+};
+
+/// The name of [key]'s slider as its card writes it.
+String _rowName(AppLocalizations l10n, SkillKey key) => switch (key.kind) {
+  SkillKind.hear => l10n.skillUnderstandSpoken,
+  SkillKind.speak => l10n.skillSpeakIt,
+  SkillKind.gesture => l10n.skillSignIt,
+  SkillKind.read => l10n.skillReadLetters,
+  SkillKind.write => l10n.skillWriteLetters,
+};
+
+/// What [key]'s slider is called away from its card, to a screen reader or in
+/// a message: its name there, or "Read Devanagari" where [language] has more
+/// than one script to read.
 String skillSliderName(
   AppLocalizations l10n,
   SkillKey key, {
@@ -37,16 +68,11 @@ String skillSliderName(
 }) {
   final script = key.script;
   final several = notation || shape.where((k) => k.kind == key.kind).length > 1;
-  final named = script == null ? '' : l10n.scriptNameOr(script, language);
-  return switch (key.kind) {
-    SkillKind.hear => l10n.skillUnderstandSpoken,
-    SkillKind.speak => l10n.skillSpeakIt,
-    SkillKind.gesture => l10n.skillSignIt,
-    SkillKind.read =>
-      several ? l10n.skillReadScriptIn(named) : l10n.skillReadIt,
-    SkillKind.write =>
-      several ? l10n.skillWriteScriptIn(named) : l10n.skillWriteIt,
-  };
+  if (script == null || !several) return _rowName(l10n, key);
+  final named = l10n.scriptNameOr(script, language);
+  return key.kind == SkillKind.write
+      ? l10n.skillWriteScriptIn(named)
+      : l10n.skillReadScriptIn(named);
 }
 
 /// The name of level [stop] on the track of a [course], or of a language only
@@ -72,21 +98,88 @@ String stopName(AppLocalizations l10n, int stop, {required bool course}) {
 String levelName(AppLocalizations l10n, int level) =>
     stopName(l10n, level, course: false);
 
-/// What a course's track says of a skill lessons do not practise, or ''.
-String _offText(
-  AppLocalizations l10n,
-  LanguageStanding standing,
-  SkillKey key, {
-  required bool course,
-}) {
-  if (!course || standing.practises(key)) return '';
-  return standing.level(key) == SkillLevel.well
-      ? l10n.levelKnownOff
-      : l10n.levelOffHint;
+/// A script's letters are on a course's track, New to Know it, for a language
+/// only known too: they are learnt either way.
+bool _courseScale(SkillKey key, bool course) => course || key.kind.isScript;
+
+/// What the cards of one language say besides its levels.
+class SkillFacts {
+  const SkillFacts({
+    this.locked = const <SkillKey>{},
+    this.untaught = const <SkillKey>{},
+    this.held = const <SkillKey>{},
+    this.off = const <Skill>{},
+    this.english = false,
+    this.taught = const <String, bool?>{},
+  });
+
+  /// [language]'s, with the app in [app] (setup's choice; null: its own).
+  factory SkillFacts.of(
+    AppState state,
+    SpokenLanguage language, {
+    String? app,
+  }) => SkillFacts(
+    locked: state.lockedKeys(language, app: app),
+    untaught: state.untaughtKeys(language, app: app),
+    held: state.heldKeys(language, app: app),
+    off: <Skill>{
+      for (final kind in SkillKind.values)
+        if (_activityOf(kind) case final skill?
+            when !state.settings.isEnabled(skill))
+          skill,
+    },
+    english: language.code == englishCode,
+    taught: <String, bool?>{
+      for (final script in language.scripts)
+        script: state.teachesLetters(language, script),
+    },
+  );
+
+  /// The skills drawn greyed at Know it, with no way to move them.
+  final Set<SkillKey> locked;
+
+  /// The skills never practised, the app's own language in its own script:
+  /// they have no switch.
+  final Set<SkillKey> untaught;
+
+  /// The switches that cannot be turned off before their letters are known.
+  final Set<SkillKey> held;
+
+  /// The activities off in Settings, for every language.
+  final Set<Skill> off;
+
+  /// Whether the language is English, whose letters are the alphabet its
+  /// lessons start with.
+  final bool english;
+
+  /// Whether the course has letter lessons, by script; null or missing where
+  /// it is not known.
+  final Map<String, bool?> taught;
 }
 
-/// The sliders of [standing], one card per track. [onSet] is called with a
-/// skill and the stop its knob was put on, never for a [locked] skill.
+/// Turns [skill] on in Settings, for every language, as "Turn on" asks, and
+/// says so. Spoken words asks for the microphone as Settings does.
+Future<void> turnActivityOn(BuildContext context, Skill skill) async {
+  final state = AppScope.read(context);
+  final l10n = AppLocalizations.of(context)!;
+  String? why;
+  if (skill == Skill.speaking) {
+    why = switch (await state.setSpeaking(true)) {
+      SpeechSetup.ready => null,
+      SpeechSetup.refused => l10n.settingsSpeakingRefused,
+      SpeechSetup.noRecogniser => speakingNoRecogniserText(l10n),
+    };
+  } else {
+    state.settings.setSkillEnabled(skill, true);
+  }
+  if (!context.mounted) return;
+  why == null ? state.haptics.toggle(true) : state.haptics.error();
+  showAppSnackBar(context, why ?? l10n.skillTurnedOn(skill.name));
+}
+
+/// The cards of [standing], one a track. [onSet] is called with a skill and
+/// the stop its knob was put on, never for a locked skill; [onFlip] with the
+/// skill whose switch was tapped, and where it is null no switch is drawn.
 class SkillSliders extends StatelessWidget {
   const SkillSliders({
     super.key,
@@ -95,137 +188,372 @@ class SkillSliders extends StatelessWidget {
     required this.course,
     required this.language,
     required this.onSet,
+    this.onFlip,
     this.notation = false,
-    this.inCard = false,
-    this.locked = const <SkillKey>{},
+    this.facts = const SkillFacts(),
   });
 
   final LanguageStanding standing;
   final List<SkillKey> shape;
 
-  /// A language learned, whose track says which skills lessons practise.
+  /// A language learned: its sliders are a course's, and it has switches.
   final bool course;
 
   /// The language's name, for a script with none.
   final String language;
   final bool notation;
-
-  /// Drawn inside another card, so that each track's card takes the page's
-  /// surface.
-  final bool inCard;
-
-  /// The skills drawn greyed at Know it, with no way to move them, and a line
-  /// that says why ([lockedSkills]). Whole tracks: a skill and its partner.
-  final Set<SkillKey> locked;
+  final SkillFacts facts;
 
   final void Function(SkillKey key, int stop) onSet;
+  final void Function(SkillKey key)? onFlip;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    spacing: 12,
+    children: <Widget>[
+      for (final pair in skillPairs(shape))
+        _SkillCard(
+          key: ValueKey<String>('skill-card-${pair.first.id}'),
+          pair: pair,
+          cards: this,
+        ),
+    ],
+  );
+}
+
+/// One track's card: Understand with Speak, Sign, or a script's letters.
+class _SkillCard extends StatelessWidget {
+  const _SkillCard({super.key, required this.pair, required this.cards});
+
+  final List<SkillKey> pair;
+  final SkillSliders cards;
+
+  SkillFacts get _facts => cards.facts;
+
+  bool get _letters => pair.first.kind.isScript;
+
+  /// Whether the card has switches: a course's, for skills lessons can take.
+  bool get _switches =>
+      cards.course &&
+      cards.onFlip != null &&
+      !pair.every(_facts.untaught.contains);
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
+    final script = _letters ? pair.first.script : null;
+    final named = script == null
+        ? ''
+        : l10n.scriptNameOr(script, cards.language);
+    return HeaderCard(
+      badge: script == null
+          ? CardBadge(icon: pair.first.kind.icon)
+          : _MarkBadge(script: script, name: named),
+      title: Text(
+        script == null
+            ? <String>[for (final key in pair) shortSkillName(l10n, key.kind)]
+                  .join(' · ')
+            : l10n.skillLettersTitle(named),
+      ),
+      subtitle: script == null ? null : Text(_line(l10n, script)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          Padding(
+            padding: const EdgeInsets.all(8),
+            child: _Track(
+              pair: pair,
+              standing: cards.standing,
+              shape: cards.shape,
+              course: _courseScale(pair.first, cards.course),
+              names: <String>[
+                for (final key in pair)
+                  skillSliderName(
+                    l10n,
+                    key,
+                    shape: cards.shape,
+                    language: cards.language,
+                    notation: cards.notation,
+                  ),
+              ],
+              locked: _facts.locked,
+              onSet: cards.onSet,
+              above: _head(context, pair.first),
+              below: pair.length == 2 ? _head(context, pair.last) : null,
+            ),
+          ),
+          if (_letters && _switches) ..._practise(context),
+        ],
+      ),
+    );
+  }
+
+  /// The line under a letters card's title.
+  String _line(AppLocalizations l10n, String script) {
+    if (pair.every(_facts.locked.contains)) {
+      return l10n.lettersLocked(l10n.localeOwnName);
+    }
+    final known = pair.every(
+      (key) => cards.standing.level(key) == SkillLevel.well,
+    );
+    if (_facts.english) {
+      return known ? l10n.lettersAlphabetKnown : l10n.lettersAlphabet;
+    }
+    if (known) return l10n.lettersKnown;
+    return _facts.taught[script] ?? true
+        ? l10n.lettersTaught
+        : l10n.lettersNone(cards.language);
+  }
+
+  /// A skill's name over or under the track, with its lock or, on the
+  /// Understand and Speak card, its switch and the line under it.
+  Widget _head(BuildContext context, SkillKey key) {
+    final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final modes = ModeColors.of(context);
-    final several = hasSeveralScripts(shape);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
+    final locked = _facts.locked.contains(key);
+    final ink = locked ? scheme.onSurfaceVariant : scheme.onSurface;
+    final script = key.script;
+    final activity = _activityOf(key.kind);
+    final off = activity != null && _facts.off.contains(activity);
+    final name = _rowName(l10n, key);
+    final row = Row(
+      spacing: 8,
       children: <Widget>[
-        for (final pair in skillPairs(shape))
-          Padding(
-            padding: const EdgeInsetsDirectional.only(bottom: 10),
-            child: Material(
-              color: inCard ? scheme.surface : scheme.surfaceContainerLow,
-              shape: AppCards.shape(scheme),
-              child: Padding(
-                padding: const EdgeInsets.all(8),
-                child: _Track(
-                  pair: pair,
-                  standing: standing,
-                  shape: shape,
-                  course: course,
-                  names: <String>[
-                    for (final key in pair)
-                      skillSliderName(
-                        l10n,
-                        key,
-                        shape: shape,
-                        language: language,
-                        notation: notation,
-                      ),
-                  ],
-                  scripts: <String?>[
-                    for (final key in pair) several ? key.script : null,
-                  ],
-                  language: language,
-                  locked: locked,
-                  onSet: onSet,
-                ),
-              ),
-            ),
-          ),
-        if (locked.isNotEmpty)
-          Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(6, 0, 6, 8),
-            child: Text(
-              shape.every(locked.contains)
-                  ? l10n.languagesAppLocked(language)
-                  : l10n.languagesAppLockedSkills,
-              style: theme.textTheme.bodySmall!.copyWith(
-                color: scheme.onSurfaceVariant,
-              ),
-            ),
-          ),
-        if (course)
-          ExcludeSemantics(
-            child: Wrap(
-              spacing: 6,
-              runSpacing: 4,
-              crossAxisAlignment: WrapCrossAlignment.center,
+        Expanded(
+          // The slider says the name to a screen reader.
+          child: ExcludeSemantics(
+            child: Row(
+              spacing: 8,
               children: <Widget>[
-                // Not "Know it", which lessons leave out.
-                _Swatch(
-                  colors: <Color>[
-                    for (final look in LevelLook.values)
-                      if (look != LevelLook.know) look.colours(modes).container,
-                  ],
+                Icon(key.kind.icon, size: 18, color: ink),
+                if (script != null && hasSeveralScripts(cards.shape))
+                  ScriptMark(
+                    script: script,
+                    name: l10n.scriptNameOr(script, cards.language),
+                    style: theme.textTheme.titleSmall!.copyWith(color: ink),
+                  ),
+                Flexible(
+                  child: Text(
+                    name,
+                    style: theme.textTheme.titleSmall!.copyWith(color: ink),
+                  ),
                 ),
-                Text(l10n.levelLegendOn, style: theme.textTheme.bodySmall),
-                const SizedBox(width: 4),
-                const _Swatch(dashed: true),
-                Text(l10n.levelOffHint, style: theme.textTheme.bodySmall),
               ],
             ),
           ),
+        ),
+        if (locked)
+          Icon(Icons.lock, size: 18, color: ink)
+        else if (!_letters && _switches)
+          Column(
+            mainAxisSize: MainAxisSize.min,
+            children: <Widget>[
+              MergeSemantics(
+                child: Semantics(
+                  label: _switchSaid(l10n, name, dead: off),
+                  child: _PractiseSwitch(
+                    skill: key,
+                    value: cards.standing.practises(key),
+                    dead: off,
+                    onFlip: () => cards.onFlip!(key),
+                  ),
+                ),
+              ),
+              ExcludeSemantics(
+                child: Text(
+                  l10n.skillPractise,
+                  style: theme.textTheme.labelSmall!.copyWith(
+                    color: scheme.onSurfaceVariant,
+                  ),
+                ),
+              ),
+            ],
+          ),
+      ],
+    );
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 30),
+          child: Padding(
+            padding: const EdgeInsetsDirectional.symmetric(
+              horizontal: 8,
+              vertical: 2,
+            ),
+            child: row,
+          ),
+        ),
+        if (off && !_letters && _switches && !locked)
+          _offLine(context, key, activity),
       ],
     );
   }
+
+  String _switchSaid(
+    AppLocalizations l10n,
+    String name, {
+    required bool dead,
+  }) => <String>[
+    l10n.skillPractiseSemantics(name),
+    if (dead) l10n.skillOffInSettings,
+  ].join(l10n.commonListSeparator);
+
+  /// That an activity is off in Settings, with "Turn on".
+  Widget _offLine(BuildContext context, SkillKey key, Skill skill) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    return Padding(
+      padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
+      child: Row(
+        spacing: 8,
+        children: <Widget>[
+          Expanded(
+            child: Text(
+              l10n.skillOffLine(skill.name),
+              style: theme.textTheme.bodySmall!.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+              ),
+            ),
+          ),
+          TextButton(
+            key: ValueKey<String>('turn-on-${key.id}'),
+            style: TextButton.styleFrom(
+              minimumSize: const Size(44, 44),
+              textStyle: theme.textTheme.labelLarge!.copyWith(
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+            onPressed: () => unawaited(turnActivityOn(context, skill)),
+            child: Text(l10n.skillTurnOn),
+          ),
+        ],
+      ),
+    );
+  }
+
+  /// The switches of a letters card: whether lessons use the language's words
+  /// written in the script, to be read and to be written.
+  List<Widget> _practise(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final script = pair.first.script!;
+    final several = hasSeveralScripts(cards.shape);
+    final named = l10n.scriptNameOr(script, cards.language);
+    final rows = <Widget>[];
+    for (final key in pair) {
+      final write = key.kind == SkillKind.write;
+      final name = switch (several) {
+        true when write => l10n.skillWriteLanguageIn(cards.language, named),
+        true => l10n.skillReadLanguageIn(cards.language, named),
+        false when write => l10n.skillWriteLanguage(cards.language),
+        false => l10n.skillReadLanguage(cards.language),
+      };
+      final activity = _activityOf(key.kind)!;
+      final off = _facts.off.contains(activity);
+      // Passages are only some of what Read asks, so its switch still works.
+      final dead = off && write;
+      final held =
+          _facts.held.contains(key) &&
+          cards.standing.practises(key) &&
+          cards.standing.level(key) < SkillLevel.well;
+      final flip = dead || held ? null : () => cards.onFlip!(key);
+      rows.add(
+        MergeSemantics(
+          child: InkWell(
+            // hint-ok: shows text
+            onTap: flip,
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(minHeight: 48),
+              child: Padding(
+                padding: const EdgeInsetsDirectional.symmetric(
+                  horizontal: 16,
+                  vertical: 2,
+                ),
+                child: Row(
+                  spacing: 8,
+                  children: <Widget>[
+                    Icon(key.kind.icon, size: 18),
+                    Expanded(
+                      child: Text(
+                        name,
+                        semanticsLabel: _switchSaid(l10n, name, dead: dead),
+                        style: theme.textTheme.titleSmall,
+                      ),
+                    ),
+                    ExcludeFocus(
+                      child: _PractiseSwitch(
+                        skill: key,
+                        value: cards.standing.practises(key),
+                        dead: dead,
+                        onFlip: flip,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+      if (off) {
+        rows.add(
+          Padding(
+            padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
+            child: _offLine(context, key, activity),
+          ),
+        );
+      }
+    }
+    return <Widget>[
+      const Padding(
+        padding: EdgeInsetsDirectional.only(top: 6),
+        child: Divider(height: 1),
+      ),
+      Padding(
+        padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 0),
+        child: Semantics(
+          header: true,
+          child: Text(l10n.skillPractise, style: theme.textTheme.labelLarge),
+        ),
+      ),
+      ...rows,
+      const SizedBox(height: 8),
+    ];
+  }
 }
 
-class _Swatch extends StatelessWidget {
-  const _Swatch({this.colors = const <Color>[], this.dashed = false});
+/// A script card's badge: the script's letter on a `primary` square, as a
+/// [CardBadge] draws an icon.
+class _MarkBadge extends StatelessWidget {
+  const _MarkBadge({required this.script, required this.name});
 
-  /// Side by side, in this order.
-  final List<Color> colors;
-  final bool dashed;
+  final String script;
+  final String name;
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    return CustomPaint(
-      foregroundPainter: dashed
-          ? DashedOutline(scheme.outline, AppRadii.mark)
-          : null,
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(AppRadii.mark),
-        child: SizedBox(
-          width: 24,
-          height: 14,
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: <Widget>[
-              for (final color in colors)
-                Expanded(child: ColoredBox(color: color)),
-            ],
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return SizedBox.square(
+      dimension: CardBadge.size,
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          color: scheme.primary,
+          borderRadius: BorderRadius.circular(AppRadii.field),
+        ),
+        child: Center(
+          child: MediaQuery.withNoTextScaling(
+            child: ScriptMark(
+              script: script,
+              name: name,
+              style: theme.textTheme.titleLarge!.copyWith(
+                color: scheme.onPrimary,
+                height: 1.2,
+              ),
+            ),
           ),
         ),
       ),
@@ -233,7 +561,54 @@ class _Swatch extends StatelessWidget {
   }
 }
 
-/// One track: its skills' names, its rail of stops and its knobs.
+/// Whether lessons practise a skill. [dead] draws it faint and does nothing,
+/// as its activity is off in Settings; with no [onFlip] it cannot be turned.
+class _PractiseSwitch extends StatelessWidget {
+  const _PractiseSwitch({
+    required this.skill,
+    required this.value,
+    required this.dead,
+    required this.onFlip,
+  });
+
+  final SkillKey skill;
+  final bool value;
+  final bool dead;
+  final VoidCallback? onFlip;
+
+  @override
+  Widget build(BuildContext context) {
+    final key = ValueKey<String>('practise-${skill.id}');
+    if (!dead) {
+      return Switch(
+        key: key,
+        value: value,
+        onChanged: onFlip == null ? null : (_) => onFlip!(),
+      );
+    }
+    // Drawn as it stands, faint: a disabled switch of the theme would hide
+    // whether it is on.
+    final scheme = Theme.of(context).colorScheme;
+    WidgetStateProperty<Color> drawn(Color on, Color off) =>
+        WidgetStateProperty.resolveWith(
+          (states) => states.contains(WidgetState.selected) ? on : off,
+        );
+    return Opacity(
+      opacity: 0.4,
+      child: Switch(
+        key: key,
+        value: value,
+        onChanged: null,
+        thumbColor: drawn(scheme.onPrimary, scheme.outline),
+        trackColor: drawn(scheme.primary, scheme.surfaceContainerHighest),
+        trackOutlineColor: drawn(Colors.transparent, scheme.outline),
+      ),
+    );
+  }
+}
+
+/// One track: its skills' rows over and under, its rail of stops and its
+/// knobs.
 class _Track extends StatefulWidget {
   const _Track({
     required this.pair,
@@ -241,23 +616,29 @@ class _Track extends StatefulWidget {
     required this.shape,
     required this.course,
     required this.names,
-    required this.scripts,
-    required this.language,
     required this.locked,
     required this.onSet,
+    required this.above,
+    required this.below,
   });
 
   final List<SkillKey> pair;
   final LanguageStanding standing;
   final List<SkillKey> shape;
-  final bool course;
-  final List<String> names;
 
-  /// The script whose letter each name shows, where there are several.
-  final List<String?> scripts;
-  final String language;
+  /// Whether its stops are a course's, New to Know it.
+  final bool course;
+
+  /// What a screen reader calls each knob.
+  final List<String> names;
   final Set<SkillKey> locked;
   final void Function(SkillKey key, int stop) onSet;
+
+  /// The row of the first skill, over the track.
+  final Widget above;
+
+  /// The row of the second, under it.
+  final Widget? below;
 
   @override
   State<_Track> createState() => _TrackState();
@@ -318,7 +699,7 @@ class _TrackState extends State<_Track> {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
-        _label(context, 0),
+        widget.above,
         SizedBox(
           height: two ? 112 : 72,
           child: LayoutBuilder(
@@ -364,7 +745,7 @@ class _TrackState extends State<_Track> {
             },
           ),
         ),
-        if (two) _label(context, 1),
+        ?widget.below,
       ],
     );
   }
@@ -374,14 +755,7 @@ class _TrackState extends State<_Track> {
   Widget _control(BuildContext context, int i, SkillKey key, double width) {
     final l10n = AppLocalizations.of(context)!;
     final stop = _stopOf(key);
-    String value(int at) {
-      final name = stopName(l10n, at, course: widget.course);
-      // What lessons make of it, as it is now.
-      final off = at == stop
-          ? _offText(l10n, _shown, key, course: widget.course)
-          : '';
-      return off.isEmpty ? name : '$name, $off';
-    }
+    String value(int at) => stopName(l10n, at, course: widget.course);
 
     if (_locked(key)) {
       // A slider a screen reader reads and cannot move.
@@ -390,7 +764,10 @@ class _TrackState extends State<_Track> {
         slider: true,
         enabled: false,
         label: widget.names[i],
-        value: stopName(l10n, stop, course: widget.course),
+        value: <String>[
+          value(stop),
+          l10n.skillLockedState,
+        ].join(l10n.commonListSeparator),
         child: SizedBox.expand(key: ValueKey<String>('slider-${key.id}')),
       );
     }
@@ -458,84 +835,6 @@ class _TrackState extends State<_Track> {
     );
   }
 
-  /// The skill's name over (or under) the track, on a red band where lessons
-  /// leave it out.
-  Widget _label(BuildContext context, int i) {
-    final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
-    final modes = ModeColors.of(context);
-    final key = widget.pair[i];
-    final locked = _locked(key);
-    final off = locked
-        ? ''
-        : _offText(l10n, _shown, key, course: widget.course);
-    final known = off.isNotEmpty && _shown.level(key) == SkillLevel.well;
-    final skipped = off.isNotEmpty && !known;
-    final ink = skipped
-        ? modes.pillLeave.onContainer
-        : locked
-        ? scheme.onSurfaceVariant
-        : scheme.onSurface;
-    final name = Wrap(
-      spacing: 8,
-      runSpacing: 2,
-      crossAxisAlignment: WrapCrossAlignment.center,
-      children: <Widget>[
-        Icon(key.kind.icon, size: 18, color: ink),
-        if (widget.scripts[i] case final script?)
-          ScriptMark(
-            script: script,
-            name: l10n.scriptNameOr(script, widget.language),
-            style: theme.textTheme.titleSmall!.copyWith(color: ink),
-          ),
-        Text(
-          widget.names[i],
-          style: theme.textTheme.titleSmall!.copyWith(color: ink),
-        ),
-        if (off.isNotEmpty)
-          Container(
-            padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
-            decoration: BoxDecoration(
-              color: known ? modes.levelKnow.container : scheme.error,
-              borderRadius: BorderRadius.circular(AppRadii.control),
-            ),
-            child: Text(
-              off,
-              style: theme.textTheme.labelSmall!.copyWith(
-                color: known ? modes.levelKnow.onContainer : scheme.onError,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-          ),
-      ],
-    );
-    return ExcludeSemantics(
-      child: Container(
-        constraints: const BoxConstraints(minHeight: 30),
-        padding: const EdgeInsetsDirectional.symmetric(
-          horizontal: 8,
-          vertical: 2,
-        ),
-        alignment: AlignmentDirectional.centerStart,
-        decoration: skipped
-            ? BoxDecoration(
-                color: modes.pillLeave.container,
-                borderRadius: BorderRadius.circular(AppRadii.control),
-              )
-            : null,
-        child: !locked
-            ? name
-            : Row(
-                children: <Widget>[
-                  Expanded(child: name),
-                  Icon(Icons.lock, size: 18, color: ink),
-                ],
-              ),
-      ),
-    );
-  }
-
   /// The stops, their names inside them under their level's icon. A level
   /// has its colour, full where a knob stands and soft elsewhere. Narrow
   /// stops scale every name of the row down together, never wrapping one.
@@ -595,7 +894,7 @@ class _TrackState extends State<_Track> {
       _ when _greyed => (
         Color.alphaBlend(
           scheme.onSurface.withValues(alpha: 0.08),
-          scheme.surface,
+          scheme.surfaceContainerLow,
         ),
         scheme.onSurfaceVariant,
       ),
@@ -634,8 +933,10 @@ class _TrackState extends State<_Track> {
 }
 
 /// The grey of a locked knob and the stop it is on.
-Color _lockedFill(ColorScheme scheme) =>
-    Color.alphaBlend(scheme.onSurface.withValues(alpha: 0.26), scheme.surface);
+Color _lockedFill(ColorScheme scheme) => Color.alphaBlend(
+  scheme.onSurface.withValues(alpha: 0.26),
+  scheme.surfaceContainerLow,
+);
 
 /// A knob: the skill's icon in a drop whose tip is on its stop, in the colour
 /// of the level there, or grey where it is locked.
@@ -734,7 +1035,7 @@ void announceLinked(
       <String>[
         for (final key in moved)
           '${skillSliderName(l10n, key, shape: shape, language: language, notation: notation)}: '
-              '${stopName(l10n, standing.level(key), course: course)}',
+              '${stopName(l10n, standing.level(key), course: _courseScale(key, course))}',
       ].join(' · '),
     ),
     Directionality.of(context),

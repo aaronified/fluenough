@@ -25,12 +25,16 @@ class DeckGlyph extends StatelessWidget {
     this.language,
     this.size = 56,
     this.filled = false,
+    this.muted = false,
   });
 
   final String glyph;
   final LanguageInfo? language;
   final double size;
   final bool filled;
+
+  /// Grey, for a language that cannot be changed.
+  final bool muted;
 
   @override
   Widget build(BuildContext context) {
@@ -42,7 +46,11 @@ class DeckGlyph extends StatelessWidget {
         height: size,
         alignment: Alignment.center,
         decoration: BoxDecoration(
-          color: filled ? scheme.primary : scheme.secondaryContainer,
+          color: muted
+              ? scheme.surfaceContainerHighest
+              : filled
+              ? scheme.primary
+              : scheme.secondaryContainer,
           // Follows the tile's size on purpose, so a glyph tile keeps its shape
           // at any size.
           borderRadius: BorderRadius.circular(size * 0.32),
@@ -52,7 +60,11 @@ class DeckGlyph extends StatelessWidget {
           locale: code == null ? null : Locale(code),
           textScaler: TextScaler.noScaling,
           style: TextStyle(
-            color: filled ? scheme.onPrimary : scheme.onSecondaryContainer,
+            color: muted
+                ? scheme.onSurfaceVariant
+                : filled
+                ? scheme.onPrimary
+                : scheme.onSecondaryContainer,
             fontSize: size * 0.43,
             fontWeight: FontWeight.w600,
             height: 1.2,

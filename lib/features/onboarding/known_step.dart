@@ -56,12 +56,19 @@ class KnownContent extends StatelessWidget {
         StepNote(l10n.setupKnownSub),
         for (final code in setup.knownCodes)
           if (views[code] case final view?)
-            _KnownCard(
-              key: ValueKey<String>('setup-known-$code'),
-              setup: setup,
-              view: view,
-              name: own(code),
-            ),
+            if (code == setup.appLanguageCode)
+              _AppCard(
+                key: ValueKey<String>('setup-known-$code'),
+                view: view,
+                name: own(code),
+              )
+            else
+              _KnownCard(
+                key: ValueKey<String>('setup-known-$code'),
+                setup: setup,
+                view: view,
+                name: own(code),
+              ),
         Padding(
           padding: const EdgeInsetsDirectional.fromSTEB(24, 8, 24, 4),
           child: Semantics(
@@ -104,7 +111,68 @@ class KnownContent extends StatelessWidget {
   }
 }
 
-/// One language known: what is said of it, and, open, its sliders.
+/// The app's own language: known, so there is nothing to say of it here.
+class _AppCard extends StatelessWidget {
+  const _AppCard({super.key, required this.view, required this.name});
+
+  final LanguageView view;
+
+  /// The language's own name.
+  final String name;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final muted = theme.textTheme.bodySmall!.copyWith(
+      color: scheme.onSurfaceVariant,
+    );
+    return Padding(
+      padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 8),
+      child: Material(
+        color: scheme.surfaceContainerLow,
+        shape: AppCards.shape(scheme),
+        child: MergeSemantics(
+          child: Padding(
+            padding: const EdgeInsetsDirectional.fromSTEB(12, 10, 16, 10),
+            child: Row(
+              children: <Widget>[
+                ExcludeSemantics(
+                  child: DeckGlyph(glyph: view.glyph, size: 36, muted: true),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Text(
+                        name,
+                        style: theme.textTheme.titleMedium!.copyWith(
+                          color: scheme.onSurfaceVariant,
+                        ),
+                      ),
+                      Text(l10n.setupAppKnown, style: muted),
+                      Text(l10n.setupAppLanguageNote, style: muted),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Icon(
+                  Icons.lock,
+                  color: scheme.onSurfaceVariant,
+                  semanticLabel: l10n.skillLockedState,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// One language known: what is said of it, and, open, its skill cards.
 class _KnownCard extends StatelessWidget {
   const _KnownCard({
     super.key,
@@ -128,17 +196,16 @@ class _KnownCard extends StatelessWidget {
     final code = view.code;
     final language = view.language;
     final open = setup.openCard == code;
-    final app = setup.appLanguageCode;
     final standing = setup.knownStanding(language);
     final shape = state.skillShape(language);
-    final locked = setup.lockedKeys(language);
+    final facts = SkillFacts.of(state, language, app: setup.appLanguageCode);
     final summary = levelsSummary(l10n, setup.shownKnown(language));
     final muted = theme.textTheme.bodySmall!.copyWith(
       color: scheme.onSurfaceVariant,
     );
 
     void move(SkillKey key, int stop) {
-      if (locked.contains(key)) return;
+      if (facts.locked.contains(key)) return;
       final next = standing.withLevel(key, stop, shape: shape);
       final moved = next.changedFrom(standing);
       if (moved.isEmpty) return;
@@ -207,15 +274,7 @@ class _KnownCard extends StatelessWidget {
                                     name,
                                     style: theme.textTheme.titleMedium,
                                   ),
-                                  if (!open)
-                                    Text(
-                                      summary.isNotEmpty
-                                          ? summary
-                                          : code == app
-                                          ? l10n.settingsAppLanguage
-                                          : '',
-                                      style: muted,
-                                    ),
+                                  if (!open) Text(summary, style: muted),
                                 ],
                               ),
                             ),
@@ -229,16 +288,15 @@ class _KnownCard extends StatelessWidget {
                     ),
                   ),
                 ),
-                if (code != app)
-                  IconButton(
-                    key: ValueKey<String>('setup-forget-$code'),
-                    tooltip: '${l10n.forgetRow}: $name',
-                    icon: const Icon(Icons.close),
-                    onPressed: () {
-                      state.haptics.tap();
-                      setup.removeKnown(code);
-                    },
-                  ),
+                IconButton(
+                  key: ValueKey<String>('setup-forget-$code'),
+                  tooltip: '${l10n.forgetRow}: $name',
+                  icon: const Icon(Icons.close),
+                  onPressed: () {
+                    state.haptics.tap();
+                    setup.removeKnown(code);
+                  },
+                ),
               ],
             ),
             if (open && setup.warnCard) StepWarning(l10n.setupNeedLevel(name)),
@@ -254,11 +312,10 @@ class _KnownCard extends StatelessWidget {
                       course: false,
                       language: view.nameIn(l10n),
                       notation: language.isNotation,
-                      inCard: true,
-                      locked: locked,
+                      facts: facts,
                       onSet: move,
                     ),
-                    if (code != app && setup.teaching.contains(code))
+                    if (setup.teaching.contains(code))
                       Padding(
                         padding: const EdgeInsetsDirectional.fromSTEB(
                           6,

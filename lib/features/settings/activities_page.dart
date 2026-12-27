@@ -24,9 +24,10 @@ import 'settings_section_page.dart';
 ///
 /// Written words; Heard words, with Play words automatically and pausing;
 /// Spoken words, with pausing, Speech rate and Voices, which hearing and
-/// speaking share; Reading. Seen words, grammar, matching pairs, choosing
-/// answers and phonemic contrasts have no switch: they are always asked, so
-/// a lesson always has questions, and a line says so.
+/// speaking share; Reading. Grammar, matching pairs, choosing answers and
+/// phonemic contrasts have no switch: they are always asked, so a lesson
+/// always has questions, and a line says so. Seen words have none either: a
+/// language's Read switch, on its cards, is where they are stopped.
 class ActivitiesPage extends StatelessWidget {
   const ActivitiesPage({super.key});
 

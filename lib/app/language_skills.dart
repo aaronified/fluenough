@@ -88,6 +88,24 @@ extension LanguageSkillsOnState on AppState {
         ..._appLetters(language, app ?? appLanguageCode),
       };
 
+  /// Whether [language]'s course has lessons in the letters of [script]: a
+  /// deck its path lists under `alphabet` is written in it. With no deck of
+  /// the language on the phone, what the index says of its own script. Null
+  /// where neither says.
+  bool? teachesLetters(SpokenLanguage language, String script) {
+    final code = language.code;
+    final decks = decksOf(code);
+    if (decks.isNotEmpty) {
+      return decks.any((e) => needsAlphabet(e) && e.language.script == script);
+    }
+    final listed = deckDownloads?.index?.languages
+        .where((l) => l.code == code)
+        .firstOrNull;
+    if (listed == null) return null;
+    if (!listed.scriptDecks) return false;
+    return listed.script == script ? true : null;
+  }
+
   /// The switches of [language] that stay on while its letters are not known,
   /// with the app in [app]: the Read of English where it is learnt from
   /// another language, as its cards have no reading for a learner without the

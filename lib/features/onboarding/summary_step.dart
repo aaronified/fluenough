@@ -22,6 +22,7 @@ import '../../ui/widgets/app_language_picker.dart';
 import '../../ui/widgets/deck_tile.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/header_card.dart';
+import '../../ui/widgets/snack.dart';
 import '../downloads/download_text.dart';
 import '../languages/course_pills.dart';
 import '../languages/explaining_sheets.dart';
@@ -590,33 +591,34 @@ class _CourseCard extends StatelessWidget {
       );
 }
 
-/// A course's sliders, held in the answers.
-class _Skills extends StatefulWidget {
+/// A course's skill cards, held in the answers.
+class _Skills extends StatelessWidget {
   const _Skills({required this.setup, required this.view});
 
   final SetupAnswers setup;
   final LanguageView view;
 
   @override
-  State<_Skills> createState() => _SkillsState();
-}
-
-class _SkillsState extends State<_Skills> {
-  bool _needOne = false;
-
-  @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
-    final setup = widget.setup;
-    final view = widget.view;
+    // "Turn on" changes Settings, not the answers.
+    return ListenableBuilder(
+      listenable: state.settings,
+      builder: (context, _) => _cards(context),
+    );
+  }
+
+  Widget _cards(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final state = AppScope.of(context);
     final language = view.language;
     final shape = state.skillShape(language);
     final standing = setup.courseStanding(language);
-    final locked = setup.lockedKeys(language);
+    final facts = SkillFacts.of(state, language, app: setup.appLanguageCode);
 
     void move(SkillKey key, int stop) {
-      if (locked.contains(key)) return;
+      if (facts.locked.contains(key)) return;
       final result = standing.moved(key, stop, shape: shape);
       final next = result.standing;
       final moved = next.changedFrom(standing);
@@ -635,22 +637,40 @@ class _SkillsState extends State<_Skills> {
         notation: language.isNotation,
       );
       // "Know it" left the only skill of lessons in them.
-      setState(() => _needOne = result.keptOn);
+      if (result.keptOn) showAppSnackBar(context, l10n.skillsKeptOn);
       setup.setCourseSkills(view.code, next);
+    }
+
+    void flip(SkillKey key) {
+      final result = standing.flipped(key, held: facts.held);
+      if (result.refused) {
+        state.haptics.error();
+        showAppSnackBar(context, l10n.skillsNeedOne);
+        return;
+      }
+      state.haptics.toggle(result.standing.practises(key));
+      setup.setCourseSkills(view.code, result.standing);
     }
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: 12,
       children: <Widget>[
-        if (_needOne) StepWarning(l10n.languagesSetOne),
+        Text(
+          l10n.skillsIntro,
+          style: theme.textTheme.bodyMedium!.copyWith(
+            color: theme.colorScheme.onSurfaceVariant,
+          ),
+        ),
         SkillSliders(
           standing: standing,
           shape: shape,
           course: true,
           language: view.nameIn(l10n),
           notation: language.isNotation,
-          locked: locked,
+          facts: facts,
           onSet: move,
+          onFlip: flip,
         ),
       ],
     );
