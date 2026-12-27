@@ -1,0 +1,138 @@
+schema: 1
+id: "en-hi-grammar-present-simple-sentences"
+kind: "layer"
+core: "en-grammar-present-simple-sentences"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सामान्य वर्तमान काल: वाक्य"
+description: "सोलह वाक्य सामान्य वर्तमान काल में, हर क्रिया के लिए एक। I के साथ क्रिया सादी रहती है, he, she, it के साथ -s लगता है। हर वाक्य के दो ग़लत शब्द और उनका कारण भी लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "en-4201":
+    native: "मैं स्कूल जाता हूँ।"
+    notes:
+      "n1": "I के साथ क्रिया सादी रहती है: go। he, she, it के साथ go में -es लगता है।"
+    confusables:
+      "c1": { why: "I के साथ goes नहीं आता, go आता है।" }
+      "c2": { why: "went बीते समय की क्रिया है, आदत के लिए नहीं।" }
+    bases: {"I": "मैं", "go": "जाना", "to": "की ओर", "school": "स्कूल"}
+  "en-4202":
+    native: "वह दुकान जाती है।"
+    notes:
+      "n1": "she के साथ क्रिया के अंत में -es लगता है: goes।"
+    confusables:
+      "c1": { why: "she के साथ सिर्फ़ go नहीं, goes आता है।" }
+      "c2": { why: "going के साथ is या are चाहिए, अकेले नहीं।" }
+    bases: {"She": "वह (महिला)", "goes": "जाती है", "to": "की ओर", "the": "वह (ख़ास चीज़)", "shop": "दुकान"}
+  "en-4203":
+    native: "हम चावल खाते हैं और चाय पीते हैं।"
+    notes:
+      "n1": "we के साथ eat और drink दोनों सादे रहते हैं, -s नहीं लगता।"
+    confusables:
+      "c1": { why: "we के साथ eats नहीं, eat आता है।" }
+      "c2": { why: "ate बीते समय की क्रिया है।" }
+    bases: {"We": "हम", "eat": "खाना", "rice": "चावल", "and": "और", "drink": "पीना", "tea": "चाय"}
+  "en-4204":
+    native: "वे रविवार को फ़ुटबॉल खेलते हैं।"
+    notes:
+      "n1": "they के साथ क्रिया सादी रहती है: play। on के बाद दिन आता है: on Sunday।"
+    confusables:
+      "c1": { why: "they के साथ plays नहीं, play आता है।" }
+      "c2": { why: "played बीते समय की क्रिया है।" }
+    bases: {"They": "वे", "play": "खेलना", "football": "फ़ुटबॉल", "on": "को (दिन पर)", "Sunday": "रविवार"}
+  "en-4205":
+    native: "वह रात में पढ़ता और लिखता है।"
+    notes:
+      "n1": "he के साथ दोनों क्रियाओं के अंत में -s लगता है: reads, writes।"
+    confusables:
+      "c1": { why: "he के साथ read नहीं, reads आता है।" }
+      "c2": { why: "writing के साथ is चाहिए, अकेले नहीं।" }
+    bases: {"He": "वह (पुरुष)", "reads": "पढ़ता है", "and": "और", "writes": "लिखता है", "at": "पर", "night": "रात"}
+  "en-4206":
+    native: "मेरी बहन अंग्रेज़ी बोलती है।"
+    notes:
+      "n1": "sister यानी she: क्रिया के अंत में -s लगता है, speaks।"
+    confusables:
+      "c1": { why: "sister एक व्यक्ति है, इसलिए speak नहीं, speaks आता है।" }
+      "c2": { why: "spoke बीते समय की क्रिया है।" }
+    bases: {"My": "मेरा", "sister": "बहन", "speaks": "बोलती है", "English": "अंग्रेज़ी"}
+  "en-4207":
+    native: "तुम अपना होमवर्क करते हो।"
+    notes:
+      "n1": "you के साथ do सादा रहता है। अपनी चीज़ के लिए your आता है।"
+    confusables:
+      "c1": { why: "you के साथ does नहीं, do आता है।" }
+      "c2": { why: "doing के साथ am, is या are लगता है।" }
+    bases: {"You": "आप", "do": "करना", "your": "आपका", "homework": "होमवर्क"}
+  "en-4208":
+    native: "बच्चा दोपहर के खाने के बाद सोता है।"
+    notes:
+      "n1": "the baby यानी it या he या she: क्रिया के अंत में -s लगता है।"
+    confusables:
+      "c1": { why: "the baby के साथ sleep नहीं, sleeps आता है।" }
+      "c2": { why: "slept बीते समय की क्रिया है।" }
+    bases: {"The": "वह (ख़ास चीज़)", "baby": "बच्चा", "sleeps": "सोता है", "after": "के बाद", "lunch": "दोपहर का खाना"}
+  "en-4209":
+    native: "हम एक बजे दोपहर का खाना खाते हैं।"
+    notes:
+      "n1": "have का मतलब यहाँ खाना खाना है। we के साथ have सादा रहता है।"
+    confusables:
+      "c1": { why: "we के साथ has नहीं, have आता है।" }
+      "c2": { why: "had बीते समय की क्रिया है।" }
+    bases: {"We": "हम", "have": "खाना", "lunch": "दोपहर का खाना", "at": "पर", "one": "एक"}
+  "en-4210":
+    native: "वे समुद्र देखते हैं।"
+    notes:
+      "n1": "they के साथ क्रिया सादी रहती है: see। the के बाद स्वर वाला शब्द आए तो the 'दी' बोला जाता है: the sea।"
+    confusables:
+      "c1": { why: "they के साथ sees नहीं, see आता है।" }
+      "c2": { why: "saw बीते समय की क्रिया है।" }
+    bases: {"They": "वे", "see": "देखना", "the": "वह (ख़ास चीज़)", "sea": "समुद्र"}
+  "en-4211":
+    native: "मुझे कुछ पानी चाहिए।"
+    notes:
+      "n1": "I के साथ want सादा रहता है। want के बाद सीधे चीज़ आती है।"
+    confusables:
+      "c1": { why: "I के साथ wants नहीं, want आता है।" }
+      "c2": { why: "wanted बीते समय की क्रिया है।" }
+    bases: {"I": "मैं", "want": "चाहना", "some": "कुछ", "water": "पानी"}
+  "en-4212":
+    native: "उसे संगीत पसंद है।"
+    notes:
+      "n1": "she के साथ क्रिया के अंत में -s लगता है: likes।"
+    confusables:
+      "c1": { why: "she के साथ like नहीं, likes आता है।" }
+      "c2": { why: "liked बीते समय की क्रिया है।" }
+    bases: {"She": "वह (महिला)", "likes": "पसंद करती है", "music": "संगीत"}
+  "en-4213":
+    native: "उसे जवाब पता है।"
+    notes:
+      "n1": "he के साथ know में -s लगता है: knows।"
+    confusables:
+      "c1": { why: "he के साथ know नहीं, knows आता है।" }
+      "c2": { why: "knew बीते समय की क्रिया है।" }
+    bases: {"He": "वह (पुरुष)", "knows": "जानता है", "the": "वह (ख़ास चीज़)", "answer": "जवाब"}
+  "en-4214":
+    native: "हम पार्क पैदल जाते हैं।"
+    notes:
+      "n1": "we के साथ walk सादा रहता है। to के बाद जगह आती है।"
+    confusables:
+      "c1": { why: "we के साथ walks नहीं, walk आता है।" }
+      "c2": { why: "walking के साथ are चाहिए, अकेले नहीं।" }
+    bases: {"We": "हम", "walk": "चलना", "to": "की ओर", "the": "वह (ख़ास चीज़)", "park": "पार्क"}
+  "en-4215":
+    native: "वे हर रोज़ दूध ख़रीदते हैं।"
+    notes:
+      "n1": "they के साथ buy सादा रहता है। every day हर रोज़ का मतलब है।"
+    confusables:
+      "c1": { why: "they के साथ buys नहीं, buy आता है।" }
+      "c2": { why: "bought बीते समय की क्रिया है।" }
+    bases: {"They": "वे", "buy": "ख़रीदना", "milk": "दूध", "every": "हर", "day": "दिन"}
+  "en-4216":
+    native: "मैं दिल्ली से आता हूँ।"
+    notes:
+      "n1": "I के साथ come सादा रहता है। from का मतलब से है।"
+    confusables:
+      "c1": { why: "I के साथ comes नहीं, come आता है।" }
+      "c2": { why: "came बीते समय की क्रिया है।" }
+    bases: {"I": "मैं", "come": "आना", "from": "से", "Delhi": "दिल्ली"}

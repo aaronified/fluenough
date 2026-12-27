@@ -1,0 +1,188 @@
+# Sixteen sentences in the simple present, one for each verb of the grammar
+# table. Each has two wrong words, with the reason in Hindi and Bengali.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary
+# entries; a sentence's is its words' joined.
+schema: 1
+id: "en-grammar-present-simple-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "en-4201"
+    target: "I go to school."
+    ipa: "aɪ ɡəʊ tə skuːl"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "go", base: "go" }, { word: "to", base: "to" }, { word: "school", base: "school" }]
+    confusables:
+      - { id: "c1", word: "goes", kind: "word" }
+      - { id: "c2", word: "went", kind: "word" }
+  - id: "en-4202"
+    target: "She goes to the shop."
+    ipa: "ʃiː ɡəʊz tə ðə ʃɒp"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "She", base: "she" }, { word: "goes", base: "go" }, { word: "to", base: "to" }, { word: "the", base: "the" }, { word: "shop", base: "shop" }]
+    confusables:
+      - { id: "c1", word: "go", kind: "word" }
+      - { id: "c2", word: "going", kind: "word" }
+  - id: "en-4203"
+    target: "We eat rice and drink tea."
+    ipa: "wiː iːt ɹaɪs ənd ˈdɹɪŋk tiː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "We", base: "we" }, { word: "eat", base: "eat" }, { word: "rice", base: "rice" }, { word: "and", base: "and" }, { word: "drink", base: "drink" }, { word: "tea", base: "tea" }]
+    confusables:
+      - { id: "c1", word: "eats", kind: "word" }
+      - { id: "c2", word: "ate", kind: "word" }
+  - id: "en-4204"
+    target: "They play football on Sunday."
+    ipa: "ðeɪ pleɪ ˈfʊtbɔːl ɒn ˈsʌndeɪ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "They", base: "they" }, { word: "play", base: "play" }, { word: "football", base: "football" }, { word: "on", base: "on" }, { word: "Sunday", base: "Sunday" }]
+    confusables:
+      - { id: "c1", word: "plays", kind: "word" }
+      - { id: "c2", word: "played", kind: "word" }
+  - id: "en-4205"
+    target: "He reads and writes at night."
+    ipa: "hiː ɹiːdz ənd ɹaɪts æt naɪt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "He", base: "he" }, { word: "reads", base: "read" }, { word: "and", base: "and" }, { word: "writes", base: "write" }, { word: "at", base: "at" }, { word: "night", base: "night" }]
+    confusables:
+      - { id: "c1", word: "read", kind: "word" }
+      - { id: "c2", word: "writing", kind: "word" }
+  - id: "en-4206"
+    target: "My sister speaks English."
+    ipa: "maɪ ˈsɪstə ˈspiːks ˈɪŋɡlɪʃ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "My", base: "my" }, { word: "sister", base: "sister" }, { word: "speaks", base: "speak" }, { word: "English", base: "English" }]
+    confusables:
+      - { id: "c1", word: "speak", kind: "word" }
+      - { id: "c2", word: "spoke", kind: "word" }
+  - id: "en-4207"
+    target: "You do your homework."
+    ipa: "juː duː jɔː ˈhəʊmˌwɜːk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "You", base: "you" }, { word: "do", base: "do" }, { word: "your", base: "you" }, { word: "homework", base: "homework" }]
+    confusables:
+      - { id: "c1", word: "does", kind: "word" }
+      - { id: "c2", word: "doing", kind: "word" }
+  - id: "en-4208"
+    target: "The baby sleeps after lunch."
+    ipa: "ðə ˈbeɪbi sliːps ˈɑːftə lʌntʃ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "The", base: "the" }, { word: "baby", base: "baby" }, { word: "sleeps", base: "sleep" }, { word: "after", base: "after" }, { word: "lunch", base: "lunch" }]
+    confusables:
+      - { id: "c1", word: "sleep", kind: "word" }
+      - { id: "c2", word: "slept", kind: "word" }
+  - id: "en-4209"
+    target: "We have lunch at one."
+    ipa: "wiː hæv lʌntʃ æt wʌn"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "We", base: "we" }, { word: "have", base: "have" }, { word: "lunch", base: "lunch" }, { word: "at", base: "at" }, { word: "one", base: "one" }]
+    confusables:
+      - { id: "c1", word: "has", kind: "word" }
+      - { id: "c2", word: "had", kind: "word" }
+  - id: "en-4210"
+    target: "They see the sea."
+    ipa: "ðeɪ siː ðə siː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "They", base: "they" }, { word: "see", base: "see" }, { word: "the", base: "the" }, { word: "sea", base: "sea" }]
+    confusables:
+      - { id: "c1", word: "sees", kind: "word" }
+      - { id: "c2", word: "saw", kind: "word" }
+  - id: "en-4211"
+    target: "I want some water."
+    ipa: "aɪ wɒnt sʌm ˈwɔːtə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "some", base: "some" }, { word: "water", base: "water" }]
+    confusables:
+      - { id: "c1", word: "wants", kind: "word" }
+      - { id: "c2", word: "wanted", kind: "word" }
+  - id: "en-4212"
+    target: "She likes music."
+    ipa: "ʃiː laɪks ˈmjuːzɪk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "She", base: "she" }, { word: "likes", base: "like" }, { word: "music", base: "music" }]
+    confusables:
+      - { id: "c1", word: "like", kind: "word" }
+      - { id: "c2", word: "liked", kind: "word" }
+  - id: "en-4213"
+    target: "He knows the answer."
+    ipa: "hiː nəʊz ði ˈɑːnsə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "He", base: "he" }, { word: "knows", base: "know" }, { word: "the", base: "the" }, { word: "answer", base: "answer" }]
+    confusables:
+      - { id: "c1", word: "know", kind: "word" }
+      - { id: "c2", word: "knew", kind: "word" }
+  - id: "en-4214"
+    target: "We walk to the park."
+    ipa: "wiː wɔːk tə ðə pɑːk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "We", base: "we" }, { word: "walk", base: "walk" }, { word: "to", base: "to" }, { word: "the", base: "the" }, { word: "park", base: "park" }]
+    confusables:
+      - { id: "c1", word: "walks", kind: "word" }
+      - { id: "c2", word: "walking", kind: "word" }
+  - id: "en-4215"
+    target: "They buy milk every day."
+    ipa: "ðeɪ baɪ mɪlk ˈɛvəɹi deɪ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "They", base: "they" }, { word: "buy", base: "buy" }, { word: "milk", base: "milk" }, { word: "every", base: "every" }, { word: "day", base: "day" }]
+    confusables:
+      - { id: "c1", word: "buys", kind: "word" }
+      - { id: "c2", word: "bought", kind: "word" }
+  - id: "en-4216"
+    target: "I come from Delhi."
+    ipa: "aɪ kʌm frɒm ˈdɛli"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "come", base: "come" }, { word: "from", base: "from" }, { word: "Delhi", base: "Delhi" }]
+    confusables:
+      - { id: "c1", word: "comes", kind: "word" }
+      - { id: "c2", word: "came", kind: "word" }
