@@ -1,0 +1,900 @@
+schema: 1
+id: "en-hi-adverbs"
+kind: "layer"
+core: "en-adverbs"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "क्रिया-विशेषण"
+description: "बहुत, भी, नहीं, फिर, अभी, आज, कल, हमेशा, कभी-कभी, कहीं और कैसे जैसे क्रिया-विशेषण। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0801":
+    native: "बहुत"
+    notes:
+      "n1": "उच्चारण: वेरी। very के बाद विशेषण आता है: very good। अंत का y 'ई' की तरह बोला जाता है।"
+    examples:
+      "Thank you very much.":
+        native: "बहुत धन्यवाद।"
+        bases:
+          "Thank": "धन्यवाद देना"
+          "you": "आप"
+          "very": "बहुत"
+          "much": "ज़्यादा"
+      "It is very good.":
+        native: "यह बहुत अच्छा है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "very": "बहुत"
+          "good": "अच्छा"
+  "en-0802":
+    native: "भी; बहुत ज़्यादा"
+    notes:
+      "n1": "उच्चारण: टू। too का उच्चारण two और to जैसा है। 'भी' के अर्थ में वाक्य के आख़िर में आता है: Me too।"
+    examples:
+      "Me too.":
+        native: "मैं भी।"
+        bases:
+          "Me": "मुझे"
+          "too": "भी"
+      "It is too much.":
+        native: "यह बहुत ज़्यादा है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "too": "भी"
+          "much": "ज़्यादा"
+  "en-0803":
+    native: "भी"
+    notes:
+      "n1": "उच्चारण: ऑल्सो। also क्रिया से पहले आता है: I also know। 'ऑ' ऊँची 'ओ' जैसी आवाज़ है।"
+    examples:
+      "I also know her.":
+        native: "मैं उसे भी जानता हूँ।"
+        bases:
+          "I": "मैं"
+          "also": "भी"
+          "know": "जानना"
+          "her": "उसे"
+      "We also want water.":
+        native: "हमें भी पानी चाहिए।"
+        bases:
+          "We": "हम"
+          "also": "भी"
+          "want": "चाहना"
+          "water": "पानी"
+  "en-0804":
+    native: "नहीं"
+    notes:
+      "n1": "उच्चारण: नॉट। not ज़्यादातर do, is, am या are के बाद आता है: I do not know। Don't इसी का छोटा रूप है।"
+    examples:
+      "I do not know.":
+        native: "मुझे नहीं पता।"
+        bases:
+          "I": "मैं"
+          "do": "(नकार का सहायक)"
+          "not": "नहीं"
+          "know": "जानना"
+      "It is not good.":
+        native: "यह अच्छा नहीं है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "not": "नहीं"
+          "good": "अच्छा"
+  "en-0805":
+    native: "फिर से"
+    notes:
+      "n1": "उच्चारण: अगेन। again का पहला 'a' हल्का 'अ' है; ज़ोर दूसरे अक्षर 'गेन' पर है।"
+    examples:
+      "Say it again.":
+        native: "इसे फिर से कहिए।"
+        bases:
+          "Say": "कहना"
+          "it": "यह"
+          "again": "फिर से"
+      "See you again.":
+        native: "फिर मिलेंगे।"
+        bases:
+          "See": "देखना"
+          "you": "आप"
+          "again": "फिर से"
+  "en-0806":
+    native: "अभी"
+    notes:
+      "n1": "उच्चारण: नाउ। now में 'au' की आवाज़ 'आउ' जैसी है। अभी के लिए now, आज के लिए today।"
+    examples:
+      "Come now.":
+        native: "अभी आइए।"
+        bases:
+          "Come": "आना"
+          "now": "अभी"
+      "I am here now.":
+        native: "मैं अभी यहाँ हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "here": "यहाँ"
+          "now": "अभी"
+  "en-0807":
+    native: "आज"
+    notes:
+      "n1": "उच्चारण: टुडे। today एक शब्द है, to day नहीं। ज़ोर 'डे' पर है और पहला अक्षर हल्का है।"
+    examples:
+      "Come today.":
+        native: "आज आइए।"
+        bases:
+          "Come": "आना"
+          "today": "आज"
+      "It is good today.":
+        native: "आज अच्छा है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "good": "अच्छा"
+          "today": "आज"
+  "en-0808":
+    native: "कल (आने वाला)"
+    notes:
+      "n1": "उच्चारण: टुमॉरो। tomorrow आने वाला कल है; बीता कल yesterday है। शब्द के आख़िर का -row 'रो' बोला जाता है।"
+    examples:
+      "See you tomorrow.":
+        native: "कल मिलते हैं।"
+        bases:
+          "See": "देखना"
+          "you": "आप"
+          "tomorrow": "कल (आने वाला)"
+      "Come tomorrow.":
+        native: "कल आइए।"
+        bases:
+          "Come": "आना"
+          "tomorrow": "कल (आने वाला)"
+  "en-0809":
+    native: "कल (बीता)"
+    notes:
+      "n1": "उच्चारण: येस्टरडे। yesterday का ज़ोर पहले अक्षर पर है: YES-ter-day। यह आज से एक दिन पहले का दिन है।"
+    examples:
+      "I was here yesterday.":
+        native: "मैं कल यहाँ था।"
+        bases:
+          "I": "मैं"
+          "was": "था"
+          "here": "यहाँ"
+          "yesterday": "कल (बीता)"
+      "Yesterday was good.":
+        native: "कल अच्छा था।"
+        bases:
+          "Yesterday": "कल (बीता)"
+          "was": "था"
+          "good": "अच्छा"
+  "en-0810":
+    native: "हमेशा"
+    notes:
+      "n1": "उच्चारण: ऑलवेज़। always क्रिया से पहले आता है: I always eat। आख़िरी s की आवाज़ 'ज़' जैसी है।"
+    examples:
+      "I always eat here.":
+        native: "मैं हमेशा यहाँ खाता हूँ।"
+        bases:
+          "I": "मैं"
+          "always": "हमेशा"
+          "eat": "खाना"
+          "here": "यहाँ"
+      "You are always fine.":
+        native: "आप हमेशा ठीक हैं।"
+        bases:
+          "You": "आप"
+          "are": "हैं"
+          "always": "हमेशा"
+          "fine": "ठीक"
+  "en-0811":
+    native: "अक्सर"
+    notes:
+      "n1": "उच्चारण: ऑफ़न। often में t आम तौर पर नहीं बोला जाता: 'ऑफ़न'। क्रिया से पहले आता है।"
+    examples:
+      "I often walk.":
+        native: "मैं अक्सर चलता हूँ।"
+        bases:
+          "I": "मैं"
+          "often": "अक्सर"
+          "walk": "चलना"
+      "We often meet here.":
+        native: "हम अक्सर यहाँ मिलते हैं।"
+        bases:
+          "We": "हम"
+          "often": "अक्सर"
+          "meet": "मिलना"
+          "here": "यहाँ"
+  "en-0812":
+    native: "कभी-कभी"
+    notes:
+      "n1": "उच्चारण: सम्टाइम्ज़। sometimes (कभी-कभी) और sometime (किसी समय) अलग शब्द हैं; sometimes में s है।"
+    examples:
+      "Sometimes I sleep here.":
+        native: "कभी-कभी मैं यहाँ सोता हूँ।"
+        bases:
+          "Sometimes": "कभी-कभी"
+          "I": "मैं"
+          "sleep": "सोना"
+          "here": "यहाँ"
+      "Sometimes she is busy.":
+        native: "कभी-कभी वह व्यस्त होती है।"
+        bases:
+          "Sometimes": "कभी-कभी"
+          "she": "वह (महिला)"
+          "is": "है"
+          "busy": "व्यस्त"
+  "en-0813":
+    native: "कभी नहीं"
+    notes:
+      "n1": "उच्चारण: नेवर। never ख़ुद में नकार है: I never go (मैं कभी नहीं जाता)। इसके साथ not नहीं लगता।"
+    examples:
+      "I never drink tea.":
+        native: "मैं कभी चाय नहीं पीता।"
+        bases:
+          "I": "मैं"
+          "never": "कभी नहीं"
+          "drink": "पीना"
+          "tea": "चाय"
+      "She never sleeps late.":
+        native: "वह कभी देर से नहीं सोती।"
+        bases:
+          "She": "वह (महिला)"
+          "never": "कभी नहीं"
+          "sleeps": "सोती है"
+          "late": "देर से"
+  "en-0814":
+    native: "आम तौर पर"
+    notes:
+      "n1": "उच्चारण: यूज़ुअली। usually क्रिया से पहले आता है: I usually walk। बीच की आवाज़ 'ज़' जैसी है, 'ज' नहीं।"
+    examples:
+      "I usually sleep early.":
+        native: "मैं आम तौर पर जल्दी सोता हूँ।"
+        bases:
+          "I": "मैं"
+          "usually": "आम तौर पर"
+          "sleep": "सोना"
+          "early": "जल्दी"
+      "She usually reads here.":
+        native: "वह आम तौर पर यहाँ पढ़ती है।"
+        bases:
+          "She": "वह (महिला)"
+          "usually": "आम तौर पर"
+          "reads": "पढ़ती है"
+          "here": "यहाँ"
+  "en-0815":
+    native: "जल्दी ही"
+    notes:
+      "n1": "उच्चारण: सून। soon में oo लंबी 'ऊ' है; sun (सूरज) में छोटी 'अ' जैसी आवाज़ है।"
+    examples:
+      "See you soon.":
+        native: "जल्दी मिलते हैं।"
+        bases:
+          "See": "देखना"
+          "you": "आप"
+          "soon": "जल्दी ही"
+      "Come soon.":
+        native: "जल्दी आइए।"
+        bases:
+          "Come": "आना"
+          "soon": "जल्दी ही"
+  "en-0816":
+    native: "बाद में"
+    notes:
+      "n1": "उच्चारण: लेटर। later का आख़िरी -er 'अर' जैसा है। late (देर से) और later (बाद में) अलग शब्द हैं।"
+    examples:
+      "See you later.":
+        native: "बाद में मिलते हैं।"
+        bases:
+          "See": "देखना"
+          "you": "आप"
+          "later": "बाद में"
+      "I eat later.":
+        native: "मैं बाद में खाता हूँ।"
+        bases:
+          "I": "मैं"
+          "eat": "खाना"
+          "later": "बाद में"
+  "en-0817":
+    native: "जल्दी"
+    notes:
+      "n1": "उच्चारण: अर्ली। early में 'अर्' की लंबी आवाज़ है। early का उलटा late है।"
+    examples:
+      "I wake up early.":
+        native: "मैं सुबह जल्दी उठता हूँ।"
+        bases:
+          "I": "मैं"
+          "wake": "जागना"
+          "up": "ऊपर"
+          "early": "जल्दी"
+      "Come early, please.":
+        native: "कृपया जल्दी आइए।"
+        bases:
+          "Come": "आना"
+          "early": "जल्दी"
+          "please": "कृपया"
+  "en-0818":
+    native: "देर से"
+    notes:
+      "n1": "उच्चारण: लेट। late का मतलब 'देर से' है; later (बाद में) और early (जल्दी) से अलग।"
+    examples:
+      "I come late today.":
+        native: "मैं आज देर से आता हूँ।"
+        bases:
+          "I": "मैं"
+          "come": "आना"
+          "late": "देर से"
+          "today": "आज"
+      "He is late.":
+        native: "वह देर से आया है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "late": "देर से"
+  "en-0819":
+    native: "पहले ही"
+    notes:
+      "n1": "उच्चारण: ऑलरेडी। already का मतलब 'पहले ही' है। वाक्य में have के बाद आता है: I have already eaten।"
+    examples:
+      "I have already eaten.":
+        native: "मैं पहले ही खा चुका हूँ।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "already": "पहले ही"
+          "eaten": "खाया"
+      "It is already late.":
+        native: "देर हो चुकी है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "already": "पहले ही"
+          "late": "देर से"
+  "en-0820":
+    native: "अभी भी"
+    notes:
+      "n1": "उच्चारण: स्टिल। still का मतलब 'अब भी, वैसा ही'। क्रिया से पहले आता है: I still live here।"
+    examples:
+      "I am still here.":
+        native: "मैं अभी भी यहाँ हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "still": "अभी भी"
+          "here": "यहाँ"
+      "She is still here.":
+        native: "वह अभी भी यहाँ है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "still": "अभी भी"
+          "here": "यहाँ"
+  "en-0821":
+    native: "अभी तक"
+    notes:
+      "n1": "उच्चारण: येट। yet नकार या सवाल में आता है, अक्सर वाक्य के आख़िर में: not yet (अभी नहीं)।"
+    examples:
+      "Not yet.":
+        native: "अभी नहीं।"
+        bases:
+          "Not": "नहीं"
+          "yet": "अभी तक"
+      "Have you eaten yet?":
+        native: "क्या आपने अभी तक खाया?"
+        bases:
+          "Have": "(के पास) होना"
+          "you": "आप"
+          "eaten": "खाया"
+          "yet": "अभी तक"
+  "en-0822":
+    native: "अभी-अभी; सिर्फ़"
+    notes:
+      "n1": "उच्चारण: जस्ट। just के दो अर्थ हैं: अभी-अभी (I just ate) और सिर्फ़ (just water)। 'अ' की आवाज़ है।"
+    examples:
+      "I just ate.":
+        native: "मैंने अभी-अभी खाया।"
+        bases:
+          "I": "मैं"
+          "just": "बस"
+          "ate": "खाया"
+      "Just water, please.":
+        native: "बस पानी, कृपया।"
+        bases:
+          "Just": "बस"
+          "water": "पानी"
+          "please": "कृपया"
+  "en-0823":
+    native: "सिर्फ़"
+    notes:
+      "n1": "उच्चारण: ओनली। only का पहला अक्षर लंबा 'ओ' है। only उस शब्द से पहले आता है जिसे वह सीमित करता है: only one।"
+    examples:
+      "Only one, please.":
+        native: "सिर्फ़ एक, कृपया।"
+        bases:
+          "Only": "सिर्फ़"
+          "one": "एक"
+          "please": "कृपया"
+      "I only know you.":
+        native: "मैं सिर्फ़ आपको जानता हूँ।"
+        bases:
+          "I": "मैं"
+          "only": "सिर्फ़"
+          "know": "जानना"
+          "you": "आप"
+  "en-0824":
+    native: "सच में; बहुत"
+    notes:
+      "n1": "उच्चारण: रियली। really का मतलब 'सच में' या 'बहुत' है। Really? से हैरानी जताई जाती है।"
+    examples:
+      "Really?":
+        native: "सच में?"
+        bases:
+          "Really": "सच में"
+      "It is really good.":
+        native: "यह सच में बहुत अच्छा है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "really": "सच में"
+          "good": "अच्छा"
+  "en-0825":
+    native: "काफ़ी"
+    notes:
+      "n1": "उच्चारण: क्वाइट। quite (काफ़ी) और quit (छोड़ना) अलग शब्द हैं। quite का मतलब 'काफ़ी हद तक' है।"
+    examples:
+      "It is quite good.":
+        native: "यह काफ़ी अच्छा है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "quite": "काफ़ी"
+          "good": "अच्छा"
+      "I am quite fine.":
+        native: "मैं काफ़ी ठीक हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "quite": "काफ़ी"
+          "fine": "ठीक"
+  "en-0826":
+    native: "लगभग"
+    notes:
+      "n1": "उच्चारण: ऑलमोस्ट। almost का मतलब 'लगभग', पूरा नहीं: almost done = लगभग हो गया।"
+    examples:
+      "It is almost one.":
+        native: "एक बजने वाला है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "almost": "लगभग"
+          "one": "एक"
+      "I almost forgot.":
+        native: "मैं लगभग भूल गया था।"
+        bases:
+          "I": "मैं"
+          "almost": "लगभग"
+          "forgot": "भूल गया"
+  "en-0827":
+    native: "एक साथ"
+    notes:
+      "n1": "उच्चारण: टुगेदर। together में ज़ोर 'गे' पर है; आख़िर का -er 'अर' जैसा है।"
+    examples:
+      "We eat together.":
+        native: "हम साथ में खाते हैं।"
+        bases:
+          "We": "हम"
+          "eat": "खाना"
+          "together": "एक साथ"
+      "They sleep together.":
+        native: "वे साथ सोते हैं।"
+        bases:
+          "They": "वे"
+          "sleep": "सोना"
+          "together": "एक साथ"
+  "en-0828":
+    native: "अकेले"
+    notes:
+      "n1": "उच्चारण: अलोन। alone का मतलब 'अकेले' है। lonely (अकेलापन महसूस होना) अलग शब्द है।"
+    examples:
+      "I live alone.":
+        native: "मैं अकेला रहता हूँ।"
+        bases:
+          "I": "मैं"
+          "live": "रहना"
+          "alone": "अकेले"
+      "Leave me alone.":
+        native: "मुझे अकेला छोड़ दीजिए।"
+        bases:
+          "Leave": "छोड़ना"
+          "me": "मुझे"
+          "alone": "अकेले"
+  "en-0829":
+    native: "जल्दी से"
+    notes:
+      "n1": "उच्चारण: क्विकली। quickly का आख़िरी -ly 'ली' बोला जाता है। quick विशेषण है, quickly क्रिया-विशेषण।"
+    examples:
+      "Come quickly.":
+        native: "जल्दी से आइए।"
+        bases:
+          "Come": "आना"
+          "quickly": "जल्दी से"
+      "I eat quickly.":
+        native: "मैं जल्दी से खाता हूँ।"
+        bases:
+          "I": "मैं"
+          "eat": "खाना"
+          "quickly": "जल्दी से"
+  "en-0830":
+    native: "धीरे"
+    notes:
+      "n1": "उच्चारण: स्लोली। slowly का मतलब 'धीरे' है; slow (धीमा) विशेषण है और slowly क्रिया-विशेषण।"
+    examples:
+      "Please speak slowly.":
+        native: "कृपया धीरे बोलिए।"
+        bases:
+          "Please": "कृपया"
+          "speak": "बोलना"
+          "slowly": "धीरे"
+      "I walk slowly.":
+        native: "मैं धीरे चलता हूँ।"
+        bases:
+          "I": "मैं"
+          "walk": "चलना"
+          "slowly": "धीरे"
+  "en-0831":
+    native: "अच्छी तरह"
+    notes:
+      "n1": "उच्चारण: वेल। well का मतलब 'अच्छी तरह' है। अच्छा (विशेषण) good है। w की आवाज़ 'व' है।"
+    examples:
+      "She cooks well.":
+        native: "वह अच्छा खाना बनाती है।"
+        bases:
+          "She": "वह (महिला)"
+          "cooks": "खाना बनाती है"
+          "well": "अच्छी तरह"
+      "You speak well.":
+        native: "आप अच्छा बोलते हैं।"
+        bases:
+          "You": "आप"
+          "speak": "बोलना"
+          "well": "अच्छी तरह"
+  "en-0832":
+    native: "बुरी तरह"
+    notes:
+      "n1": "उच्चारण: बैडली। badly का मतलब 'बुरी तरह' है। bad (बुरा) विशेषण है, badly क्रिया-विशेषण।"
+    examples:
+      "He eats badly.":
+        native: "वह बुरी तरह खाता है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "eats": "खाता है"
+          "badly": "बुरी तरह"
+      "I sleep badly.":
+        native: "मैं ठीक से नहीं सोता।"
+        bases:
+          "I": "मैं"
+          "sleep": "सोना"
+          "badly": "बुरी तरह"
+  "en-0833":
+    native: "आसानी से"
+    notes:
+      "n1": "उच्चारण: ईज़ीली। easily में 'ई' की लंबी आवाज़ है। easy (आसान) विशेषण है, easily क्रिया-विशेषण।"
+    examples:
+      "You can do it easily.":
+        native: "आप इसे आसानी से कर सकते हैं।"
+        bases:
+          "You": "आप"
+          "can": "सकना"
+          "do": "(नकार का सहायक)"
+          "it": "यह"
+          "easily": "आसानी से"
+      "I learn easily.":
+        native: "मैं आसानी से सीखता हूँ।"
+        bases:
+          "I": "मैं"
+          "learn": "सीखना"
+          "easily": "आसानी से"
+  "en-0834":
+    native: "ध्यान से"
+    notes:
+      "n1": "उच्चारण: केयरफ़ुली। carefully में care (ध्यान) है: careful सावधान, carefully सावधानी से।"
+    examples:
+      "Walk carefully.":
+        native: "ध्यान से चलिए।"
+        bases:
+          "Walk": "चलना"
+          "carefully": "ध्यान से"
+      "Read it carefully.":
+        native: "इसे ध्यान से पढ़िए।"
+        bases:
+          "Read": "पढ़ना"
+          "it": "यह"
+          "carefully": "ध्यान से"
+  "en-0835":
+    native: "अचानक"
+    notes:
+      "n1": "उच्चारण: सडनली। suddenly का मतलब 'अचानक' है। वाक्य की शुरुआत में भी आता है: Suddenly, he stops।"
+    examples:
+      "Suddenly, he stops.":
+        native: "अचानक वह रुक गया।"
+        bases:
+          "Suddenly": "अचानक"
+          "he": "वह (पुरुष)"
+          "stops": "रुकता है"
+      "It is suddenly hot.":
+        native: "अचानक गर्मी हो गई।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "suddenly": "अचानक"
+          "hot": "गर्म"
+  "en-0836":
+    native: "तब; फिर"
+    notes:
+      "n1": "उच्चारण: देन। then का मतलब 'तब' या 'फिर' है। than (से, की तुलना में) से अलग शब्द है।"
+    examples:
+      "I came, then I ate.":
+        native: "मैं आया, फिर मैंने खाया।"
+        bases:
+          "I": "मैं"
+          "came": "आया"
+          "then": "तब; फिर"
+          "ate": "खाया"
+      "Then what?":
+        native: "तो फिर क्या?"
+        bases:
+          "Then": "तब; फिर"
+          "what": "क्या"
+  "en-0837":
+    native: "अंदर"
+    notes:
+      "n1": "उच्चारण: इनसाइड। inside = in + side: अंदर का हिस्सा। outside (बाहर) इसका उलटा है।"
+    examples:
+      "Come inside.":
+        native: "अंदर आइए।"
+        bases:
+          "Come": "आना"
+          "inside": "अंदर"
+      "The water is inside.":
+        native: "पानी अंदर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "water": "पानी"
+          "is": "है"
+          "inside": "अंदर"
+  "en-0838":
+    native: "बाहर"
+    notes:
+      "n1": "उच्चारण: आउटसाइड। outside = out + side: बाहर का हिस्सा। inside (अंदर) का उलटा है।"
+    examples:
+      "Wait outside.":
+        native: "बाहर इंतज़ार कीजिए।"
+        bases:
+          "Wait": "इंतज़ार करना"
+          "outside": "बाहर"
+      "It is cold outside.":
+        native: "बाहर ठंड है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "cold": "ठंडा"
+          "outside": "बाहर"
+  "en-0839":
+    native: "ऊपर"
+    notes:
+      "n1": "उच्चारण: अप। up का मतलब 'ऊपर' है। क्रिया के साथ भी आता है: get up (उठना)।"
+    examples:
+      "Stand up, please.":
+        native: "कृपया खड़े हो जाइए।"
+        bases:
+          "Stand": "खड़ा होना"
+          "up": "ऊपर"
+          "please": "कृपया"
+      "Come up here.":
+        native: "यहाँ ऊपर आइए।"
+        bases:
+          "Come": "आना"
+          "up": "ऊपर"
+          "here": "यहाँ"
+  "en-0840":
+    native: "नीचे"
+    notes:
+      "n1": "उच्चारण: डाउन। down का मतलब 'नीचे' है; up का उलटा। 'ow' की आवाज़ 'आउ' जैसी है।"
+    examples:
+      "Sit down, please.":
+        native: "कृपया बैठिए।"
+        bases:
+          "Sit": "बैठना"
+          "down": "नीचे"
+          "please": "कृपया"
+      "Come down here.":
+        native: "यहाँ नीचे आइए।"
+        bases:
+          "Come": "आना"
+          "down": "नीचे"
+          "here": "यहाँ"
+  "en-0841":
+    native: "दूर"
+    notes:
+      "n1": "उच्चारण: अवे। away का मतलब 'दूर' या 'कहीं और' है: Go away (चले जाओ)।"
+    examples:
+      "Go away!":
+        native: "चले जाओ!"
+        bases:
+          "Go": "जाना"
+          "away": "दूर"
+      "He is away today.":
+        native: "वह आज बाहर है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "away": "दूर"
+          "today": "आज"
+  "en-0842":
+    native: "वापस"
+    notes:
+      "n1": "उच्चारण: बैक। back का मतलब 'वापस' है। come back (लौटना) में भी आता है।"
+    examples:
+      "Come back soon.":
+        native: "जल्दी वापस आइए।"
+        bases:
+          "Come": "आना"
+          "back": "वापस"
+          "soon": "जल्दी ही"
+      "I am back.":
+        native: "मैं वापस आ गया।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "back": "वापस"
+  "en-0843":
+    native: "हर जगह"
+    notes:
+      "n1": "उच्चारण: एवरीवेयर। everywhere = every + where: हर जगह। every (हर) और where (कहाँ) से बना है।"
+    examples:
+      "I look everywhere.":
+        native: "मैं हर जगह देखता हूँ।"
+        bases:
+          "I": "मैं"
+          "look": "देखना"
+          "everywhere": "हर जगह"
+      "It is everywhere.":
+        native: "यह हर जगह है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "everywhere": "हर जगह"
+  "en-0844":
+    native: "कहीं"
+    notes:
+      "n1": "उच्चारण: सम्वेयर। somewhere = some + where: कहीं। nowhere (कहीं नहीं) और anywhere (कहीं भी) इसी तरह बने हैं।"
+    examples:
+      "My book is somewhere.":
+        native: "मेरी किताब कहीं है।"
+        bases:
+          "My": "मेरा"
+          "book": "किताब"
+          "is": "है"
+          "somewhere": "कहीं"
+      "I want to go somewhere.":
+        native: "मैं कहीं जाना चाहता हूँ।"
+        bases:
+          "I": "मैं"
+          "want": "चाहना"
+          "to": "(क्रिया से पहले) -ना"
+          "go": "जाना"
+          "somewhere": "कहीं"
+  "en-0845":
+    native: "कहीं नहीं"
+    notes:
+      "n1": "उच्चारण: नोवेयर। nowhere के साथ not नहीं लगता: The key is nowhere (चाबी कहीं नहीं है)।"
+    examples:
+      "There is nowhere to sit.":
+        native: "बैठने की कोई जगह नहीं है।"
+        bases:
+          "There": "वहाँ"
+          "is": "है"
+          "nowhere": "कहीं नहीं"
+          "to": "(क्रिया से पहले) -ना"
+          "sit": "बैठना"
+      "The key is nowhere.":
+        native: "चाबी कहीं नहीं है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "key": "चाबी"
+          "is": "है"
+          "nowhere": "कहीं नहीं"
+  "en-0846":
+    native: "कहीं भी"
+    notes:
+      "n1": "उच्चारण: एनीवेयर। anywhere = any + where: कहीं भी। प्रश्न और नकार में भी आता है।"
+    examples:
+      "You can sit anywhere.":
+        native: "आप कहीं भी बैठ सकते हैं।"
+        bases:
+          "You": "आप"
+          "can": "सकना"
+          "sit": "बैठना"
+          "anywhere": "कहीं भी"
+      "Is it here or anywhere?":
+        native: "यह यहाँ है या कहीं और?"
+        bases:
+          "Is": "है"
+          "it": "यह"
+          "here": "यहाँ"
+          "or": "या"
+          "anywhere": "कहीं भी"
+  "en-0847":
+    native: "ठीक-ठीक; बिल्कुल"
+    notes:
+      "n1": "उच्चारण: इग्ज़ैक्टली। exactly में x की आवाज़ 'ग्ज़' जैसी है। Exactly! का मतलब 'बिल्कुल सही' है।"
+    examples:
+      "Exactly, that is it.":
+        native: "बिल्कुल, वही है।"
+        bases:
+          "Exactly": "ठीक-ठीक"
+          "that": "वह"
+          "is": "है"
+          "it": "यह"
+      "That is exactly right.":
+        native: "यह बिल्कुल ठीक है।"
+        bases:
+          "That": "वह"
+          "is": "है"
+          "exactly": "ठीक-ठीक"
+          "right": "सही"
+  "en-0848":
+    native: "ज़रूर"
+    notes:
+      "n1": "उच्चारण: सर्टेनली। certainly में 'सर' जैसी आवाज़ है। Certainly! का मतलब 'ज़रूर' है।"
+    examples:
+      "Certainly, sir.":
+        native: "ज़रूर, जी।"
+        bases:
+          "Certainly": "ज़रूर"
+          "sir": "जी / महोदय"
+      "Certainly, I will come.":
+        native: "ज़रूर, मैं आऊँगा।"
+        bases:
+          "Certainly": "ज़रूर"
+          "I": "मैं"
+          "will": "(भविष्य का शब्द)"
+          "come": "आना"
+  "en-0849":
+    native: "आख़िरकार"
+    notes:
+      "n1": "उच्चारण: फ़ाइनली। finally का मतलब 'आख़िरकार' है। क्रम में 'अंत में' भी: first, then, finally।"
+    examples:
+      "Finally, we are here.":
+        native: "आख़िरकार हम यहाँ हैं।"
+        bases:
+          "Finally": "आख़िरकार"
+          "we": "हम"
+          "are": "हैं"
+          "here": "यहाँ"
+      "Finally, it is done.":
+        native: "आख़िर में यह हो गया।"
+        bases:
+          "Finally": "आख़िरकार"
+          "it": "यह"
+          "is": "है"
+          "done": "हो गया"
+  "en-0850":
+    native: "उसकी जगह"
+    notes:
+      "n1": "उच्चारण: इंस्टेड। instead का मतलब 'उसकी जगह' है। instead of (के बजाय) में of के साथ आता है।"
+    examples:
+      "Have tea instead.":
+        native: "उसकी जगह चाय लीजिए।"
+        bases:
+          "Have": "(के पास) होना"
+          "tea": "चाय"
+          "instead": "उसकी जगह"
+      "I want tea instead of coffee.":
+        native: "मैं कॉफ़ी की जगह चाय चाहता हूँ।"
+        bases:
+          "I": "मैं"
+          "want": "चाहना"
+          "tea": "चाय"
+          "instead": "उसकी जगह"
+          "of": "का"
+          "coffee": "कॉफ़ी"
