@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en" data-th="dark" data-tx="1" data-col="phone" data-mk="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skills: how well you know it, and whether you practise it</title>
+<link rel="icon" href="data:,">
+<style>*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+/* page */
+:root{--page:#e9ece8;--ink:#171d19;--pc:#fff;--pa:#296a48;--pon:#fff}
+html[data-th=dark]{--page:#050706;--ink:#dfe4dd;--pc:#171d19;--pa:#92d5ab;--pon:#003920;color-scheme:dark}
+html,body{height:100%}
+body{background:var(--page);color:var(--ink);font-family:Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Bengali","Noto Naskh Arabic",system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden;height:100dvh}
+button,select{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--pa);outline-offset:2px}
+.top{display:flex;gap:4px;padding:6px 8px;width:100%;max-width:1232px;margin:0 auto}
+.tabs{display:flex;gap:4px;flex:1;min-width:0}
+.tab{flex:1;min-width:0;min-height:44px;border-radius:12px;background:var(--pc);font-size:13px;font-weight:600;padding:2px 4px;line-height:1.2}
+.tab[aria-selected=true]{background:var(--pa);color:var(--pon)}
+.gear{width:44px;flex:none;border-radius:12px;background:var(--pc);display:grid;place-items:center}
+.opts{display:none;flex-wrap:wrap;gap:8px 16px;padding:4px 12px 10px;max-height:45dvh;overflow-y:auto;justify-content:center}
+.opts.on{display:flex}
+.opts>div{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px}
+.opts b{font-weight:600}
+.seg{display:inline-flex;background:var(--pc);border-radius:10px;overflow:hidden;flex-wrap:wrap}
+.seg button{padding:0 12px;min-height:44px;font-size:13px}
+.seg button[aria-pressed=true]{background:var(--pa);color:var(--pon)}
+.seg button:disabled{opacity:.4;cursor:default}
+.jump{display:flex;gap:6px;width:100%;max-width:400px;margin:0 auto;padding:0 8px 6px}
+.jump button{flex:0 0 44px;min-height:44px;border-radius:10px;background:var(--pc);font-size:22px;font-weight:600}
+.jump select{flex:1;min-width:0;min-height:44px;border:0;border-radius:10px;background:var(--pc);color:var(--ink);padding:0 8px;font-size:13px}
+.pager{flex:1;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.pager::-webkit-scrollbar{display:none}
+.panel{flex:0 0 min(100vw,408px);min-width:0;scroll-snap-align:center;scroll-snap-stop:always;display:flex;justify-content:center;align-items:flex-start;min-height:0;padding:0 0 8px}
+@media(min-width:1240px){.pager{justify-content:center;gap:8px}}
+.fit{position:relative;flex:none}
+/* phone: the app's colour scheme (M3 tonal spot). "Your phone": wallpaper seed
+   #6E7F00 with pure black, read off the owner's screenshot. "Forest": the
+   default seed #3F6C51. Level colours are ModeColors (lib/ui/theme.dart). */
+.ph{--t:1;--mkc:#c2185b;
+ --p:#596420;--onP:#fff;--sec:#e2e5c2;--onSec:#45492f;--E:#ba1a1a;--onE:#fff;
+ --s:#fbfaed;--onS:#1b1c15;--onSv:#46483b;--sLow:#f6f4e7;--sC:#f0eee2;--sHigh:#eae9dc;--sHighest:#e4e3d6;--ol:#77786a;--olv:#c7c7b7;
+ --new:#FFE27A;--onNew:#3A2F00;--lit:#E2EC7A;--onLit:#2C3200;--get:#BCE08A;--onGet:#173000;--knw:#86D28F;--onKnw:#00320E;
+ --inv:#30312a;--onInv:#f3f1e4;
+ width:384px;height:820px;position:absolute;left:0;top:0;transform-origin:0 0;border-radius:32px;overflow:hidden;display:flex;flex-direction:column;background:var(--s);color:var(--onS);font-size:calc(14px*var(--t));line-height:1.43}
+html[data-th=dark] .ph{--mkc:#ff80ab;--p:#c1ce7d;--onP:#2c3400;--sec:#45492f;--onSec:#e2e5c2;--E:#ffb4ab;--onE:#690005;
+ --s:#000;--onS:#e4e3d6;--onSv:#c7c7b7;--sLow:#1b1c15;--sC:#1f2018;--sHigh:#2a2b22;--sHighest:#35352d;--ol:#919283;--olv:#46483b;
+ --new:#E6C84C;--onNew:#221B00;--lit:#C3D15C;--onLit:#1F2400;--get:#94C766;--onGet:#0F2400;--knw:#5DBB6C;--onKnw:#00210A;
+ --inv:#e4e3d6;--onInv:#30312a}
+html[data-col=forest] .ph{--p:#296a48;--onP:#fff;--sec:#d1e8d6;--onSec:#374b3e;
+ --s:#f6fbf4;--onS:#171d19;--onSv:#404942;--sLow:#f0f5ee;--sC:#eaefe8;--sHigh:#e4eae3;--sHighest:#dfe4dd;--ol:#717972;--olv:#c0c9c0;
+ --inv:#2c322d;--onInv:#edf2eb}
+html[data-col=forest][data-th=dark] .ph{--p:#92d5ab;--onP:#003920;--sec:#374b3e;--onSec:#d1e8d6;
+ --s:#0f1511;--onS:#dfe4dd;--onSv:#c0c9c0;--sLow:#171d19;--sC:#1b211d;--sHigh:#262b27;--sHighest:#313632;--ol:#8a938b;--olv:#404942;
+ --inv:#dfe4dd;--onInv:#2c322d}
+html[data-tx="1.4"] .ph{--t:1.4}
+.ph::after{content:"";position:absolute;inset:0;border:1px solid var(--olv);border-radius:32px;pointer-events:none;z-index:40}
+.ph :focus-visible{outline-color:var(--p)}
+html[data-mk=on] .nu{outline:2px dashed var(--mkc);outline-offset:1px}
+.i{fill:currentColor;flex:none;display:block}
+/* M3 type, the app's weights */
+.hs{font-size:calc(24px*var(--t));line-height:1.33;font-weight:600}
+.tl{font-size:calc(22px*var(--t));line-height:1.27;font-weight:600}
+.tm{font-size:calc(16px*var(--t));line-height:1.5;font-weight:600;letter-spacing:.15px}
+.ts{font-size:calc(14px*var(--t));line-height:1.43;font-weight:600;letter-spacing:.1px}
+.bm{font-size:calc(14px*var(--t));line-height:1.43;letter-spacing:.25px}
+.bs{font-size:calc(12px*var(--t));line-height:1.33;letter-spacing:.4px}
+.ll{font-size:calc(14px*var(--t));line-height:1.43;font-weight:600}
+.lm{font-size:calc(12px*var(--t));line-height:1.33;letter-spacing:.3px}
+.ls{font-size:calc(11px*var(--t));line-height:1.45;font-weight:600;letter-spacing:.4px}
+.sv{color:var(--onSv)}
+h1,h2,h3{font:inherit}
+/* system bars */
+.status{height:28px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-size:13px;font-weight:600}
+.gbar{height:16px;flex:none;display:flex;align-items:center;justify-content:center}
+.gbar i{width:108px;height:4px;border-radius:2px;background:var(--onSv)}
+.abar{min-height:64px;flex:none;display:flex;align-items:center;gap:4px;padding:4px}
+.abar h1{flex:1;min-width:0;overflow-wrap:break-word}
+.ib{width:48px;height:48px;display:grid;place-items:center;border-radius:24px;flex:none}
+.scroll{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;overscroll-behavior-y:contain}
+.scroll::-webkit-scrollbar{display:none}
+.bwrap{flex:1;min-height:0;position:relative;display:flex;flex-direction:column}
+.more{position:absolute;left:0;right:0;bottom:0;height:24px;background:linear-gradient(transparent,var(--s));pointer-events:none}
+.more[hidden]{display:none}
+.page{padding:8px 16px 24px}
+/* grouped rows */
+.group{list-style:none;display:flex;flex-direction:column;gap:2px}
+.group li{background:var(--sLow);overflow:hidden}
+.group li:first-child{border-radius:24px 24px 0 0}.group li:last-child{border-radius:0 0 24px 24px}.group li:only-child{border-radius:24px}
+.row{display:flex;align-items:center;gap:16px;width:100%;text-align:start;padding:14px 20px;min-height:68px}
+.row>.i{color:var(--onSv)}
+.row .tx{flex:1;min-width:0;display:block;overflow-wrap:break-word}
+.row .tx>span{display:block}
+.val{color:var(--p)}
+h2.head{margin:16px 0 8px}
+h2.first{margin-top:0}
+.explain{margin:-4px 0 8px}
+/* the card of sliders */
+.outer{background:var(--sLow);border:1px solid var(--olv);border-radius:24px;padding:9px 9px 3px}
+.pair{background:var(--s);border:1px solid var(--olv);border-radius:24px;padding:7px;margin-bottom:10px}
+.sheet .pair{background:var(--sLow)}
+.lab{display:flex;align-items:center;gap:8px;min-height:30px;padding:2px 8px}
+.names{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}
+.names .nm{min-width:0;overflow-wrap:break-word}
+.names.row1{flex-wrap:nowrap}
+.names.row1 .nm{flex:1}
+.mark{font-weight:600}
+.off{border-radius:8px;padding:0 8px;font-weight:700}
+.off.k{background:var(--knw);color:var(--onKnw)}
+.off.x{background:var(--E);color:var(--onE)}
+.lab.skip{background:#93000A;color:#FFDAD6;border-radius:8px}
+html[data-th=light] .lab.skip{background:#FFDAD6;color:#93000A}
+.cardh{padding:2px 8px;margin-bottom:6px}
+.cardh h3{display:block}
+/* switch, M3 */
+.prac{flex:none;display:flex;flex-direction:column;align-items:center;border-radius:12px;min-width:56px;padding:0 2px}
+.sw{width:56px;height:32px;display:grid;place-items:center;border-radius:16px;flex:none}
+.sw i{display:block;width:52px;height:32px;border-radius:16px;background:var(--sHighest);border:2px solid var(--ol);position:relative}
+.sw i::after{content:"";position:absolute;width:16px;height:16px;border-radius:8px;background:var(--ol);left:6px;top:6px}
+.sw[aria-checked=true] i{background:var(--p);border-color:var(--p)}
+.sw[aria-checked=true] i::after{width:24px;height:24px;border-radius:12px;background:var(--onP);left:22px;top:2px}
+.prac .cap{display:block;text-align:center;color:var(--onSv);white-space:nowrap}
+/* track */
+.tw{position:relative;height:72px}
+.tw.two{height:112px}
+.rail{position:absolute;left:0;right:0;top:40px;height:32px;display:flex}
+.st{flex:1 1 0;min-width:0;display:flex;padding:0}
+.st>b{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:600;line-height:1;white-space:nowrap}
+.st>b>span{display:block;font-size:calc(10.5px*var(--t)*var(--fit,1));line-height:1}
+.st>b .i{width:13px;height:13px}
+.st.first>b{border-radius:8px 0 0 8px}.st.last>b{border-radius:0 8px 8px 0}
+.st.end{padding:0 2px}.st.end>b{border-radius:8px;border:1px dashed var(--ol)}
+.st.end.sel>b{border-color:transparent}
+.st.lv-new>b{background:color-mix(in srgb,var(--new) 30%,transparent);color:var(--onS)}
+.st.lv-lit>b{background:color-mix(in srgb,var(--lit) 30%,transparent);color:var(--onS)}
+.st.lv-get>b{background:color-mix(in srgb,var(--get) 30%,transparent);color:var(--onS)}
+.st.lv-knw>b{background:color-mix(in srgb,var(--knw) 30%,transparent);color:var(--onS)}
+.st.lv-new.sel>b{background:var(--new);color:var(--onNew)}
+.st.lv-lit.sel>b{background:var(--lit);color:var(--onLit)}
+.st.lv-get.sel>b{background:var(--get);color:var(--onGet)}
+.st.lv-knw.sel>b{background:var(--knw);color:var(--onKnw)}
+.st.lv-skip>b{background:transparent;color:var(--onSv)}
+.st.lv-skip.sel>b{background:var(--E);color:var(--onE)}
+.st.lv-not>b{background:var(--sec);color:var(--onSec)}
+.st.lv-not.sel>b{background:var(--p);color:var(--onP)}
+.pin{position:absolute;width:32px;height:38px;left:calc((var(--i) + .5)*100%/var(--n) - 16px);pointer-events:none;filter:drop-shadow(0 1px 2px #0006);z-index:2}
+.pin.a{top:2px}.pin.b{top:72px}
+.pin>svg.d{position:absolute;inset:0}
+.pin>.i{position:absolute;left:6.5px;width:19px;height:19px}
+.pin.a>.i{top:6.5px}.pin.b>.i{top:12.5px}
+.pin.lv-new{color:var(--onNew)}.pin.lv-new .d{fill:var(--new)}
+.pin.lv-lit{color:var(--onLit)}.pin.lv-lit .d{fill:var(--lit)}
+.pin.lv-get{color:var(--onGet)}.pin.lv-get .d{fill:var(--get)}
+.pin.lv-knw{color:var(--onKnw)}.pin.lv-knw .d{fill:var(--knw)}
+.pin.lv-skip{color:var(--onE)}.pin.lv-skip .d{fill:var(--E)}
+.pin.lv-not{color:var(--onP)}.pin.lv-not .d{fill:var(--p)}
+.ctl{position:absolute;left:0;right:0;height:56px;top:0;z-index:3;touch-action:pan-y;cursor:pointer;border-radius:8px}
+.ctl.b{top:56px}
+.tw:not(.two) .ctl{height:72px}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:0 0 4px}
+.legend .swt{width:24px;height:14px;border-radius:4px;display:flex;overflow:hidden}
+.legend .swt u{flex:1}
+.legend .dsh{width:24px;height:14px;border-radius:4px;border:1px dashed var(--ol);margin-left:4px}
+.gone{display:inline-flex;align-items:center;gap:4px;border:1px dashed var(--mkc);border-radius:4px;padding:0 6px;color:var(--mkc);text-decoration:line-through;font-size:11px}
+html[data-mk=off] .gone{display:none}
+.msg{padding:2px 8px 6px;color:var(--E);font-weight:700}
+.sub{display:flex;align-items:center;min-height:28px;padding:4px 8px 0;border-top:1px solid var(--olv);margin-top:6px}
+.swrow{display:flex;align-items:center;gap:8px;padding:2px 8px;min-height:48px}
+.swrow .nm{flex:1;min-width:0;overflow-wrap:break-word}
+.hint{padding:0 2px 8px}
+/* the Settings switch for all languages is off */
+.offs{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 8px;padding:0 8px;margin-top:3px;color:var(--onSv)}
+.offs span{min-width:0;overflow-wrap:break-word}
+.turnon{min-height:44px;padding:0 8px;margin-inline-start:auto;color:var(--p);font-weight:700;border-radius:8px}
+.sw[aria-disabled=true]{opacity:.4;cursor:default}
+.starts{margin-top:8px}
+/* the app's toast (lib/ui/widgets/snack.dart): under the app bar */
+.toast{position:absolute;left:16px;right:16px;top:100px;z-index:30;background:var(--inv);color:var(--onInv);border-radius:16px;padding:14px 16px;box-shadow:0 3px 10px #0006}
+.note{background:var(--sec);color:var(--onSec);border-radius:16px;padding:12px 14px 4px;margin-top:12px}
+.note .txtbtn{color:var(--onSec);min-height:40px;padding:0 12px;font-weight:600;margin-left:-12px}
+/* course cards */
+.hcard{background:var(--sLow);border:1px solid var(--olv);border-radius:24px;overflow:hidden;margin-bottom:12px}
+.band{background:var(--sec);color:var(--onSec);display:flex;align-items:center;gap:12px;padding:12px 14px;min-height:64px}
+.glyph{width:48px;height:48px;border-radius:15.4px;background:var(--p);color:var(--onP);display:grid;place-items:center;font-size:21px;font-weight:600;flex:none;line-height:1.2}
+.glyph.sm{width:36px;height:36px;border-radius:11.5px;font-size:15.5px;background:var(--sec);color:var(--onSec)}
+.band .h{flex:1;min-width:0;overflow-wrap:break-word}
+.band .h>span{display:block}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;padding:10px}
+.tile{background:var(--s);border-radius:16px;min-height:60px;padding:8px 10px;flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px;text-align:start}
+.tile.wide{flex:1 1 100%}
+.tile .l{display:flex;align-items:center;gap:6px;color:var(--onSv);font-size:calc(11px*var(--t));line-height:1.45;letter-spacing:.4px}
+.tile .l .i{color:var(--p)}
+.tile .l span{flex:1;min-width:0;overflow-wrap:break-word}
+.tile .v{display:flex;align-items:center}
+.tile .v>span{flex:1;min-width:0;overflow-wrap:break-word}
+.tile .v>.i{color:var(--onSv)}
+.pills{display:flex;flex-wrap:wrap;gap:4px 6px;list-style:none;padding:2px 0}
+.pill{display:inline-flex;align-items:center;gap:4px;max-width:100%;border-radius:8px;padding:1px 8px;font-size:calc(12px*var(--t));line-height:1.33;font-weight:500;letter-spacing:.3px;border:1px solid transparent}
+.pill span{min-width:0;overflow-wrap:break-word}
+.pill.lv-new{background:var(--new);color:var(--onNew)}.pill.lv-lit{background:var(--lit);color:var(--onLit)}.pill.lv-get{background:var(--get);color:var(--onGet)}.pill.lv-knw{background:var(--knw);color:var(--onKnw)}
+.pill.lang{background:var(--sec);color:var(--onSec)}
+.pill.no{background:transparent;color:var(--onS);border:1px dashed var(--ol)}
+/* sheet */
+.under{flex:1;min-height:0;display:flex;flex-direction:column;position:relative}
+.scrim{position:absolute;inset:0;background:#00000052;z-index:10}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:calc(100% - 40px);z-index:11;background:var(--s);border-radius:32px 32px 0 0;display:flex;flex-direction:column}
+html[data-th=dark][data-col=phone] .sheet{background:var(--sLow)}
+.grab{height:48px;flex:none;display:grid;place-items:center}
+.grab i{width:32px;height:4px;border-radius:2px;background:var(--onSv);opacity:.4}
+.shbody{padding:0 16px 16px}
+.shhead{display:flex;align-items:flex-start;gap:8px;padding-bottom:12px}
+.shhead h2{flex:1;min-width:0;padding-top:8px;overflow-wrap:break-word}
+/* setup */
+.stop{min-height:64px;flex:none;display:flex;align-items:center;padding:0 12px 0 8px}
+.steps{flex:1;display:flex;padding:0 8px}
+.steps i{flex:1;height:6px;border-radius:4px;background:var(--sHighest);margin:0 2px}
+.steps i.on{background:var(--p)}
+.sh{display:flex;gap:8px;align-items:flex-start;padding:8px 12px 8px 24px}
+.sh h1{flex:1;min-width:0;overflow-wrap:break-word}
+.snote{padding:6px 24px;color:var(--onSv)}
+.kcard{margin:0 16px 8px;background:var(--sLow);border:1px solid var(--olv);border-radius:24px;overflow:hidden}
+.kcard.open{border:2px solid var(--p)}
+.khead{display:flex;align-items:center}
+.khead .hd{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:10px 4px 10px 12px;text-align:start}
+.khead .hd .tx{flex:1;min-width:0;overflow-wrap:break-word}
+.khead .hd .tx>span{display:block}
+.kbody{padding:0 10px 4px}
+.oth{padding:8px 24px 4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 8px;padding:0 16px 16px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:32px;border:1px solid var(--ol);border-radius:12px;padding:4px 12px;font-weight:600}
+.bbar{flex:none;padding:8px 24px 8px}
+.btn{width:100%;min-height:64px;border-radius:32px;background:var(--p);color:var(--onP);display:flex;align-items:center;justify-content:center;padding:8px 20px;font-size:calc(18px*var(--t));font-weight:700;line-height:1.25}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+</style>
+</head>
+<body>
+
+<div class="top">
+ <div class="tabs" role="tablist" aria-label="Designs">
+  <button class="tab" role="tab" data-d="now" aria-selected="false">Present</button>
+  <button class="tab" role="tab" data-d="a" aria-selected="true">A: the language</button>
+  <button class="tab" role="tab" data-d="b" aria-selected="false">B: the letters</button>
+ </div>
+ <button class="gear" aria-label="Options" aria-expanded="false"></button>
+</div>
+<div class="opts">
+ <div role="group" aria-label="Theme"><b>Theme</b><span class="seg"><button data-o="th|light">Light</button><button data-o="th|dark">Dark</button></span></div>
+ <div role="group" aria-label="Text size"><b>Text</b><span class="seg"><button data-o="tx|1">1x</button><button data-o="tx|1.4">1.4x</button></span></div>
+ <div role="group" aria-label="Card wording (A and B)"><b>Card wording</b><span class="seg"><button data-o="w|1">1</button><button data-o="w|2">2</button></span></div>
+ <div role="group" aria-label="Switch word (A and B)"><b>Switch word</b><span class="seg"><button data-o="sw|prac">Practise</button><button data-o="sw|less">In lessons</button></span></div>
+ <div role="group" aria-label="Learner"><b>Learner</b><span class="seg"><button data-o="ex|now">As in the screenshot</button><button data-o="ex|app">From another app</button></span></div>
+ <div role="group" aria-label="Switches in Settings, for all languages (A and B)"><b>Settings switches</b><span class="seg"><button data-o="gs|inst">As installed</button><button data-o="gs|all">All on</button><button data-o="gs|off">All off</button></span></div>
+ <div role="group" aria-label="One-time update note (A)"><b>Update note (A)</b><span class="seg"><button data-o="nt|off">Off</button><button data-o="nt|on">On</button></span></div>
+ <div role="group" aria-label="App language"><b>App in</b><span class="seg"><button data-o="ui|en">English</button><button data-o="ui|hi" lang="hi">हिन्दी</button><button data-o="ui|bn" lang="bn">বাংলা</button></span></div>
+ <div role="group" aria-label="Colours"><b>Colours</b><span class="seg"><button data-o="col|phone">Your phone</button><button data-o="col|forest">Forest</button></span></div>
+ <div role="group" aria-label="Mark changes"><b>Mark changes</b><span class="seg"><button data-o="mk|on">On</button><button data-o="mk|off">Off</button></span></div>
+</div>
+<div class="jump">
+ <button data-hop="-1" aria-label="Previous screen">‹</button>
+ <select id="scn" aria-label="Screen"></select>
+ <button data-hop="1" aria-label="Next screen">›</button>
+</div>
+<main class="pager" tabindex="-1">
+ <section class="panel" data-d="now" aria-label="Present"><div class="fit"><div class="ph"></div></div></section>
+ <section class="panel" data-d="a" aria-label="A: Read and Write mean the language"><div class="fit"><div class="ph"></div></div></section>
+ <section class="panel" data-d="b" aria-label="B: Read and Write mean the letters"><div class="fit"><div class="ph"></div></div></section>
+</main>
+<script>'use strict';
+const P={
+back:'<path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>',
+chev:'<path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>',
+close:'<path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>',
+drop:'<path d="M7 10l5 5 5-5z"/>',
+less:'<path d="M12 8l-6 6 1.41 1.41L12 10.83l4.59 4.58L18 14z"/>',
+plus:'<path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>',
+search:'<path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>',
+speaker:'<path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/>',
+gear:'<path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96a7 7 0 0 0-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.48.48 0 0 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.49.49 0 0 0-.12-.61zM12 15.6a3.6 3.6 0 1 1 0-7.2 3.6 3.6 0 0 1 0 7.2z"/>',
+/* skill icons: hearing, mic_none, visibility_outlined, keyboard_outlined */
+ear:'<path d="M17 20c-.29 0-.56-.06-.76-.15-.71-.37-1.21-.88-1.71-2.38-.51-1.56-1.47-2.29-2.39-3-.79-.61-1.61-1.24-2.32-2.53C9.29 10.98 9 9.93 9 9c0-2.8 2.2-5 5-5s5 2.2 5 5h2c0-3.93-3.07-7-7-7S7 5.07 7 9c0 1.26.38 2.65 1.07 3.9.91 1.65 1.98 2.48 2.85 3.15.81.62 1.39 1.07 1.71 2.05.6 1.82 1.37 2.84 2.73 3.55A3.999 3.999 0 0 0 21 18h-2c0 1.1-.9 2-2 2zM7.64 2.64 6.22 1.22C4.23 3.21 3 5.96 3 9s1.23 5.79 3.22 7.78l1.41-1.41C6.01 13.74 5 11.49 5 9s1.01-4.74 2.64-6.36zM11.5 9a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0-5 0z"/>',
+mic:'<path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm-1.2-9.1c0-.66.54-1.2 1.2-1.2s1.2.54 1.2 1.2l-.01 6.2c0 .66-.53 1.2-1.19 1.2s-1.2-.54-1.2-1.2V4.9zm6.5 6.1c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.48 6-3.3 6-6.72h-1.7z"/>',
+eye:'<path d="M12 6c3.79 0 7.17 2.13 8.82 5.5C19.17 14.87 15.79 17 12 17s-7.17-2.13-8.82-5.5C4.83 8.13 8.21 6 12 6m0-2C7 4 2.73 7.11 1 11.5 2.73 15.89 7 19 12 19s9.27-3.11 11-7.5C21.27 7.11 17 4 12 4zm0 5a2.5 2.5 0 0 1 0 5 2.5 2.5 0 0 1 0-5m0-2c-2.48 0-4.5 2.02-4.5 4.5S9.52 16 12 16s4.5-2.02 4.5-4.5S14.48 7 12 7z"/>',
+kbd:'<path d="M20 7v10H4V7h16m0-2H4c-1.1 0-1.99.9-1.99 2L2 17c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm-9 3h2v2h-2zm0 3h2v2h-2zM8 8h2v2H8zm0 3h2v2H8zm-3 0h2v2H5zm0-3h2v2H5zm3 6h8v2H8zm6-3h2v2h-2zm0-3h2v2h-2zm3 3h2v2h-2zm0-3h2v2h-2z"/>',
+/* level icons (level_look.dart) */
+school:'<path d="M12 3 1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>',
+up:'<path d="M7.41 15.41 12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>',
+dup:'<path d="M6 17.59 7.41 19 12 14.42 16.59 19 18 17.59l-6-6z"/><path d="m6 11 1.41 1.41L12 7.83l4.59 4.58L18 11l-6-6z"/>',
+star:'<path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>',
+chart:'<path d="m3.5 18.49 6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L2 16.99z"/>',
+tune:'<path d="M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z"/>',
+bin:'<path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zm2-10h8v10H8V9zm7.5-5-1-1h-5l-1 1H5v2h14V4z"/>',
+grad:'<path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/>',
+timer:'<path d="M15 1H9v2h6V1zm-4 13h2V8h-2v6zm8.03-6.61 1.42-1.42c-.43-.51-.9-.99-1.41-1.41l-1.42 1.42C16.07 4.74 14.12 4 12 4a9 9 0 1 0 9 9c0-2.12-.74-4.07-1.97-5.61zM12 20c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/>',
+more:'<path d="M12 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/>'
+};
+const I=(n,s=24)=>`<svg class="i" width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true">${P[n]}</svg>`;
+
+/* Strings. Existing app strings are copied from lib/l10n/app_{en,hi,bn}.arb.
+   The new ones (everything under "new") are drafts. */
+const T={
+en:{explainedIn:'Lessons explained in',yourSkills:'Your skills',howWell:'How well do you know it now?',
+ skip:'Skip',nw:'New',little:'A little',getBy:'I get by',know:'Know it',notYet:'Not yet',well:'Well',
+ offHint:'Not learning',knownOff:'Not learning: you know it',legendOn:'In lessons',
+ hear:'Understand it spoken',speak:'Speak it',readIt:'Read it',writeIt:'Write it',readIn:s=>`Read ${s}`,writeIn:s=>`Write ${s}`,
+ sHear:'Understand',sSpeak:'Speak',sRead:'Read',sWrite:'Write',needOne:'Lessons need at least one skill.',
+ fit:'Fit my level',find:'Find my level',checkSub:'Starts from your answers and checks only what you practise.',
+ fitSub:'Read: Beginner, Write: Sure, Hear: Beginner, Say: Beginner',
+ more:'Minutes a day, dialect, details, delete data',stop:'Stop learning',stopBody:'Its decks leave the phone. You will not lose progress.',
+ close:'Close',back:'Back',skillsIn:s=>`Skills in ${s}`,languages:'Languages',learning:'Learning',
+ explained:'Explained in',minutes:'Minutes a day',mins:'10 min',skills:'Skills',
+ setupKnown:'What languages do you know?',setupKnownSub:'Check the levels, then add any other language you know, even a little.',
+ others:'Any others?',another:'Another language',next:'Next',step:'Step 3 of 5',knownAt:'Understand, Speak, Read, Write: Well',appLang:'App language',readHint:'Only a language you read can explain lessons.',remove:'Remove from languages I know',
+ /* new */
+ practise:'Practise',inLessons:'In lessons',
+ intro:'Set how well you know each skill. Switch off what you don’t want to practise.',
+ intro2:'Set how well you know each skill. The switches pick what lessons practise.',
+ keptOn:'Lessons need at least one skill, so this one stays on.',
+ aLine:(lang,sc)=>`${sc} letters and ${lang} words, together.`,
+ aRead:l=>`Read ${l}`,aWrite:l=>`Write ${l}`,aReadIn:(l,sc)=>`Read ${l} in ${sc}`,aWriteIn:(l,sc)=>`Write ${l} in ${sc}`,
+ a2Head:l=>`${l}, read and written`,a2HeadIn:(l,sc)=>`${l} in ${sc}`,a2Line:sc=>`${sc} letters included.`,
+ b1Head:sc=>`${sc} letters`,b1Eng:'You know them, from English.',b1Know:'You know them, so lessons skip the letter decks.',b1Not:'Lessons teach them until you know them.',
+ b2Head:sc=>`The ${sc} alphabet`,b2Eng:'You know it from English.',b2Know:'You know it, so lessons skip it.',b2Not:'Lessons teach it until you know it.',
+ b1R:'Read the letters',b1W:'Write the letters',b2R:'Read letters',b2W:'Write letters',
+ b2Read:l=>`Reading ${l}`,b2Write:l=>`Writing ${l}`,
+ lettersPill:sc=>`${sc} letters`,
+ noteT:'Read and write were filled in for you because you know Latin letters. They now start at New. Move them if you already know some Spanish.',ok:'OK',
+ offSay:'not practised',pracSay:n=>`Practise: ${n}`,
+ starts:'You already speak it, so lessons start with the script.',
+ b1None:l=>`${l} has no letter lessons.`,b2None:l=>`${l} has no alphabet lessons.`,
+ offIn:{h:'Heard words are off in Settings.',s:'Spoken words are off in Settings.',r:'Passages are off in Settings.',w:'Written words are off in Settings.'},
+ turnOn:'Turn on',offInSay:'off in Settings',
+ turnedOn:{h:'Heard words are now on for every language.',s:'The phone asks for the microphone, then Spoken words are on for every language.',r:'Passages are now on for every language.',w:'Written words are now on for every language.'}},
+hi:{explainedIn:'पाठ समझाने की भाषा',yourSkills:'आपके स्किल',howWell:'अभी कितनी आती है?',
+ skip:'छोड़ें',nw:'नया',little:'थोड़ा',getBy:'ठीक',know:'पक्का',notYet:'अभी नहीं',well:'अच्छे से',
+ offHint:'नहीं सीखेंगे',knownOff:'नहीं सीखेंगे: आता है',legendOn:'पाठ में',
+ hear:'सुनकर समझना',speak:'बोलना',readIt:'पढ़ना',writeIt:'लिखना',readIn:s=>`${s} पढ़ना`,writeIn:s=>`${s} लिखना`,
+ sHear:'समझना',sSpeak:'बोलना',sRead:'पढ़ना',sWrite:'लिखना',needOne:'पाठ के लिए कम से कम एक स्किल चाहिए।',
+ fit:'लेवल फिर से जानें',find:'अपना लेवल जानें',checkSub:'आपके जवाबों से शुरू होता है और सिर्फ़ वही जाँचता है जिसकी प्रैक्टिस है।',
+ fitSub:'पढ़ना: शुरुआती, लिखना: पक्का, सुनना: शुरुआती, बोलना: शुरुआती',
+ more:'रोज़ के मिनट, बोली, जानकारी, डेटा डिलीट करना',stop:'सीखना बंद करें',stopBody:'डेक फ़ोन से हटेंगे। आपकी प्रोग्रेस नहीं जाएगी।',
+ close:'बंद करें',back:'वापस',skillsIn:s=>`${s} के स्किल`,languages:'भाषाएँ',learning:'सीखना है',
+ explained:'समझाने की भाषा',minutes:'रोज़ के मिनट',mins:'10 मिनट',skills:'स्किल',
+ setupKnown:'कौन-सी भाषाएँ आती हैं?',setupKnownSub:'लेवल देख लें, फिर जो भी और भाषा थोड़ी-बहुत आती हो, उसे जोड़ दें।',
+ others:'और कोई भाषा?',another:'दूसरी भाषा',next:'आगे',step:'चरण 3 / 5',knownAt:'समझना, बोलना, पढ़ना, लिखना: अच्छे से',appLang:'ऐप की भाषा',readHint:'पाठ वही भाषा समझा सकती है जो पढ़नी आती हो।',remove:'आने वाली भाषाओं से हटाएँ',
+ practise:'अभ्यास',inLessons:'पाठ में',
+ intro:'हर स्किल कितनी आती है, चुनें। जिसका अभ्यास नहीं चाहिए, उसे बंद करें।',
+ intro2:'हर स्किल कितनी आती है, चुनें। पाठ में किसका अभ्यास हो, यह स्विच से तय करें।',
+ keptOn:'पाठ के लिए कम से कम एक स्किल चाहिए, इसलिए यह चालू रहेगी।',
+ aLine:(lang,sc)=>`${sc} के अक्षर और ${lang} के शब्द, दोनों साथ।`,
+ aRead:l=>`${l} पढ़ना`,aWrite:l=>`${l} लिखना`,aReadIn:(l,sc)=>`${sc} में ${l} पढ़ना`,aWriteIn:(l,sc)=>`${sc} में ${l} लिखना`,
+ a2Head:l=>`${l} पढ़ना-लिखना`,a2HeadIn:(l,sc)=>`${sc} में ${l}`,a2Line:sc=>`${sc} के अक्षर भी इसी में हैं।`,
+ b1Head:sc=>`${sc} के अक्षर`,b1Eng:'अंग्रेज़ी से आपको ये आते हैं।',b1Know:'ये आपको आते हैं, इसलिए अक्षरों वाले डेक नहीं आएँगे।',b1Not:'जब तक न आएँ, पाठ ये सिखाएँगे।',
+ b2Head:sc=>`${sc} वर्णमाला`,b2Eng:'अंग्रेज़ी से आपको यह आती है।',b2Know:'यह आपको आती है, इसलिए पाठ में नहीं आएगी।',b2Not:'जब तक न आए, पाठ इसे सिखाएँगे।',
+ b1R:'अक्षर पढ़ना',b1W:'अक्षर लिखना',b2R:'अक्षर पढ़ना',b2W:'अक्षर लिखना',
+ b2Read:l=>`${l} पढ़ना`,b2Write:l=>`${l} लिखना`,
+ lettersPill:sc=>`${sc} अक्षर`,
+ noteT:'रोमन अक्षर आने की वजह से पढ़ना और लिखना अपने-आप भर दिए गए थे। अब ये “नया” से शुरू होते हैं। स्पेनिश थोड़ी आती हो तो इन्हें आगे करें।',ok:'ठीक है',
+ offSay:'अभ्यास बंद',pracSay:n=>`अभ्यास: ${n}`,
+ starts:'बोलना पहले से आता है, इसलिए पाठ लिपि से शुरू होंगे।',
+ b1None:l=>`${l} में अक्षरों के पाठ नहीं हैं।`,b2None:l=>`${l} में वर्णमाला के पाठ नहीं हैं।`,
+ offIn:{h:'सेटिंग में “सुनने वाले शब्द” बंद हैं।',s:'सेटिंग में “बोलने वाले शब्द” बंद हैं।',r:'सेटिंग में “पैसेज पढ़ना” बंद है।',w:'सेटिंग में “लिखने वाले शब्द” बंद हैं।'},
+ turnOn:'चालू करें',offInSay:'सेटिंग में बंद',
+ turnedOn:{h:'“सुनने वाले शब्द” अब हर भाषा में चालू हैं।',s:'फ़ोन माइक की अनुमति माँगता है, फिर “बोलने वाले शब्द” हर भाषा में चालू होते हैं।',r:'“पैसेज पढ़ना” अब हर भाषा में चालू है।',w:'“लिखने वाले शब्द” अब हर भाषा में चालू हैं।'}},
+bn:{explainedIn:'যে ভাষায় পাঠ বোঝানো হয়',yourSkills:'আপনার দক্ষতা',howWell:'এখন কতটা জানেন?',
+ skip:'বাদ',nw:'নতুন',little:'একটু',getBy:'মোটামুটি',know:'জানি',notYet:'এখনও না',well:'ভালোই',
+ offHint:'শিখবেন না',knownOff:'শিখবেন না: জানেন',legendOn:'পাঠে আছে',
+ hear:'শুনে বোঝা',speak:'বলা',readIt:'পড়া',writeIt:'লেখা',readIn:s=>`${s} পড়া`,writeIn:s=>`${s} লেখা`,
+ sHear:'বোঝা',sSpeak:'বলা',sRead:'পড়া',sWrite:'লেখা',needOne:'পাঠের জন্য অন্তত একটি দক্ষতা লাগবে।',
+ fit:'আবার লেভেল জেনে নিন',find:'লেভেল জেনে নিন',checkSub:'আপনার উত্তর থেকে শুরু হয়, আর যার অনুশীলন করেন শুধু সেটাই দেখে।',
+ fitSub:'পড়া: একেবারে নতুন, লেখা: নিশ্চিত, শোনা: একেবারে নতুন, বলা: একেবারে নতুন',
+ more:'রোজকার মিনিট, উপভাষা, খুঁটিনাটি, ডেটা মোছা',stop:'শেখা বন্ধ করুন',stopBody:'ডেক ফোন থেকে সরবে। আপনার অগ্রগতি হারাবে না।',
+ close:'বন্ধ করুন',back:'ফিরে যান',skillsIn:s=>`${s}: দক্ষতা`,languages:'ভাষা',learning:'শেখা চলছে',
+ explained:'বোঝানো হয়',minutes:'দিনে কত মিনিট',mins:'10 মিনিট',skills:'দক্ষতা',
+ setupKnown:'কোন কোন ভাষা জানেন?',setupKnownSub:'লেভেলগুলো দেখে নিন। তারপর আর যে ভাষা একটু হলেও জানেন, যোগ করুন।',
+ others:'আর কোনও ভাষা?',another:'অন্য ভাষা',next:'পরের',step:'ধাপ 3 / 5',knownAt:'বোঝা, বলা, পড়া, লেখা: ভালোই',appLang:'অ্যাপের ভাষা',readHint:'যে ভাষা পড়তে পারেন, শুধু সেটাতেই পাঠ বোঝানো যায়।',remove:'জানা ভাষা থেকে সরান',
+ practise:'অভ্যাস',inLessons:'পাঠে আছে',
+ intro:'প্রতিটি দক্ষতা কতটা জানেন বাছুন। যেটার অভ্যাস চান না, বন্ধ করুন।',
+ intro2:'প্রতিটি দক্ষতা কতটা জানেন বাছুন। পাঠে কীসের অভ্যাস হবে, সুইচে ঠিক করুন।',
+ keptOn:'পাঠের জন্য অন্তত একটি দক্ষতা লাগবে, তাই এটি চালু থাকবে।',
+ aLine:(lang,sc)=>`${sc} হরফ আর ${lang} শব্দ, দুটোই একসঙ্গে।`,
+ aRead:l=>`${l} পড়া`,aWrite:l=>`${l} লেখা`,aReadIn:(l,sc)=>`${sc} লিপিতে ${l} পড়া`,aWriteIn:(l,sc)=>`${sc} লিপিতে ${l} লেখা`,
+ a2Head:l=>`${l} পড়া ও লেখা`,a2HeadIn:(l,sc)=>`${sc} লিপিতে ${l}`,a2Line:sc=>`${sc} হরফও এর মধ্যে।`,
+ b1Head:sc=>`${sc} হরফ`,b1Eng:'ইংরেজি থেকে আপনি এগুলো জানেন।',b1Know:'এগুলো আপনি জানেন, তাই হরফের ডেক আসবে না।',b1Not:'না জানা পর্যন্ত পাঠ এগুলো শেখাবে।',
+ b2Head:sc=>`${sc} বর্ণমালা`,b2Eng:'ইংরেজি থেকে আপনি এটি জানেন।',b2Know:'এটি আপনি জানেন, তাই পাঠে আসবে না।',b2Not:'না জানা পর্যন্ত পাঠ এটি শেখাবে।',
+ b1R:'হরফ পড়া',b1W:'হরফ লেখা',b2R:'হরফ পড়া',b2W:'হরফ লেখা',
+ b2Read:l=>`${l} পড়া`,b2Write:l=>`${l} লেখা`,
+ lettersPill:sc=>`${sc} হরফ`,
+ noteT:'রোমান হরফ জানেন বলে পড়া আর লেখা আগে নিজে থেকে ভরে দেওয়া হয়েছিল। এখন এগুলো “নতুন” থেকে শুরু। স্প্যানিশ একটু জানলে এগিয়ে দিন।',ok:'ঠিক আছে',
+ offSay:'অভ্যাস বন্ধ',pracSay:n=>`অভ্যাস: ${n}`,
+ starts:'বলতে আগেই পারেন, তাই পাঠ শুরু হবে লিপি থেকে।',
+ b1None:l=>`${l}-এ হরফের কোনও পাঠ নেই।`,b2None:l=>`${l}-এ বর্ণমালার কোনও পাঠ নেই।`,
+ offIn:{h:'সেটিংসে “শোনার শব্দ” বন্ধ আছে।',s:'সেটিংসে “বলার শব্দ” বন্ধ আছে।',r:'সেটিংসে “অনুচ্ছেদ পড়া” বন্ধ আছে।',w:'সেটিংসে “লেখার শব্দ” বন্ধ আছে।'},
+ turnOn:'চালু করুন',offInSay:'সেটিংসে বন্ধ',
+ turnedOn:{h:'“শোনার শব্দ” এখন সব ভাষায় চালু।',s:'ফোন মাইক্রোফোনের অনুমতি চায়, তারপর “বলার শব্দ” সব ভাষায় চালু হয়।',r:'“অনুচ্ছেদ পড়া” এখন সব ভাষায় চালু।',w:'“লেখার শব্দ” এখন সব ভাষায় চালু।'}}
+};
+const LN={en:{es:'Spanish',bn:'Bengali',hi:'Hindustani',fr:'French',en:'English'},hi:{es:'स्पेनिश',bn:'बांग्ला',hi:'हिंदुस्तानी',fr:'फ़्रेंच',en:'अंग्रेज़ी'},bn:{es:'স্প্যানিশ',bn:'বাংলা',hi:'হিন্দুস্তানি',fr:'ফরাসি',en:'ইংরেজি'}};
+const SC={en:{latin:'Latin',beng:'Eastern Nagari',deva:'Devanagari',perso:'Perso-Arabic'},hi:{latin:'रोमन',beng:'पूर्वी नागरी',deva:'देवनागरी',perso:'फ़ारसी-अरबी'},bn:{latin:'রোমান',beng:'পূর্ব নাগরী',deva:'দেবনাগরী',perso:'ফার্সি-আরবি'}};
+const MARKS={deva:'अ',perso:'ا',latin:'A',beng:'অ'};
+/* letters: the course has letter decks (Spanish and French have none) */
+const LANG={es:{scripts:['latin'],glyph:'E',own:'Español'},bn:{scripts:['beng'],glyph:'ব',own:'বাংলা',letters:true},hi:{scripts:['deva','perso'],glyph:'ह',letters:true},fr:{scripts:['latin'],glyph:'F',own:'Français'}};
+
+/* The learner. Present keeps a course's stops as the app does (0 Skip, 1 New,
+   2 A little, 3 I get by, 4 Know it). A and B keep the level (0 New .. 3 Know
+   it) and whether it is practised, apart. B's letters are a level of their own.
+   A language only known has four stops: Not yet, A little, I get by, Well. */
+const PRE={
+ now:{
+  now:{es:{h:2,s:2,'r:latin':4,'w:latin':4},bn:{h:2,s:1,'r:beng':1,'w:beng':1},hi:{h:3,s:2,'r:deva':2,'w:deva':1,'r:perso':1,'w:perso':0}},
+  a:{es:{h:[1,1],s:[1,1],'r:latin':[0,1],'w:latin':[0,1]},bn:{h:[1,1],s:[0,1],'r:beng':[0,1],'w:beng':[0,1]},hi:{h:[2,1],s:[1,1],'r:deva':[1,1],'w:deva':[0,1],'r:perso':[0,1],'w:perso':[0,0]}},
+  letters:{es:{'r:latin':3,'w:latin':3},bn:{'r:beng':0,'w:beng':0},hi:{'r:deva':1,'w:deva':0,'r:perso':0,'w:perso':0},fr:{'r:latin':3,'w:latin':3}},
+  known:{fr:{h:2,s:1,'r:latin':1,'w:latin':0}}
+ },
+ app:{
+  now:{es:{h:3,s:1,'r:latin':4,'w:latin':2},bn:{h:4,s:3,'r:beng':2,'w:beng':1},hi:{h:4,s:3,'r:deva':3,'w:deva':2,'r:perso':1,'w:perso':0}},
+  a:{es:{h:[2,1],s:[0,1],'r:latin':[3,0],'w:latin':[1,1]},bn:{h:[3,0],s:[2,1],'r:beng':[1,1],'w:beng':[0,1]},hi:{h:[3,0],s:[2,1],'r:deva':[2,1],'w:deva':[1,1],'r:perso':[0,1],'w:perso':[0,0]}},
+  letters:{es:{'r:latin':3,'w:latin':3},bn:{'r:beng':2,'w:beng':1},hi:{'r:deva':3,'w:deva':2,'r:perso':0,'w:perso':0},fr:{'r:latin':3,'w:latin':3}},
+  known:{fr:{h:2,s:1,'r:latin':1,'w:latin':0}}
+ }
+};
+const st={d:'a',s:'es',th:'dark',tx:'1',col:'phone',w:'1',sw:'prac',ex:'now',gs:'inst',nt:'off',ui:'en',mk:'on'};
+let M,msg={},noteGone={};
+const toastT={};
+/* Settings' switches for all languages; Spoken words start off (skill.dart) */
+function globalsFor(v){return v==='all'?{h:1,s:1,r:1,w:1}:v==='off'?{h:0,s:0,r:0,w:0}:{h:1,s:0,r:1,w:1};}
+const copy=o=>JSON.parse(JSON.stringify(o));
+function reset(){const p=PRE[st.ex];M={now:copy(p.now),a:copy(p.a),b:copy(p.a),letters:copy(p.letters),knownNow:copy(p.known),knownA:copy(p.known),knownB:copy(p.known)};
+ /* B's Read and Write switches start on: the level is the letters' */
+ for(const m of Object.values(M.b))for(const k in m)if(k.includes(':'))m[k][1]=1;
+ /* the switches "Know it" turned off, and so may turn on again */
+ M.auto={};for(const d of ['a','b']){M.auto[d]={};for(const c in M[d])M.auto[d][c]=Object.fromEntries(Object.keys(M[d][c]).filter(k=>M[d][c][k][0]===3&&!M[d][c][k][1]).map(k=>[k,1]));}
+ M.global=globalsFor(st.gs);msg={};noteGone={};}
+reset();
+
+const L=()=>T[st.ui];
+const langName=c=>LN[st.ui][c];
+const scName=s=>SC[st.ui][s];
+const pairs=c=>[['h','s'],...LANG[c].scripts.map(x=>['r:'+x,'w:'+x])];
+const kind=k=>k==='h'?'h':k==='s'?'s':k[0];
+const script=k=>k.includes(':')?k.split(':')[1]:null;
+const kIcon=k=>({h:'ear',s:'mic',r:'eye',w:'kbd'})[kind(k)];
+const several=c=>LANG[c].scripts.length>1;
+
+/* ---- what a model says ---- */
+const stopOf=(d,c,k)=>d==='now'?M.now[c][k]:M[d][c][k][0];
+const pracOf=(d,c,k)=>d==='now'?M.now[c][k]>0&&M.now[c][k]<4:!!M[d][c][k][1];
+
+/* ---- level names, colours and icons (level_look.dart) ---- */
+const NOW_LOOK=['skip','new','lit','get','knw'],NEW_LOOK=['new','lit','get','knw'],KN_LOOK=['not','lit','get','knw'];
+const ICON={new:'school',lit:'up',get:'dup',knw:'star'};
+const scales={now:()=>({names:[L().skip,L().nw,L().little,L().getBy,L().know],look:NOW_LOOK,ends:[0,4]}),
+ lv:()=>({names:[L().nw,L().little,L().getBy,L().know],look:NEW_LOOK,ends:[]}),
+ known:()=>({names:[L().notYet,L().little,L().getBy,L().well],look:KN_LOOK,ends:[]})};
+
+/* ---- names of the sliders ---- */
+function sliderName(d,c,k,known){
+ const t=L(),kd=kind(k),sc=script(k);
+ if(kd==='h')return t.hear;if(kd==='s')return t.speak;
+ const plain=kd==='r'?t.readIt:t.writeIt;
+ const scripted=(kd==='r'?t.readIn:t.writeIn)(scName(sc));
+ if(d==='now')return several(c)?scripted:plain;
+ if(d==='a'){
+  if(st.w==='1'){if(several(c))return (kd==='r'?t.aReadIn:t.aWriteIn)(langName(c),scName(sc));return (kd==='r'?t.aRead:t.aWrite)(langName(c));}
+  return plain;
+ }
+ return kd==='r'?(st.w==='1'?t.b1R:t.b2R):(st.w==='1'?t.b1W:t.b2W);
+}
+const langSwitchName=(c,k)=>{const t=L(),r=kind(k)==='r';
+ if(st.w==='2'&&!several(c))return (r?t.b2Read:t.b2Write)(langName(c));
+ return several(c)?(r?t.aReadIn:t.aWriteIn)(langName(c),scName(script(k))):(r?t.aRead:t.aWrite)(langName(c));};
+
+/* ---- pieces ---- */
+const swWord=()=>st.sw==='prac'?L().practise:L().inLessons;
+/* off in Settings, so the card's switch can do nothing now. Read is not one:
+   Settings only stops passages, and the switch still stops seen words */
+const dead=k=>!M.global[kind(k)]&&kind(k)!=='r';
+const switchBtn=(d,c,k,label)=>`<button class="sw" role="switch" aria-checked="${pracOf(d,c,k)}" ${dead(k)?'aria-disabled="true" ':''}aria-label="${esc(label+(dead(k)?', '+L().offInSay:''))}" data-sw="${c}|${k}">${'<i></i>'}</button>`;
+const offLine=k=>{const kd=kind(k);return M.global[kd]?'':`<p class="offs bs nu"><span>${L().offIn[kd]}</span><button class="turnon bs" data-on="${kd}">${L().turnOn}</button></p>`;};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+const pin=(cls,look,k,i,n)=>`<span class="pin ${cls} lv-${look}" style="--i:${i};--n:${n}" aria-hidden="true"><svg class="d" width="32" height="38" viewBox="0 0 32 38"><path d="${cls==='a'?'M16 38 5.02 27.64A16 16 0 1 1 26.98 27.64Z':'M16 0 26.98 10.36A16 16 0 1 1 5.02 10.36Z'}"/></svg>${I(kIcon(k),19)}</span>`;
+function rail(sc,vals){const n=sc.names.length;return `<div class="rail" aria-hidden="true">${sc.names.map((x,i)=>{const end=sc.ends.includes(i),first=!sc.ends.length?i===0:i===1,last=!sc.ends.length?i===n-1:i===n-2,look=sc.look[i];
+ return `<span class="st lv-${look} ${end?'end':''} ${first?'first':''} ${last?'last':''} ${vals.includes(i)?'sel':''}"><b>${ICON[look]?I(ICON[look],13):''}<span>${x}</span></b></span>`;}).join('')}</div>`;}
+/* one track: two knobs (the first above, the second below) */
+function track(o){
+ const {keys,sc,vals,names,c,group}=o,n=sc.names.length;
+ const ctl=(i,k)=>`<div class="ctl ${i?'b':'a'}" role="slider" tabindex="0" aria-label="${esc(names[i])}" aria-valuemin="0" aria-valuemax="${n-1}" aria-valuenow="${vals[i]}" aria-valuetext="${esc(o.say(i))}" data-k="${k}" data-c="${c}" data-g="${group}" data-i="${i}"></div>`;
+ return `<div class="tw two" data-n="${n}">${rail(sc,vals)}${keys.map((k,i)=>pin(i?'b':'a',sc.look[vals[i]],k,vals[i],n)).join('')}${keys.map((k,i)=>ctl(i,k)).join('')}</div>`;
+}
+const namePart=(k,name,c,row1)=>`<span class="names ${row1?'row1':''}">${I(kIcon(k),18)}${several(c)&&script(k)?`<span class="mark ts" aria-hidden="true">${MARKS[script(k)]}</span>`:''}<span class="nm ts">${name}</span></span>`;
+
+/* ---- the sliders of a course, per design ---- */
+function nowCard(c,pair){
+ const t=L(),sc=scales.now(),vals=pair.map(k=>stopOf('now',c,k)),names=pair.map(k=>sliderName('now',c,k));
+ const lab=(i)=>{const v=vals[i],off=v===0?t.offHint:v===4?t.knownOff:'';
+  return `<div class="lab ${v===0?'skip':''}">${'<span class="names">'}${I(kIcon(pair[i]),18)}${several(c)&&script(pair[i])?`<span class="mark ts" aria-hidden="true">${MARKS[script(pair[i])]}</span>`:''}<span class="nm ts">${names[i]}</span>${off?`<span class="off ls ${v===4?'k':'x'}">${off}</span>`:''}</span></div>`;};
+ return `<div class="pair">${lab(0)}${track({keys:pair,sc,vals,names,c,group:'now',say:i=>sc.names[vals[i]]+(vals[i]===0?', '+t.offHint:vals[i]===4?', '+t.knownOff:'')})}${lab(1)}</div>`;
+}
+function newCard(d,c,pair){
+ const t=L(),isScript=!!script(pair[0]),letters=d==='b'&&isScript,sc=scales.lv();
+ const vals=letters?pair.map(k=>M.letters[c][k]):pair.map(k=>stopOf(d,c,k));
+ const names=pair.map(k=>sliderName(d,c,k));
+ const say=i=>sc.names[vals[i]];
+ const lab=i=>{const k=pair[i];
+  return `<div class="lab">${namePart(k,names[i],c,true)}${letters?'':`<span class="prac nu">${switchBtn(d,c,k,t.pracSay(names[i]))}<span class="cap ls" aria-hidden="true">${swWord()}</span></span>`}</div>`;};
+ let head='',tail='';
+ if(d==='a'&&isScript){
+  const s=script(pair[0]);
+  head=st.w==='1'
+   ?`<p class="cardh bs sv nu">${t.aLine(langName(c),scName(s))}</p>`
+   :`<div class="cardh nu"><h3 class="ts">${several(c)?t.a2HeadIn(langName(c),scName(s)):t.a2Head(langName(c))}</h3><p class="bs sv">${t.a2Line(scName(s))}</p></div>`;
+ }
+ if(letters){
+  const s=script(pair[0]),all=vals.every(v=>v===3),latin=s==='latin';
+  const line=all?(latin?(st.w==='1'?t.b1Eng:t.b2Eng):(st.w==='1'?t.b1Know:t.b2Know)):LANG[c].letters?(st.w==='1'?t.b1Not:t.b2Not):(st.w==='1'?t.b1None:t.b2None)(langName(c));
+  head=`<div class="cardh nu"><h3 class="ts">${(st.w==='1'?t.b1Head:t.b2Head)(scName(s))}</h3><p class="bs sv">${line}</p></div>`;
+  tail=`<div class="nu"><h3 class="sub ll">${swWord()}</h3>${pair.map(k=>`<div class="swrow">${I(kIcon(k),18)}<span class="nm ts">${langSwitchName(c,k)}</span>${switchBtn(d,c,k,t.pracSay(langSwitchName(c,k)))}</div>${offLine(k)}`).join('')}</div>`;
+ }
+ const off=i=>letters?'':offLine(pair[i]);
+ return `<div class="pair">${head}${lab(0)}${off(0)}${track({keys:pair,sc,vals,names,c,group:letters?'letters':d,say})}${lab(1)}${off(1)}${tail}</div>`;
+}
+function sliders(d,c){
+ const t=L();
+ let h=pairs(c).map(p=>d==='now'?nowCard(c,p):newCard(d,c,p)).join('');
+ if(d==='now')h+=`<div class="legend bs" aria-hidden="true"><span class="swt"><u style="background:var(--new)"></u><u style="background:var(--lit)"></u><u style="background:var(--get)"></u></span><span>${t.legendOn}</span><span class="dsh"></span><span>${t.offHint}</span></div>`;
+ if(d==='now'&&msg[d])h+=`<p class="msg bm" role="status">${msg[d]}</p>`;
+ return h;
+}
+const introLine=d=>d==='now'?'':`<p class="explain bm sv nu">${st.sw==='prac'?L().intro:L().intro2}</p><p class="hint"><span class="gone" aria-label="Removed: Skip and the key Not learning">${L().skip} · ${L().offHint}</span></p>`;
+
+/* ---- titles ---- */
+function ownFor(d,c){
+ if(c!=='hi')return LANG[c].own;
+ const has=x=>['r:'+x,'w:'+x].some(k=>pracOf(d,c,k));
+ const deva=has('deva'),perso=has('perso');
+ return deva&&!perso?'हिन्दुस्तानी':perso&&!deva?'ہندوستانی':'हिन्दुस्तानी · ہندوستانی';
+}
+function titleFor(d,c){const own=ownFor(d,c),named=LN.en[c];return st.ui===c||own===named?own:own+' · '+named;}
+
+/* ---- screens ---- */
+const status=()=>`<div class="status" aria-hidden="true"><span>9:41</span><span>▾ ▮</span></div>`;
+const gbar=()=>`<div class="gbar" aria-hidden="true"><i></i></div>`;
+const bar=(title,back=true,end='',cls='tl')=>`<header class="abar">${back?`<button class="ib" aria-label="${L().back}">${I('back')}</button>`:'<span style="width:12px"></span>'}<h1 class="${cls}">${title}</h1>${end}</header>`;
+const body=(inner,cls='page')=>`<div class="bwrap"><div class="scroll"><div class="${cls}">${inner}</div></div><div class="more" aria-hidden="true" hidden></div></div>`;
+const rowBtn=(icon,title,sub='',chev=true)=>`<li><button class="row">${I(icon)}<span class="tx"><span class="tm">${title}</span>${sub?`<span class="bm sv">${sub}</span>`:''}</span>${chev?`<span class="sv">${I('chev')}</span>`:''}</button></li>`;
+
+/* language_page.dart: speaks it ("I get by" or more) and reads it less. A
+   leaves it out for a script already read through another language */
+function startsWithScript(d,c){
+ const s=LANG[c].scripts[0],r='r:'+s,level=v=>Math.max(0,v-1);
+ const speak=d==='now'?level(M.now[c].s):M[d][c].s[0];
+ const read=d==='now'?level(M.now[c][r]):d==='a'?M.a[c][r][0]:M.letters[c][r];
+ if(speak<2||read>=2)return false;
+ if(d==='now')return true;
+ if(s==='latin')return false;
+ return d==='b'||pracOf(d,c,r)||pracOf(d,c,'w:'+s);
+}
+function langPage(d,c){
+ const t=L(),es=c==='es';
+ /* only the learner whose Read and Write were reset sees the note */
+ const note=d==='a'&&es&&st.nt==='on'&&st.ex==='now'&&!noteGone[c]?`<div class="note nu" role="note"><p class="bm">${t.noteT}</p><button class="txtbtn bm" data-note="${c}">${t.ok}</button></div>`:'';
+ return status()+bar(titleFor(d,c),true,'','ts')+body(`
+  <ul class="group"><li><button class="row">${I('school')}<span class="tx"><span class="bs sv">${t.explainedIn}</span><span class="tm val">English</span></span><span class="sv">${I('chev')}</span></button></li></ul>
+  ${note}
+  <h2 class="head tm">${t.yourSkills}</h2>
+  ${introLine(d)}
+  <div class="outer">${sliders(d,c)}</div>
+  ${startsWithScript(d,c)?`<p class="starts bm sv">${t.starts}</p>`:''}
+  <h2 class="vh">${titleFor(d,c)}</h2>
+  <ul class="group" style="margin-top:16px">
+   ${rowBtn('chart',es?t.fit:t.find,es?t.fitSub:t.checkSub)}
+   ${rowBtn('tune',t.more)}
+   ${rowBtn('bin',t.stop,t.stopBody,false)}
+  </ul>`)+gbar();
+}
+
+/* course cards, as the Languages page and setup's last step draw them */
+function pillsFor(d,c){
+ const t=L(),out=[];
+ const short=k=>{const kd=kind(k),sc=script(k);
+  if(kd==='h')return t.sHear;if(kd==='s')return t.sSpeak;
+  if(several(c))return (kd==='r'?t.readIn:t.writeIn)(scName(sc));
+  return kd==='r'?t.sRead:t.sWrite;};
+ const mark=k=>several(c)&&script(k)?`<span aria-hidden="true">${MARKS[script(k)]}</span>`:'';
+ const add=(cls,icon,m,text,say)=>out.push(`<li class="pill ${cls}">${icon?I(icon,16):''}${m}<span aria-hidden="true">${text}</span><span class="vh">${say}</span></li>`);
+ const lvNames=scales.lv().names,letterScripts=[];
+ for(const k of pairs(c).flat()){
+  if(d==='now'){const v=M.now[c][k];if(v===0)continue;const look=NOW_LOOK[v];add('lv-'+look,ICON[look],mark(k),short(k),short(k)+': '+scales.now().names[v]);continue;}
+  const on=pracOf(d,c,k);
+  if(d==='b'&&script(k)){
+   add(on?'lang nu':'no nu',null,mark(k),short(k),short(k)+(on?'':', '+t.offSay));
+   if(!letterScripts.includes(script(k)))letterScripts.push(script(k));
+   continue;
+  }
+  const v=stopOf(d,c,k);if(v===0&&!on)continue;const look=NEW_LOOK[v];
+  add((on?'lv-'+look:'no nu'),ICON[look],mark(k),short(k),short(k)+': '+lvNames[v]+(on?'':', '+t.offSay));
+ }
+ for(const s of letterScripts){
+  const v=Math.min(M.letters[c]['r:'+s],M.letters[c]['w:'+s]),look=NEW_LOOK[v];
+  add('lv-'+look+' nu',ICON[look],several(c)?`<span aria-hidden="true">${MARKS[s]}</span>`:'',t.lettersPill(scName(s)),t.lettersPill(scName(s))+': '+lvNames[v]);
+ }
+ return `<ul class="pills">${out.join('')}</ul>`;
+}
+function courseCard(d,c){
+ const t=L(),own=ownFor(d,c);
+ const others=[...new Set([LN.en[c],langName(c)])].filter(x=>x!==own).join(' · ');
+ const tile=(icon,label,value,wide)=>`<button class="tile ${wide?'wide':''}" data-open="${wide?c:''}"><span class="l">${I(icon,16)}<span>${label}</span></span><span class="v"><span class="ts">${value}</span>${I('drop',18)}</span></button>`;
+ const skills=`<div class="tile wide"><span class="l">${I('tune',16)}<span>${t.skills}</span></span><div class="v"><span>${pillsFor(d,c)}</span>${I('drop',18)}</div></div>`;
+ return `<article class="hcard"><div class="band"><span class="glyph" aria-hidden="true">${LANG[c].glyph}</span><span class="h"><span class="tm">${own}</span>${others?`<span class="bs">${others}</span>`:''}</span>${I('chev')}</div><div class="tiles">${tile('grad',t.explained,'English')}${tile('timer',t.minutes,t.mins)}${skills}</div></article>`;
+}
+function cardsInner(d){const t=L();return `<h2 class="head first tm">${t.learning}</h2>${['es','bn','hi'].map(c=>courseCard(d,c)).join('')}`;}
+function cardsPage(d){return status()+bar(L().languages,true,`<button class="ib" aria-label="⋮">${I('more')}</button>`)+body(cardsInner(d))+gbar();}
+
+function sheetPage(d){
+ const t=L(),c='es';
+ return status()+`<div class="under">${bar(t.languages)}<div class="scroll" aria-hidden="true" inert><div class="page">${cardsInner(d)}</div></div>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="sheet" role="dialog" aria-label="${esc(t.skillsIn(titleFor(d,c)))}"><div class="grab" aria-hidden="true"><i></i></div>
+   <div class="scroll" style="flex:0 1 auto"><div class="shbody"><div class="shhead"><h2 class="tl">${t.skillsIn(titleFor(d,c))}</h2><button class="ib" aria-label="${t.close}">${I('close')}</button></div>${d==='now'?'':`<p class="explain bm sv nu" style="margin-top:-8px">${st.sw==='prac'?t.intro:t.intro2}</p>`}${sliders(d,c)}</div></div>
+  </div></div>`+gbar();
+}
+
+/* setup, step 3: languages you know (four stops, no practising) */
+function knownCard(d){
+ const t=L(),c='fr',model=d==='now'?M.knownNow[c]:d==='a'?M.knownA[c]:M.knownB[c],sc=scales.known();
+ return pairs(c).map(pair=>{
+  const isScript=!!script(pair[0]),letters=d==='b'&&isScript;
+  const sck=letters?scales.lv():sc;
+  const vals=letters?pair.map(k=>M.letters[c][k]):pair.map(k=>model[k]);
+  const names=pair.map(k=>d==='b'&&isScript?sliderName('b',c,k):sliderName(d,c,k));
+  const lab=i=>`<div class="lab">${namePart(pair[i],names[i],c,d!=='now')}</div>`;
+  let head='';
+  if(d==='a'&&isScript)head=st.w==='1'?`<p class="cardh bs sv nu">${t.aLine(langName(c),scName('latin'))}</p>`:`<div class="cardh nu"><h3 class="ts">${t.a2Head(langName(c))}</h3><p class="bs sv">${t.a2Line(scName('latin'))}</p></div>`;
+  if(letters){const all=vals.every(v=>v===3);head=`<div class="cardh nu"><h3 class="ts">${(st.w==='1'?t.b1Head:t.b2Head)(scName('latin'))}</h3><p class="bs sv">${all?(st.w==='1'?t.b1Eng:t.b2Eng):LANG[c].letters?(st.w==='1'?t.b1Not:t.b2Not):(st.w==='1'?t.b1None:t.b2None)(langName(c))}</p></div>`;}
+  return `<div class="pair">${head}${lab(0)}${track({keys:pair,sc:sck,vals,names,c,group:letters?'letters':'known-'+d,say:i=>sck.names[vals[i]]})}${lab(1)}</div>`;
+ }).join('')+(msg[d]?`<p class="msg bm" role="status">${msg[d]}</p>`:'');
+}
+function knownPage(d){
+ const t=L();
+ return status()+`<div class="stop"><button class="ib" aria-label="${t.back}">${I('back')}</button><div class="steps" role="img" aria-label="${t.step}"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><span style="width:48px"></span></div>`
+ +body(`<div class="sh"><h1 class="hs">${t.setupKnown}</h1><button class="ib" aria-label="${t.setupKnown}" style="color:var(--p)">${I('speaker')}</button></div>
+   <p class="snote bm">${t.setupKnownSub}</p>
+   <div class="kcard"><div class="khead"><button class="hd" aria-expanded="false"><span class="glyph sm" aria-hidden="true">E</span><span class="tx"><span class="tm">English</span><span class="bs sv">${t.knownAt}</span></span><span class="sv">${I('drop')}</span></button></div></div>
+   <div class="kcard open"><div class="khead"><button class="hd" aria-expanded="true"><span class="glyph sm" aria-hidden="true">F</span><span class="tx"><span class="tm">Français</span></span><span class="sv">${I('less')}</span></button><button class="ib" aria-label="${t.remove}: Français">${I('close')}</button></div>
+    <div class="kbody">${knownCard(d)}<p class="bs sv" style="padding:0 6px 8px">${t.readHint}</p></div></div>
+   <h2 class="oth tm">${t.others}</h2>
+   <div class="chips"><button class="chip bm">${I('plus',18)}<span>हिन्दुस्तानी</span></button><button class="chip bm">${I('plus',18)}<span>বাংলা</span></button><button class="chip bm">${I('search',18)}<span>${t.another}</span></button></div>`,'')
+ +`<div class="bbar"><button class="btn">${t.next}</button></div>`+gbar();
+}
+
+const SCREENS=[['es','Spanish: the skills page (your screenshot)'],['bn','Bengali: another script'],['hi','Hindustani: two scripts'],['sheet','Skills sheet, from a course card'],['cards','Course cards (Languages, setup’s last step)'],['known','Setup: languages you know (French)']];
+function screen(d){
+ if(st.s==='cards')return cardsPage(d);
+ if(st.s==='sheet')return sheetPage(d);
+ if(st.s==='known')return knownPage(d);
+ return langPage(d,st.s);
+}
+
+/* ---- what a move does ---- */
+const NOW_PAIR=c=>pairs(c);
+function partnerOf(c,k){const p=pairs(c).find(p=>p.includes(k));return {pair:p,lead:p[0]===k,other:p[0]===k?p[1]:p[0]};}
+/* the second knob of a pair is never further along than the first */
+function moved(vals,c,k,to){const {lead,other}=partnerOf(c,k),out={[k]:to},was=vals(other);const next=lead?Math.min(was,to):Math.max(was,to);if(next!==was)out[other]=next;return out;}
+function allKeys(c){return pairs(c).flat();}
+function move(d,c,k,group,to){
+ const t=L();msg[d]='';
+ if(group==='now'){
+  const m=M.now[c],ch=moved(x=>m[x],c,k,to),next={...m,...ch};
+  if(!allKeys(c).some(x=>next[x]>0&&next[x]<4)){msg[d]=t.needOne;return;}
+  Object.assign(m,ch);return;
+ }
+ if(group==='letters'){const m=M.letters[c];Object.assign(m,moved(x=>m[x],c,k,to));return;}
+ if(group.startsWith('known-')){const m=(d==='now'?M.knownNow:d==='a'?M.knownA:M.knownB)[c];Object.assign(m,moved(x=>m[x],c,k,to));return;}
+ const m=M[d][c],ch=moved(x=>m[x][0],c,k,to);
+ for(const [key,v] of Object.entries(ch)){
+  const was=m[key][0];m[key][0]=v;
+  const auto=M.auto[d][c];
+  if(v===3&&was!==3&&m[key][1]){
+   /* Know it turns practise off, unless it is the last one on */
+   if(allKeys(c).some(x=>x!==key&&m[x][1])){m[key][1]=0;auto[key]=1;}else msg[d]=t.keptOn;
+  }else if(v<3&&was===3&&auto[key]){
+   /* only a switch Know it turned off comes back, never one set by hand */
+   m[key][1]=1;delete auto[key];
+  }
+ }
+}
+function flip(d,c,k){
+ const m=M[d][c];msg[d]='';
+ if(dead(k))return;
+ if(m[k][1]&&!allKeys(c).some(x=>x!==k&&m[x][1])){msg[d]=L().needOne;return;}
+ m[k][1]=m[k][1]?0:1;
+ delete M.auto[d][c][k];
+}
+
+/* ---- render ---- */
+const $=s=>document.querySelector(s),all=(s,r=document)=>[...r.querySelectorAll(s)];
+const pg=$('.pager'),scn=$('#scn');
+const phoneOf=d=>$(`.panel[data-d="${d}"] .ph`);
+/* narrow stops scale every name of a row down together, never wrapping one */
+function fitRails(root){all('.rail',root).forEach(r=>{r.style.removeProperty('--fit');const seg=r.clientWidth/r.children.length;let widest=0,pad=0;all('.st',r).forEach(s=>{widest=Math.max(widest,s.querySelector('b>span').scrollWidth);pad=Math.max(pad,s.offsetWidth-s.firstElementChild.clientWidth);});
+ const room=seg-pad-6;if(widest>room)r.style.setProperty('--fit',(room/widest).toFixed(3));});}
+function cue(root){all('.bwrap',root).forEach(w=>{const s=w.firstElementChild,m=w.lastElementChild,set=()=>m.hidden=s.scrollTop+s.clientHeight>=s.scrollHeight-2;s.onscroll=set;set();});}
+function draw(d){const ph=phoneOf(d),tops=all('.scroll',ph).map(s=>s.scrollTop),key=ph.dataset.key;
+ ph.innerHTML=screen(d);const now=st.s+st.tx+st.ui;
+ if(key===now)all('.scroll',ph).forEach((s,i)=>s.scrollTop=tops[i]||0);
+ ph.dataset.key=now;fitRails(ph);cue(ph);toast(d);}
+function toast(d){
+ clearTimeout(toastT[d]);if(d==='now'||!msg[d])return;
+ const el=document.createElement('p');el.className='toast bm';el.setAttribute('role','status');el.textContent=msg[d];
+ phoneOf(d).append(el);
+ /* taken off without a redraw, which would cut a swipe short */
+ toastT[d]=setTimeout(()=>{msg[d]='';el.remove();},4000);
+}
+function fit(){all('.panel').forEach(p=>{const s=Math.min(1,(p.clientWidth-10)/384,(p.clientHeight-8)/820),f=p.firstElementChild;f.style.width=384*s+'px';f.style.height=820*s+'px';f.firstElementChild.style.transform=`scale(${s})`;});}
+function render(){
+ const h=document.documentElement;h.dataset.th=st.th;h.dataset.tx=st.tx;h.dataset.col=st.col;h.dataset.mk=st.mk;
+ all('[data-o]').forEach(b=>{const [k,v]=b.dataset.o.split('|');b.setAttribute('aria-pressed',String(st[k]===v));b.disabled=k==='nt'&&st.ex==='app';});
+ scn.value=st.s;
+ ['now','a','b'].forEach(draw);
+ all('.ph').forEach(p=>p.lang=st.ui);
+ fit();
+}
+const mark=d=>{st.d=d;all('.tab').forEach(t=>t.setAttribute('aria-selected',String(t.dataset.d===d)));all('.panel').forEach(p=>p.inert=pg.scrollWidth>pg.clientWidth+4&&p.dataset.d!==d);};
+function show(d,now){const p=$(`.panel[data-d="${d}"]`);pg.scrollTo({left:p.offsetLeft-pg.offsetLeft-(pg.clientWidth-p.offsetWidth)/2,behavior:now||matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});mark(d);}
+
+SCREENS.forEach(([v,t])=>scn.add(new Option(t,v)));
+scn.onchange=()=>{st.s=scn.value;msg={};render();};
+all('[data-hop]').forEach(b=>b.onclick=()=>{const i=SCREENS.findIndex(s=>s[0]===st.s);st.s=SCREENS[(i+ +b.dataset.hop+SCREENS.length)%SCREENS.length][0];msg={};render();});
+all('.tab').forEach(t=>t.onclick=()=>show(t.dataset.d));
+all('[data-o]').forEach(b=>b.onclick=()=>{const [k,v]=b.dataset.o.split('|');st[k]=v;if(k==='ex')reset();if(k==='nt')noteGone={};if(k==='gs'){M.global=globalsFor(v);msg={};}render();});
+$('.gear').innerHTML=I('gear',22);
+$('.gear').onclick=e=>{const o=$('.opts'),on=o.classList.toggle('on');e.currentTarget.setAttribute('aria-expanded',String(on));fit();show(st.d,true);};
+
+/* switches, "Turn on", the note */
+pg.addEventListener('click',e=>{
+ const d=e.target.closest('.panel')?.dataset.d;if(!d)return;
+ const sw=e.target.closest('[data-sw]');
+ if(sw){const [c,k]=sw.dataset.sw.split('|');flip(d,c,k);const ph=phoneOf(d);draw(d);ph.querySelector(`[data-sw="${c}|${k}"]`)?.focus({preventScroll:true});return;}
+ const on=e.target.closest('[data-on]');
+ if(on){const kd=on.dataset.on;M.global[kd]=1;msg={[d]:L().turnedOn[kd]};['a','b'].forEach(draw);return;}
+ const n=e.target.closest('[data-note]');if(n){noteGone[n.dataset.note]=1;draw(d);}
+});
+/* knobs: tap or drag, and arrow keys */
+let drag=null;
+const stopAt=(el,x)=>{const r=el.getBoundingClientRect(),n=+el.parentElement.dataset.n;return Math.max(0,Math.min(n-1,Math.floor((x-r.left)/r.width*n)));};
+function preview(el,to){
+ const tw=el.parentElement,c=el.dataset.c,k=el.dataset.k,ctls=all('.ctl',tw),val=x=>+ctls.find(y=>y.dataset.k===x).getAttribute('aria-valuenow');
+ const ch=moved(val,c,k,to),vals=ctls.map(y=>y.dataset.k in ch?ch[y.dataset.k]:val(y.dataset.k));
+ all('.st',tw).forEach((s,i)=>s.classList.toggle('sel',vals.includes(i)));
+ all('.pin',tw).forEach((p,i)=>{const s=all('.st',tw)[vals[i]];p.style.setProperty('--i',vals[i]);p.className=`pin ${i?'b':'a'} ${[...s.classList].find(x=>x.startsWith('lv-'))}`;});
+}
+pg.addEventListener('pointerdown',e=>{const el=e.target.closest('.ctl');if(!el||e.button)return;drag={el,to:stopAt(el,e.clientX)};el.setPointerCapture(e.pointerId);preview(el,drag.to);});
+pg.addEventListener('pointermove',e=>{if(!drag)return;const to=stopAt(drag.el,e.clientX);if(to!==drag.to){drag.to=to;preview(drag.el,to);}});
+/* the page took the swipe to scroll: put the knobs back without a redraw,
+   which would drop the element being scrolled */
+pg.addEventListener('pointercancel',()=>{if(!drag)return;const el=drag.el;drag=null;preview(el,+el.getAttribute('aria-valuenow'));});
+pg.addEventListener('pointerup',()=>{if(!drag)return;commit(drag.el,drag.to);drag=null;});
+function commit(el,to){const d=el.closest('.panel').dataset.d,{c,k,g}=el.dataset;move(d,c,k,g,to);draw(d);phoneOf(d).querySelector(`.ctl[data-c="${c}"][data-k="${k}"]`)?.focus({preventScroll:true});}
+pg.addEventListener('keydown',e=>{const el=e.target.closest('.ctl');if(!el)return;const step=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!step)return;e.preventDefault();const n=+el.parentElement.dataset.n,to=Math.max(0,Math.min(n-1,+el.getAttribute('aria-valuenow')+step));commit(el,to);});
+
+let sto;pg.addEventListener('scroll',()=>{clearTimeout(sto);sto=setTimeout(()=>{if(pg.scrollWidth<=pg.clientWidth+4)return;const m=pg.scrollLeft+pg.clientWidth/2;mark(all('.panel').map(p=>[Math.abs(p.offsetLeft-pg.offsetLeft+p.offsetWidth/2-m),p.dataset.d]).sort((a,b)=>a[0]-b[0])[0][1]);},80);},{passive:true});
+document.addEventListener('keydown',e=>{if(e.defaultPrevented||!/^Arrow(Left|Right)$/.test(e.key)||e.target.closest('select,.ctl'))return;const D=['now','a','b'],d=D[D.indexOf(st.d)+(e.key==='ArrowRight'?1:-1)];if(d){e.preventDefault();show(d);}});
+addEventListener('resize',()=>{fit();show(st.d,true);});
+new URLSearchParams(location.hash.slice(1)).forEach((v,k)=>{if(k in st)st[k]=v;});
+reset();render();requestAnimationFrame(()=>show(st.d,true));
+document.fonts.ready.then(()=>{all('.ph').forEach(p=>{fitRails(p);cue(p);});});
+</script>
+</body>
+</html>

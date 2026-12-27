@@ -17,6 +17,13 @@ The wiki is the source of truth for documentation: https://github.com/aaronified
 
 
 - `reviewer-ux.html` (`reviewer-ux.md`): the reviewer screens of `wiki/Plan-Reviewer-UX.md`, by exception (a card is fine unless flagged). Open questions are listed in `reviewer-ux.md`.
+- `skills-practise.html` (`skills-practise.md`): the skill sliders with "how
+  well you know it" apart from "do you practise it", a switch per skill (owner,
+  2026-12-27: "Spanish says i read and write it. But i read and write latin
+  script. Not spanish!"). A (recommended): Read and Write mean the language,
+  letters included. B: they mean the letters. Includes the skills sheet, the
+  course cards and setup, and what happens to stored "Know it" values. Open
+  questions are listed in `skills-practise.md`.
 
 ## Current and approved
 
