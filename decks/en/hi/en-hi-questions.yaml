@@ -1,0 +1,204 @@
+schema: 1
+id: "en-hi-questions"
+kind: "layer"
+core: "en-questions"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सवाल के शब्द"
+description: "अंग्रेज़ी के सवाल पूछने के शब्द: कौन, कहाँ, कब, क्यों, कैसे, कौन-सा, किसका, कितने, कितना, या और शायद। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0201":
+    native: "कौन"
+    notes:
+      "n1": "उच्चारण: हू। उच्चारण: हू। who में w नहीं बोला जाता, h की आवाज़ बोली जाती है।"
+    examples:
+      "Who is he?":
+        native: "वह कौन है?"
+        bases:
+          "Who": "कौन"
+          "is": "है"
+          "he": "वह (पुरुष)"
+      "Who are you?":
+        native: "आप कौन हैं?"
+        bases:
+          "Who": "कौन"
+          "are": "हैं"
+          "you": "आप"
+  "en-0202":
+    native: "कहाँ"
+    notes:
+      "n1": "उच्चारण: वेअर। उच्चारण: वेअर। अंत का -ere वही ध्वनि है जो here और there में है।"
+    examples:
+      "Where is it?":
+        native: "यह कहाँ है?"
+        bases:
+          "Where": "कहाँ"
+          "is": "है"
+          "it": "यह (चीज़)"
+      "Where are you?":
+        native: "आप कहाँ हैं?"
+        bases:
+          "Where": "कहाँ"
+          "are": "हैं"
+          "you": "आप"
+  "en-0203":
+    native: "कब"
+    notes:
+      "n1": "उच्चारण: वेन। उच्चारण: वेन। w के लिए होंठ गोल करें; दाँत से होंठ छूने से v बन जाता है।"
+    examples:
+      "When is it?":
+        native: "यह कब है?"
+        bases:
+          "When": "कब"
+          "is": "है"
+          "it": "यह (चीज़)"
+      "When are you here?":
+        native: "आप यहाँ कब हैं?"
+        bases:
+          "When": "कब"
+          "are": "हैं"
+          "you": "आप"
+          "here": "यहाँ"
+  "en-0204":
+    native: "क्यों"
+    notes:
+      "n1": "उच्चारण: वाई। उच्चारण: वाई। my के साथ तुक मिलाता है; शब्द के अंत में 'ई' नहीं, 'आई' की ध्वनि है।"
+    examples:
+      "Why are you here?":
+        native: "आप यहाँ क्यों हैं?"
+        bases:
+          "Why": "क्यों"
+          "are": "हैं"
+          "you": "आप"
+          "here": "यहाँ"
+      "Why not?":
+        native: "क्यों नहीं?"
+        bases:
+          "Why": "क्यों"
+          "not": "नहीं"
+  "en-0205":
+    native: "कैसे"
+    notes:
+      "n1": "उच्चारण: हाउ। उच्चारण: हाउ। now और cow के साथ तुक मिलाता है; 'हो' की तरह नहीं।"
+    examples:
+      "How are you?":
+        native: "आप कैसे हैं?"
+        bases:
+          "How": "कैसे"
+          "are": "हैं"
+          "you": "आप"
+      "How is it?":
+        native: "यह कैसा है?"
+        bases:
+          "How": "कैसे"
+          "is": "है"
+          "it": "यह (चीज़)"
+  "en-0206":
+    native: "कौन-सा"
+    notes:
+      "n1": "उच्चारण: विच। उच्चारण: विच। w यहाँ बोला जाता है। which और witch (जादूगरनी) एक जैसे सुनाई देते हैं।"
+    examples:
+      "Which one?":
+        native: "कौन-सा वाला?"
+        bases:
+          "Which": "कौन-सा"
+          "one": "एक"
+      "Which is it?":
+        native: "यह कौन-सा है?"
+        bases:
+          "Which": "कौन-सा"
+          "is": "है"
+          "it": "यह (चीज़)"
+  "en-0207":
+    native: "किसका"
+    notes:
+      "n1": "उच्चारण: हूज़। उच्चारण: हूज़। who's (who is) जैसा सुनाई देता है, पर whose का अर्थ 'किसका' है।"
+    examples:
+      "Whose is this?":
+        native: "यह किसका है?"
+        bases:
+          "Whose": "किसका"
+          "is": "है"
+          "this": "यह"
+      "Whose is that?":
+        native: "वह किसका है?"
+        bases:
+          "Whose": "किसका"
+          "is": "है"
+          "that": "वह"
+  "en-0208":
+    native: "कितने"
+    notes:
+      "n1": "उच्चारण: हाउ मेनी। उच्चारण: हाउ मेनी। many का e छोटा है। how many उन चीज़ों के लिए है जो गिनी जा सकती हैं।"
+    bases: {"how": "कैसे", "many": "कितने"}
+    examples:
+      "How many are there?":
+        native: "वहाँ कितने हैं?"
+        bases:
+          "How": "कैसे"
+          "many": "कितने"
+          "are": "हैं"
+          "there": "वहाँ"
+      "How many children?":
+        native: "कितने बच्चे?"
+        bases:
+          "How": "कैसे"
+          "many": "कितने"
+          "children": "बच्चे"
+  "en-0209":
+    native: "कितना"
+    notes:
+      "n1": "उच्चारण: हाउ मच। उच्चारण: हाउ मच। much का u छोटा है, but जैसा। how much गिनी न जा सकने वाली चीज़ों और दाम के लिए है।"
+    bases: {"how": "कैसे", "much": "कितना"}
+    examples:
+      "How much is this?":
+        native: "यह कितने का है?"
+        bases:
+          "How": "कैसे"
+          "much": "कितना"
+          "is": "है"
+          "this": "यह"
+      "How much water?":
+        native: "कितना पानी?"
+        bases:
+          "How": "कैसे"
+          "much": "कितना"
+          "water": "पानी"
+  "en-0210":
+    native: "या"
+    notes:
+      "n1": "उच्चारण: ओर। उच्चारण: ओर। awe जैसी लंबी ध्वनि। दो में से चुनने के लिए or आता है।"
+    examples:
+      "Yes or no?":
+        native: "हाँ या नहीं?"
+        bases:
+          "Yes": "हाँ"
+          "or": "या"
+          "no": "नहीं"
+      "One or two?":
+        native: "एक या दो?"
+        bases:
+          "One": "एक"
+          "or": "या"
+          "two": "दो"
+  "en-0211":
+    native: "शायद"
+    notes:
+      "n1": "उच्चारण: मेबी। उच्चारण: मेबी। एक शब्द maybe का अर्थ शायद है। दो शब्द may be (हो सकता है) अलग हैं: It may be true।"
+    examples:
+      "Maybe later.":
+        native: "शायद बाद में।"
+        bases:
+          "Maybe": "शायद"
+          "later": "बाद में"
+      "Maybe, I don't know.":
+        native: "शायद, मुझे नहीं पता।"
+        bases:
+          "Maybe": "शायद"
+          "I": "मैं"
+          "don't": "नहीं"
+          "know": "जानना"
+  "en-0280":
+    native: "सवाल के शब्द: कौन, कहाँ, कब, क्यों"
+    explanation: "ये सवाल पूछने के शब्द हैं। ज़्यादातर wh- से लिखे जाते हैं (who, where, when, why, which, whose, what); how अलग है। who और whose में w नहीं बोला जाता।"
