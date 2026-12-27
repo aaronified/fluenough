@@ -175,6 +175,25 @@ Future<void> _tap(WidgetTester tester, Finder finder) async {
 Finder _key(String key) => find.byKey(ValueKey<String>(key));
 
 void main() {
+  test("an English sentence's tiles write the pronoun I with its capital", () {
+    final item = RegItem(
+      id: 'i:F8',
+      format: 'F8',
+      cardId: 'en-1',
+      deck: 0,
+      prompt: 'a sentence',
+      tiles: <String>['am', 'i', 'here'],
+      answerTiles: <String>['i', 'am', 'here'],
+    );
+
+    expect(V3Run.questionOf(item, language: 'en').tiles, <String>[
+      'am',
+      'I',
+      'here',
+    ]);
+    expect(V3Run.questionOf(item, language: 'it').tiles, item.tiles);
+  });
+
   for (final (label, mode, scale) in <(String, ThemeMode, double)>[
     ('light at 1x', ThemeMode.light, 1.0),
     ('dark at 1.4x', ThemeMode.dark, 1.4),
@@ -593,6 +612,42 @@ void main() {
       expect(find.text('Start: unit 4, Unit name 4'), findsOneWidget);
       await _tap(tester, _key('find-level-done'));
       expect(done.single, <PlacementSkill, int>{PlacementSkill.read: 9});
+    });
+
+    testWidgets('while no words were read, the start is the letters still to '
+        'learn, until a change says words are', (tester) async {
+      await _open(
+        tester,
+        () => V3ResultPage(
+          result: result(
+            skills: const <V3SkillResult>[
+              V3SkillResult(
+                skill: PlacementSkill.read,
+                status: V3Status.placed,
+              ),
+            ],
+          ),
+          places: PathPlaces(
+            <PathPlace>[
+              for (var known = 0; known <= 30; known++)
+                (number: known ~/ 3 + 4, name: 'Unit name ${known ~/ 3 + 4}'),
+            ],
+            letters: (number: 1, name: 'Small letters'),
+          ),
+          onDone: (_) {},
+          onRestart: (_) {},
+        ),
+        <Object?>[],
+        textScale: 1.4,
+      );
+      expect(find.text('Start: unit 1, Small letters'), findsOneWidget);
+
+      await _tap(tester, _key('find-level-change-read'));
+      expect(find.text('Small letters'), findsOneWidget);
+      await _tap(tester, _key('find-level-change-more'));
+      expect(find.text('Unit name 5'), findsOneWidget);
+      await _tap(tester, _key('find-level-change-use'));
+      expect(find.text('Start: unit 5, Unit name 5'), findsOneWidget);
     });
 
     testWidgets('a skill this phone could not check is listed as not tested', (

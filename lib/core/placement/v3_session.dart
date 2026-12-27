@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import '../models/card.dart' show tileWord;
 import 'assurance_model.dart';
 import 'item_registry.dart';
 import 'joint_model.dart';
@@ -601,6 +602,7 @@ class V3Run {
       c.payload! as RegItem,
       selfRated: c.selfRated,
       romanised: _romanised,
+      language: data.language,
     );
     if (!_keptGoing && _picker!.softStop) _checkpoint = true;
   }
@@ -715,11 +717,13 @@ class V3Run {
 
   /// The screen's view of a bank [item]. A self-rated Say is asked as
   /// [V3Mode.rateSay].
-  /// [romanised] gives the words their readings.
+  /// [romanised] gives the words their readings. [language] is the code of
+  /// the language asked, for how its tiles are written.
   static V3Question questionOf(
     RegItem item, {
     bool selfRated = false,
     bool romanised = false,
+    String? language,
   }) {
     final reading = romanised ? item.promptRoman : null;
     // A reverse format (English spoken) is drawn as the format it reverses;
@@ -792,7 +796,10 @@ class V3Run {
           format: item.format,
           mode: V3Mode.tiles,
           shown: item.prompt,
-          tiles: item.tiles,
+          // The bank's tiles are in lowercase; the English I is not.
+          tiles: <String>[
+            for (final tile in item.tiles) tileWord(tile, language: language),
+          ],
           leadingMark: item.leadingMark,
           trailingMark: item.trailingMark,
           item: item,

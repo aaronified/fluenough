@@ -1,3 +1,4 @@
+import '../private/private_ids.dart' show languageOfId;
 import 'level.dart';
 import 'card_source.dart';
 import 'character.dart';
@@ -539,10 +540,13 @@ class Card {
   /// The tiles of [text], the card spelled in one of its scripts, to put
   /// in order (#347): [tilesOfWords] by its [wordsOfSpelling], where it
   /// has them, else [tilesOf].
-  List<String> tilesOfSpelling(String text) => switch (wordsOfSpelling(text)) {
-    final words? => tilesOfWords(text, words),
-    null => tilesOf(text),
-  };
+  List<String> tilesOfSpelling(String text) {
+    final language = languageOfId(deckId);
+    return switch (wordsOfSpelling(text)) {
+      final words? => tilesOfWords(text, words, language: language),
+      null => tilesOf(text, language: language),
+    };
+  }
 
   /// Extra answers accepted when the learner is typing the meaning.
   final List<String> altNative;
@@ -964,17 +968,30 @@ final RegExp _pySpace = RegExp(
   r'    　]+',
 );
 
-/// The tiles of [text] to put in order (#347): its [wordsOf] in lowercase,
-/// without the marks at their edges, which are tiles of their own, so that
-/// neither a capital nor a mark shows where a word goes. An apostrophe or a
-/// hyphen inside a word stays in it.
-List<String> tilesOf(String text) {
+/// [word] as a tile: in lowercase, so that no capital shows where it goes.
+/// The English pronoun (I, I'm, I'll) has its capital wherever it stands, and
+/// keeps it. [language] is the code of the language [word] is written in,
+/// null for a reading.
+String tileWord(String word, {String? language}) {
+  final lower = word.toLowerCase();
+  return language == 'en' && _englishI.hasMatch(lower)
+      ? 'I${lower.substring(1)}'
+      : lower;
+}
+
+final RegExp _englishI = RegExp(r"^i(['’]\p{L}+)?$", unicode: true);
+
+/// The tiles of [text] to put in order (#347): its [wordsOf], each as
+/// [tileWord] writes it, without the marks at their edges, which are tiles of
+/// their own, so that neither a capital nor a mark shows where a word goes.
+/// An apostrophe or a hyphen inside a word stays in it.
+List<String> tilesOf(String text, {String? language}) {
   final tiles = <String>[];
   for (final word in wordsOf(text)) {
     final parts = _edges.firstMatch(word)!;
     tiles
       ..addAll(_characters(parts[1]!))
-      ..add(parts[2]!.toLowerCase())
+      ..add(tileWord(parts[2]!, language: language))
       ..addAll(_characters(parts[3]!));
   }
   return <String>[
@@ -1001,25 +1018,25 @@ final RegExp _wordChar = RegExp(r'[\p{L}\p{M}\p{N}]', unicode: true);
 
 /// The tiles of [text] to put in order, by its [words] as the deck gives
 /// them (`words`, DECK-FORMAT.md, Base words) for a script written without
-/// spaces: each word, in lowercase, and each mark between and around them a
-/// tile of its own, as [tilesOf] makes them. 多少钱？ with `["多少", "钱"]`
-/// is `多少`, `钱` and `？`. Where the words are not [text]'s, in order and
-/// leaving no letter out, [tilesOf].
-List<String> tilesOfWords(String text, List<String> words) {
+/// spaces: each word, as [tileWord] writes it, and each mark between and
+/// around them a tile of its own, as [tilesOf] makes them. 多少钱？ with
+/// `["多少", "钱"]` is `多少`, `钱` and `？`. Where the words are not [text]'s,
+/// in order and leaving no letter out, [tilesOf].
+List<String> tilesOfWords(String text, List<String> words, {String? language}) {
   final tiles = <String>[];
   var at = 0;
   for (final word in words) {
     final i = word.isEmpty ? -1 : text.indexOf(word, at);
-    if (i < 0) return tilesOf(text);
+    if (i < 0) return tilesOf(text, language: language);
     final gap = _marks(text.substring(at, i));
-    if (gap == null) return tilesOf(text);
+    if (gap == null) return tilesOf(text, language: language);
     tiles
       ..addAll(gap)
-      ..add(word.toLowerCase());
+      ..add(tileWord(word, language: language));
     at = i + word.length;
   }
   final rest = _marks(text.substring(at));
-  if (rest == null) return tilesOf(text);
+  if (rest == null) return tilesOf(text, language: language);
   return tiles..addAll(rest);
 }
 

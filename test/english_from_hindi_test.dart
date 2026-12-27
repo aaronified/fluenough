@@ -8,31 +8,41 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/placement_recheck.dart';
+import 'package:fluenough/app/placement_run_setup.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/setup.dart';
 import 'package:fluenough/core/data/spoken_languages.dart';
+import 'package:fluenough/core/grading/answer_grader.dart';
 import 'package:fluenough/core/languages/language_levels.dart';
 import 'package:fluenough/core/languages/language_skills.dart';
 import 'package:fluenough/core/languages/setup_draft.dart';
+import 'package:fluenough/core/models/card.dart' as models show Card;
+import 'package:fluenough/core/models/drill_mode.dart';
+import 'package:fluenough/core/placement/placement_questions.dart'
+    show PlacementSkill;
+import 'package:fluenough/core/scheduling/session_queue.dart';
+import 'package:fluenough/features/drill/drill_session.dart';
 import 'package:fluenough/features/languages/known_languages_page.dart'
     show levelsSummary;
 import 'package:fluenough/features/languages/language_page.dart';
 import 'package:fluenough/features/languages/language_pick_list.dart';
 import 'package:fluenough/features/languages/language_views.dart';
 import 'package:fluenough/features/onboarding/onboarding_flow.dart';
+import 'package:fluenough/features/placement/path_places.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'support/harness.dart';
 import 'support/picker.dart';
+import 'support/v3_write.dart';
 
 const _natives = <String, String>{
   'hi': '{ code: hi, iso639_3: hin, name: Hindi }',
   'bn': '{ code: bn, iso639_3: ben, name: Bengali }',
 };
 
-String _core(String id, String card, String target) =>
+String _core(String id, String card, String target, {bool letter = false}) =>
     '''
 schema: 1
 id: $id
@@ -41,10 +51,10 @@ language: { code: en, iso639_3: eng, name: English, script: latin }
 license: CC0-1.0
 tags: [script]
 cards:
-  - { id: $card, target: "$target" }
+  - { id: $card, target: "$target"${letter ? ', pos: letter' : ''} }
 ''';
 
-String _layer(String native, String name, String card) =>
+String _layer(String native, String name, String card, [String? meaning]) =>
     '''
 schema: 1
 id: en-$native-$name
@@ -54,23 +64,35 @@ native: ${_natives[native]}
 name: "A"
 license: CC0-1.0
 cards:
-  "$card": { native: "g ($native)" }
+  "$card": { native: "${meaning ?? 'g ($native)'}" }
 ''';
 
 /// English as the real course is taught: from Hindi and Bengali, with no
-/// English layer, an alphabet unit first, then words, and a script guide.
+/// English layer, the alphabet units first, then words, and a script guide.
 Map<String, String> _english() => <String, String>{
   'decks/en/en-path.yaml': '''
 schema: 1
 kind: path
 id: en-path
 language: en
-alphabet: [en-script-letters]
+alphabet: [en-script-letters, en-script-capitals]
 units:
   - [en-script-letters]
+  - [en-script-capitals]
   - [en-words]
 ''',
-  'decks/en/en-script-letters.yaml': _core('en-script-letters', 'en-9101', 'a'),
+  'decks/en/en-script-letters.yaml': _core(
+    'en-script-letters',
+    'en-9101',
+    'a',
+    letter: true,
+  ),
+  'decks/en/en-script-capitals.yaml': _core(
+    'en-script-capitals',
+    'en-9201',
+    'A',
+    letter: true,
+  ),
   'decks/en/en-words.yaml': _core(
     'en-words',
     'en-0001',
@@ -92,6 +114,12 @@ features:
       native,
       'script-letters',
       'en-9101',
+    ),
+    'decks/en/$native/en-$native-script-capitals.yaml': _layer(
+      native,
+      'script-capitals',
+      'en-9201',
+      'G ($native)',
     ),
     'decks/en/$native/en-$native-words.yaml': _layer(
       native,
@@ -210,6 +238,104 @@ void main() {
     );
     return state;
   }
+
+  /// A Write drill of the one card of [deckId].
+  DrillSession write(AppState state, String deckId) {
+    final session = DrillSession(
+      state: state,
+      items: <SessionItem>[
+        SessionItem(
+          card: state.deckById(deckId)!.cards.single,
+          mode: DrillMode.production,
+          state: null,
+        ),
+      ],
+    );
+    addTearDown(session.dispose);
+    return session;
+  }
+
+  Future<AppState> learningEnglish() async {
+    final state = stateWith('hi');
+    await state.load();
+    state.learnLanguage(language('en'));
+    return state;
+  }
+
+  test('a capital letter of the alphabet has to be typed as one, and a small '
+      'letter is as forgiving as before', () async {
+    final state = await learningEnglish();
+    AnswerOutcome typed(String deck, String answer) =>
+        (write(state, deck)..check(answer)).answer!.graded!.outcome;
+
+    expect(typed('en-hi-script-capitals', 'a'), AnswerOutcome.wrong);
+    expect(typed('en-hi-script-capitals', 'A'), AnswerOutcome.exact);
+    // A phone keyboard capitalises by itself.
+    expect(typed('en-hi-script-letters', 'A'), AnswerOutcome.exact);
+  });
+
+  test('an English letter written counts for the Script skill', () async {
+    final state = await learningEnglish();
+
+    write(state, 'en-hi-script-letters').check('a');
+
+    expect(
+      <(String, DrillMode, String?)>[
+        for (final e in state.progress.scriptLog) (e.cardId, e.mode, e.script),
+      ],
+      <(String, DrillMode, String?)>[
+        ('en-9101', DrillMode.writeScript, 'latin'),
+      ],
+    );
+  });
+
+  for (final read in <bool>[true, false]) {
+    test(
+      'after Find my level ${read ? 'with English words read, the alphabet '
+                'counts as passed' : 'with no words read, the path still '
+                'opens the letters'}',
+      () async {
+        final state = await learningEnglish();
+        expect(PathPlaces.of(state, 'en').letters?.number, 1);
+        final plan = state.placementRunPlan('en')!;
+
+        FinishedV3(plan, <PlacementSkill>{
+          PlacementSkill.read,
+          PlacementSkill.write,
+        }, read).write(state, 'en', plan);
+
+        for (final deck in <String>[
+          'en-hi-script-letters',
+          'en-hi-script-capitals',
+        ]) {
+          expect(state.isFinished(state.deckById(deck)!), read, reason: deck);
+        }
+        expect(PathPlaces.of(state, 'en').letters?.number, read ? null : 1);
+      },
+    );
+  }
+
+  test('word-order tiles keep the capital of the English I, and no other', () {
+    models.Card sentence(String deck, String text) =>
+        models.Card(id: '$deck-1', deckId: deck, target: text, native: 'x');
+    final english = sentence('en-words', "Here I am, I'm In.");
+    final italian = sentence('it-words', 'I bambini.');
+
+    expect(english.tilesOfSpelling(english.target), <String>[
+      'here',
+      'I',
+      'am',
+      ',',
+      "I'm",
+      'in',
+      '.',
+    ]);
+    expect(italian.tilesOfSpelling(italian.target), <String>[
+      'i',
+      'bambini',
+      '.',
+    ]);
+  });
 
   test('every interface language names its own script', () {
     for (final locale in AppLocalizations.supportedLocales) {

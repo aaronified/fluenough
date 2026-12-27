@@ -519,5 +519,6 @@ class _BrokenResult extends V3Result {
   Map<PlacementSkill, SkillAssurance> assurances({
     Map<PlacementSkill, int> overrides = const <PlacementSkill, int>{},
     int scripts = 0,
+    int readByWords = -1,
   }) => throw StateError('the outcome cannot be read');
 }

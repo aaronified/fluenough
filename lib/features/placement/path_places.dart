@@ -1,6 +1,7 @@
 import '../../app/app_state.dart';
 import '../../app/placement_plan.dart';
 import '../../app/placement_run_setup.dart';
+import '../../core/languages/language_skills.dart' show latinScript;
 import '../../l10n/app_localizations.dart';
 import '../decks/path_model.dart' show unitTitle;
 
@@ -12,7 +13,7 @@ typedef PathPlace = ({int number, String? name});
 /// sees units, which also hold decks of letters, sentences and grammar, so
 /// the two numbers are not the same.
 class PathPlaces {
-  const PathPlaces(this._places);
+  const PathPlaces(this._places, {this.letters});
 
   /// For a result with no course to read: the count itself, with no name.
   static const PathPlaces none = PathPlaces(<PathPlace>[]);
@@ -42,8 +43,24 @@ class PathPlaces {
       if (place == null) return none;
       places.add(place);
     }
-    return PathPlaces(List<PathPlace>.unmodifiable(places));
+    // The first Latin letters still to learn, where the learner is not taken
+    // to know them: they have no letter check, so a result that read no words
+    // starts there.
+    final letters = <PathPlace>[
+      for (final script in state.placementScripts(code, native: native))
+        if (script.script == latinScript)
+          for (final entry in script.decks)
+            if (!state.isFinished(entry)) ?byDeck[entry.id],
+    ];
+    return PathPlaces(
+      List<PathPlace>.unmodifiable(places),
+      letters: letters.firstOrNull,
+    );
   }
+
+  /// The unit of the letters a result starts at when it read no words
+  /// ([V3Result.readsWords]); null where no such letters are left.
+  final PathPlace? letters;
 
   /// For each count of word decks known, from 0, the unit the learner starts
   /// at.
@@ -69,8 +86,15 @@ class PathPlaces {
         ];
 
   /// "unit 14, Food", or "unit 14" when it has no name.
-  String text(AppLocalizations l10n, int known) => switch (at(known)) {
-    (:final number, name: final name?) => l10n.findLevelUnitNamed(number, name),
-    (:final number, name: null) => l10n.findLevelCompareUnit(number),
-  };
+  String text(AppLocalizations l10n, int known) => textOf(l10n, at(known));
+
+  /// [text] for [place].
+  static String textOf(AppLocalizations l10n, PathPlace place) =>
+      switch (place) {
+        (:final number, name: final name?) => l10n.findLevelUnitNamed(
+          number,
+          name,
+        ),
+        (:final number, name: null) => l10n.findLevelCompareUnit(number),
+      };
 }

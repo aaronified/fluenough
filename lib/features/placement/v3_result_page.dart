@@ -154,6 +154,11 @@ class _V3ResultPageState extends State<V3ResultPage> {
 
   V3Result get _r => widget.result;
 
+  /// The letters the path opens next with these [overrides]: those of a
+  /// result that read no words, else null.
+  PathPlace? _letters(Map<PlacementSkill, int> overrides) =>
+      _r.readsWords(overrides) ? null : widget.places.letters;
+
   Future<void> _change(V3SkillResult s) async {
     final l10n = AppLocalizations.of(context)!;
     // One step is one unit of the path.
@@ -168,7 +173,12 @@ class _V3ResultPageState extends State<V3ResultPage> {
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setState) {
-          final place = widget.places.at(steps[at]);
+          // The very beginning is the letters, while no words are read.
+          final place =
+              (steps[at] == 0
+                  ? _letters(<PlacementSkill, int>{..._overrides, s.skill: 0})
+                  : null) ??
+              widget.places.at(steps[at]);
           final theme = Theme.of(context);
           return AlertDialog(
             title: Text(
@@ -186,7 +196,7 @@ class _V3ResultPageState extends State<V3ResultPage> {
                   // Said again at each step.
                   child: Semantics(
                     liveRegion: true,
-                    label: widget.places.text(l10n, steps[at]),
+                    label: PathPlaces.textOf(l10n, place),
                     child: ExcludeSemantics(
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
@@ -262,7 +272,12 @@ class _V3ResultPageState extends State<V3ResultPage> {
     final lines = <String>[
       if (range != null) findLevelPercentText(l10n, range),
       if (range != null && !widget.places.isEmpty)
-        l10n.findLevelStartAt(widget.places.text(l10n, shown.startUnit)),
+        l10n.findLevelStartAt(
+          PathPlaces.textOf(
+            l10n,
+            _letters(_overrides) ?? widget.places.at(shown.startUnit),
+          ),
+        ),
       if (s.status == V3Status.selfRated) l10n.findLevelResultSelfRatedBody,
       if (s.status == V3Status.needsScript) l10n.findLevelResultNeedsScriptBody,
     ];
