@@ -344,7 +344,7 @@ A plan with no tracking issue is flagged.
 - [deck kinds, levels, hidden decks, sources, creators, recommendations, topics and search kinds as data](https://github.com/aaronified/fluenough/wiki/Plan-Deck-Kinds-And-Topics), **no tracking issue**
 - [deck-owned data on decks-live](https://github.com/aaronified/fluenough/wiki/Plan-Deck-Owned-Data), **no tracking issue**
 - [decks in a branch of their own](https://github.com/aaronified/fluenough/wiki/Plan-Decks-Branch), **no tracking issue**
-- [decks-live moves to a separate public repository](https://github.com/aaronified/fluenough/wiki/Plan-Decks-Repo-Split), **no tracking issue**
+- [decks-live moves to a separate public repository](https://github.com/aaronified/fluenough/wiki/Plan-Decks-Repo-Split), tracks #1677
 - [the Dictionary](https://github.com/aaronified/fluenough/wiki/Plan-Dictionary), **no tracking issue**
 - [the English course, taught from Hindi and Bengali](https://github.com/aaronified/fluenough/wiki/Plan-English-Course) (Written already, as the model: `en-script-letters`, `en-script-capitals`, the), **no tracking issue**
 - [explain the mistake on a wrong grammar answer](https://github.com/aaronified/fluenough/wiki/Plan-Explain-Mistakes) (Written 2026-10-05), tracks #225
