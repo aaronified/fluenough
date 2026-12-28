@@ -55,6 +55,9 @@ class _SummaryPageState extends State<SummaryPage> {
   /// shows them is recorded.
   List<ReviewPair> _courses = const <ReviewPair>[];
 
+  /// The language the session was of, which the card may be about.
+  LanguageInfo? _finished;
+
   @override
   void initState() {
     super.initState();
@@ -65,16 +68,20 @@ class _SummaryPageState extends State<SummaryPage> {
         .where((language) => language.code == result.language)
         .firstOrNull;
     if (finished == null) return;
-    final invitation = state.summaryInvitation(finished);
+    final invitation = state.summaryInvitation(
+      finished,
+      lesson: result.lesson || result.dayDone,
+    );
     if (invitation == null) return;
     _invitation = invitation;
+    _finished = finished;
     if (invitation == Introduction.reviewing) {
       _courses = state.reviewAskCourses();
     }
     // It is on the summary, wherever it stands on it: leaving without an
     // answer counts as the offer.
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) state.invitationShown(invitation);
+      if (mounted) state.invitationShown(invitation, code: finished.code);
     });
   }
 
@@ -218,6 +225,7 @@ class _SummaryPageState extends State<SummaryPage> {
                       SummaryInvitationCard(
                         invitation: invitation,
                         courses: _courses,
+                        language: _finished,
                         onClose: () => setState(() => _invitation = null),
                       ),
                     ],

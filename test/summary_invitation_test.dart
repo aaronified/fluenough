@@ -30,9 +30,12 @@ import 'support/v3_small_bank.dart';
 /// The day the tests start on.
 final DateTime _start = DateTime(2026, 9, 28, 19);
 
-/// Offers filled before [_start], as an install some weeks old has them.
-Intros _filled() =>
-    Intros(version: kIntroVersion, filled: DateTime(2026, 9, 1));
+/// Offers filled before [_start], as an install some weeks old has them: its
+/// Telugu course was started, so that course's level test is offered no more.
+Intros _filled() => Intros(
+  version: kIntroVersion,
+  filled: DateTime(2026, 9, 1),
+).ended(IntroId.level('te'), IntroOutcome.done);
 
 /// Learns Telugu and speaks English only, so has no course to review.
 SettingsNotifier _learner() => SettingsNotifier(
@@ -143,8 +146,12 @@ void main() {
     testWidgets('comes from a day after the offers were filled, and leaving '
         'it counts as asked', (tester) async {
       usePhone(tester);
+      // As the fill leaves a course already started: no level to offer.
       final settings = _reviewer()
-        ..intros = Intros(version: kIntroVersion, filled: _start);
+        ..intros = Intros(
+          version: kIntroVersion,
+          filled: _start,
+        ).ended(IntroId.level('te'), IntroOutcome.done);
       final same = await _state(settings);
       await _open(tester, same);
       _expectNone(tester);
@@ -253,8 +260,12 @@ void main() {
     testWidgets('as an update or a restore fills them, brings no invitation', (
       tester,
     ) async {
+      // As the fill leaves a course already started: no level to offer.
       final settings = _learner()
-        ..intros = Intros(version: kIntroVersion, filled: _start);
+        ..intros = Intros(
+          version: kIntroVersion,
+          filled: _start,
+        ).ended(IntroId.level('te'), IntroOutcome.done);
       final same = await _state(settings, practised: _fourDays);
       expect(same.summaryInvitation(same.languages.single), isNull);
 

@@ -13,6 +13,7 @@ import '../../core/languages/language_levels.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/snack.dart';
 import '../downloads/download_text.dart';
+import '../placement/added_course_offer.dart';
 import 'explaining_sheets.dart';
 import 'language_page.dart';
 import 'language_pick_list.dart';
@@ -89,7 +90,13 @@ class _AddLanguagePageState extends State<AddLanguagePage> {
     final added = (view: view, bytes: bytes, undo: undo);
     final ask = _unasked(state, view).isNotEmpty;
     setState(() => _asking = ask ? added : null);
-    if (!ask) _toast(added);
+    if (!ask) _added(added);
+  }
+
+  /// Says the course was added, and offers its level test.
+  void _added(({LanguageView view, int bytes, VoidCallback undo}) added) {
+    _toast(added);
+    unawaited(offerLevelForAddedCourse(context, added.view.code));
   }
 
   void _toast(({LanguageView view, int bytes, VoidCallback undo}) added) {
@@ -148,7 +155,7 @@ class _AddLanguagePageState extends State<AddLanguagePage> {
     setState(() {
       if (!more) _asking = null;
     });
-    if (!more) _toast(asking);
+    if (!more) _added(asking);
   }
 
   /// Under a row: the question about the language just added, or why a

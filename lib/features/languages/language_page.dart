@@ -30,6 +30,7 @@ import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
 import '../decks/path_parts.dart' show joinParts;
 import '../downloads/download_text.dart';
+import '../placement/added_course_offer.dart';
 import '../placement/find_level_entry.dart';
 import '../placement/find_level_flow.dart';
 import '../placement/find_level_labels.dart';
@@ -133,6 +134,7 @@ Future<void> showLanguagePage(
     ),
   ),
   justSaved: view.code,
+  all: all,
 );
 
 /// The sliders of [view]'s skills in a sheet of their own, "Skills in X".
@@ -151,6 +153,7 @@ Future<void> showSkillsSliders(
     builder: (_) => SkillsSlidersSheet(view: view, all: all),
   ),
   justSaved: view.code,
+  all: all,
 );
 
 /// Moving a language's skills and saving what was said, for the page and the
@@ -1009,6 +1012,7 @@ class _LanguagePageState extends State<LanguagePage>
             .where((k) => skillNeedsCheck(state, view, k)),
       );
     });
+    await offerLevelForAddedCourse(context, code);
   }
 
   /// Stop learning: the levels stay, and Undo puts the lessons back.

@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math' show max;
 
 import 'package:flutter/material.dart' show Locale, ThemeMode, TimeOfDay;
 import 'package:flutter/foundation.dart';
@@ -246,6 +247,9 @@ class SettingsNotifier extends ChangeNotifier {
 
   /// The languages with skills held, by code.
   Iterable<String> get languagesWithSkills => _languageSkills.keys;
+
+  /// The languages with levels held, by code.
+  Iterable<String> get languagesWithLevels => _languageLevels.keys;
 
   /// Keeps [skills] for [language], or with null forgets them (the language
   /// is back to the pool, or never edited).
@@ -595,6 +599,38 @@ class SettingsNotifier extends ChangeNotifier {
   /// nothing left to ask (#2403), and stays ended after a restart (#2404).
   Map<String, Map<String, int>> _finishedDays =
       const <String, Map<String, int>>{};
+
+  /// The days a course's daily session was opened, by language and day: the
+  /// minutes the day was for then (wiki/Plan-Onboarding.md, "Make the day
+  /// shorter?"). Only the last few are kept.
+  Map<String, Map<String, int>> _openedDays =
+      const <String, Map<String, int>>{};
+
+  /// How many opened days are kept for a language: enough to look at the last
+  /// three before today.
+  static const int _openedDaysKept = 6;
+
+  /// The days [language]'s daily session was opened, by day as `yyyy-mm-dd`,
+  /// with the minutes the day was for.
+  Map<String, int> openedDaysOf(String language) =>
+      _openedDays[language] ?? const <String, int>{};
+
+  /// Records that [language]'s daily session was opened on [day], a day of
+  /// [minutes]; the day's first opening stands.
+  void noteDayOpened(String language, DateTime day, int minutes) {
+    final days = openedDaysOf(language);
+    final key = _dayKey(day);
+    if (days.containsKey(key)) return;
+    final kept = <String>[...days.keys, key]..sort();
+    final next = <String, int>{
+      for (final k in kept.skip(max(0, kept.length - _openedDaysKept)))
+        k: days[k] ?? minutes,
+    };
+    _openedDays = Map<String, Map<String, int>>.unmodifiable(
+      <String, Map<String, int>>{..._openedDays, language: next},
+    );
+    notifyListeners();
+  }
 
   /// How many times the study time or the finished days have changed: what a
   /// screen that shows them is kept by.
@@ -1597,6 +1633,7 @@ class SettingsNotifier extends ChangeNotifier {
     _teachTime = trimmed(_teachTime);
     _clockTime = trimmed(_clockTime);
     _finishedDays = trimmed(_finishedDays);
+    _openedDays = trimmed(_openedDays);
     _studyTimeVersion++;
     final lesson = _lessonsDone[language];
     if (lesson != null && inside(_dayKey(lesson))) {
@@ -2087,6 +2124,7 @@ class SettingsNotifier extends ChangeNotifier {
     'teach_time': jsonEncode(_teachTime),
     'clock_time': jsonEncode(_clockTime),
     'finished_days': jsonEncode(_finishedDays),
+    'opened_days': jsonEncode(_openedDays),
     'review_decks': '$_reviewDecks',
     'adult_content': '$_adultContent',
     'catalog_mode': _catalogMode ?? '',
@@ -2320,6 +2358,10 @@ class SettingsNotifier extends ChangeNotifier {
     if (pick('finished_days', _parseJsonMap) case final v?) {
       _finishedDays = byDay(v);
       _studyTimeVersion++;
+      notifyListeners();
+    }
+    if (pick('opened_days', _parseJsonMap) case final v?) {
+      _openedDays = byDay(v);
       notifyListeners();
     }
     if (pick('spoken_languages', (t) => t) case final v?) {

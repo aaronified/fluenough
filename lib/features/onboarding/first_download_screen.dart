@@ -1,6 +1,6 @@
 /// After Start: the first lessons of each course come down before the first
 /// lesson opens, and one who knows some of the course finds their level
-/// first (wiki/Plan-Onboarding.md, section 5; the mockup `onboarding`).
+/// first (wiki/Plan-Onboarding.md, section 5).
 library;
 
 import 'dart:async';
@@ -12,7 +12,6 @@ import '../../app/app_state.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/language_offer.dart';
 import '../../app/setup.dart';
-import '../../core/onboarding/intros.dart';
 import '../../core/placement/declaration_options.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
@@ -115,11 +114,6 @@ class _FirstDownloadScreenState extends State<FirstDownloadScreen> {
         name: name,
       );
       if (end == FindLevelEnd.cancelled || !mounted) return;
-      // Asked and answered: it is not offered again after the first lesson.
-      state.settings.intros = state.settings.intros.ended(
-        IntroId.level(code),
-        IntroOutcome.done,
-      );
       widget.onStart();
     } finally {
       if (mounted) setState(() => _leveling = false);

@@ -6,6 +6,7 @@ import 'package:intl/intl.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/deck_downloads.dart';
+import '../../app/invitations.dart';
 import '../../app/language_data_deletion.dart';
 import '../../app/language_offer.dart';
 import '../../app/language_skills.dart';
@@ -322,7 +323,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     final now = settings.dailyMinutesFor(_code);
     final next = stepMinutes(now, direction);
     if (next == now) return;
-    settings.setDailyMinutes(_code, next);
+    _state.changeDailyMinutes(_code, next);
     _toast(l10n.languagesToastMinutes(_name, next));
   }
 

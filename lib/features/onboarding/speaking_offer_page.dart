@@ -1,6 +1,5 @@
 /// "Say the words too?": asked once, before a lesson of a later day, of one
-/// whose speaking is off (wiki/Plan-Onboarding.md, section 8; the mockup
-/// `onboarding`).
+/// whose speaking is off (wiki/Plan-Onboarding.md, section 8).
 library;
 
 import 'package:flutter/material.dart';

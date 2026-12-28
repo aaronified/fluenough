@@ -30,11 +30,13 @@ class HomeWidgetService {
     this.debounce = const Duration(seconds: 10),
     this.timer = _realTimer,
     this.onStart,
+    this.onAdded,
     this.log,
   }) {
     if (gateway.supported) {
       gateway.onStart = () => onStart?.call();
       unawaited(_openIfLaunchedByStart());
+      unawaited(checkCanAdd());
     }
   }
 
@@ -61,6 +63,10 @@ class HomeWidgetService {
   /// Opens Today, where the due session is: the learner tapped the medium
   /// widget's Start button.
   final void Function()? onStart;
+
+  /// Told that the widget is on the home screen, each time it is seen there
+  /// ([checkCanAdd]).
+  final void Function()? onAdded;
   final DateTime Function() clock;
 
   /// How long progress must be quiet before it is stored.
@@ -76,6 +82,37 @@ class HomeWidgetService {
 
   /// Whether the widget can be used at all in this build.
   bool get active => !_disposed && gateway.supported && available();
+
+  /// Whether the phone can add the widget and has none, as last asked
+  /// ([checkCanAdd]).
+  bool get canAdd => active && _canAdd;
+  bool _canAdd = false;
+
+  /// Asks the phone whether the widget is there, and if not whether it can be
+  /// added: at launch and each time the app is opened. Never throws.
+  Future<void> checkCanAdd() async {
+    if (!active) return;
+    try {
+      final added = await gateway.isAdded();
+      if (_disposed) return;
+      if (added) onAdded?.call();
+      _canAdd = !added && await gateway.canAdd();
+    } on Object catch (error) {
+      _canAdd = false;
+      log?.call('Home widget error: $error');
+    }
+  }
+
+  /// Opens the phone's own box to add the widget. Never throws.
+  Future<void> add() async {
+    if (!active) return;
+    try {
+      await gateway.add();
+      _canAdd = false;
+    } on Object catch (error) {
+      log?.call('Home widget error: $error');
+    }
+  }
 
   /// Something the widget shows may have changed: stores it once things have
   /// been quiet for [debounce]. A change inside that time restarts it.

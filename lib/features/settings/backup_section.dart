@@ -71,6 +71,11 @@ class BackupSection extends StatefulWidget {
   static Future<bool> restoreFromFile(BuildContext context, AppState state) =>
       _BackupSectionState._restoreFromFile(context, state);
 
+  /// "Back up now": saves the file where the learner chooses and says how it
+  /// went. Also the summary's "Back up" (wiki/Plan-Onboarding.md).
+  static Future<void> backUpNow(BuildContext context, AppState state) =>
+      _BackupSectionState._backUpNow(context, state);
+
   @override
   State<BackupSection> createState() => _BackupSectionState();
 }

@@ -3,6 +3,7 @@ import 'package:intl/intl.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/invitations.dart';
 import '../../core/scheduling/daily_budget.dart';
 import '../../l10n/app_localizations.dart';
 
@@ -43,8 +44,7 @@ class DailyMinutes extends StatelessWidget {
     final locale = Localizations.localeOf(context).toLanguageTag();
     final minutes = this.minutes ?? state.settings.dailyMinutesFor(language);
     final choose =
-        onChanged ??
-        (int value) => state.settings.setDailyMinutes(language, value);
+        onChanged ?? (int value) => state.changeDailyMinutes(language, value);
     final perCard = state.secondsPerCardIn(language);
     final custom = !DailyBudget.presets.contains(minutes);
     return Column(

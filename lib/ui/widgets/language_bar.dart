@@ -13,6 +13,7 @@ import '../../app/language_work.dart';
 import '../../app/routes.dart';
 import '../../app/shell_tab.dart';
 import '../../core/models/deck.dart';
+import '../../core/onboarding/intros.dart';
 import '../../l10n/app_localizations.dart';
 import '../language_name.dart';
 import '../theme.dart';
@@ -405,6 +406,13 @@ class _LanguageBarState extends State<LanguageBar>
     _chosenHere = changed;
     state.showLanguage(language.code, allOff: _onProgress);
     if (!changed) return;
+    // Switched once: the hint that says how has done its job.
+    if (state.settings.intros[IntroId.languageBar] == null) {
+      state.settings.intros = state.settings.intros.ended(
+        IntroId.languageBar,
+        IntroOutcome.done,
+      );
+    }
     final l10n = AppLocalizations.of(context)!;
     SemanticsService.sendAnnouncement(
       View.of(context),

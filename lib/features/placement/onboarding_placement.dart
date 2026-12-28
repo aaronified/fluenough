@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../core/onboarding/intros.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
@@ -57,6 +58,15 @@ class _OnboardingPlacementOfferState extends State<OnboardingPlacementOffer> {
     }
   }
 
+  /// Start at the beginning: nothing is placed, and the level test waits on
+  /// Today's card.
+  void _start(AppState state, String code) {
+    state.settings.intros = state.settings.intros.noted(
+      IntroId.levelCard(code),
+    );
+    _goOn(state, code);
+  }
+
   @override
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
@@ -68,11 +78,38 @@ class _OnboardingPlacementOfferState extends State<OnboardingPlacementOffer> {
         state.status != CatalogStatus.loading &&
         state.languages.any((l) => l.code == code);
     final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
     final name = l10n.languageNameOf(
       code,
       state.summaryOf(code)?.info.name ?? code,
     );
+    return LevelOffer(
+      name: name,
+      onFind: _busy || !ready ? null : () => _find(state, code, name),
+      onStart: _busy ? null : () => _start(state, code),
+    );
+  }
+}
+
+/// "Do you already know some Spanish?", for a course about to be started
+/// (wiki/Plan-Onboarding.md): "Find my level", or "Start at the beginning". A
+/// null callback disables its button.
+class LevelOffer extends StatelessWidget {
+  const LevelOffer({
+    super.key,
+    required this.name,
+    required this.onFind,
+    required this.onStart,
+  });
+
+  /// The language's name in the app.
+  final String name;
+  final VoidCallback? onFind;
+  final VoidCallback? onStart;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
     return Scaffold(
       body: SafeArea(
         child: Column(
@@ -119,16 +156,14 @@ class _OnboardingPlacementOfferState extends State<OnboardingPlacementOffer> {
                   FilledButton(
                     key: const ValueKey<String>('offer-find-level'),
                     style: AppButtonStyles.tall(context),
-                    onPressed: _busy || !ready
-                        ? null
-                        : () => _find(state, code, name),
+                    onPressed: onFind,
                     child: Text(l10n.languagesFindLevel),
                   ),
                   const SizedBox(height: 8),
                   OutlinedButton(
                     key: const ValueKey<String>('offer-start-beginning'),
                     style: AppButtonStyles.tall(context),
-                    onPressed: _busy ? null : () => _goOn(state, code),
+                    onPressed: onStart,
                     child: Text(l10n.placementStartAtBeginning),
                   ),
                 ],
