@@ -7,12 +7,14 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../../app/app_state.dart';
+import '../../app/review_tests.dart';
 import '../../core/review/review_pairs.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../downloads/download_text.dart';
 import 'daily_questions_page.dart';
+import 'review_test_flow.dart';
 import 'review_waiting.dart';
 
 /// The language [code], by its name in the interface language.
@@ -79,21 +81,22 @@ void tickReviewCourse(AppState state, ReviewPair pair, {bool on = true}) {
   }
 }
 
-/// Asks once before reviewing is turned on. [forCheck] says, above, what will
+/// Asks once before reviewing is turned on. With a [test] to take first it
+/// offers that, and says there is no reviewer code until then; with a code or
+/// a key it says only what reviewing is. [forCheck] says, above, what will
 /// download for it.
 Future<bool> confirmTurnOnReviewing(
-  BuildContext context, {
+  BuildContext context,
+  AppState state, {
+  ReviewPair? test,
   String? forCheck,
 }) async {
+  final hasCode = state.needsNoReviewTest;
   final yes = await showDialog<bool>(
     context: context,
     builder: (context) {
       final l10n = AppLocalizations.of(context)!;
-      final theme = Theme.of(context);
-      final scheme = theme.colorScheme;
-      final muted = theme.textTheme.bodyMedium!.copyWith(
-        color: scheme.onSurfaceVariant,
-      );
+      final muted = _mutedStyle(context);
       return AlertDialog(
         title: Text(l10n.reviewTurnOnTitle),
         content: SingleChildScrollView(
@@ -102,24 +105,13 @@ Future<bool> confirmTurnOnReviewing(
             crossAxisAlignment: CrossAxisAlignment.start,
             spacing: 12,
             children: <Widget>[
-              if (forCheck != null)
-                DecoratedBox(
-                  decoration: BoxDecoration(
-                    color: scheme.secondaryContainer,
-                    borderRadius: BorderRadius.circular(AppRadii.chip),
-                  ),
-                  child: Padding(
-                    padding: const EdgeInsetsDirectional.all(12),
-                    child: Text(
-                      forCheck,
-                      style: theme.textTheme.bodyMedium!.copyWith(
-                        color: scheme.onSecondaryContainer,
-                      ),
-                    ),
-                  ),
-                ),
-              Text(l10n.reviewTurnOnBody, style: muted),
-              Text(l10n.reviewTurnOnMany, style: muted),
+              if (forCheck != null) _Banner(forCheck),
+              Text(switch ((test, hasCode)) {
+                (_?, _) => l10n.reviewTurnOnTestBody,
+                (null, true) => l10n.reviewTurnOnCodeBody,
+                (null, false) => l10n.reviewTurnOnBody,
+              }, style: muted),
+              if (test == null) Text(l10n.reviewTurnOnMany, style: muted),
               Text(l10n.reviewTurnOnPublic, style: muted),
             ],
           ),
@@ -131,7 +123,7 @@ Future<bool> confirmTurnOnReviewing(
           ),
           TextButton(
             onPressed: () => Navigator.of(context).pop(true),
-            child: Text(l10n.reviewTurnOn),
+            child: Text(test == null ? l10n.reviewTurnOn : l10n.reviewTestTake),
           ),
         ],
       );
@@ -140,9 +132,47 @@ Future<bool> confirmTurnOnReviewing(
   return yes == true;
 }
 
+/// What will download for [course], said before it does, or null when it is
+/// on the phone.
+String? reviewForCheckLine(
+  AppLocalizations l10n,
+  AppState state,
+  ReviewPair course,
+) => courseOnPhone(state, course)
+    ? null
+    : l10n.reviewForCheck(
+        reviewLanguageName(l10n, state, course.target),
+        formatSize(l10n, courseDownloadSize(state, course)),
+      );
+
+/// Turns reviewing on for someone who switched it on: by way of the review
+/// test where one is to be taken first ([ReviewTests.reviewTestOffer], the
+/// ticked courses first), else at once.
+Future<void> turnOnReviewingByHand(BuildContext context, AppState state) async {
+  final l10n = AppLocalizations.of(context)!;
+  final test = state.needsNoReviewTest
+      ? null
+      : state.reviewTestOffer(tickedFirst: true);
+  final forCheck = test == null ? null : reviewForCheckLine(l10n, state, test);
+  if (!await confirmTurnOnReviewing(
+    context,
+    state,
+    test: test,
+    forCheck: forCheck,
+  )) {
+    return;
+  }
+  if (test == null) {
+    state.reviewing.turnOn();
+  } else if (context.mounted) {
+    await takeReviewTest(context, state, test);
+  }
+}
+
 /// Opens one question about [pair]'s words. Reviewing is turned on first
 /// where it is off, and decks not on the phone come, each after asking; the
-/// course is ticked.
+/// course is ticked. Someone who has a review test to take first is offered
+/// that instead.
 Future<void> answerOneQuestion(
   BuildContext context,
   AppState state,
@@ -150,20 +180,107 @@ Future<void> answerOneQuestion(
 ) async {
   final l10n = AppLocalizations.of(context)!;
   final reviewing = state.reviewing;
-  final onPhone = courseOnPhone(state, pair);
   if (!reviewing.on || reviewing.code == null) {
-    final forCheck = onPhone
+    final test = state.needsNoReviewTest
         ? null
-        : l10n.reviewForCheck(
-            reviewLanguageName(l10n, state, pair.target),
-            formatSize(l10n, courseDownloadSize(state, pair)),
-          );
-    if (!await confirmTurnOnReviewing(context, forCheck: forCheck)) return;
+        : state.reviewTestOffer(inQuestion: pair);
+    final forCheck = reviewForCheckLine(l10n, state, test ?? pair);
+    if (!await confirmTurnOnReviewing(
+      context,
+      state,
+      test: test,
+      forCheck: forCheck,
+    )) {
+      return;
+    }
+    if (test != null) {
+      if (context.mounted) await takeReviewTest(context, state, test);
+      return;
+    }
     reviewing.turnOn();
-  } else if (!onPhone && !await confirmReviewDownload(context, state, pair)) {
+  } else if (!courseOnPhone(state, pair) &&
+      !await confirmReviewDownload(context, state, pair)) {
     return;
   }
   tickReviewCourse(state, pair);
   if (!context.mounted) return;
   await showDailyQuestions(context, course: pair);
+}
+
+TextStyle _mutedStyle(BuildContext context) {
+  final theme = Theme.of(context);
+  return theme.textTheme.bodyMedium!.copyWith(
+    color: theme.colorScheme.onSurfaceVariant,
+  );
+}
+
+/// What a dialog says above its text, on a tinted box.
+class _Banner extends StatelessWidget {
+  const _Banner(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: scheme.secondaryContainer,
+        borderRadius: BorderRadius.circular(AppRadii.chip),
+      ),
+      child: Padding(
+        padding: const EdgeInsetsDirectional.all(12),
+        child: Text(
+          text,
+          style: theme.textTheme.bodyMedium!.copyWith(
+            color: scheme.onSecondaryContainer,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The unit's Review button for someone who waits for the reviewer code:
+/// "First, one short test", with "Not now" and "Take the test".
+Future<void> offerReviewTestForUnit(
+  BuildContext context,
+  AppState state,
+  ReviewPair test,
+) async {
+  final l10n = AppLocalizations.of(context)!;
+  final name = reviewLanguageName(l10n, state, test.target);
+  final forCheck = reviewForCheckLine(l10n, state, test);
+  final take = await showDialog<bool>(
+    context: context,
+    builder: (context) => AlertDialog(
+      icon: const Icon(Icons.fact_check_outlined),
+      title: Text(l10n.reviewTestOfferTitle),
+      content: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          spacing: 12,
+          children: <Widget>[
+            Text(l10n.reviewTestOfferBody(name)),
+            if (forCheck != null) _Banner(forCheck),
+          ],
+        ),
+      ),
+      actions: <Widget>[
+        TextButton(
+          onPressed: () => Navigator.of(context).pop(false),
+          child: Text(l10n.reviewFirstNotNow),
+        ),
+        TextButton(
+          onPressed: () => Navigator.of(context).pop(true),
+          child: Text(l10n.reviewTestTake),
+        ),
+      ],
+    ),
+  );
+  if (take == true && context.mounted) {
+    await takeReviewTest(context, state, test);
+  }
 }

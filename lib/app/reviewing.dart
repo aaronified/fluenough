@@ -180,8 +180,16 @@ class Reviewing {
   }
 
   /// Turns reviewing off and takes back the wish to review. The code and the
-  /// reviews are kept.
+  /// reviews are kept. Before there is a code or a good key, nothing could be
+  /// reviewed yet: the courses are unticked too, so that decks downloaded for
+  /// reviewing alone go at the next app open (wiki/Plan-Onboarding.md,
+  /// section 7).
   void turnOff() {
+    if (code == null &&
+        key == null &&
+        (settings.reviewPairs != null || settings.reviewLanguages != null)) {
+      settings.reviewPairs = <String>{};
+    }
     settings.reviewDecks = false;
     settings.reviewWish = false;
   }

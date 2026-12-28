@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/review_tests.dart';
 import '../../app/routes.dart';
 import '../../core/placement/reviewer_check_rules.dart';
 import '../../core/review/review_pairs.dart';
@@ -15,7 +16,7 @@ import '../decks/path_parts.dart' show joinParts;
 import 'daily_questions_page.dart';
 import 'flagged_page.dart' show flaggedQueueOf;
 import 'how_reviewing_works.dart';
-import 'review_course_actions.dart' show confirmTurnOnReviewing;
+import 'review_course_actions.dart' show turnOnReviewingByHand;
 import 'questions_per_day.dart';
 import 'review_queue_page.dart';
 import 'reviewer_check_page.dart';
@@ -59,13 +60,23 @@ class ReviewSection extends StatelessWidget {
     final reviewing = state.reviewing;
     final code = reviewing.code;
     final on = reviewing.on && code != null;
+    // Wants to review and has a test to take first: the switch is on, and
+    // only what needs no code is shown (wiki/Plan-Onboarding.md, section 7).
+    final forTest = state.waitsForReviewCode;
     final waiting = reviewing.unsent.length;
     final answersWaiting = reviewing.unsentAnswers.length;
     final mailed = reviewing.sentMails.isNotEmpty;
     final full =
-        eligible || code != null || waiting > 0 || answersWaiting > 0 || mailed;
+        eligible ||
+        forTest ||
+        code != null ||
+        waiting > 0 ||
+        answersWaiting > 0 ||
+        mailed;
     final flagged = on ? flaggedQueueOf(state).count : 0;
-    final reviewed = on ? reviewPairsOf(state) : const <ReviewPair>{};
+    final reviewed = on || forTest
+        ? reviewPairsOf(state)
+        : const <ReviewPair>{};
     final names = l10n.languageNamesByCode(languageNamesOf(state));
     // Read one language at a time, the decks of the languages read so far:
     // the reviewer's screens read a course when they open it (P-C3).
@@ -95,11 +106,14 @@ class ReviewSection extends StatelessWidget {
           GroupedTile.toggle(
             leading: const Icon(Icons.rate_review_outlined),
             title: l10n.reviewSettingsSwitch,
-            subtitleOn: l10n.reviewSettingsSwitchOn,
+            subtitleOn: forTest
+                ? l10n.reviewCodeAfter
+                : l10n.reviewSettingsSwitchOn,
             subtitleOff: l10n.reviewSettingsSwitchOff,
-            value: on,
-            onChanged: (value) =>
-                value ? _turnOn(context, state) : reviewing.turnOff(),
+            value: on || forTest,
+            onChanged: (value) => value
+                ? turnOnReviewingByHand(context, state)
+                : reviewing.turnOff(),
           ),
         // Signed reviewer keys (ADR-0058, W7): the row is there only once the
         // owner has shipped a public key, and a new reviewer needs no other
@@ -152,7 +166,7 @@ class ReviewSection extends StatelessWidget {
               },
             ),
           ),
-        if (on) ...<Widget>[
+        if (on || forTest)
           GroupedTile(
             leading: const Icon(Icons.translate_outlined),
             title: l10n.reviewSettingsLanguages,
@@ -169,6 +183,7 @@ class ReviewSection extends StatelessWidget {
             trailing: const Icon(Icons.chevron_right),
             onTap: () => showReviewLanguages(context),
           ),
+        if (on) ...<Widget>[
           GroupedTile(
             leading: const Icon(Icons.pending_actions_outlined),
             title: l10n.reviewSettingsWaiting,
@@ -206,7 +221,7 @@ class ReviewSection extends StatelessWidget {
             onTap: () => showQuestionsPerDay(context),
           ),
         ],
-        if (waiting > 0 || answersWaiting > 0 || mailed)
+        if (!forTest && (waiting > 0 || answersWaiting > 0 || mailed))
           GroupedTile(
             leading: const Icon(Icons.mail_outline),
             title: l10n.reviewSettingsToSend,
@@ -238,10 +253,5 @@ class ReviewSection extends StatelessWidget {
     // One language at a time, what waits and what is flagged is counted over
     // the units read: a reviewer's languages are read while this is shown.
     return on ? ReviewLoader(child: list) : list;
-  }
-
-  /// Asks once, then turns reviewing on.
-  static Future<void> _turnOn(BuildContext context, AppState state) async {
-    if (await confirmTurnOnReviewing(context)) state.reviewing.turnOn();
   }
 }

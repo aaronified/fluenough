@@ -48,6 +48,7 @@ class V3RunPage extends StatefulWidget {
     this.untested = const <PlacementSkill>[],
     this.lowers,
     this.onKeepOld,
+    this.onTaken,
   });
 
   final V3Run run;
@@ -89,6 +90,12 @@ class V3RunPage extends StatefulWidget {
   /// choices in place of Done.
   final FindLevelRecheck? recheck;
 
+  /// A review test (wiki/Plan-Onboarding.md, section 7): the run shows no
+  /// result and asks nothing at the soft stop. When it ends this is told
+  /// what was found, once, and the page pops with `true`; [onFinish] is
+  /// never called. Throws when the test cannot be kept.
+  final ValueChanged<V3Result>? onTaken;
+
   @override
   State<V3RunPage> createState() => _V3RunPageState();
 }
@@ -97,11 +104,45 @@ class _V3RunPageState extends State<V3RunPage> {
   late V3Run _run = widget.run;
   V3Result? _result;
   bool _failed = false;
+  bool _handedOver = false;
   int _unheardInARow = 0;
 
+  @override
+  void initState() {
+    super.initState();
+    if (widget.onTaken == null) return;
+    // A paused test can have ended at the soft stop.
+    if (_run.atCheckpoint) _run.keepGoing();
+    if (_run.finished) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _handOver());
+    }
+  }
+
   void _changed() {
+    if (widget.onTaken != null) {
+      if (_run.atCheckpoint) _run.keepGoing();
+      if (_run.finished) return _handOver();
+    }
     if (!_run.finished) widget.onProgress(_run);
     setState(() {});
+  }
+
+  /// Ends a review test: tells what was found and leaves.
+  void _handOver() {
+    if (_handedOver || !mounted) return;
+    _handedOver = true;
+    try {
+      widget.onTaken!(V3Result.of(_run));
+    } on Object catch (error, stack) {
+      debugPrint('Review test: keeping it failed: $error\n$stack');
+      showAppSnackBar(
+        context,
+        AppLocalizations.of(context)!.findLevelFinishFailed,
+      );
+      Navigator.of(context).pop(false);
+      return;
+    }
+    Navigator.of(context).pop(true);
   }
 
   void _listened({required bool heard}) {
@@ -119,7 +160,11 @@ class _V3RunPageState extends State<V3RunPage> {
 
   void _pause() {
     if (_run.events.isNotEmpty) {
-      showAppSnackBar(context, AppLocalizations.of(context)!.findLevelPaused);
+      final l10n = AppLocalizations.of(context)!;
+      showAppSnackBar(
+        context,
+        widget.onTaken == null ? l10n.findLevelPaused : l10n.reviewTestPaused,
+      );
     }
     Navigator.of(context).pop(false);
   }
@@ -195,6 +240,10 @@ class _V3RunPageState extends State<V3RunPage> {
   @override
   Widget build(BuildContext context) {
     final recheck = widget.recheck;
+    // A review test that has ended is on its way out.
+    if (widget.onTaken != null && (_run.finished || _run.atCheckpoint)) {
+      return const Scaffold();
+    }
     // The result card shows at once, at the soft stop too, where it offers
     // Keep going for a sharper answer.
     if (_run.finished || _run.atCheckpoint) {

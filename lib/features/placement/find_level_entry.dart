@@ -53,11 +53,17 @@ Future<FindLevelEnd> openFindLevel(
 /// Downloads all of [code]'s decks that are not on the phone, showing the
 /// progress: a level check asks about the whole course. False when the
 /// download failed, after saying why. True at once when nothing is missing.
+///
+/// A review test gives the progress its own [title] and [message], and a
+/// Cancel button ([cancellable]) that stops the download and returns false.
 Future<bool> downloadForLevel(
   BuildContext context,
   AppState state,
-  String code,
-) async {
+  String code, {
+  String? title,
+  String? message,
+  bool cancellable = false,
+}) async {
   final downloads = state.deckDownloads;
   final spoken = state.settings.spokenLanguages;
   if (downloads == null ||
@@ -68,20 +74,37 @@ Future<bool> downloadForLevel(
   }
   final l10n = AppLocalizations.of(context)!;
   final navigator = Navigator.of(context, rootNavigator: true);
+  var cancelled = false;
   unawaited(
     showDialog<void>(
       context: context,
       barrierDismissible: false,
-      builder: (_) => _LevelDownloadDialog(downloads: downloads, code: code),
+      builder: (_) => _LevelDownloadDialog(
+        downloads: downloads,
+        code: code,
+        title: title,
+        message: message,
+        onCancel: cancellable
+            ? () {
+                cancelled = true;
+                navigator.pop();
+                unawaited(downloads.cancel(code));
+              }
+            : null,
+      ),
     ),
   );
   var failure = downloads.hasDecks(code)
       ? null
       : await state.downloadLanguage(code);
   // The rest of the course follows the first decks; placement waits for it.
-  if (failure == null && downloads.missingShown(code, spoken).isNotEmpty) {
+  if (!cancelled &&
+      failure == null &&
+      downloads.missingShown(code, spoken).isNotEmpty) {
     failure = await downloads.downloadRest(code, spoken);
   }
+  // Cancel has closed the progress already.
+  if (cancelled) return false;
   if (navigator.canPop()) navigator.pop();
   if (failure == null) return true;
   if (context.mounted) {
@@ -92,10 +115,21 @@ Future<bool> downloadForLevel(
 
 /// The progress shown while Find my level waits for a language's decks.
 class _LevelDownloadDialog extends StatelessWidget {
-  const _LevelDownloadDialog({required this.downloads, required this.code});
+  const _LevelDownloadDialog({
+    required this.downloads,
+    required this.code,
+    this.title,
+    this.message,
+    this.onCancel,
+  });
 
   final DeckDownloads downloads;
   final String code;
+  final String? title;
+
+  /// What is said until the progress is known.
+  final String? message;
+  final VoidCallback? onCancel;
 
   @override
   Widget build(BuildContext context) {
@@ -103,6 +137,11 @@ class _LevelDownloadDialog extends StatelessWidget {
     return PopScope(
       canPop: false,
       child: AlertDialog(
+        title: title == null ? null : Text(title!),
+        actions: <Widget>[
+          if (onCancel != null)
+            TextButton(onPressed: onCancel, child: Text(l10n.commonCancel)),
+        ],
         content: ListenableBuilder(
           listenable: downloads,
           builder: (context, _) {
@@ -115,10 +154,19 @@ class _LevelDownloadDialog extends StatelessWidget {
                 ),
                 const SizedBox(width: 16),
                 Expanded(
-                  child: Text(
-                    progress == null
-                        ? l10n.languagesLevelDownloading
-                        : downloadProgressText(l10n, downloads, code, progress),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    spacing: 4,
+                    children: <Widget>[
+                      if (message != null) Text(message!),
+                      if (progress != null)
+                        Text(
+                          downloadProgressText(l10n, downloads, code, progress),
+                        )
+                      else if (message == null)
+                        Text(l10n.languagesLevelDownloading),
+                    ],
                   ),
                 ),
               ],
