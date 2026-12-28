@@ -12,10 +12,13 @@ import '../../app/app_state.dart';
 import '../../app/course_explaining.dart';
 import '../../app/interface_locale.dart';
 import '../../app/language_skills.dart';
+import '../../app/review_ask.dart';
+import '../../app/review_courses.dart';
 import '../../app/routes.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/decks/deck_index.dart';
 import '../../core/languages/language_finder.dart';
+import '../../core/onboarding/review_rules.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/widgets/app_language_picker.dart';
@@ -143,10 +146,16 @@ class _AppLanguageSheet extends StatelessWidget {
     final settings = state.settings;
     final before = state.languageUndo();
     final chosen = settings.appLocale;
+    final reviewable = reviewableCoursesOf(state);
     if (settings.explainingLanguage.isEmpty && state.learningCodes.isNotEmpty) {
       settings.explainingLanguage = state.usualExplaining;
     }
     settings.appLocale = code.isEmpty ? null : Locale(code);
+    // This sheet has no save step, so the reviewing question is not asked
+    // here: the card after a lesson asks, on a later day.
+    if (gaveFirstCourse(reviewable, reviewableCoursesOf(state))) {
+      state.holdReviewAsk();
+    }
     final app = state.appLanguageCode;
     // Asked only where a course learned can be explained in it.
     if (state.appLanguageAsk == null) settings.explainingAppAsked = app;

@@ -43,6 +43,10 @@ abstract final class IntroId {
   static const String speaking = 'speaking';
   static const String reviewAsk = 'review_ask';
   static const String reviewCard = 'review_card';
+
+  /// The days the reviewing question's card was held back, after a change of
+  /// the app's language. No offer: the pace does not count it.
+  static const String reviewHeld = 'review_held';
   static const String reminder = 'reminder';
   static const String languages = 'languages';
   static const String widget = 'widget';

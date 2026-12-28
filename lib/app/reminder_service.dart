@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart' show TimeOfDay;
 
+import '../core/onboarding/intros.dart';
 import '../core/scheduling/reminder_schedule.dart';
 import 'reminder_scheduler.dart';
 import 'settings.dart';
@@ -132,6 +133,11 @@ class ReminderService {
       return ReminderSetup.refused;
     }
     settings.reminder = true;
+    // Using it ends the offer of it (wiki/Plan-Onboarding.md, section 8).
+    settings.intros = settings.intros.ended(
+      IntroId.reminder,
+      IntroOutcome.done,
+    );
     await replan();
     return ReminderSetup.on;
   }

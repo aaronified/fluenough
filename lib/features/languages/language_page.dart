@@ -35,6 +35,7 @@ import '../placement/find_level_flow.dart';
 import '../placement/find_level_labels.dart';
 import '../placement/path_places.dart';
 import '../placement/skill_labels_line.dart';
+import '../review/review_ask.dart';
 import '../review/review_test_flow.dart';
 import '../review/review_waiting.dart' show courseDownloadSize, courseOnPhone;
 import 'explaining_sheets.dart';
@@ -117,29 +118,39 @@ Future<Set<String>?> askScript(
 }
 
 /// Opens [view]'s page over [context]'s screen: [all] names the languages
-/// that explain and are explained.
+/// that explain and are explained. Closing it asks the reviewing question,
+/// where it gave the first course to review.
 Future<void> showLanguagePage(
   BuildContext context,
   List<SpokenLanguage> all,
   LanguageView view,
-) => Navigator.of(context).push(
-  MaterialPageRoute<void>(
-    settings: RouteSettings(name: '/languages/${view.code}'),
-    builder: (_) => LanguagePage(view: view, all: all),
+) => askAfterLanguages(
+  context,
+  () => Navigator.of(context).push(
+    MaterialPageRoute<void>(
+      settings: RouteSettings(name: '/languages/${view.code}'),
+      builder: (_) => LanguagePage(view: view, all: all),
+    ),
   ),
+  justSaved: view.code,
 );
 
 /// The sliders of [view]'s skills in a sheet of their own, "Skills in X".
+/// Closing it asks the reviewing question, as the page does.
 Future<void> showSkillsSliders(
   BuildContext context,
   List<SpokenLanguage> all,
   LanguageView view,
-) => showModalBottomSheet<void>(
-  context: context,
-  isScrollControlled: true,
-  useSafeArea: true,
-  showDragHandle: true,
-  builder: (_) => SkillsSlidersSheet(view: view, all: all),
+) => askAfterLanguages(
+  context,
+  () => showModalBottomSheet<void>(
+    context: context,
+    isScrollControlled: true,
+    useSafeArea: true,
+    showDragHandle: true,
+    builder: (_) => SkillsSlidersSheet(view: view, all: all),
+  ),
+  justSaved: view.code,
 );
 
 /// Moving a language's skills and saving what was said, for the page and the

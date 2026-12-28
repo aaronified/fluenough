@@ -250,23 +250,13 @@ Future<void> offerReviewTestForUnit(
   ReviewPair test,
 ) async {
   final l10n = AppLocalizations.of(context)!;
-  final name = reviewLanguageName(l10n, state, test.target);
-  final forCheck = reviewForCheckLine(l10n, state, test);
   final take = await showDialog<bool>(
     context: context,
     builder: (context) => AlertDialog(
       icon: const Icon(Icons.fact_check_outlined),
       title: Text(l10n.reviewTestOfferTitle),
       content: SingleChildScrollView(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          spacing: 12,
-          children: <Widget>[
-            Text(l10n.reviewTestOfferBody(name)),
-            if (forCheck != null) ReviewBanner(forCheck),
-          ],
-        ),
+        child: ReviewTestWords(state: state, course: test),
       ),
       actions: <Widget>[
         TextButton(
@@ -282,5 +272,33 @@ Future<void> offerReviewTestForUnit(
   );
   if (take == true && context.mounted) {
     await takeReviewTest(context, state, test);
+  }
+}
+
+/// What "First, one short test" says of [course]'s test, and what downloads
+/// for it.
+class ReviewTestWords extends StatelessWidget {
+  const ReviewTestWords({super.key, required this.state, required this.course});
+
+  final AppState state;
+  final ReviewPair course;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final forCheck = reviewForCheckLine(l10n, state, course);
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      spacing: 12,
+      children: <Widget>[
+        Text(
+          l10n.reviewTestOfferBody(
+            reviewLanguageName(l10n, state, course.target),
+          ),
+        ),
+        if (forCheck != null) ReviewBanner(forCheck),
+      ],
+    );
   }
 }

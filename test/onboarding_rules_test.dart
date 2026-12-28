@@ -313,6 +313,46 @@ void main() {
     });
   });
 
+  group('the summary\'s invitations', () {
+    test('are paced by the days an invitation was shown, not by a hint\'s or '
+        'the test card\'s', () {
+      final intros = const Intros()
+          .shownOn(IntroId.reviewAsk, _day(1))
+          .shownOn(IntroId.reminder, _day(2))
+          .shownOn(IntroId.level('te'), _day(3))
+          .shownOn(IntroId.reviewCard, _day(4))
+          .shownOn(IntroId.levelCard('te'), _day(5))
+          .shownOn(IntroId.swipe, _day(6));
+      expect(
+        invitationDays(intros),
+        unorderedEquals(<DateTime>[_day(1), _day(2), _day(3)]),
+      );
+    });
+
+    test('the daily reminder waits for the fourth day of practice, and is not '
+        'offered to someone who has it or set its time', () {
+      bool due(int days, {bool on = false, bool moved = false}) =>
+          reminderOfferDue(
+            asked: null,
+            today: _day(days),
+            practised: <DateTime>[for (var i = 1; i <= days; i++) _day(i)],
+            on: on,
+            timeChanged: moved,
+          );
+      expect(due(3), isFalse);
+      expect(due(4), isTrue);
+      expect(due(4, on: true), isFalse);
+      expect(due(4, moved: true), isFalse);
+    });
+
+    test('an invitation waits for a day after the offers were filled, as an '
+        'update or a restore fills them', () {
+      expect(invitationDayReached(null, _day(3)), isFalse);
+      expect(invitationDayReached(_day(3), _day(3)), isFalse);
+      expect(invitationDayReached(_day(3), _day(4)), isTrue);
+    });
+  });
+
   group('what was offered', () {
     test('is kept by permanent id, and read back', () {
       final intros = const Intros()

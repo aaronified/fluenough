@@ -25,6 +25,8 @@ Settings is a list of pages.
 
 Settings > Reminders has one switch, off until you turn it on, and a time (7:30 PM at first). When it is on, the phone shows one notification a day at that time, on days that have cards due. It says only how many ("12 cards are due for review"): no word, no language, as it shows on the lock screen. It counts every language you learn. Tapping it opens Today.
 
+From your fourth day of practice, a card after a lesson offers it too, with **Remind me** and **Not now**. Not now closes the offer; it is made once more, at least 30 days and 10 days of practice later, and then never again. It is not offered if you have already switched the reminder on or off, or changed its time.
+
 - **Permission.** Android 13 and later ask to allow notifications when you switch the reminder on, never when the app starts. If you refuse, the switch stays off and a message says how to allow notifications in the phone's settings, with a button that opens them. If you take the permission back later, the reminder is switched off the next time you open the app.
 - **What counts as due.** The cards due by the end of each of the next seven days, in every language you learn and every skill that is on, not set aside as leeches. A day with nothing due gets no reminder. A time that has passed today is skipped.
 - **Inexact.** The reminder is scheduled inexactly, so it may arrive a little after the time, and the app needs no exact-alarm permission. It never fires while the app is open: today's reminder waits while you are in the app, and comes back when you leave it.
