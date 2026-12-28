@@ -299,6 +299,9 @@ void main() {
       final reopened = SettingsNotifier()..restore(state.settings.toStored());
       expect(reopened.reviewTestRunOf('es'), run);
 
+      // The toast goes before the row under it is tapped.
+      await tester.pump(const Duration(seconds: 5));
+      await tester.pumpAndSettle();
       await scrollListTo(tester, _testRow);
       await _tapShown(tester, _testRow);
       expect(
