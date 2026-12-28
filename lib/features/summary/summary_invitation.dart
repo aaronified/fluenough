@@ -152,7 +152,7 @@ class _SummaryInvitationCardState extends State<SummaryInvitationCard>
         ],
       ),
       _Step.test => _card(
-        icon: Icons.fact_check_outlined,
+        icon: Icons.rate_review_outlined,
         title: l10n.reviewTestOfferTitle,
         children: <Widget>[
           ReviewTestWords(state: state, course: _test!),
