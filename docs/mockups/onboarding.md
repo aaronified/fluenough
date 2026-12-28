@@ -31,8 +31,9 @@ The two tests, in order:
 - **Level test, skipped:** **After lesson 1: find your level**, "Not now", then **Day 1: skipped, so the level test waits on Today**, the cross, then **where to take it**.
 - **Review test, taken:** after Yes, "Take the test": **the decks download** (a button that leads here goes on by itself after a second, as the app would), **how well, no Beginner**, **up to 40 questions** (one is drawn), **finished, the code**.
 - **Review test, put off:** "Later": **the card on Today**, the cross, **where, and the return**, then **Day 14** and **Day 21**, after which it does not return.
-- **No code yet:** Settings, Review decks, the row on Decks, a unit's "Review" button, Telugu's page under Languages I know, and its skills sheet.
-- **Several waiting:** one card on Today (**Day 7, level card still there**, and **State: more than three tests waiting**).
+- **No code yet:** Settings, Review decks, the row on Decks, a unit's "Review" button, Telugu's page under Languages I know, and its skills sheet. **State: waiting, also knows a language with no test** adds a second course card that says why it has no test.
+- **Several waiting:** one card on Today (**Day 7, level card still there**, and **State: more than three tests waiting**). The cross on the second leads to where to take them, one line for each kind.
+- **With a code:** **State: has a code, turns it on again** is the turn-on dialog with no test and no promise of a code. **State: no course with a test** is the one case where the code comes without a test.
 
 The learner who is drawn:
 
@@ -78,7 +79,8 @@ Present is from the walk of the app (tour skipped). C is counted from the mockup
 - The course list is cut down: the app's rows also show the level and size and carry a report button, and the list has filters. "Languages you know" and "Languages I know" follow 0.19.0; adding a language there is drawn as a row, and its level knobs are not drawn, so the question is drawn one step after the adding. "Check your choices" leaves out the skill cards 0.19.0 draws on it.
 - Today, Decks, the summary and the Settings list are cut down to what the plan touches. The logo, icons and situation tiles are stand-ins.
 - The phone's own boxes (microphone, notifications, add widget, file picker, share) and the level test itself are not drawn; the button says what would open.
-- Not drawn: the dialog's "Choose a language" where several courses qualify, and a course page's "Find my level" row, which the app has.
+- Bhojpuri stands for the languages with no level test (it is taught from English, Hindi and Bengali on `decks-live`).
+- Not drawn: a course page's "Find my level" row, which the app has, and the unit button's dialog for someone with a code and reviewing off, which is today's less one sentence.
 - In the real app, choosing the app's language is a tap on a tile and then the button. In C the phone's language is already picked.
 
 ## Self-check
@@ -87,17 +89,18 @@ Run with Playwright in Chromium on 2026-12-28 at viewports 390 and 360 wide, wit
 
 | Check | Result |
 |---|---|
-| Renders: every step of both, x 3 app languages, x 1x and 1.4x, x both learners, x both themes, x both colour sets | 4504 at each width |
+| Renders: every step of both, x 3 app languages, x 1x and 1.4x, x both learners, x both themes, x both colour sets | 4600 at each width |
 | Anything outside the phone's sides | None |
 | Text or content cut off sideways | None |
 | Body squeezed under 300 px, or a bottom bar below the phone | None |
 | A string left unfilled or missing, or a new string not used | None |
 | Buttons under 48 x 48 | None |
-| Every step reached with the arrows, matching the list | English: Present 26, C 90. Hindi: 26, 88. Bengali: 27, 89. App language only: 24 and 49, 24 and 47, 25 and 48 |
-| Paths walked with the phone's own buttons, each step landing where expected | 29 of 29: the first run to a skipped level test; the question, then the test taken, put off, or said No; the card's cross on each day; the card with two tests; each "No code yet" way into the test; an update; someone who already reviews; nobody asked who has no course |
+| Every step reached with the arrows, matching the list | English: Present 26, C 93. Hindi: 26, 91. Bengali: 27, 92. App language only: 24 and 50, 24 and 48, 25 and 49 |
+| Paths walked with the phone's own buttons, each step landing where expected | 33 of 33: the first run to a skipped level test; the question, then the test taken, put off, or said No; the card's cross on each day; the card with two tests, and with more than three; each "No code yet" way into the test; an update; someone who already reviews, and turns it on again; nobody asked who has no course |
 | After Yes or No on the update card, saving in setup again asks nothing, and Review decks shows that answer | Yes |
 | Both answers of the question and of the test offer in view without scrolling (dialogs and cards; 1x and 1.4x, three languages) | Yes |
-| The test card's cross, its first button or first row, and "Got it", in view on Today without scrolling (1x and 1.4x, three languages) | Yes |
+| The test card's cross, its first button or first row, and "Got it" (one, two and more than three tests), in view on Today without scrolling (360 wide, 1x and 1.4x, three languages) | Yes; with more than three, 12 px to spare in English and Bengali at 1.4x |
+| The buttons on the skills sheet, the turn-on-again dialog and the Review decks page with a no-test course, in view without scrolling (360 wide, 1x and 1.4x, three languages) | Yes |
 | Screen 1 at 1x and 1.4x, three languages: six tiles and their speakers in view without scrolling | Yes |
 | The band on Today, and both buttons of "Make the day shorter?", at 1x and 1.4x, three languages | In view without scrolling |
 | A swipe moves to the other design | Yes |
@@ -114,7 +117,8 @@ Lowest contrast found (WCAG ratio; 4.5 is needed for text, 3 for icons). Text un
 What scrolls:
 
 - At 1.4x screen 1 scrolls in all three languages: "I have a backup file" is below the edge (the "No account needed" line is in view). A fade shows there is more, and "Next" stays.
-- Today with a card or a band scrolls, and so do the language bar hint and the Tamil explain step. With more than three tests waiting, "Show all" is below the edge at 1.4x, and in Bengali at 1x too. The card's dismiss button was first drawn under its rows and was then below the edge at 1.4x with two tests, so it is a cross at the top.
+- Today with a card or a band scrolls, and so do the language bar hint and the Tamil explain step. With more than three tests waiting, "Show all" is below the edge at 1.4x, and in Bengali at 1x too. The card's dismiss button was first drawn under its rows and was then below the edge at 1.4x with two tests, so it is a cross at the top. The "where to take it" card for three or more tests first gave each kind its full path, and "Got it" was then below the edge in English at 1.4x; it now says "In Settings:" and one short line a kind.
+- At 1.4x the Review decks page with a second course card scrolls, its "Take the test" in view.
 - At 1.4x "What to learn" also scrolls a little in Hindi and Bengali, and the summary with the reviewing card scrolls a little in English and Bengali, both answers in view.
 
 ## Not checked
@@ -126,7 +130,7 @@ What scrolls:
 
 ## New strings (drafts)
 
-The keys are the mockup's, not the app's. Words in braces are filled in. The five starting `ask` are the reviewing question. `turnBody` replaces the app's `reviewTurnOnBody`; the other texts that promise a code are in section 7 of the plan.
+The keys are the mockup's, not the app's. Words in braces are filled in. The five starting `ask` are the reviewing question. `turnBody` replaces the app's `reviewTurnOnBody`, and `turnAgainBody` is what someone with a code reads instead; the other texts that promise a code are in section 7 of the plan.
 
 | Key | English | Hindi | Bengali |
 |---|---|---|---|
@@ -208,10 +212,16 @@ The keys are the mockup's, not the app's. Words in braces are filled in. The fiv
 | `takeToReview` | Take the test to review | जाँचने के लिए टेस्ट दें | যাচাই করতে টেস্ট দিন |
 | `rtGetting` | Downloading the decks, then the test starts. | डेक डाउनलोड हो रहे हैं, फिर टेस्ट शुरू होगा। | ডেকগুলো ডাউনলোড হচ্ছে, তারপর টেস্ট শুরু হবে। |
 | `turnBody` | You get a reviewer code after one short test. Send your reviews to Fluenough from your own mail, always from the same mail address. | एक छोटे टेस्ट के बाद आपको एक जाँच कोड मिलेगा। अपनी जाँच Fluenough को अपने मेल से भेजें, हर बार उसी मेल पते से। | একটা ছোট টেস্টের পর একটা যাচাইকারী কোড পাবেন। যাচাইগুলো Fluenough-কে নিজের মেল থেকে পাঠাবেন, সব সময় একই ঠিকানা থেকে। |
+| `noTest` | No test for {language} yet. A short test in another language gets you your code. | {language} का अभी कोई टेस्ट नहीं है। किसी और भाषा का छोटा टेस्ट देने पर आपको जाँच कोड मिलेगा। | {language} ভাষার এখনও কোনও টেস্ট নেই। অন্য ভাষার একটা ছোট টেস্ট দিলে যাচাইকারী কোড পাবেন। |
+| `inSettings` | In Settings: | सेटिंग में: | সেটিংস-এ: |
+| `whereLevels` | Level tests | लेवल टेस्ट | লেভেল টেস্ট |
+| `whereReviews` | Review tests | जाँच वाले टेस्ट | যাচাইয়ের টেস্ট |
+| `turnAgainBody` | Send your reviews to Fluenough from your own mail, always from the same mail address. | अपनी जाँच Fluenough को अपने मेल से भेजें, हर बार उसी मेल पते से। | যাচাইগুলো Fluenough-কে নিজের মেল থেকে পাঠাবেন, সব সময় একই ঠিকানা থেকে। |
 
 ## Questions for the owner
 
-Approve C with the two tests as drawn? The choices taken as defaults are in section 16 of the plan. Two to look at first:
+Approve C with the two tests as drawn? The choices taken as defaults are in section 16 of the plan. Three to look at first:
 
-- One finished test gives the reviewer code; a test in a further language is offered, not required.
+- One finished test gives the reviewer code. A test in a further language is offered on Review decks and the language's page, not on Today.
+- The code comes without a test only where nothing the person can review has one. So someone who wants to review only Bhojpuri, and can also review Telugu, takes the Telugu test.
 - The test result goes in the mailed files only, not in the public issue.

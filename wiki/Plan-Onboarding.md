@@ -100,7 +100,8 @@ Two questions, then the first lesson: the app's language and the course. The
 level is offered on the way in and after lesson 1; other languages are asked
 later, one card at a time. **When a person lists languages they know, and can
 review a course with them, they are asked there and then whether they want to.**
-Who says yes takes a short test in that language before getting a reviewer code.
+Who says yes takes one short test, in a language they will review, before
+getting a reviewer code.
 A test of either kind that is skipped waits on one card on Today (section 7).
 There is no checklist on Today, and nothing about reviewing in the first run.
 
@@ -228,10 +229,10 @@ Review decks page says which language to answer for (below).
 
 ### The answers
 
-- **Yes** records that the person wants to review, and offers the test. No code
-  is made and nothing is ticked or downloaded until "Take the test"; the code
-  comes when the test is finished (section 7). "Later", the back button or
-  leaving puts the test on Today's card.
+- **Yes** records that the person wants to review, and offers one test (section
+  7 says which). No code is made and nothing is ticked or downloaded until "Take
+  the test"; the code comes when the test is finished (section 7). "Later", the
+  back button or leaving puts the test on Today's card.
 - **No** is kept and it is never asked again, a restore on the same phone
   included (section 8). It cannot follow someone to a new phone from a backup
   made before it. The back button counts as No; tapping outside does nothing.
@@ -279,7 +280,7 @@ the review placement." And on the normal level test having guessable questions:
 | Writes | credit in the review log, placed units, verified marks | the date, the explaining language and the result, nothing else |
 | Decides | where lessons start | nothing about lessons; the reviewer code follows it |
 | "Beginner" answer | there | not there |
-| 34 of 95 languages with no test | none offered | the code at once |
+| 34 of 95 languages with no test | none offered | none offered (see "The reviewer code") |
 
 Neither has a pass mark. The review test is the normal one, so it has the same
 guessable questions; the owner accepts that for now. Its result is a note for
@@ -288,10 +289,15 @@ whoever reads the reviews, not proof.
 ### The review test
 
 - **Records only.** No credit in the review log, no placed units, no verified
-  marks, the language not added to lessons. No calibration outcome, no "you said
-  more than this" note, and an earlier placement is not withdrawn.
-- Its paused run is kept under its own key, so it never meets a level test of
-  the same language.
+  marks, the language not added to lessons. No calibration outcome or profile
+  version, no "you said more than this" note, and an earlier placement is not
+  withdrawn. The review mode calls neither `refreshPlacementSignals` (which the
+  level test runs before its questions for a language tested before) nor
+  `keepOldLevel`, and shows no re-check of an unconfirmed placement.
+- Its paused run has its own setting, `review_runs`, by language, so it never
+  meets a level test of the same language. `placement_runs` cannot hold a
+  second key: `restore()` keeps only keys of two or three letters there, and it
+  runs at every app open (`settings.dart`, `stored_settings.dart`).
 - Questions are explained in the language the reviewed course is taught from:
   Telugu from Hindi is asked in Hindi.
 - "How well do you know Telugu?" has no "Beginner". Where a course is written
@@ -306,11 +312,20 @@ whoever reads the reviews, not proof.
 
 - **It is made when a review test is finished, whatever the result.** Until then
   reviewing stays off, so nothing can be reviewed or sent.
-- One finished test is enough. A second language is offered its own test the
-  same way; its reviews can be sent without it, and their files say so.
-- **No test is needed** by someone who already has a code or a signed reviewer
-  key. Where no course the person can review has a test, or the course they tick
-  has none, the code is made at once.
+- One finished test is enough. A further language's test is offered on its
+  Review decks card and the language's page, not on Today, with no word of a
+  code; its reviews can be sent without it, and their files say so.
+- **No test is needed** by someone who already has a code or a good signed
+  reviewer key. They get no test card, no "Take the test" at turn-on and no text
+  that promises a code.
+- **Without a test the code is made only where no course the person can review
+  has a test:** Yes, or turning reviewing on, then makes it at once, as today.
+  If that becomes true while someone waits, it is made then. It is never made
+  this way before the deck list has arrived, and it is kept when a language with
+  a test comes later.
+- Where they can review a course with a test, ticking a course without one does
+  not make the code. Its card on Review decks says **No test for {language} yet.
+  A short test in another language gets you your code.**
 - The result goes with the reviews, as a new field `review_test` in each review
   and questions file. The mail bot does not read it, so the public issue does
   not show it.
@@ -323,16 +338,19 @@ whoever reads the reviews, not proof.
 | After lesson 1 | Card on the summary: "Find my level", "Not now" | |
 | A course added | Offer screen: "Find my level", "Start at the beginning" | |
 | Yes to the reviewing question, dialog or card | | "First, one short test": "Take the test", "Later" |
-| Review decks turned on by hand | | The turn-on dialog, "Take the test" |
-| Review decks, a course card | | "Take the test" |
-| A unit's "Review" button | | "First, one short test": "Not now", "Take the test" |
+| Review decks turned on by hand, with no code or key | | The turn-on dialog, "Take the test" |
+| Review decks, a course card whose language has a test | | "Take the test" |
+| A unit's "Review" button, while waiting for the code | | "First, one short test": "Not now", "Take the test" |
 | Setup again | A new course gets today's offer | As for Yes, after a Save that gives the first course |
-| Today | The card below | The card below |
+| Today | The card below | The card below, while there is no code |
 | Settings, any time | Your languages > the course > "Find my level" (there today) | Review decks > the course; Your languages > Languages I know > the language > "Test to review" (both new) |
 
-Yes still ticks no course. "Take the test" ticks that language's course under
-Languages you review and downloads it. Where several courses qualify, the
-dialog's button is "Choose a language" and opens Review decks.
+A dialog offers one test: that of the course in question (the one the question
+names, or the unit's) where they can review it and its language has a test; else
+of the first course in the list they can review that has one. At turn-on by
+hand, ticked courses come first. Others are picked on Review decks. Yes still
+ticks no course. "Take the test" ticks that language's course under Languages
+you review and downloads it.
 
 ### The card on Today
 
@@ -343,10 +361,16 @@ What is waiting:
 - **A level test:** a course being learned that has a test, not taken and not
   placed, whose offer was skipped: "Not now" or leaving the summary, or "Start
   at the beginning". Not tapping the download screen's link is not a skip.
-- **A review test:** the person wants to review (said Yes, or turned Review
-  decks on) and has not turned it off; the language has a test and none is
-  taken. The languages are those of the ticked courses, or with none ticked, of
-  the courses the person can review.
+  A **Beginner** answer, wherever "Find my level" was opened, ends that
+  course's offer and card for good (stored in `intros`): with nothing placed
+  the app writes nothing then (`find_level_flow.dart`), so the course would
+  still look untested.
+- **A review test:** the person wants to review (said Yes, turned Review decks
+  on, or tapped "Take the test"), has not turned it off, and has **no code and
+  no good key**. The languages are those of the ticked courses that have a test,
+  or where no ticked one has, of the courses they can review that have one.
+
+A test dismissed is off the card until it returns.
 
 | Waiting | Title | What it holds |
 |---|---|---|
@@ -362,16 +386,21 @@ fold.
 "Got it". Nothing goes on a timer, and leaving Today clears it too.
 
 - Title: **You can take it later** (or **them**).
-- **Spanish: Settings › Your languages › Español › Find my level**
-- **Telugu: Settings › Review decks**
+- Up to two tests, a line each: **Spanish: Settings › Your languages › Español ›
+  Find my level**, **Telugu: Settings › Review decks**.
+- Three or more: **In Settings:**, then one short line for each kind, **Level
+  tests: Your languages**, **Review tests: Review decks**. Full paths pushed
+  "Got it" off the screen at 1.4x.
 - While a return is left: **The review test will show here again in a week.**
 
 **Return.**
 
 - A review test comes back 7 calendar days after "Not now", at most twice (the
-  owner said 5 to 10 days, twice), so it shows three times in all. Only while it
-  is not taken and the person still wants to review. Counted per language, so a
-  language added later has its own count.
+  owner said 5 to 10 days, twice), so it shows three times in all. Only while
+  there is no code and the person still wants to review. **The count is one for
+  the person, not one for each language:** "Not now" dismisses the review tests
+  as a whole, and a language added later brings nothing forward and starts no
+  new count.
 - A level test never comes back after "Not now". Settings keeps it.
 
 **Pace.** The card is a reminder of an offer already made, not an invitation: it
@@ -386,13 +415,13 @@ ones above. Invitations on the summary go on as before.
 | Where reviewing appears | What it shows |
 |---|---|
 | Settings row "Review decks" | "One short test to go" |
-| Review decks page | The switch on, "Your reviewer code comes after one short test". Each course card: "Take the test". Languages you review and "How reviewing works" as today. No code, Reviews to send, Daily questions, Flagged or Waiting for review |
-| Row at the top of Decks | "Telugu: one short test to go" |
+| Review decks page | The switch on, "Your reviewer code comes after one short test". Each course card: "Take the test", or the line for a language with no test. Languages you review and "How reviewing works" as today. No code, Reviews to send, Daily questions, Flagged or Waiting for review |
+| Row at the top of Decks | "Telugu: one short test to go", naming the test that would be offered |
 | A unit's "Review" button | "First, one short test" |
 | "To review" marks, card review buttons, the review queue | Not shown, as with reviewing off |
 | Today | The test card; no review band, no daily questions |
-| A known language's skills sheet | "Fit your level to be able to review" becomes a button, "Take the test to review" |
-| A known language's page | The row "Test to review Telugu": "Not taken", or the date |
+| A known language's skills sheet | "Fit your level to be able to review" becomes a button, "Take the test to review", with the size. Only for a language with a test, no record in `review_tests` and a course they can review; otherwise, and once there is a code, there is no line |
+| A known language's page | The row "Test to review Telugu": "Not taken" and the size, or the date. Only for a language with a test and a course they can review. It stays after the code |
 | Support page's "Review decks" button | Opens the page, as today |
 | Deck downloads | Ticked courses are kept; the review queue is not fetched |
 | Mail | Nothing to send; no send button is shown |
@@ -407,9 +436,12 @@ everything, as today.
 - **Review test:** the whole course of the language, explained in the reviewed
   course's source language, with English, which fills its gaps. Telugu is
   5.6 MB from English, 7.9 MB from Hindi and 7.8 MB from Bengali (the index of
-  `decks-live` at 4c6a7ff32; fonts not counted). The size is said before "Take
-  the test", with no second question. Offline or a failed download shows the
-  app's message, and the card stays.
+  `decks-live` at 4c6a7ff32; fonts not counted). Wherever the test can be
+  started and the decks are not on the phone, the size is said there, with no
+  second question: the dialogs (after Yes, at turn-on, from a unit's button),
+  the card on Today, a course card, under the skills sheet's button and in the
+  language page's row. Offline or a failed download shows the app's message, and
+  the card stays.
 - **Removed** as today's review decks are: once the course is unticked or
   removed, at the next app open (`removeUnneededDecks` goes by `reviewPairs`).
   The record of a test taken stays.
@@ -425,7 +457,10 @@ everything, as today.
 | `wiki/Reviewing-Guide.md` and `docs/REVIEWING.md`, step 2 | The code at switch-on | The code after the test |
 | `wiki/Profiles-and-Settings.md` | The sheet's line | The button |
 
-The reviewer key's text ("makes your reviewer code for you") stays true. The
+The new words about the test and the code show only while there is no code and
+no good key. With one, the turn-on dialog and the unit button's "Turn on
+reviewing first" keep today's words less the sentence about the code. The
+reviewer key's text ("makes your reviewer code for you") stays true. The
 reviewing question's small line changes too (section 6). The new wording needs
 all six interface languages.
 
@@ -435,15 +470,16 @@ all six interface languages.
 |---|---|---|
 | Wants to review | new `review_wish` | reviewer part |
 | Review tests taken | new `review_tests`, by language: date, explaining language, result | reviewer part |
-| The card | `intros`: `level_card:<code>` and `review_card:<code>`, the days each was dismissed | settings part |
-| A paused review run | `placement_runs`, under `review:<code>` | settings part |
+| The card | `intros`: `level_card:<code>` and `review_card`, the days each was dismissed | settings part |
+| A paused review run | new `review_runs`, by language | settings part |
 | The reviewer code | `rater_code`, as today | reviewer part |
 
 A restore today sets whatever a backup lacks back to its default, so these are
 merged instead. A test or a dismissal on the phone stays and the backup's are
 added; where both have one for a language, the phone's stands. The wish is on if
 the phone or the backup has it. A restore that leaves reviewing on with no code
-counts as a wish, and the card shows.
+counts as a wish: the card shows, or where no course they can review has a test,
+the code is made.
 
 ## 8. After the first run: the introduction schedule
 
@@ -489,7 +525,7 @@ comes before habit, and habit before keeping things.
 
 | Invitation | When | Where | Copy | Not now | Offered again | Never shown when |
 |---|---|---|---|---|---|---|
-| Find your level | The first finished lesson of each course that the rules allow (day 1 for the first); the course has a test | Card on the summary | "Do you already know some Spanish?" "A short test, about five minutes, finds where you should start. You can also take it later from Settings." "Find my level", "Not now" | Moves it to the test card on Today (section 7) | No | Test taken or level placed |
+| Find your level | The first finished lesson of each course that the rules allow (day 1 for the first); the course has a test | Card on the summary | "Do you already know some Spanish?" "A short test, about five minutes, finds where you should start. You can also take it later from Settings." "Find my level", "Not now" | Moves it to the test card on Today (section 7) | No | Test taken, level placed or "Beginner" answered |
 | Shorter days | Day 3 or later; per course, 2 of the last 3 days its daily session was opened ended neither finished nor with its minutes used; more than 5 minutes set | Card on Today, with that course shown | **Make the day shorter?** **The last days did not fit. Try {less} minutes?** **Use {less} minutes**, **Keep {minutes}** | Keeps the minutes | Once per course | Minutes changed by hand |
 | Hard cards | The first time 3 cards are leeches | Card on the summary | **{count} cards you keep missing** **See them together, to reset them or set them aside.** **See them**, "Not now" | Ends it; Progress keeps the row | No | Already offered |
 | Reading without Latin letters | "Script learned" is earned and the Latin reading is on | Card on the summary | **You can read {script} now** **Hide the Latin letters on reading cards?** **Hide them**, **Keep them** | Keeps them | No | Already hidden; course in Latin script |
@@ -568,7 +604,7 @@ done or refused. The ids are `level:<code>`, `shorter_days:<code>`,
 `reading:<code>` (per course), `hard_cards`, `speaking`, `review_ask` (with the
 answer), `reminder`, `languages`, `widget`, `backup`, and the hints (`swipe`,
 `sound`, `language_bar`, `no_voice:<code>`), and `level_card:<code>` and
-`review_card:<code>` for the test card (section 7). They are permanent. With them go the
+`review_card` for the test card (section 7). They are permanent. With them go the
 version of the offers it was filled for and the day it was filled (section 11).
 It is written by `toStored()` and `restore()`, so backups carry it.
 
@@ -605,11 +641,11 @@ cannot say.
 **The page.** Where a course qualifies: a card per course ("Telugu, from
 English", "No native speaker has checked this course.", **Answer one
 question**, or before there is a code the download's size and **Take the
-test**), then today's switch, today's rows that go with it, and "How reviewing
-works". Where none does: "No
-courses you can review yet", why, and "Add a language you know", which opens the
-add sheet over this page. Where a script answer is missing, it names that
-language instead (section 6).
+test**, or the line for a language with no test, section 7), then today's
+switch, today's rows that go with it, and "How reviewing works". Where none
+does: "No courses you can review yet", why, and "Add a language you know",
+which opens the add sheet over this page. Where a script answer is missing, it
+names that language instead (section 6).
 
 **One question.** "Answer one question" shows a daily question of that course.
 
@@ -617,9 +653,9 @@ language instead (section 6).
 - With a code and the course not on the phone: today's download question
   ("Download Telugu to review it?"), which also ticks the course. 2 taps.
 - With no code: the button is "Take the test", and the test's end page leads to
-  the question. Where the course's language has no test, it is today's turn-on
-  dialog with the download added (**{language} decks, {size}, for reviewing
-  only. You will not be learning it.**), which makes the code. 2 taps.
+  the question. Where no course they can review has a test, it is today's
+  turn-on dialog with the download added (**{language} decks, {size}, for
+  reviewing only. You will not be learning it.**), which makes the code. 2 taps.
 
 "How reviewing works" waits for the first full card review instead of opening at
 turn-on.
@@ -704,7 +740,8 @@ their language: no onboarding fixes that.
   unsent answers are untouched, nothing is asked and no card shows. No test is
   needed; Review decks offers one, and until it is taken their files say so.
 - Reviewing on with no code, which a restore can leave: it counts as a wish, and
-  the test card shows.
+  the test card shows, or the code is made where no course they can review has a
+  test.
 - A reviewer key: no test.
 - No level card for a course already started (marked done in the table above). A
   level offer that today's setup had queued shows as today, and skipped goes to
@@ -785,14 +822,14 @@ Sizes are relative.
 |---|---|---|---|
 | 1 | Rules, pure Dart: which courses a person can review (from draft and saved settings, added and private decks left out); whether the reviewing question is due; which tests are waiting and when the card returns; pace and practice days; the `intros` setting with its per-course ids; filling it on update and restore; merging it, the wish and the test records on restore, tested with a backup from before an answer and one with no `intros` | Medium | |
 | 2 | Review decks findable: the row's name, the Decks row, the page's course cards and empty states ("Add a language you know"; a language with no script answer), download from a card, turn on with its download, the guide moved to the first full review | Medium | 1 |
-| 3 | The review test: "Find my level" in a mode that records only that it was taken, with no "Beginner", its own paused run and end page; the download, its size and the tick; `review_tests` | Medium | 1 |
-| 4 | The code after the test: the wish; the code on finishing, with a key or with no test; the waiting state everywhere reviewing appears; the Review decks and known-language rows; the skills sheet's button; the reworded strings, guide and docs; backup | Large | 2, 3 |
+| 3 | The review test: "Find my level" in a mode that records only that it was taken, with no "Beginner", calibration or re-check; its paused run in `review_runs`, tested by reopening the settings; its end page; the download, its size and the tick; `review_tests` | Medium | 1 |
+| 4 | The code after the test: the wish; the code on finishing, with a key, or where no course they can review has a test; the waiting state everywhere reviewing appears; the Review decks and known-language rows; the skills sheet's button; the reworded strings, guide and docs; backup | Large | 2, 3 |
 | 5 | The test card on Today, review rows: one card, "Not now" and where to find it, the two returns, Today's order of cards | Medium | 4 |
 | 6 | `review_test` in the review and questions files, with a tool test that the public issue does not show it | Small | 3 |
 | 7 | The reviewing question: the dialog when a language page, a skills sheet or a setup Save gives the first course to review; the same as a card after a lesson, which brings the summary's invitation card; "Yes" records the wish and offers the test, without marking the guide as seen (`Reviewing.turnOn` marks it today) | Medium | 1, 2, 4, 5 |
 | 8 | The daily reminder on that card | Small | 1, 7 |
 | 9 | First run: welcome joined to app language; no languages step, tour, sound check or summary; explain step only where needed; the script chip; the level link on the download screen and no offer screen after setup; straight into the lesson; the speaking offer (it ships as the sound check leaves setup, so nobody is asked twice or loses speaking); swipe and sound hints, "Try again" before listening is turned off, the no-voice line; restart opens the summary; backup link | Large | 8 |
-| 10 | Later learning offers: level card after lesson 1 and for an added course, its rows on the test card, the languages card, the confirms to skip shared letters and to move lessons, language bar hint | Medium | 5, 7, 9 |
+| 10 | Later learning offers: level card after lesson 1 and for an added course, its rows on the test card, both ended by "Beginner", the languages card, the confirms to skip shared letters and to move lessons, language bar hint | Medium | 5, 7, 9 |
 | 11 | Shorter days with the record of days a daily session was opened, hard cards, reading, widget, backup | Medium | 8 |
 
 Packages 1 to 7 make reviewing asked and findable without touching the approved
@@ -810,14 +847,22 @@ say so to change one:
 Already told to the owner for the review test: it is the normal test, recording
 only that it was taken, with no "Beginner"; the code comes when it is finished,
 pass or not, and the result goes with the reviews; nothing can be sent before
-that; codes already made are kept; no test means the code at once; a signed key
-needs none; the review card returns after 7 days, at most twice; a dismissed
-level test does not return.
+that; codes already made are kept; no test means the code at once (narrowed
+below); a signed key needs none; the review card returns after 7 days, at most
+twice; a dismissed level test does not return.
 
 New here, to change if wrong:
 
 - **One finished test is enough for the code.** A further language's test is
-  offered, not required.
+  offered on Review decks and the language's page, not required, and not put on
+  Today.
+- **The code comes without a test only where no course the person can review
+  has one.** This narrows "a language with no level test gets the code without
+  one": someone who wants to review only such a language, but can review a
+  tested one, takes that test. Without this, ticking Bhojpuri would give a code
+  that then reviews Telugu untested.
+- The card's two returns are counted for the person, not for each language.
+- A dialog offers one language's test; the others are picked on Review decks.
 - **Reviewing stays off until the code exists.** Answers are not saved unsent,
   as today's code shows nothing to review without a code.
 - "Take the test" ticks that language's course; Yes ticks nothing and downloads
@@ -867,10 +912,11 @@ The rest of the design:
 - For section 7, read in the code on 2026-12-28 and not run: what "Find my
   level" writes and downloads, who can open it, the skills it asks, deck
   removal, where the code is made and needed, the review files, what the mail
-  bot reads from them, and what a restore replaces. Download sizes and the 34
-  languages were counted from the `decks-live` index; sizes were not measured on
-  a phone.
+  bot reads from them, what a restore replaces and keeps of paused runs, what
+  "Beginner" writes, and the unit page's and the switch's dialogs. Download
+  sizes and the 34 languages were counted from the `decks-live` index; sizes
+  were not measured on a phone.
 - Not tried: the test on a language that is only known (its pages with no course
-  in the profile), whether such a language's fonts download, a paused run under
-  a second key, and the new field through the mail bot.
+  in the profile), whether such a language's fonts download, a paused review
+  run in a setting of its own, and the new field through the mail bot.
 - No tests and no deck validator were run.
