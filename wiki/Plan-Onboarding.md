@@ -129,6 +129,10 @@ Notes.
 - The languages known are not asked here, so a first run never reaches the
   reviewing question. As today's setup does, it saves English as not known where
   English is assumed and nothing was said of it.
+- The first screen still saves the app's language as known, its first script
+  read, as today's does (`leaveApp`, `lib/app/setup.dart`). Without it, someone
+  who starts in Hindi and later switches the app to English has Hindi listed with
+  no script answer, which blocks every course.
 - Not shown on a first run: the welcome as its own screen, the four tour slides,
   the sound check, "Should lessons be explained in ... too?" and "Check your
   choices". The sound check's two halves move to the first listening card and to
@@ -144,7 +148,7 @@ Notes.
 |---|---|
 | Title | **Help make Fluenough better?** |
 | Body | **You can review decks where you know both languages. You know {a} and {b}. Do you want to do that?** |
-| Small line under it | **You send your reviews from your own mail. Your reviewer code is public, your mail address is not.** |
+| Small line under it | **You send your reviews from your own mail, always from the same mail address. Your reviewer code is public, your mail address is not.** |
 | Buttons | "No", "Yes" |
 | After Yes | **Review decks is on** / **You find it in Settings, and at the top of Decks.** "Got it" |
 
@@ -152,7 +156,7 @@ Notes.
 names the app uses: the first such course with the language just saved in it,
 else the first in the list ("You know Telugu and English."). The Review decks
 page lists them all. The small line is there because Yes takes the place of
-today's turn-on dialog, which says it.
+today's turn-on dialog, which says both.
 
 ### Who is asked
 
@@ -161,10 +165,17 @@ All three hold:
 1. They have not been asked before.
 2. Reviewing is off and was never turned on on this phone (no reviewer code, no
    reviewer key, "How reviewing works" not seen).
-3. At least one course can really be reviewed by them: `canReview` is true for
-   one of `offeredPairs` (every course in the deck index, downloaded or not, and
-   any on the phone). So both languages known, the app's language counting, and
-   both own scripts read.
+3. At least one of Fluenough's own courses can be reviewed by them: `canReview`
+   is true for a course in the deck index, downloaded or not, or of a deck that
+   came with the app or was downloaded. So both languages known, the app's
+   language counting, and both own scripts read.
+
+Decks the learner added and private languages do not count. Today's
+`offeredPairs` counts every pair on the phone, so an imported deck with a pair
+Fluenough does not teach, such as Telugu from Tamil, would bring the question
+with nothing of Fluenough's to check (read in code, not tried). The Decks row and
+the page's course cards follow the same rule; today's "Languages you review" list
+stays as it is.
 
 **Two known languages do not make one.** For example:
 
@@ -176,26 +187,31 @@ All three hold:
 
 ### When
 
-At a save, it is asked when that save takes them from no course to review to at
-least one. Someone who already had one and was not asked gets the card after a
-lesson instead.
+The trigger is one change: **the courses the person can review go from none to at
+least one.** The app compares before and after wherever a language's page or its
+sheet of skills closes (Stop learning closes the page too), and on a Save of
+setup gone through again, and asks then. Someone who already had such a course
+and was not asked gets the card after a lesson instead.
 
 | How the languages became known | When the question appears |
 |---|---|
 | The card "Do you know another language well?" (section 8), then "Add a language you know" | On leaving that language's page |
 | Settings, Your languages, Languages I know: a language added, or its levels or scripts raised | On leaving the language's page, or closing its sheet of skills |
-| "Add a language you know" on the Review decks page | On leaving the language's page |
-| Going through setup again | After Save |
+| A language being learned, marked as known: the skills sheet on its course card, its course page, the Decks tab's sheet for a skipped script, or Stop learning, which leaves its levels in Languages I know | As that sheet or page closes |
+| "Add a language you know" on the Review decks page | On leaving the language's page, back on Review decks |
+| Going through setup again | After a Save that gives the first course. Done with nothing changed asks nothing |
+| The app's language changed in Settings: the new one counts as known and the old one stays listed | No dialog, as that sheet has no save step: a card after a lesson, on a later day |
 | Already had one, or nobody saved anything: an update, a restored backup, a course newly made | A card after a lesson, on a later day than the update or restore, under the pace rules (section 7) |
 
-It is never asked in the first run, at app open or in a lesson. A removal asks
-nothing. At a save it is a dialog, because the person is at their languages right
-then, and no pace rule holds it back. Where the same save also brings "skip these
-letters?" or "explain in this language?" (section 7), those come first and this
-last, so three dialogs can follow one another.
+It is never asked in the first run, at app open or in a lesson. Taking a language
+away asks nothing. Where a dialog is named above, the person is at their
+languages right then, and no pace rule holds it back. Where the same save also
+brings "skip these letters?" or "explain in this language?" (section 7), those
+come first and this last, so three dialogs can follow one another.
 
-The search's "Add to the languages you know" leaves the letters unanswered, so it
-asks nothing until they are set.
+The search's "Add to the languages you know" records no script answer, and one
+known language without one blocks every course. So it asks nothing, and the
+Review decks page says which language to answer for (below).
 
 ### The answers
 
@@ -203,8 +219,10 @@ asks nothing until they are set.
   The same dialog then says where Review decks is. "Got it" leaves them where
   they were. It ticks no course, downloads nothing and does not open "How
   reviewing works".
-- **No** is kept and it is never asked again. The back button counts as No;
-  tapping outside does nothing. The row in Settings stays.
+- **No** is kept and it is never asked again, a restore on the same phone
+  included (section 7). It cannot follow someone to a new phone from a backup
+  made before it. The back button counts as No; tapping outside does nothing.
+  The row in Settings stays.
 - **On the card after a lesson** the two answers sit side by side. After Yes the
   card holds the "is on" text. Leaving the summary without answering also counts
   as asked.
@@ -218,9 +236,14 @@ would be the fix, at the price of a nudge the owner did not ask for.
 With no course to review nothing is shown and nothing is stored. Review decks is
 still in Settings; its page says "No courses you can review yet", why, and "Add a
 language you know". As soon as a later language, a newly read script or a newly
-made course gives them one, they are asked, at that save or on a card after a
-lesson. Where the deck list has not arrived yet, only the courses on the phone
-count, and the card asks later.
+made course gives them one, they are asked, then or on a card after a lesson.
+Where the deck list has not arrived yet, only the courses on the phone count,
+and the card asks later.
+
+Where a known language has no script answer, the general reason would be wrong:
+nothing can be reviewed, whatever else is known. The page then shows today's
+"Tell us which scripts you read" and a button named for that language, which
+opens its page.
 
 This replaces the invitation on the 9th practice day, its band on Today and its
 repeats.
@@ -351,6 +374,18 @@ answer), `reminder`, `languages`, `widget`, `backup`, and the hints (`swipe`,
 version of the offers it was filled for and the day it was filled (section 10).
 It is written by `toStored()` and `restore()`, so backups carry it.
 
+**Restoring a backup merges `intros`; it never replaces it.** Today a restore
+replaces the settings, and a setting the backup lacks goes back to its default
+(`Backups.restore`, `lib/app/backups.dart`). Done that way, a backup made before
+an answer would empty `intros` and the person would be asked again. So would the
+backup the old app keeps as an update downloads, which has no `intros` at all.
+Filling it from history (section 10) cannot recover a No: there is no reviewer
+code, key or guide to find. So a restore keeps every done or refused entry
+already on the phone, adds the backup's (where both have one for an id, the
+phone's stands) and joins the days offered. This covers the reviewing question,
+"No other language" and every "Not now". None of them can follow someone to a new
+phone from a backup made before it.
+
 Shorter days needs a second record: the days a course's daily session was
 opened, beside `finished_days`, which holds only the days it ran to its end.
 
@@ -373,7 +408,8 @@ cannot say.
 English", "No native speaker has checked this course.", **Answer one
 question**), then today's switch and "How reviewing works". Where none does: "No
 courses you can review yet", why, and "Add a language you know", which opens the
-add sheet over this page.
+add sheet over this page. Where a script answer is missing, it names that
+language instead (section 6).
 
 **One question.** "Answer one question" downloads what the course needs and shows
 a daily question:
@@ -435,7 +471,8 @@ their language: no onboarding fixes that.
   Decks row appears for those who can review, and the page has its course cards.
 - A fresh install stamps `intros` with the current version of the offers at
   first launch. Any other install has it filled from history when a version
-  first brings an offer, for that offer, and again after restoring a backup:
+  first brings an offer, for that offer, and again after restoring a backup, on
+  top of the merge of section 7:
 
 | Marked done | Evidence |
 |---|---|
@@ -470,7 +507,8 @@ instead of walking from the first question. Each row opens its question and
 comes back. Nothing changes until Save, with Undo, as today. A new course gets
 today's level offer. No hint or invitation comes back. The reviewing question
 follows a Save that gives the first course to review; an Undo of that Save does
-not undo the answer.
+not undo the answer. With nothing changed, the button is today's "Done" and
+nothing is asked, even of someone who could already review.
 
 ## 12. The numbers
 
@@ -524,10 +562,10 @@ Sizes are relative.
 
 | # | Package | Size | Needs |
 |---|---|---|---|
-| 1 | Rules, pure Dart: which courses a person can review (from draft and saved settings); whether the reviewing question is due; pace and practice days; the `intros` setting with its per-course ids; filling it on update and restore | Medium | |
-| 2 | Review decks findable: the row's name, the Decks row, the page's course cards and empty state with "Add a language you know", download from a card, turn on with its download, the guide moved to the first full review | Medium | 1 |
-| 3 | The reviewing question: the dialog after a save that gives the first course to review (Languages pages, the add sheet, setup again after Save), the same as a card after a lesson; "Yes" turns reviewing on without marking the guide as seen (`Reviewing.turnOn` marks it today) | Medium | 1, 2 |
-| 4 | Invitation card on the summary; the reminder | Small | 1 |
+| 1 | Rules, pure Dart: which courses a person can review (from draft and saved settings, added and private decks left out); whether the reviewing question is due; pace and practice days; the `intros` setting with its per-course ids; filling it on update and restore; merging it on restore, tested with a backup from before an answer and one with no `intros` | Medium | |
+| 2 | Review decks findable: the row's name, the Decks row, the page's course cards and empty states ("Add a language you know"; a language with no script answer), download from a card, turn on with its download, the guide moved to the first full review | Medium | 1 |
+| 3 | The reviewing question: the dialog when a language page, a skills sheet or a setup Save gives the first course to review; the same as a card after a lesson, which brings the summary's invitation card; "Yes" turns reviewing on without marking the guide as seen (`Reviewing.turnOn` marks it today) | Medium | 1, 2 |
+| 4 | The daily reminder on that card | Small | 1, 3 |
 | 5 | First run: welcome joined to app language; no languages step, tour, sound check or summary; explain step only where needed; the script chip; the level link on the download screen and no offer screen after setup; straight into the lesson; the speaking offer (it ships as the sound check leaves setup, so nobody is asked twice or loses speaking); swipe and sound hints, "Try again" before listening is turned off, the no-voice line; restart opens the summary; backup link | Large | 4 |
 | 6 | Later learning offers: level card after lesson 1 and for an added course, the languages card, the confirms to skip shared letters and to move lessons, language bar hint | Medium | 3, 5 |
 | 7 | Shorter days with the record of days a daily session was opened, hard cards, reading, widget, backup | Medium | 4 |
@@ -549,6 +587,8 @@ say so to change one:
   and the reviewer code.
 - Back counts as No, and a card left unanswered counts as asked.
 - English that the app took as known counts, as the reviewing rule counts it.
+- Changing the app's language brings no dialog, only the card after a lesson.
+- Added and private decks never bring the question.
 - The Settings row is renamed to "Review decks"; "How reviewing works" waits for
   the first full card review; the Decks row stays for those who can review.
 - There is no setup that skips learning; the script chip and the skip-letters
@@ -564,12 +604,14 @@ say so to change one:
   no app code changed.
 - The reviewing rule was read in the code and the courses counted in
   `decks-live`'s index, both on 2026-12-28. Triggers were checked against what
-  the code stores, by reading it. Not tried in a running app: that marking a
-  script known on a started course drops its letter cards; that a language added
-  from search blocks reviewing; whether an older app keeps an unknown `intros`
-  key when it saves again; what a restored "speaking on" does without the
-  microphone permission; how many taps adding a known language takes on a real
-  phone.
+  the code stores, by reading it, as were what a restore replaces, what the
+  app-language sheet and the first setup save, and where the skills sheets open.
+  Not tried in a running app: that marking a script known on a started course
+  drops its letter cards; that a language added from search blocks reviewing;
+  that an added deck counts in `offeredPairs`; whether an older app keeps an
+  unknown `intros` key when it saves again; what a restored "speaking on" does
+  without the microphone permission; how many taps adding a known language takes
+  on a real phone.
 - The survey installed no app. It did not cover India-focused apps, translation
   review platforms or onboarding for readers of non-Latin scripts.
 - How many users could review is unknown: the app reports nothing.

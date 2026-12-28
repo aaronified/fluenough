@@ -16,10 +16,13 @@ The reviewing question, in order:
 
 - **Day 7: after the lesson, languages**, "Add a language you know", then **Day 7: on leaving, the question**, then **after Yes, where it is**.
 - **Updating: a later day, after lesson**: the same question as a card, for someone who already knows both.
-- **Setup again: on Save, if not asked**.
+- **Setup again: after adding Telugu**, then **on a Save that gives the first course**. Gone through with nothing changed, its button is "Done" and nothing is asked.
 - **State: adds Hindustani** (app in English only): someone who started Marathi without the script chip adds Hindustani, is asked about the letters and about explaining, then the reviewing question.
 - **State: no course: nothing asked**: two known languages with no course to review between them.
 - **State: said No, Review decks**: the way in stays.
+- **State: a language with no script answer**: the page names it, with a button to its page.
+
+Added from the Review decks page, a language is asked about over that page, and either answer leaves the person there.
 
 The learner who is drawn:
 
@@ -34,7 +37,7 @@ Hindustani is written in two scripts, so picking it opens today's "Which script?
 ## The designs
 
 - **Present.** Today's first run as walked, then the screens to a first review question (Settings, Checking decks, turn on, the guide, languages you review, download, question).
-- **C, start at once.** App language and course, then the lesson. Level and other languages are asked later, one card at a time. The reviewing question comes when a second language is saved. **Main downside:** more cards in the first two weeks, and until the languages card the app does not know what the learner already reads.
+- **C, start at once.** App language and course, then the lesson. Level and other languages are asked later, one card at a time. The reviewing question comes when what is saved first gives a course to review. **Main downside:** more cards in the first two weeks, and until the languages card the app does not know what the learner already reads.
 
 At most one invitation a day, a day free between two, no checklist, and nothing about reviewing in the first run.
 
@@ -70,15 +73,16 @@ Run with Playwright in Chromium on 2026-12-28 at viewports 390 and 360 wide, wit
 
 | Check | Result |
 |---|---|
-| Renders: every step of both, x 3 app languages, x 1x and 1.4x, x both learners, x both themes, x both colour sets | 3784 at each width |
+| Renders: every step of both, x 3 app languages, x 1x and 1.4x, x both learners, x both themes, x both colour sets | 3832 at each width |
 | Anything outside the phone's sides | None |
 | Text or content cut off sideways | None |
 | Body squeezed under 300 px, or a bottom bar below the phone | None |
 | A string left unfilled or missing, or a new string not used | None |
 | Buttons under 48 x 48 | None |
-| Every step reached with the arrows, matching the list | English: Present 26, C 65. Hindi: 26, 63. Bengali: 27, 64. App language only: 24 and 44, 24 and 42, 25 and 43 |
-| Paths walked with the phone's own buttons, each step landing where expected | 33 of 33: the first run to the end of lesson 1; the question after the card, for someone who came to review, after setup again and on update, each with Yes and No; nobody asked who has no other language or no course; the Hindustani example; turn on and download, also cancelled; restart |
-| Both answers of the question, and where it says Review decks is, in view without scrolling (dialog and card, 1x and 1.4x, three languages) | Yes |
+| Every step reached with the arrows, matching the list | English: Present 26, C 67. Hindi: 26, 65. Bengali: 27, 66. App language only: 24 and 44, 24 and 42, 25 and 43 |
+| Paths walked with the phone's own buttons, each step landing where expected | 35 of 35: the first run to the end of lesson 1; the question after the card, for someone who came to review, after setup again adds Telugu and on update, each with Yes and No; after a missing script answer; setup again with nothing changed, which asks nothing; nobody asked who has no other language or no course; the Hindustani example; turn on and download, also cancelled; restart |
+| After Yes or No on the update card, saving in setup again asks nothing, and Review decks shows that answer | Yes |
+| Both answers of the question, and where it says Review decks is, in view without scrolling (dialog, over Languages I know and over Review decks, and card; 1x and 1.4x, three languages) | Yes |
 | Screen 1 at 1x and 1.4x, three languages: six tiles and their speakers in view without scrolling | Yes |
 | The band on Today, and both buttons of "Make the day shorter?", at 1x and 1.4x, three languages | In view without scrolling |
 | A swipe moves to the other design | Yes |
@@ -95,7 +99,7 @@ Lowest contrast found (WCAG ratio; 4.5 is needed for text, 3 for icons). Text un
 What scrolls:
 
 - At 1.4x screen 1 scrolls in all three languages: "I have a backup file" is below the edge (the "No account needed" line is in view). A fade shows there is more, and "Next" stays.
-- Today with a band or a card, the language bar hint and the Tamil explain step scroll. At 1.4x "What to learn" also scrolls a little in Hindi and Bengali.
+- Today with a band or a card, the language bar hint and the Tamil explain step scroll. At 1.4x "What to learn" also scrolls a little in Hindi and Bengali, and in Bengali the summary with the reviewing card scrolls by 3 px, both answers in view.
 
 ## Not checked
 
@@ -112,7 +116,7 @@ The keys are the mockup's, not the app's. Words in braces are filled in. The fiv
 |---|---|---|---|
 | `askTitle` | Help make Fluenough better? | Fluenough को बेहतर बनाने में मदद करेंगे? | Fluenough-কে আরও ভালো করতে সাহায্য করবেন? |
 | `askBody` | You can review decks where you know both languages. You know {a} and {b}. Do you want to do that? | जिन डेक की दोनों भाषाएँ आपको आती हैं, उन्हें आप जाँच सकते हैं। आपको {a} और {b} आती हैं। क्या आप ऐसा करना चाहेंगे? | যে ডেকের দুটো ভাষাই আপনি জানেন, সেটা যাচাই করতে পারেন। আপনি {a} আর {b} জানেন। করবেন? |
-| `askNote` | You send your reviews from your own mail. Your reviewer code is public, your mail address is not. | जाँच आप अपने मेल से भेजते हैं। आपका जाँच कोड सबको दिखता है, मेल पता नहीं। | যাচাইগুলো আপনি নিজের মেল থেকে পাঠান। আপনার যাচাইকারী কোড সবাই দেখতে পায়, মেল ঠিকানা নয়। |
+| `askNote` | You send your reviews from your own mail, always from the same mail address. Your reviewer code is public, your mail address is not. | जाँच आप अपने मेल से भेजते हैं, हर बार उसी मेल पते से। आपका जाँच कोड सबको दिखता है, मेल पता नहीं। | যাচাইগুলো আপনি নিজের মেল থেকে পাঠান, সব সময় একই ঠিকানা থেকে। আপনার যাচাইকারী কোড সবাই দেখতে পায়, মেল ঠিকানা নয়। |
 | `askOnTitle` | {review} is on | “{review}” चालू है | “{review}” চালু হয়েছে |
 | `askWhere` | You find it in {settings}, and at the top of {decks}. | यह {settings} में और {decks} के सबसे ऊपर मिलेगा। | {settings} থেকে, আর {decks} পাতার একেবারে ওপরে পাবেন। |
 | `backup` | I have a backup file | मेरे पास बैकअप फ़ाइल है | আমার কাছে ব্যাকআপ ফাইল আছে |
