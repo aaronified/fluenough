@@ -35,6 +35,7 @@ class HomeWidgetService {
     if (gateway.supported) {
       gateway.onStart = () => onStart?.call();
       unawaited(_openIfLaunchedByStart());
+      unawaited(checkCanAdd());
     }
   }
 
@@ -76,6 +77,34 @@ class HomeWidgetService {
 
   /// Whether the widget can be used at all in this build.
   bool get active => !_disposed && gateway.supported && available();
+
+  /// Whether the phone can add the widget and has none, as last asked
+  /// ([checkCanAdd]).
+  bool get canAdd => active && _canAdd;
+  bool _canAdd = false;
+
+  /// Asks the phone whether the widget can be added: at launch and each time
+  /// the app is opened. Never throws.
+  Future<void> checkCanAdd() async {
+    if (!active) return;
+    try {
+      _canAdd = await gateway.canAdd();
+    } on Object catch (error) {
+      _canAdd = false;
+      log?.call('Home widget error: $error');
+    }
+  }
+
+  /// Opens the phone's own box to add the widget. Never throws.
+  Future<void> add() async {
+    if (!active) return;
+    try {
+      await gateway.add();
+      _canAdd = false;
+    } on Object catch (error) {
+      log?.call('Home widget error: $error');
+    }
+  }
 
   /// Something the widget shows may have changed: stores it once things have
   /// been quiet for [debounce]. A change inside that time restarts it.

@@ -169,6 +169,8 @@ class _FluenoughAppState extends State<FluenoughApp>
         widget.state.checkDay();
         _watchDay();
         unawaited(widget.state.homeWidget.flush());
+        // A widget may have been added or removed while the app was away.
+        unawaited(widget.state.homeWidget.checkCanAdd());
         // Android's installer, if it was open, has been closed (#487).
         widget.state.updates.appResumed();
         // The wallpaper may have changed while the app was away.

@@ -30,9 +30,12 @@ import 'support/v3_small_bank.dart';
 /// The day the tests start on.
 final DateTime _start = DateTime(2026, 9, 28, 19);
 
-/// Offers filled before [_start], as an install some weeks old has them.
-Intros _filled() =>
-    Intros(version: kIntroVersion, filled: DateTime(2026, 9, 1));
+/// Offers filled before [_start], as an install some weeks old has them: its
+/// Telugu course was started, so that course's level test is offered no more.
+Intros _filled() => Intros(
+  version: kIntroVersion,
+  filled: DateTime(2026, 9, 1),
+).ended(IntroId.level('te'), IntroOutcome.done);
 
 /// Learns Telugu and speaks English only, so has no course to review.
 SettingsNotifier _learner() => SettingsNotifier(

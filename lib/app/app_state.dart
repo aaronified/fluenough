@@ -30,6 +30,7 @@ import '../core/models/sound_contrasts.dart';
 import '../core/notes/note_rotation.dart';
 import '../core/numbers/number_practice.dart';
 import '../core/onboarding/intros.dart';
+import '../core/onboarding/pace.dart';
 import '../core/scheduling/lesson_rules.dart';
 import '../core/scheduling/picture_choice.dart';
 import '../core/scheduling/placed_review.dart';
@@ -644,7 +645,8 @@ class AppState extends ChangeNotifier {
     if (!freshHints && intros.version == 0 && intros.entries.isEmpty) {
       state.settings.intros = intros
           .ended(IntroId.swipe, IntroOutcome.done)
-          .ended(IntroId.sound, IntroOutcome.done);
+          .ended(IntroId.sound, IntroOutcome.done)
+          .ended(IntroId.languageBar, IntroOutcome.done);
     }
     return state;
   }
@@ -795,9 +797,18 @@ class AppState extends ChangeNotifier {
       reminder:
           settings.reminder ||
           settings.reminderTime != SettingsNotifier.defaultReminderTime,
-      hardCards: progress.index.leeches().length >= 3,
+      hardCards:
+          <String>{
+            for (final leech in progress.index.leeches()) leech.key.cardId,
+          }.length >=
+          kHardCards,
       readingWithoutLatin: await _readingWithoutLatin(started, practised),
       backup: await backups.hasOneOfTheirs(),
+      handMinutes: <String>{
+        for (final code in started)
+          if (settings.dailyMinutesFor(code) != DailyBudget.defaultMinutes)
+            code,
+      },
     );
   }
 
@@ -5513,6 +5524,7 @@ class AppState extends ChangeNotifier {
     // The budget is spent, or Keep going was asked for: this stretch is
     // shown as the time taken (#1009).
     final going = keepGoing || plan.finished || left <= Duration.zero;
+    if (!going) settings.noteDayOpened(language, now(), plan.minutes);
     return DailyRun(
       language: language,
       clock: DailyCountdown(

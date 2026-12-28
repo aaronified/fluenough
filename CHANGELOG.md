@@ -16,6 +16,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Skip the letters you already read.** When you add a course, you can say you read its script, and your lessons start with words.
 - **The app asks if you want to say the words too.** From your second day of practice, it offers to turn on speaking before a lesson.
 - **Restore a backup from the first screen.** A new phone can bring back your progress before you answer any setup question.
+- **Find your level when you start a course.** A card after your first lesson, or the screen after you add a course, offers the level test, and if you leave it Today keeps it.
+- **Suggestions after a lesson.** As you go, a card can show the cards you keep missing, hide the Latin letters, ask what languages you know, or offer the home-screen widget or a backup.
+- **A shorter day when your days don't fit.** If you don't finish two of your last three days, Today offers 5 minutes less.
+- **Skip letters you read in another language.** When you add a language you know, the app asks whether your courses should skip its letters or be explained in it.
 
 ### Changed
 

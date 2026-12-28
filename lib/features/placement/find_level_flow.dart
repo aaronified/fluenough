@@ -5,6 +5,7 @@ import 'package:flutter/material.dart' hide Card;
 
 import '../../app/app_info.dart';
 import '../../app/app_state.dart';
+import '../../app/invitations.dart';
 import '../../app/placement_plan.dart';
 import '../../app/placement_outcomes.dart';
 import '../../app/placement_profiles.dart';
@@ -13,6 +14,7 @@ import '../../app/placement_run_setup.dart';
 import '../../core/data/course_path.dart' show Milestone;
 import '../../core/languages/language_levels.dart';
 import '../../core/languages/language_skills.dart';
+import '../../core/onboarding/intros.dart';
 import '../../core/placement/assurance_model.dart';
 import '../../core/onboarding/review_test.dart';
 import '../../core/placement/declaration_options.dart';
@@ -146,7 +148,7 @@ Future<FindLevelEnd> startFindLevel(
 }) async {
   state.beginLesson();
   try {
-    return await _checkLevel(
+    final end = await _checkLevel(
       context,
       state: state,
       code: code,
@@ -157,6 +159,12 @@ Future<FindLevelEnd> startFindLevel(
       declared: declared,
       review: review,
     );
+    // Answered, "Beginner" included: neither the summary nor Today offers
+    // the level test of this course again.
+    if (review == null && end != FindLevelEnd.cancelled) {
+      state.endIntro(IntroId.level(code), IntroOutcome.done);
+    }
+    return end;
   } finally {
     state.endLesson();
   }

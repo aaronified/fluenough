@@ -6,6 +6,12 @@ abstract interface class HomeWidgetGateway {
   /// Whether this build has a home-screen widget at all: Android only.
   bool get supported;
 
+  /// Whether the phone can add the widget from the app, and has none yet.
+  Future<bool> canAdd();
+
+  /// Opens the phone's own box to add the widget.
+  Future<void> add();
+
   /// Stores [data] where the widget reads it.
   Future<void> save(Map<String, String> data);
 
@@ -33,6 +39,12 @@ class NullHomeWidgetGateway implements HomeWidgetGateway {
 
   @override
   bool get supported => false;
+
+  @override
+  Future<bool> canAdd() async => false;
+
+  @override
+  Future<void> add() async {}
 
   @override
   Future<void> save(Map<String, String> data) async {}

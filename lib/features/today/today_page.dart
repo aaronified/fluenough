@@ -6,6 +6,7 @@ import '../../app/app_state.dart';
 import '../../app/features.dart';
 import '../../app/routes.dart';
 import '../../app/shell_tab.dart';
+import '../../core/onboarding/intros.dart';
 import '../downloads/course_download_note.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
@@ -25,6 +26,7 @@ import 'situations_card.dart';
 import 'speech_online_card.dart';
 import 'streak_card.dart';
 import 'today_numbers.dart';
+import 'today_shorter_card.dart';
 import 'today_tests_card.dart';
 import '../private/private_notes.dart';
 
@@ -165,11 +167,24 @@ class _TodayContent extends StatelessWidget {
         ],
         // Web only: how to install, and a browser may clear the data (#1012).
         InstallHintCard(state: state),
+        // Once Today has two courses, how to change between them, until the
+        // first change (wiki/Plan-Onboarding.md, section 8).
+        if (state.languageChoices.length > 1 &&
+            state.settings.intros[IntroId.languageBar] == null) ...<Widget>[
+          const _LanguageBarHint(),
+          const SizedBox(height: 12),
+        ],
         if (numbers.hasDecks) ...<Widget>[
           DailyCard(plans: numbers.daily),
           const SizedBox(height: 24),
         ] else ...<Widget>[const _NoDecks(), const SizedBox(height: 16)],
-        // The review tests waiting, after the day's button.
+        if (numbers.hasDecks)
+          TodayShorterCard(
+            key: const ValueKey<String>('today-shorter-slot'),
+            state: state,
+            catchingUp: numbers.daily.any((plan) => plan.split.catchingUp),
+          ),
+        // The placement tests waiting, after the day's button.
         TodayTestsCard(
           key: const ValueKey<String>('today-tests-slot'),
           state: state,
@@ -191,6 +206,35 @@ class _TodayContent extends StatelessWidget {
             _TodayFactCard(fact: fact),
           ],
       ],
+    );
+  }
+}
+
+/// "Tap the name, or swipe it, to change language." A hint in place, not a
+/// card: nothing to answer.
+class _LanguageBarHint extends StatelessWidget {
+  const _LanguageBarHint();
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final color = theme.colorScheme.onSurfaceVariant;
+    return MergeSemantics(
+      child: Row(
+        key: const ValueKey<String>('today-language-hint'),
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Icon(Icons.swipe_outlined, size: 20, color: color),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(
+              l10n.languageSwitchHint,
+              style: theme.textTheme.bodyMedium!.copyWith(color: color),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

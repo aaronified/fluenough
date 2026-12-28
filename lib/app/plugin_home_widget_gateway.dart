@@ -43,6 +43,15 @@ class PluginHomeWidgetGateway implements HomeWidgetGateway {
   );
 
   @override
+  Future<bool> canAdd() async =>
+      (await HomeWidget.isRequestPinWidgetSupported() ?? false) &&
+      (await HomeWidget.getInstalledWidgets()).isEmpty;
+
+  @override
+  Future<void> add() =>
+      HomeWidget.requestPinWidget(androidName: HomeWidgetKeys.androidName);
+
+  @override
   Future<void> save(Map<String, String> data) async {
     for (final MapEntry(:key, :value) in data.entries) {
       await HomeWidget.saveWidgetData<String>(key, value);

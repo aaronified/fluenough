@@ -18,13 +18,6 @@ The wiki is the source of truth for documentation: https://github.com/aaronified
 
 - `reviewer-ux.html` (`reviewer-ux.md`): the reviewer screens of `wiki/Plan-Reviewer-UX.md`, by exception (a card is fine unless flagged). Open questions are listed in `reviewer-ux.md`.
 
-- `onboarding.html` (`onboarding.md`): first run and what is introduced after it,
-  design C (start at once) beside today's screens, each step labelled with when
-  it happens; includes the question asked when a second language is listed ("do
-  you want to review decks?"), where "Review decks" is found, and the two
-  placement tests (lessons and reviewing) with their card on Today
-  (`wiki/Plan-Onboarding.md`, issue #2611). Waiting: approval.
-
 ## Current and approved
 
 Each is the spec for its screen. Don't rewrite one without the owner's

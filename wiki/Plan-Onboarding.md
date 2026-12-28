@@ -2,17 +2,14 @@
 
 Source of truth: this wiki page.
 
-Status: approved (owner, 2026-12-28: "Seems okay. Build this."), being built
-(issue #2611). Work packages 1 to 9 of section 15 are built: the rules, Review
-decks findable, the review test and the reviewer code after it, its card on
-Today, the result in the review files, the reviewing question, the daily
-reminder card and the shorter first run. The later offers (10 and 11) are next.
-Until 10 ships, a course is offered its level only by the link on the download
-screen.
+Status: built (issue #2611): work packages 1 to 11 of section 15. Approved by
+the owner, 2026-12-28: "Seems okay. Build this.", with the choices in section
+16. Where the build differs from the text, section 18 says so.
 Written 2026-12-27; rewritten
 2026-12-28 for design C alone, against `main` at 02d6b5670 (release 0.19.0),
-with the two placement tests (section 7) added the same day. Mockup:
-`docs/mockups/onboarding.html`, notes in `onboarding.md`.
+with the two placement tests (section 7) added the same day. The mockup was
+removed once built; the strings in the six interface languages are in
+`lib/l10n`.
 
 The owner, 2026-12-27: "The review option is buried in and the onboarding (this
 needs to be tackled sooner than review) doesn't much talk about it. Plan a
@@ -113,9 +110,9 @@ There is no checklist on Today, and nothing about reviewing in the first run.
 
 ## 5. First run, screen by screen
 
-Copy the app has today is in quotes. **Bold** copy is new, a draft. Hindi and
-Bengali drafts are in `docs/mockups/onboarding.md`. Speaker buttons stay where
-the app has them.
+Copy the app had before this plan is in quotes. **Bold** copy is new, a draft;
+the strings as built are in `lib/l10n`. Speaker buttons stay where the app has
+them.
 
 | Screen | What it holds |
 |---|---|
@@ -905,8 +902,8 @@ The rest of the design:
 - Today's numbers come from a walk of a web build on 2026-12-27 (the branch of
   #2609, since merged; 390x844, light, English, 1x) and from the code. Android, a
   real phone, TalkBack and other interface languages were not walked.
-- C's numbers are counted from the mockup and the schedule. Nothing is built, and
-  no app code changed.
+- C's numbers were counted from the mockup and the schedule, before anything was
+  built.
 - The reviewing rule was read in the code and the courses counted in
   `decks-live`'s index, both on 2026-12-28. Triggers were checked against what
   the code stores, by reading it, as were what a restore replaces, what the
@@ -931,3 +928,25 @@ The rest of the design:
   in the profile), whether such a language's fonts download, a paused review
   run in a setting of its own, and the new field through the mail bot.
 - No tests and no deck validator were run.
+
+## 18. Where the build differs
+
+Choices made while building work packages 10 and 11, each the smallest that
+keeps the intent; say so to change one.
+
+- **The level test is ended where it is taken**, so every way in counts (the
+  summary, Today, a language's page, the offer after setup, the download
+  screen), "Beginner" included. The summary offers it after a lesson or the
+  day's session, not after practice.
+- **A course added from Languages** is offered it on a screen like the one
+  after setup, over the page it was added on.
+- **"Hide them" turns off the Latin reading** the app already has a switch for:
+  there is none for reading cards alone, or for one language.
+- **"Changed by hand"** is a change in Settings, on a language's sheet or in
+  setup; for history from before, any minutes other than 15.
+- **"Make the day shorter?"** offers 5 minutes less and stays for the rest of
+  the day it is first shown.
+- **The widget** is asked about only where the phone said it can add one, which
+  the app asks at launch and on each return.
+- **Cards kept missing** are counted by card, not by card and skill.
+

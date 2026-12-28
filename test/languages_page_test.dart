@@ -2,6 +2,7 @@
 // course learned, a page for each language, and the skill pills. Behaviour a
 // learner sees, at 1.4x text in light and dark.
 import 'package:fluenough/app/app_state.dart';
+import 'package:fluenough/app/invitations.dart';
 import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/data/spoken_languages.dart';
@@ -11,6 +12,7 @@ import 'package:fluenough/core/languages/language_skills.dart';
 import 'package:fluenough/features/languages/language_skills_sheet.dart';
 import 'package:fluenough/features/languages/language_views.dart';
 import 'package:fluenough/features/languages/pictures_download_tile.dart';
+import 'package:fluenough/features/placement/onboarding_placement.dart';
 import 'package:fluenough/features/languages/skill_widgets.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
@@ -534,6 +536,24 @@ void main() {
     await tester.tap(find.widgetWithText(TextButton, text.commonUndo));
     await tester.pumpAndSettle();
     expect(state.learningCodes, isNot(contains('mr')));
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('a course added from the finder is offered its level test, and '
+      '"Start at the beginning" leaves it on Today', (tester) async {
+    final state = learner();
+    await pumpLanguages(tester, state: state);
+    await tapKey(tester, 'languages-add');
+    await tester.enterText(
+      find.byKey(const ValueKey<String>('languages-add-search')),
+      'Marathi',
+    );
+    await tester.pumpAndSettle();
+    await tapKey(tester, 'add-mr');
+    expect(find.byType(LevelOffer), findsOneWidget);
+    await tapKey(tester, 'offer-start-beginning');
+    expect(find.byType(LevelOffer), findsNothing);
+    expect(state.levelTestsWaitingNow(), contains('mr'));
     expect(tester.takeException(), isNull);
   });
 

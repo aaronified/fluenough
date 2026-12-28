@@ -21403,5 +21403,191 @@
   "reminderRemindMe": "Remind me",
   "@reminderRemindMe": {
     "description": "Button of the card after a lesson that turns the daily reminder on."
+  },
+  "hardCardsTitle": "{count, plural, =1{{count} card you keep missing} other{{count} cards you keep missing}}",
+  "@hardCardsTitle": {
+    "description": "Title of the card after a lesson once cards are kept missing.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "hardCardsBody": "See them together, to reset them or set them aside.",
+  "@hardCardsBody": {
+    "description": "Under hardCardsTitle: what the list of those cards offers."
+  },
+  "hardCardsSee": "See them",
+  "@hardCardsSee": {
+    "description": "Button that opens the cards kept missing."
+  },
+  "readingHideTitle": "You can read {script} now",
+  "@readingHideTitle": {
+    "description": "Title of the card after a lesson once a script's letters are learned.",
+    "placeholders": {
+      "script": {
+        "type": "String",
+        "example": "Devanagari"
+      }
+    }
+  },
+  "readingHideBody": "Hide the Latin letters on reading cards?",
+  "@readingHideBody": {
+    "description": "Asks whether to stop showing the reading in Latin letters."
+  },
+  "readingHideYes": "Hide them",
+  "@readingHideYes": {
+    "description": "Button that hides the reading in Latin letters."
+  },
+  "offerKeepThem": "Keep them",
+  "@offerKeepThem": {
+    "description": "Button that keeps letters as they are: the Latin reading, or a script's letter cards."
+  },
+  "knowOtherTitle": "Do you know another language well?",
+  "@knowOtherTitle": {
+    "description": "Title of the card after a lesson asking about languages known."
+  },
+  "knowOtherBody": "Lessons can be explained in it, and you can skip the letters of a script you read.",
+  "@knowOtherBody": {
+    "description": "Under knowOtherTitle: what adding a language known gives."
+  },
+  "knowOtherNone": "No other language",
+  "@knowOtherNone": {
+    "description": "Button answering that no other language is known; the card is not shown again."
+  },
+  "widgetOfferTitle": "Put today on your home screen?",
+  "@widgetOfferTitle": {
+    "description": "Title of the card after a lesson offering the home-screen widget."
+  },
+  "widgetOfferBody": "A widget shows what is due and opens your lesson.",
+  "@widgetOfferBody": {
+    "description": "Under widgetOfferTitle: what the widget does."
+  },
+  "widgetOfferAdd": "Add it",
+  "@widgetOfferAdd": {
+    "description": "Button that opens the phone's box to add the widget."
+  },
+  "backupOfferTitle": "Save a copy of your progress?",
+  "@backupOfferTitle": {
+    "description": "Title of the card after a lesson offering a backup."
+  },
+  "backupOfferBody": "A backup file can move it to another phone.",
+  "@backupOfferBody": {
+    "description": "Under backupOfferTitle: what a backup file is for."
+  },
+  "backupOfferYes": "Back up",
+  "@backupOfferYes": {
+    "description": "Button that makes a backup now."
+  },
+  "lettersSkipTitle": "Skip the {script} letters in {course}?",
+  "@lettersSkipTitle": {
+    "description": "Asks whether to stop asking a script's letter cards in a course, after the language that reads it was saved.",
+    "placeholders": {
+      "script": {
+        "type": "String",
+        "example": "Devanagari"
+      },
+      "course": {
+        "type": "String",
+        "example": "Marathi"
+      }
+    }
+  },
+  "lettersSkipBody": "You read {script}. Words are still read and typed in it.",
+  "@lettersSkipBody": {
+    "description": "Under lettersSkipTitle: words are still shown and typed in that script.",
+    "placeholders": {
+      "script": {
+        "type": "String",
+        "example": "Devanagari"
+      }
+    }
+  },
+  "lettersSkipYes": "Skip the letters",
+  "@lettersSkipYes": {
+    "description": "Button that stops asking a script's letter cards."
+  },
+  "explainInTitle": "Explain {course} in {language}?",
+  "@explainInTitle": {
+    "description": "Asks whether a course should be explained in a language just saved.",
+    "placeholders": {
+      "course": {
+        "type": "String",
+        "example": "Marathi"
+      },
+      "language": {
+        "type": "String",
+        "example": "Hindustani"
+      }
+    }
+  },
+  "shorterTitle": "Make the day shorter?",
+  "@shorterTitle": {
+    "description": "Title of Today's card offering fewer minutes a day."
+  },
+  "shorterBody": "The last days did not fit. Try {minutes} minutes?",
+  "@shorterBody": {
+    "description": "Under shorterTitle. minutes is the shorter day offered.",
+    "placeholders": {
+      "minutes": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "shorterUse": "Use {minutes} minutes",
+  "@shorterUse": {
+    "description": "Button that sets the shorter day.",
+    "placeholders": {
+      "minutes": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "shorterKeep": "Keep {minutes}",
+  "@shorterKeep": {
+    "description": "Button that keeps the day's minutes as they are.",
+    "placeholders": {
+      "minutes": {
+        "type": "int",
+        "example": "15"
+      }
+    }
+  },
+  "testCardForLessons": "Finds where your lessons start",
+  "@testCardForLessons": {
+    "description": "A level test's row on Today's card of tests waiting."
+  },
+  "testCardLevelTests": "Level tests",
+  "@testCardLevelTests": {
+    "description": "Head of the line saying where level tests are, after Today's card was put off."
+  },
+  "testCardLevelPath": "{settings} › {languages} › {language} › {find}",
+  "@testCardLevelPath": {
+    "description": "Where one language's level test is found: the screens to open, in turn.",
+    "placeholders": {
+      "settings": {
+        "type": "String",
+        "example": "Settings"
+      },
+      "languages": {
+        "type": "String",
+        "example": "Your languages"
+      },
+      "language": {
+        "type": "String",
+        "example": "Español"
+      },
+      "find": {
+        "type": "String",
+        "example": "Find my level"
+      }
+    }
+  },
+  "languageSwitchHint": "Tap the name, or swipe it, to change language.",
+  "@languageSwitchHint": {
+    "description": "A line on Today once it has two courses, until the first change of language."
   }
 }

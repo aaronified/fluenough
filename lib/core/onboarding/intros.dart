@@ -103,6 +103,11 @@ class Intros {
     );
   }
 
+  /// This with [id] kept, shown on no day: a course's level test moved to
+  /// Today's card from an offer the pace rules did not count.
+  Intros noted(String id) =>
+      entries.containsKey(id) ? this : _with(id, const Intro());
+
   /// This with [id] ended as [outcome]. A refusal stays one.
   Intros ended(String id, IntroOutcome outcome) {
     final old = entries[id];
@@ -230,6 +235,7 @@ class IntroEvidence {
     this.readingWithoutLatin = const <String>{},
     this.widget = false,
     this.backup = false,
+    this.handMinutes = const <String>{},
   });
 
   /// Any answer in the log.
@@ -259,6 +265,9 @@ class IntroEvidence {
   /// A backup made by hand, or read from a file, is among those kept.
   final bool backup;
 
+  /// The courses whose daily minutes were set by hand.
+  final Set<String> handMinutes;
+
   /// The ids the evidence marks done.
   List<String> get done => <String>[
     if (answered) ...<String>[
@@ -277,6 +286,7 @@ class IntroEvidence {
     for (final code in readingWithoutLatin) IntroId.reading(code),
     if (widget) IntroId.widget,
     if (backup) IntroId.backup,
+    for (final code in handMinutes) IntroId.shorterDays(code),
   ];
 }
 

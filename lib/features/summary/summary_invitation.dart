@@ -1,6 +1,8 @@
 /// The invitation a summary shows (wiki/Plan-Onboarding.md, sections 6 and
-/// 8): the reviewing question and the test it offers, or the daily reminder.
-/// It takes no focus, and nothing on it goes away on a timer.
+/// 8): find your level, the cards kept missing, the Latin reading, the
+/// reviewing question and the test it offers, the daily reminder, the
+/// languages known, the home-screen widget or a backup. It takes no focus, and
+/// nothing on it goes away on a timer.
 library;
 
 import 'dart:async';
@@ -10,31 +12,46 @@ import 'package:flutter/semantics.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/invitations.dart';
+import '../../app/language_directory_loader.dart';
 import '../../app/reminder_service.dart';
 import '../../app/review_ask.dart';
 import '../../app/review_tests.dart';
+import '../../app/routes.dart';
+import '../../core/models/deck.dart' show LanguageInfo;
+import '../../core/onboarding/intros.dart';
 import '../../core/onboarding/pace.dart';
 import '../../core/onboarding/review_rules.dart';
 import '../../core/review/review_pairs.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
+import '../../ui/script_name.dart';
 import '../../ui/widgets/header_card.dart';
 import '../../ui/widgets/whole_words.dart';
+import '../languages/language_sheets.dart';
+import '../placement/find_level_entry.dart';
 import '../review/review_ask.dart';
 import '../review/review_course_actions.dart';
 import '../review/review_test_flow.dart';
+import '../settings/backup_section.dart';
 import '../settings/reminders_page.dart' show showReminderRefused;
 
-/// The card of [invitation], the reviewing question or the daily reminder.
-/// [onClose] takes it off the summary, once it is answered.
+/// The card of [invitation]. [onClose] takes it off the summary, once it is
+/// answered; leaving the summary without answering ends the offer too.
 class SummaryInvitationCard extends StatefulWidget {
   const SummaryInvitationCard({
     super.key,
     required this.invitation,
     this.courses = const <ReviewPair>[],
+    this.language,
     required this.onClose,
   });
 
   final Introduction invitation;
+
+  /// The language the session was of, which the level test and the Latin
+  /// reading are about.
+  final LanguageInfo? language;
 
   /// The courses the reviewing question is about.
   final List<ReviewPair> courses;
@@ -56,7 +73,7 @@ class _SummaryInvitationCardState extends State<SummaryInvitationCard>
   /// The course whose test "Yes" offers.
   ReviewPair? _test;
 
-  /// Whether the phone is being asked to allow the reminder.
+  /// Whether an answer is being acted on, so that a second tap does nothing.
   bool _asking = false;
 
   /// What was answered stays as it is while the card is scrolled away.
@@ -68,9 +85,164 @@ class _SummaryInvitationCardState extends State<SummaryInvitationCard>
     super.build(context);
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
-    return widget.invitation == Introduction.reminder
-        ? _reminder(l10n)
-        : _review(l10n, state);
+    final code = widget.language?.code;
+    return switch (widget.invitation) {
+      Introduction.level when code != null => _level(l10n, state, code),
+      Introduction.hardCards => _hardCards(l10n, state),
+      Introduction.reading when code != null => _reading(l10n, state, code),
+      Introduction.reminder => _reminder(l10n),
+      Introduction.languages => _languages(l10n, state),
+      Introduction.widget => _homeWidget(l10n, state),
+      Introduction.backup => _backup(l10n, state),
+      Introduction.reviewing => _review(l10n, state),
+      _ => const SizedBox.shrink(),
+    };
+  }
+
+  /// A card of a question with its two answers, [no] turning it down.
+  Widget _offer({
+    required IconData icon,
+    required String title,
+    required String body,
+    required String yes,
+    required VoidCallback onYes,
+    required String no,
+    required VoidCallback onNo,
+  }) => _card(
+    icon: icon,
+    title: title,
+    children: <Widget>[
+      Text(body, style: Theme.of(context).textTheme.bodyMedium),
+      FilledButton(
+        key: const ValueKey<String>('summary-yes'),
+        onPressed: _asking ? null : onYes,
+        child: Text(yes, textAlign: TextAlign.center),
+      ),
+      Center(
+        child: TextButton(
+          key: const ValueKey<String>('summary-no'),
+          onPressed: _asking ? null : onNo,
+          child: Text(no, textAlign: TextAlign.center),
+        ),
+      ),
+    ],
+  );
+
+  /// Turns [id] down for good and closes the card.
+  void _refuse(String id) {
+    AppScope.read(context).endIntro(id, IntroOutcome.refused);
+    widget.onClose();
+  }
+
+  Widget _level(AppLocalizations l10n, AppState state, String code) {
+    final name = l10n.languageNameOf(
+      code,
+      state.summaryOf(code)?.info.name ?? code,
+    );
+    return _offer(
+      icon: Icons.bar_chart,
+      title: l10n.offerLevelTitle(name),
+      body: l10n.offerLevelBody,
+      yes: l10n.languagesFindLevel,
+      onYes: () => unawaited(_findLevel(state, code, name)),
+      no: l10n.todaySkillNotNow,
+      // "Not now" leaves it to Today's card of tests.
+      onNo: widget.onClose,
+    );
+  }
+
+  Future<void> _findLevel(AppState state, String code, String name) async {
+    setState(() => _asking = true);
+    await openFindLevel(context, state: state, code: code, name: name);
+    if (mounted) widget.onClose();
+  }
+
+  Widget _hardCards(AppLocalizations l10n, AppState state) => _offer(
+    icon: Icons.local_fire_department_outlined,
+    title: l10n.hardCardsTitle(state.leechedCards),
+    body: l10n.hardCardsBody,
+    yes: l10n.hardCardsSee,
+    onYes: () {
+      state.endIntro(IntroId.hardCards, IntroOutcome.done);
+      unawaited(AppNavigator.openLeeches(context));
+      widget.onClose();
+    },
+    no: l10n.todaySkillNotNow,
+    onNo: () => _refuse(IntroId.hardCards),
+  );
+
+  Widget _reading(AppLocalizations l10n, AppState state, String code) => _offer(
+    icon: Icons.visibility_outlined,
+    title: l10n.readingHideTitle(
+      l10n.scriptNameOr(
+        state.primaryScript(code),
+        widget.language?.name ?? code,
+      ),
+    ),
+    body: l10n.readingHideBody,
+    yes: l10n.readingHideYes,
+    onYes: () {
+      state.settings.showRomanisation = false;
+      state.endIntro(IntroId.reading(code), IntroOutcome.done);
+      widget.onClose();
+    },
+    no: l10n.offerKeepThem,
+    onNo: () => _refuse(IntroId.reading(code)),
+  );
+
+  Widget _languages(AppLocalizations l10n, AppState state) => _offer(
+    icon: Icons.translate,
+    title: l10n.knowOtherTitle,
+    body: l10n.knowOtherBody,
+    yes: l10n.knownAdd,
+    onYes: () => unawaited(_addKnown(state)),
+    no: l10n.knowOtherNone,
+    onNo: () => _refuse(IntroId.languages),
+  );
+
+  /// Opens "Add a language you know"; picking one opens its page, which asks
+  /// what that language allows.
+  Future<void> _addKnown(AppState state) async {
+    setState(() => _asking = true);
+    final all = await loadLanguageDirectory(
+      DefaultAssetBundle.of(context),
+      state,
+    );
+    if (!mounted) return;
+    await showAddKnownSheet(context, all);
+    if (mounted) widget.onClose();
+  }
+
+  Widget _homeWidget(AppLocalizations l10n, AppState state) => _offer(
+    icon: Icons.widgets_outlined,
+    title: l10n.widgetOfferTitle,
+    body: l10n.widgetOfferBody,
+    yes: l10n.widgetOfferAdd,
+    onYes: () {
+      state.endIntro(IntroId.widget, IntroOutcome.done);
+      unawaited(state.homeWidget.add());
+      widget.onClose();
+    },
+    no: l10n.todaySkillNotNow,
+    onNo: () => _refuse(IntroId.widget),
+  );
+
+  Widget _backup(AppLocalizations l10n, AppState state) => _offer(
+    icon: Icons.save_outlined,
+    title: l10n.backupOfferTitle,
+    body: l10n.backupOfferBody,
+    yes: l10n.backupOfferYes,
+    onYes: () => unawaited(_backUp(state)),
+    no: l10n.todaySkillNotNow,
+    onNo: () => _refuse(IntroId.backup),
+  );
+
+  /// Back up now: a saved file marks the offer done; one not saved leaves the
+  /// card's offer shown, which ends it.
+  Future<void> _backUp(AppState state) async {
+    setState(() => _asking = true);
+    await BackupSection.backUpNow(context, state);
+    if (mounted) widget.onClose();
   }
 
   Widget _card({

@@ -21,6 +21,7 @@ import '../core/onboarding/review_rules.dart';
 import '../core/review/review_pairs.dart';
 import 'app_state.dart';
 import 'course_explaining.dart';
+import 'invitations.dart';
 import 'language_skills.dart';
 import 'learner_reading.dart';
 import 'skill.dart';
@@ -1095,7 +1096,7 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
         state.applyStanding(language, courseStanding(language));
       }
       final minutes = draft.minutes[code];
-      if (minutes != null) settings.setDailyMinutes(code, minutes);
+      if (minutes != null) state.changeDailyMinutes(code, minutes);
     }
     settings
       ..placementOffers = <String>[
@@ -1204,7 +1205,7 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
       }
     }
     final minutes = draft.minutes[code];
-    if (minutes != null) settings.setDailyMinutes(code, minutes);
+    if (minutes != null) state.changeDailyMinutes(code, minutes);
     // A course recorded before, by an earlier Start or when it was last
     // learned, keeps its language until moved.
     if (use != null &&

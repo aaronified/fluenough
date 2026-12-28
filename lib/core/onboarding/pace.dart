@@ -44,6 +44,21 @@ List<DateTime> invitationDays(Intros intros) => <DateTime>[
 /// The day of practice from which the daily reminder is offered.
 const int kReminderPracticeDay = 4;
 
+/// The days of practice from which the other introductions are offered.
+const int kShorterDaysPracticeDay = 3;
+const int kLanguagesPracticeDay = 6;
+const int kWidgetPracticeDay = 12;
+const int kBackupPracticeDay = 21;
+
+/// How many cards a learner keeps missing before they are offered together.
+const int kHardCards = 3;
+
+/// Whether "Make the day shorter?" is due: two of the last three days, of
+/// those [missed] says whether the day ended neither finished nor with its
+/// minutes used, newest first.
+bool shorterDayDue(Iterable<bool> missed) =>
+    missed.take(3).where((day) => day).length >= 2;
+
 /// Whether the daily reminder may be offered on [today]: from the fourth day
 /// of practice, while it is not [on] and its time never changed
 /// ([timeChanged]), and where [mayOffer] allows the offer [asked] stands
