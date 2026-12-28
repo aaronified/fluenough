@@ -1,20 +1,22 @@
 # Onboarding: the present one and design C
 
-Companion to `onboarding.html`. Awaiting approval (issue #2611). No app code is changed. The plan is `wiki/Plan-Onboarding.md`: the design screen by screen, the reviewing question, the introduction schedule, the day-by-day walk, the numbers and the work packages.
+Companion to `onboarding.html`. Awaiting approval (issue #2611). No app code is changed. The plan is `wiki/Plan-Onboarding.md`: the design screen by screen, the reviewing question, the two placement tests, the introduction schedule, the day-by-day walk, the numbers and the work packages.
 
 Owner, 2026-12-27: "The review option is buried in and the onboarding (this needs to be tackled sooner than review) doesn't much talk about it. Plan a proper onboarding for the app. Survey all major language learning apps."
 
 Owner, 2026-12-28: "C. But how will we get into reviewing? When people select their known languages, just get their intent then and there (if you want to participate in making fluenough better, you can review decks where you know both target and native languages. Do you want to do that) once they have selected at least 2 languages as known."
 
+Owner, 2026-12-28, on the two placement tests: "And onboarding then will include the option to take placement for review as well as the learning languages". "If skipped, these cards can persist in the today page (dismissible, and upon dismissal, they will say how to take them from settings pages). And they will comeback after 5-10 days (twice only, no more after that) if the placements are not done for review but review intent is still there. The reviewer id will be assigned after they do the review placement." On the level test's guessable questions: "Its okay for now as we cannot do better".
+
 Design A, drawn here before, is dropped: the owner chose C.
 
 ## Using it
 
-Swipe, or tap a tab, to go between Present and C. The list under the tabs picks a step, and the arrows beside it go through them. It opens on C, at 1x, dark. Every step says when it happens: "First run", "Lesson 1", "After lesson 1", then "Day 1", "Day 3" and on (a day is a practice day), then moments that depend on the learner ("When ...", "With two courses"), "Updating", "Setup again", and other states of those screens ("State:"). The phone's own buttons work too; one that leads to a page this file does not draw says so. Under the gear: theme, text 1x or 1.4x, app language (English, Hindi, Bengali), the learner (also knows Telugu, or only the app's language), colours (Forest, or those of the owner's phone) and marking of changes. A dashed outline marks what is new or changed in C.
+Swipe, or tap a tab, to go between Present and C. The list under the tabs picks a step, and the arrows beside it go through them. It opens on C, at 1x, dark. Every step says when it happens: "First run", "Lesson 1", "After lesson 1", then "Day 1", "Day 3" and on (a day is a practice day), then moments that depend on the learner ("Lessons unfinished", "With two courses"), "No code yet" (after Yes, before a test is finished), "Updating", "Setup again", and other states of those screens ("State:"). The phone's own buttons work too; one that leads to a page this file does not draw says so. Under the gear: theme, text 1x or 1.4x, app language (English, Hindi, Bengali), the learner (also knows Telugu, or only the app's language), colours (Forest, or those of the owner's phone) and marking of changes. A dashed outline marks what is new or changed in C.
 
 The reviewing question, in order:
 
-- **Day 7: after the lesson, languages**, "Add a language you know", then **Day 7: on leaving, the question**, then **after Yes, where it is**.
+- **Day 7: after the lesson, languages**, "Add a language you know", then **Day 7: on leaving, the question**, then **after Yes, one short test**.
 - **Updating: a later day, after lesson**: the same question as a card, for someone who already knows both.
 - **Setup again: after adding Telugu**, then **on a Save that gives the first course**. Gone through with nothing changed, its button is "Done" and nothing is asked.
 - **State: adds Hindustani** (app in English only): someone who started Marathi without the script chip adds Hindustani, is asked about the letters and about explaining, then the reviewing question.
@@ -24,6 +26,14 @@ The reviewing question, in order:
 
 Added from the Review decks page, a language is asked about over that page, and either answer leaves the person there.
 
+The two tests, in order:
+
+- **Level test, skipped:** **After lesson 1: find your level**, "Not now", then **Day 1: skipped, so the level test waits on Today**, the cross, then **where to take it**.
+- **Review test, taken:** after Yes, "Take the test": **the decks download** (a button that leads here goes on by itself after a second, as the app would), **how well, no Beginner**, **up to 40 questions** (one is drawn), **finished, the code**.
+- **Review test, put off:** "Later": **the card on Today**, the cross, **where, and the return**, then **Day 14** and **Day 21**, after which it does not return.
+- **No code yet:** Settings, Review decks, the row on Decks, a unit's "Review" button, Telugu's page under Languages I know, and its skills sheet.
+- **Several waiting:** one card on Today (**Day 7, level card still there**, and **State: more than three tests waiting**).
+
 The learner who is drawn:
 
 | App language | Learns | Can review (when they also know Telugu) |
@@ -32,14 +42,14 @@ The learner who is drawn:
 | Hindi | Bengali | Telugu, taught from Hindi |
 | Bengali | Hindustani | Telugu, taught from Bengali |
 
-Hindustani is written in two scripts, so picking it opens today's "Which script?" sheet. C does not ask what languages the learner knows on the first run, so the Telugu speaker adds Telugu from the card on day 7 and is asked about reviewing there. With "App language only", the question never comes and the Review decks page says why.
+Hindustani is written in two scripts, so picking it opens today's "Which script?" sheet. C does not ask what languages the learner knows on the first run, so the Telugu speaker adds Telugu from the card on day 7 and is asked about reviewing there. The review test is therefore offered from that question, not in the first run. With "App language only", the question never comes and the Review decks page says why.
 
 ## The designs
 
 - **Present.** Today's first run as walked, then the screens to a first review question (Settings, Checking decks, turn on, the guide, languages you review, download, question).
-- **C, start at once.** App language and course, then the lesson. Level and other languages are asked later, one card at a time. The reviewing question comes when what is saved first gives a course to review. **Main downside:** more cards in the first two weeks, and until the languages card the app does not know what the learner already reads.
+- **C, start at once.** App language and course, then the lesson. Level and other languages are asked later, one card at a time. The reviewing question comes when what is saved first gives a course to review, and Yes leads to one short test before there is a reviewer code. A test that is skipped waits on one card on Today. **Main downside:** more cards in the first two weeks, and until the languages card the app does not know what the learner already reads.
 
-At most one invitation a day, a day free between two, no checklist, and nothing about reviewing in the first run.
+At most one invitation a day, a day free between two, no checklist, and nothing about reviewing in the first run. The test card is a reminder, not an invitation: the review test returns 7 days after "Not now", twice; the level test does not return.
 
 ## Taps and screens, counted
 
@@ -51,20 +61,24 @@ Fresh install, app in the phone's language, one new language explained in it, no
 | Taps to its answer | 17 | 8 |
 | Questions before it | 7 | 2 |
 | Invitations and the sound question, first 14 practice days | 0 | 6 |
+| Test cards on Today in those days, everything declined | 0 | 1; 3 for someone who can review and puts the test off |
 | The same for someone who can review, the reviewing question counted | 0 | 7 |
-| Taps from first launch to a review question, came only to review | about 27 | 18 |
+| Taps from first launch to a review question, came only to review | about 27 | 17, and the test |
 
-Present is from the walk of the app (tour skipped). C is counted from the mockup: the phone's buttons, plus one tap to pick the course (drawn already picked) and one to answer. Where the app's language explains no course (Gujarati, Tamil, Telugu), today's explain step adds a screen and two taps. A course with a choice of script (Hindustani here) adds one tap for its sheet, today and in C. The "about 27" was not run as one path; section 12 of the plan says how both review counts are made up.
+Present is from the walk of the app (tour skipped). C is counted from the mockup: the phone's buttons, plus one tap to pick the course (drawn already picked) and one to answer. Where the app's language explains no course (Gujarati, Tamil, Telugu), today's explain step adds a screen and two taps. A course with a choice of script (Hindustani here) adds one tap for its sheet, today and in C. The "about 27" was not run as one path; section 13 of the plan says how both review counts are made up.
 
 ## What is drawn from the app, and what is approximate
 
 - Strings the app has are read from `lib/l10n` (en, hi, bn; ta for the two Tamil states) as they are on `main`. New ones are drafts, listed below.
 - Drawn after screens the app has today: the explain step, the question and line under a course, the "Explain ... in" sheet, the wait for the course list and its failure, the download screen's states, the level offer, "Languages I know", the script sheet, the line for a phone with no voice, the buttons for moving lessons, the turn-on dialog, the download question, the reason sheet on "No", "Reviews to send", and the speaker buttons under the language tiles and beside two headings. Sizes, dates and progress figures are made up.
 - The reviewing question is drawn as the app's dialog, and as the app's header card on the summary.
+- The review test's pages are drawn after the level test's: the "How well do you know" page, and one question in the drill frame. The question, its answers and the dates are made up. The test card, the end page, the rows "Test to review", the button on the skills sheet and the unit page's dialog are new. Under a dialog, the pages behind are only a title bar where this file does not draw them.
+- Download sizes are counted from the deck index on `decks-live` at 4c6a7ff32 (Telugu 5.6 MB from English, 7.9 MB from Hindi, 7.8 MB from Bengali), fonts not counted.
 - The two languages in the question, and the course reviewed, are picked for the drawing; the app would take them from the first course in its list the person can review.
 - The course list is cut down: the app's rows also show the level and size and carry a report button, and the list has filters. "Languages you know" and "Languages I know" follow 0.19.0; adding a language there is drawn as a row, and its level knobs are not drawn, so the question is drawn one step after the adding. "Check your choices" leaves out the skill cards 0.19.0 draws on it.
 - Today, Decks, the summary and the Settings list are cut down to what the plan touches. The logo, icons and situation tiles are stand-ins.
-- The phone's own boxes (microphone, notifications, add widget, file picker, share) and the level test are not drawn; the button says what would open.
+- The phone's own boxes (microphone, notifications, add widget, file picker, share) and the level test itself are not drawn; the button says what would open.
+- Not drawn: the dialog's "Choose a language" where several courses qualify, and a course page's "Find my level" row, which the app has.
 - In the real app, choosing the app's language is a tap on a tile and then the button. In C the phone's language is already picked.
 
 ## Self-check
@@ -73,16 +87,17 @@ Run with Playwright in Chromium on 2026-12-28 at viewports 390 and 360 wide, wit
 
 | Check | Result |
 |---|---|
-| Renders: every step of both, x 3 app languages, x 1x and 1.4x, x both learners, x both themes, x both colour sets | 3832 at each width |
+| Renders: every step of both, x 3 app languages, x 1x and 1.4x, x both learners, x both themes, x both colour sets | 4504 at each width |
 | Anything outside the phone's sides | None |
 | Text or content cut off sideways | None |
 | Body squeezed under 300 px, or a bottom bar below the phone | None |
 | A string left unfilled or missing, or a new string not used | None |
 | Buttons under 48 x 48 | None |
-| Every step reached with the arrows, matching the list | English: Present 26, C 67. Hindi: 26, 65. Bengali: 27, 66. App language only: 24 and 44, 24 and 42, 25 and 43 |
-| Paths walked with the phone's own buttons, each step landing where expected | 35 of 35: the first run to the end of lesson 1; the question after the card, for someone who came to review, after setup again adds Telugu and on update, each with Yes and No; after a missing script answer; setup again with nothing changed, which asks nothing; nobody asked who has no other language or no course; the Hindustani example; turn on and download, also cancelled; restart |
+| Every step reached with the arrows, matching the list | English: Present 26, C 90. Hindi: 26, 88. Bengali: 27, 89. App language only: 24 and 49, 24 and 47, 25 and 48 |
+| Paths walked with the phone's own buttons, each step landing where expected | 29 of 29: the first run to a skipped level test; the question, then the test taken, put off, or said No; the card's cross on each day; the card with two tests; each "No code yet" way into the test; an update; someone who already reviews; nobody asked who has no course |
 | After Yes or No on the update card, saving in setup again asks nothing, and Review decks shows that answer | Yes |
-| Both answers of the question, and where it says Review decks is, in view without scrolling (dialog, over Languages I know and over Review decks, and card; 1x and 1.4x, three languages) | Yes |
+| Both answers of the question and of the test offer in view without scrolling (dialogs and cards; 1x and 1.4x, three languages) | Yes |
+| The test card's cross, its first button or first row, and "Got it", in view on Today without scrolling (1x and 1.4x, three languages) | Yes |
 | Screen 1 at 1x and 1.4x, three languages: six tiles and their speakers in view without scrolling | Yes |
 | The band on Today, and both buttons of "Make the day shorter?", at 1x and 1.4x, three languages | In view without scrolling |
 | A swipe moves to the other design | Yes |
@@ -99,7 +114,8 @@ Lowest contrast found (WCAG ratio; 4.5 is needed for text, 3 for icons). Text un
 What scrolls:
 
 - At 1.4x screen 1 scrolls in all three languages: "I have a backup file" is below the edge (the "No account needed" line is in view). A fade shows there is more, and "Next" stays.
-- Today with a band or a card, the language bar hint and the Tamil explain step scroll. At 1.4x "What to learn" also scrolls a little in Hindi and Bengali, and in Bengali the summary with the reviewing card scrolls by 3 px, both answers in view.
+- Today with a card or a band scrolls, and so do the language bar hint and the Tamil explain step. With more than three tests waiting, "Show all" is below the edge at 1.4x, and in Bengali at 1x too. The card's dismiss button was first drawn under its rows and was then below the edge at 1.4x with two tests, so it is a cross at the top.
+- At 1.4x "What to learn" also scrolls a little in Hindi and Bengali, and the summary with the reviewing card scrolls a little in English and Bengali, both answers in view.
 
 ## Not checked
 
@@ -110,13 +126,13 @@ What scrolls:
 
 ## New strings (drafts)
 
-The keys are the mockup's, not the app's. Words in braces are filled in. The five starting `ask` are the reviewing question.
+The keys are the mockup's, not the app's. Words in braces are filled in. The five starting `ask` are the reviewing question. `turnBody` replaces the app's `reviewTurnOnBody`; the other texts that promise a code are in section 7 of the plan.
 
 | Key | English | Hindi | Bengali |
 |---|---|---|---|
 | `askTitle` | Help make Fluenough better? | Fluenough को बेहतर बनाने में मदद करेंगे? | Fluenough-কে আরও ভালো করতে সাহায্য করবেন? |
 | `askBody` | You can review decks where you know both languages. You know {a} and {b}. Do you want to do that? | जिन डेक की दोनों भाषाएँ आपको आती हैं, उन्हें आप जाँच सकते हैं। आपको {a} और {b} आती हैं। क्या आप ऐसा करना चाहेंगे? | যে ডেকের দুটো ভাষাই আপনি জানেন, সেটা যাচাই করতে পারেন। আপনি {a} আর {b} জানেন। করবেন? |
-| `askNote` | You send your reviews from your own mail, always from the same mail address. Your reviewer code is public, your mail address is not. | जाँच आप अपने मेल से भेजते हैं, हर बार उसी मेल पते से। आपका जाँच कोड सबको दिखता है, मेल पता नहीं। | যাচাইগুলো আপনি নিজের মেল থেকে পাঠান, সব সময় একই ঠিকানা থেকে। আপনার যাচাইকারী কোড সবাই দেখতে পায়, মেল ঠিকানা নয়। |
+| `askNote` | After one short test you get a reviewer code, which is public; your mail address is not. You send your reviews from your own mail, always from the same address. | एक छोटे टेस्ट के बाद आपको एक जाँच कोड मिलता है, जो सबको दिखता है; आपका मेल पता नहीं। जाँच आप अपने मेल से भेजते हैं, हर बार उसी पते से। | একটা ছোট টেস্টের পর আপনি একটা যাচাইকারী কোড পান, যা সবাই দেখতে পায়; আপনার মেল ঠিকানা নয়। যাচাইগুলো আপনি নিজের মেল থেকে পাঠান, সব সময় একই ঠিকানা থেকে। |
 | `askOnTitle` | {review} is on | “{review}” चालू है | “{review}” চালু হয়েছে |
 | `askWhere` | You find it in {settings}, and at the top of {decks}. | यह {settings} में और {decks} के सबसे ऊपर मिलेगा। | {settings} থেকে, আর {decks} পাতার একেবারে ওপরে পাবেন। |
 | `backup` | I have a backup file | मेरे पास बैकअप फ़ाइल है | আমার কাছে ব্যাকআপ ফাইল আছে |
@@ -168,7 +184,34 @@ The keys are the mockup's, not the app's. Words in braces are filled in. The fiv
 | `keepMin` | Keep {n} | {n} ही रहने दें | {n}-ই থাক |
 | `barHint` | Tap the name, or swipe it, to change language. | भाषा बदलने के लिए नाम पर टैप या स्वाइप करें। | ভাষা বদলাতে নামে ট্যাপ বা সোয়াইপ করুন। |
 | `toSend` | {n} answers to send | {n} जवाब भेजने बाकी | {n}টা উত্তর পাঠানো বাকি |
+| `testTitle` | First, one short test | पहले एक छोटा टेस्ट | আগে একটা ছোট টেস্ট |
+| `testBody` | Take a test in {language}, about five minutes. When you finish it you get your reviewer code, and the result goes with your reviews. | {language} का करीब पाँच मिनट का टेस्ट दें। पूरा करते ही आपका जाँच कोड मिलेगा, और नतीजा आपकी जाँच के साथ जाएगा। | {language} ভাষার মিনিট পাঁচেকের একটা টেস্ট দিন। শেষ করলেই যাচাইকারী কোড পাবেন, আর ফলাফল আপনার যাচাইয়ের সঙ্গে যাবে। |
+| `takeTest` | Take the test | टेस्ट दें | টেস্ট দিন |
+| `shortTest` | Short test: {language} | छोटा टेस्ट: {language} | ছোট টেস্ট: {language} |
+| `shortTests` | Short tests waiting | छोटे टेस्ट बाकी हैं | ছোট টেস্ট বাকি |
+| `cardBody` | About five minutes. When you finish it you get your reviewer code. {size} to download. | करीब पाँच मिनट। पूरा करते ही आपका जाँच कोड मिलेगा। {size} डाउनलोड होगा। | মিনিট পাঁচেক। শেষ করলেই যাচাইকারী কোড পাবেন। {size} ডাউনলোড হবে। |
+| `forLessons` | Finds where your lessons start | पता चलेगा कि पाठ कहाँ से शुरू हों | পাঠ কোথা থেকে শুরু হবে, জানা যাবে |
+| `forReview` | For reviewing, {size} to download | जाँचने के लिए, {size} डाउनलोड | যাচাইয়ের জন্য, {size} ডাউনলোড |
+| `showAll` | Show all | सब दिखाएँ | সব দেখান |
+| `laterOne` | You can take it later | इसे बाद में भी दे सकते हैं | পরেও দিতে পারবেন |
+| `laterMany` | You can take them later | इन्हें बाद में भी दे सकते हैं | এগুলো পরেও দিতে পারবেন |
+| `comesBack` | The review test will show here again in a week. | जाँच वाला टेस्ट एक हफ़्ते बाद यहाँ फिर दिखेगा। | যাচাইয়ের টেস্ট এক সপ্তাহ পরে এখানে আবার দেখাবে। |
+| `waitRow` | One short test to go | एक छोटा टेस्ट बाकी है | একটা ছোট টেস্ট বাকি |
+| `waitDecks` | {language}: one short test to go | {language}: एक छोटा टेस्ट बाकी | {language}: একটা ছোট টেস্ট বাকি |
+| `codeAfter` | Your reviewer code comes after one short test | आपका जाँच कोड एक छोटे टेस्ट के बाद मिलेगा | একটা ছোট টেস্টের পর যাচাইকারী কোড পাবেন |
+| `finished` | Test finished | टेस्ट पूरा हुआ | টেস্ট শেষ |
+| `goesWith` | The result goes with your reviews. | नतीजा आपकी जाँच के साथ जाएगा। | ফলাফল আপনার যাচাইয়ের সঙ্গে যাবে। |
+| `testRow` | Test to review {language} | {language} जाँचने का टेस्ट | {language} যাচাইয়ের টেস্ট |
+| `notTaken` | Not taken | अभी नहीं दिया | দেওয়া হয়নি |
+| `takenOn` | Taken {date} | {date} को दिया | {date} দিয়েছেন |
+| `takeAgain` | Take again | फिर से दें | আবার দিন |
+| `takeToReview` | Take the test to review | जाँचने के लिए टेस्ट दें | যাচাই করতে টেস্ট দিন |
+| `rtGetting` | Downloading the decks, then the test starts. | डेक डाउनलोड हो रहे हैं, फिर टेस्ट शुरू होगा। | ডেকগুলো ডাউনলোড হচ্ছে, তারপর টেস্ট শুরু হবে। |
+| `turnBody` | You get a reviewer code after one short test. Send your reviews to Fluenough from your own mail, always from the same mail address. | एक छोटे टेस्ट के बाद आपको एक जाँच कोड मिलेगा। अपनी जाँच Fluenough को अपने मेल से भेजें, हर बार उसी मेल पते से। | একটা ছোট টেস্টের পর একটা যাচাইকারী কোড পাবেন। যাচাইগুলো Fluenough-কে নিজের মেল থেকে পাঠাবেন, সব সময় একই ঠিকানা থেকে। |
 
-## Question for the owner
+## Questions for the owner
 
-Approve C as drawn? The choices taken as defaults are in section 15 of the plan. The one to look at first: after "Yes" the app says where Review decks is and nothing more, so no reminder follows until the person opens it and picks a course.
+Approve C with the two tests as drawn? The choices taken as defaults are in section 16 of the plan. Two to look at first:
+
+- One finished test gives the reviewer code; a test in a further language is offered, not required.
+- The test result goes in the mailed files only, not in the public issue.

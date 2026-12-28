@@ -215,6 +215,12 @@ h1,h2,h3{font:inherit}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .below .chip.sel,.chip.sel{background:var(--sec);color:var(--onSec);border-color:var(--p)}
 .cbody>.tbtn{align-self:center}
+.band .bx{margin:-6px -10px -6px 0;color:inherit}
+.group.in li{background:var(--sC)}
+.group.in .row{gap:10px;padding:8px 12px;min-height:64px}
+.outl{display:flex;flex-direction:column;gap:10px}
+.outl button{display:block;width:100%;text-align:start;background:var(--sLow);border:1px solid var(--olv);border-radius:16px;padding:14px 16px;min-height:64px}
+.outl span{display:block}
 </style>
 </head>
 <body>
@@ -259,25 +265,31 @@ const N={
  hi:{backup:'मेरे पास बैकअप फ़ाइल है',change:'बदलें',swipe:'आगे बढ़ने के लिए स्वाइप करें या तीर पर टैप करें।',hear:'क्या यह सुनाई देता है?',play:'चलाएँ',sayToo:'शब्द बोलकर भी देखें?',mic:'आपको बोलते हुए सुनने के लिए Fluenough को माइक चाहिए।',remindMe:'मुझे याद दिलाएँ',one:'एक सवाल का जवाब दें',forCheck:'{language} के डेक, {size}, सिर्फ़ जाँचने के लिए। आप इसे सीखेंगे नहीं।',saved:'इसी फ़ोन पर सेव हो गया। जब चाहें, अपने मेल से जवाब भेजें।',more:'एक और सवाल',hide:'हटाएँ',todayN:'{language}: आज {n} सवाल',none:'अभी ऐसा कोई कोर्स नहीं जिसे आप जाँच सकें',noneWhy:'कोई कोर्स तभी जाँच सकते हैं जब उसकी दोनों भाषाएँ आती हों और दोनों लिपियाँ पढ़ लेते हों।',from:'{language} से',knowSome:'मुझे थोड़ी-बहुत {language} आती है',readScript:'मुझे {script} पढ़नी और लिखनी आती है',rowSub:'जो भाषाएँ आती हैं, उनके डेक जाँचने में मदद करें',langsTitle:'क्या कोई और भाषा अच्छी तरह आती है?',langsBody:'पाठ उसमें समझाए जा सकते हैं, और जो लिपि आप पढ़ते हैं उसके अक्षर छोड़ सकते हैं।',noOther:'और कोई भाषा नहीं',checkVol:'वॉल्यूम देखें, फिर से कोशिश करें।',turnOff:'सुनना बंद करें',turnedOff:'सुनना बंद कर दिया गया। इसे सेटिंग में चालू कर सकते हैं।',skipTitle:'{course} में {script} के अक्षर छोड़ दें?',skipBody:'आप {script} पढ़ते हैं। शब्द फिर भी इसी लिपि में पढ़ने और लिखने होंगे।',skipYes:'अक्षर छोड़ें',explTitle:'{course} को {language} में समझाया जाए?',widgetTitle:'आज का काम होम स्क्रीन पर रखें?',widgetBody:'विजेट बताता है कि क्या बाकी है, और पाठ खोलता है।',addIt:'जोड़ें',backupTitle:'अपनी प्रगति की कॉपी रखें?',backupBody:'बैकअप फ़ाइल से इसे दूसरे फ़ोन पर ले जा सकते हैं।',backUp:'बैकअप लें',hardTitle:'{n} कार्ड बार-बार गलत हो रहे हैं',hardBody:'उन्हें एक साथ देखें, और दोबारा शुरू करें या अलग रख दें।',seeThem:'देखें',readTitle:'अब आप {script} पढ़ लेते हैं',readBody:'पढ़ने वाले कार्डों पर लैटिन अक्षर छिपा दें?',hideThem:'छिपाएँ',keepThem:'रहने दें',shortTitle:'दिन का समय घटाएँ?',shortBody:'पिछले दिन पूरे नहीं हो पाए। {n} मिनट आज़माएँ?',useMin:'{n} मिनट रखें',keepMin:'{n} ही रहने दें',barHint:'भाषा बदलने के लिए नाम पर टैप या स्वाइप करें।',toSend:'{n} जवाब भेजने बाकी'},
  bn:{backup:'আমার কাছে ব্যাকআপ ফাইল আছে',change:'বদলান',swipe:'এগোতে সোয়াইপ করুন বা তীরে ট্যাপ করুন।',hear:'এটা শুনতে পাচ্ছেন?',play:'চালান',sayToo:'শব্দগুলো বলেও দেখবেন?',mic:'আপনার বলা শুনতে Fluenough-এর মাইক্রোফোন লাগবে।',remindMe:'মনে করিয়ে দিন',one:'একটা প্রশ্নের উত্তর দিন',forCheck:'{language} ডেক, {size}, শুধু যাচাইয়ের জন্য। আপনি এটা শিখবেন না।',saved:'এই ফোনে সেভ হয়েছে। যখন খুশি নিজের মেল থেকে উত্তর পাঠান।',more:'আর একটা প্রশ্ন',hide:'সরান',todayN:'{language}: আজ {n}টা প্রশ্ন',none:'এখনও যাচাই করার মতো কোনও কোর্স নেই',noneWhy:'একটা কোর্সের দুটো ভাষাই জানলে আর দুটো লিপিই পড়তে পারলে সেটা যাচাই করা যায়।',from:'{language} থেকে',knowSome:'{language} আমি একটু-আধটু জানি',readScript:'{script} আমি পড়তে ও লিখতে পারি',rowSub:'যে ভাষা জানেন, তার ডেক যাচাইয়ে সাহায্য করুন',langsTitle:'আর কোনও ভাষা ভালো জানেন?',langsBody:'পাঠ সেই ভাষায় বোঝানো যায়, আর যে লিপি আপনি পড়েন তার অক্ষর বাদ দিতে পারেন।',noOther:'আর কোনও ভাষা নেই',checkVol:'ভলিউম দেখে আবার চেষ্টা করুন।',turnOff:'শোনা বন্ধ করুন',turnedOff:'শোনার প্রশ্ন বন্ধ করা হলো। সেটিংস থেকে চালু করতে পারবেন।',skipTitle:'{course} কোর্সে {script} অক্ষরগুলো বাদ দেবেন?',skipBody:'আপনি {script} পড়তে পারেন। শব্দগুলো তবু এই লিপিতেই পড়তে আর লিখতে হবে।',skipYes:'অক্ষর বাদ দিন',explTitle:'{course} কি {language} ভাষায় বোঝানো হবে?',widgetTitle:'আজকের কাজ হোম স্ক্রিনে রাখবেন?',widgetBody:'উইজেট দেখায় কী বাকি, আর পাঠ খুলে দেয়।',addIt:'যোগ করুন',backupTitle:'অগ্রগতির একটা কপি রাখবেন?',backupBody:'ব্যাকআপ ফাইল দিয়ে অন্য ফোনে নিয়ে যাওয়া যায়।',backUp:'ব্যাকআপ নিন',hardTitle:'{n}টা কার্ড বারবার ভুল হচ্ছে',hardBody:'একসঙ্গে দেখে নতুন করে শুরু করুন বা সরিয়ে রাখুন।',seeThem:'দেখুন',readTitle:'এখন আপনি {script} পড়তে পারেন',readBody:'পড়ার কার্ডে লাতিন অক্ষর লুকোবেন?',hideThem:'লুকোন',keepThem:'থাকুক',shortTitle:'দিনের সময় কমাবেন?',shortBody:'শেষ কয়েক দিন পুরো হয়নি। {n} মিনিট চেষ্টা করবেন?',useMin:'{n} মিনিট করুন',keepMin:'{n}-ই থাক',barHint:'ভাষা বদলাতে নামে ট্যাপ বা সোয়াইপ করুন।',toSend:'{n}টা উত্তর পাঠানো বাকি'}
 };
-Object.assign(N.en,{"askTitle": "Help make Fluenough better?", "askBody": "You can review decks where you know both languages. You know {a} and {b}. Do you want to do that?", "askNote": "You send your reviews from your own mail, always from the same mail address. Your reviewer code is public, your mail address is not.", "askOnTitle": "{review} is on", "askWhere": "You find it in {settings}, and at the top of {decks}."});
+Object.assign(N.en,{"askTitle": "Help make Fluenough better?", "askBody": "You can review decks where you know both languages. You know {a} and {b}. Do you want to do that?", "askNote": "After one short test you get a reviewer code, which is public; your mail address is not. You send your reviews from your own mail, always from the same address.", "askOnTitle": "{review} is on", "askWhere": "You find it in {settings}, and at the top of {decks}."});
 Object.assign(E.en,{"setupSave": "Save changes", "reviewScriptsGateTitle": "Tell us which scripts you read", "reviewScriptsGateBody": "You can review a course only if you read both its scripts. Say which you read in Languages you know."});
 Object.assign(E.en,{"commonGotIt": "Got it"});
-Object.assign(N.hi,{"askTitle": "Fluenough को बेहतर बनाने में मदद करेंगे?", "askBody": "जिन डेक की दोनों भाषाएँ आपको आती हैं, उन्हें आप जाँच सकते हैं। आपको {a} और {b} आती हैं। क्या आप ऐसा करना चाहेंगे?", "askNote": "जाँच आप अपने मेल से भेजते हैं, हर बार उसी मेल पते से। आपका जाँच कोड सबको दिखता है, मेल पता नहीं।", "askOnTitle": "“{review}” चालू है", "askWhere": "यह {settings} में और {decks} के सबसे ऊपर मिलेगा।"});
+Object.assign(N.hi,{"askTitle": "Fluenough को बेहतर बनाने में मदद करेंगे?", "askBody": "जिन डेक की दोनों भाषाएँ आपको आती हैं, उन्हें आप जाँच सकते हैं। आपको {a} और {b} आती हैं। क्या आप ऐसा करना चाहेंगे?", "askNote": "एक छोटे टेस्ट के बाद आपको एक जाँच कोड मिलता है, जो सबको दिखता है; आपका मेल पता नहीं। जाँच आप अपने मेल से भेजते हैं, हर बार उसी पते से।", "askOnTitle": "“{review}” चालू है", "askWhere": "यह {settings} में और {decks} के सबसे ऊपर मिलेगा।"});
 Object.assign(E.hi,{"setupSave": "बदलाव सेव करें", "reviewScriptsGateTitle": "बताएँ कि कौन-सी लिपियाँ पढ़नी आती हैं", "reviewScriptsGateBody": "कोर्स तभी जाँचा जा सकता है, जब उसकी दोनों लिपियाँ पढ़नी आती हों। “जो भाषाएँ आती हैं” में बताएँ कि कौन-सी आती हैं।"});
 Object.assign(E.hi,{"commonGotIt": "ठीक है"});
-Object.assign(N.bn,{"askTitle": "Fluenough-কে আরও ভালো করতে সাহায্য করবেন?", "askBody": "যে ডেকের দুটো ভাষাই আপনি জানেন, সেটা যাচাই করতে পারেন। আপনি {a} আর {b} জানেন। করবেন?", "askNote": "যাচাইগুলো আপনি নিজের মেল থেকে পাঠান, সব সময় একই ঠিকানা থেকে। আপনার যাচাইকারী কোড সবাই দেখতে পায়, মেল ঠিকানা নয়।", "askOnTitle": "“{review}” চালু হয়েছে", "askWhere": "{settings} থেকে, আর {decks} পাতার একেবারে ওপরে পাবেন।"});
+Object.assign(N.bn,{"askTitle": "Fluenough-কে আরও ভালো করতে সাহায্য করবেন?", "askBody": "যে ডেকের দুটো ভাষাই আপনি জানেন, সেটা যাচাই করতে পারেন। আপনি {a} আর {b} জানেন। করবেন?", "askNote": "একটা ছোট টেস্টের পর আপনি একটা যাচাইকারী কোড পান, যা সবাই দেখতে পায়; আপনার মেল ঠিকানা নয়। যাচাইগুলো আপনি নিজের মেল থেকে পাঠান, সব সময় একই ঠিকানা থেকে।", "askOnTitle": "“{review}” চালু হয়েছে", "askWhere": "{settings} থেকে, আর {decks} পাতার একেবারে ওপরে পাবেন।"});
 Object.assign(E.bn,{"setupSave": "বদলগুলো সেভ করুন", "reviewScriptsGateTitle": "কোন কোন লিপি পড়তে পারেন, জানান", "reviewScriptsGateBody": "দুটো লিপিই পড়তে পারলে তবেই কোর্স যাচাই করা যায়। কোনটা পড়তে পারেন, “জানা ভাষা” পাতায় জানান।"});
 Object.assign(E.bn,{"commonGotIt": "বুঝেছি"});
+Object.assign(E.en,{"findLevelDeclarationTitle": "How well do you know {language}?", "findLevelExpert": "Expert", "findLevelExpertSub": "I use it easily", "findLevelAdvanced": "Advanced", "findLevelAdvancedSub": "I follow most of it and can say what I need", "findLevelAmateur": "Amateur", "findLevelAmateurSub": "I know some words and phrases", "findLevelWordMeaning": "What does this word mean?", "findLevelSkipQuestion": "Skip this question", "placementQuestionNumber": "Question {number}", "webInstallLater": "Later"});
+Object.assign(E.hi,{"findLevelDeclarationTitle": "{language} कितनी आती है?", "findLevelExpert": "माहिर", "findLevelExpertSub": "आसानी से इस्तेमाल होती है", "findLevelAdvanced": "अच्छी", "findLevelAdvancedSub": "ज़्यादातर बातें समझ आती हैं, अपनी बात कहना आता है", "findLevelAmateur": "थोड़ी-बहुत", "findLevelAmateurSub": "कुछ शब्द और वाक्यांश आते हैं", "findLevelWordMeaning": "इस शब्द का मतलब क्या है?", "findLevelSkipQuestion": "यह सवाल छोड़ें", "placementQuestionNumber": "सवाल {number}", "webInstallLater": "बाद में"});
+Object.assign(E.bn,{"findLevelDeclarationTitle": "{language} কতটা জানেন?", "findLevelExpert": "ওস্তাদ", "findLevelExpertSub": "অনায়াসে ব্যবহার করি", "findLevelAdvanced": "ভালোই পারি", "findLevelAdvancedSub": "বেশির ভাগটা বুঝি, দরকারি কথা বলতে পারি", "findLevelAmateur": "অল্পস্বল্প", "findLevelAmateurSub": "কিছু শব্দ আর কথা জানি", "findLevelWordMeaning": "এই শব্দের মানে কী?", "findLevelSkipQuestion": "প্রশ্নটা বাদ দিন", "placementQuestionNumber": "প্রশ্ন {number}", "webInstallLater": "পরে"});
+Object.assign(N.en,{"testTitle": "First, one short test", "testBody": "Take a test in {language}, about five minutes. When you finish it you get your reviewer code, and the result goes with your reviews.", "takeTest": "Take the test", "shortTest": "Short test: {language}", "shortTests": "Short tests waiting", "cardBody": "About five minutes. When you finish it you get your reviewer code. {size} to download.", "forLessons": "Finds where your lessons start", "forReview": "For reviewing, {size} to download", "showAll": "Show all", "laterOne": "You can take it later", "laterMany": "You can take them later", "comesBack": "The review test will show here again in a week.", "waitRow": "One short test to go", "waitDecks": "{language}: one short test to go", "codeAfter": "Your reviewer code comes after one short test", "finished": "Test finished", "goesWith": "The result goes with your reviews.", "testRow": "Test to review {language}", "notTaken": "Not taken", "takenOn": "Taken {date}", "takeAgain": "Take again", "takeToReview": "Take the test to review", "rtGetting": "Downloading the decks, then the test starts.", "turnBody": "You get a reviewer code after one short test. Send your reviews to Fluenough from your own mail, always from the same mail address."});
+Object.assign(N.hi,{"testTitle": "पहले एक छोटा टेस्ट", "testBody": "{language} का करीब पाँच मिनट का टेस्ट दें। पूरा करते ही आपका जाँच कोड मिलेगा, और नतीजा आपकी जाँच के साथ जाएगा।", "takeTest": "टेस्ट दें", "shortTest": "छोटा टेस्ट: {language}", "shortTests": "छोटे टेस्ट बाकी हैं", "cardBody": "करीब पाँच मिनट। पूरा करते ही आपका जाँच कोड मिलेगा। {size} डाउनलोड होगा।", "forLessons": "पता चलेगा कि पाठ कहाँ से शुरू हों", "forReview": "जाँचने के लिए, {size} डाउनलोड", "showAll": "सब दिखाएँ", "laterOne": "इसे बाद में भी दे सकते हैं", "laterMany": "इन्हें बाद में भी दे सकते हैं", "comesBack": "जाँच वाला टेस्ट एक हफ़्ते बाद यहाँ फिर दिखेगा।", "waitRow": "एक छोटा टेस्ट बाकी है", "waitDecks": "{language}: एक छोटा टेस्ट बाकी", "codeAfter": "आपका जाँच कोड एक छोटे टेस्ट के बाद मिलेगा", "finished": "टेस्ट पूरा हुआ", "goesWith": "नतीजा आपकी जाँच के साथ जाएगा।", "testRow": "{language} जाँचने का टेस्ट", "notTaken": "अभी नहीं दिया", "takenOn": "{date} को दिया", "takeAgain": "फिर से दें", "takeToReview": "जाँचने के लिए टेस्ट दें", "rtGetting": "डेक डाउनलोड हो रहे हैं, फिर टेस्ट शुरू होगा।", "turnBody": "एक छोटे टेस्ट के बाद आपको एक जाँच कोड मिलेगा। अपनी जाँच Fluenough को अपने मेल से भेजें, हर बार उसी मेल पते से।"});
+Object.assign(N.bn,{"testTitle": "আগে একটা ছোট টেস্ট", "testBody": "{language} ভাষার মিনিট পাঁচেকের একটা টেস্ট দিন। শেষ করলেই যাচাইকারী কোড পাবেন, আর ফলাফল আপনার যাচাইয়ের সঙ্গে যাবে।", "takeTest": "টেস্ট দিন", "shortTest": "ছোট টেস্ট: {language}", "shortTests": "ছোট টেস্ট বাকি", "cardBody": "মিনিট পাঁচেক। শেষ করলেই যাচাইকারী কোড পাবেন। {size} ডাউনলোড হবে।", "forLessons": "পাঠ কোথা থেকে শুরু হবে, জানা যাবে", "forReview": "যাচাইয়ের জন্য, {size} ডাউনলোড", "showAll": "সব দেখান", "laterOne": "পরেও দিতে পারবেন", "laterMany": "এগুলো পরেও দিতে পারবেন", "comesBack": "যাচাইয়ের টেস্ট এক সপ্তাহ পরে এখানে আবার দেখাবে।", "waitRow": "একটা ছোট টেস্ট বাকি", "waitDecks": "{language}: একটা ছোট টেস্ট বাকি", "codeAfter": "একটা ছোট টেস্টের পর যাচাইকারী কোড পাবেন", "finished": "টেস্ট শেষ", "goesWith": "ফলাফল আপনার যাচাইয়ের সঙ্গে যাবে।", "testRow": "{language} যাচাইয়ের টেস্ট", "notTaken": "দেওয়া হয়নি", "takenOn": "{date} দিয়েছেন", "takeAgain": "আবার দিন", "takeToReview": "যাচাই করতে টেস্ট দিন", "rtGetting": "ডেকগুলো ডাউনলোড হচ্ছে, তারপর টেস্ট শুরু হবে।", "turnBody": "একটা ছোট টেস্টের পর একটা যাচাইকারী কোড পাবেন। যাচাইগুলো Fluenough-কে নিজের মেল থেকে পাঠাবেন, সব সময় একই ঠিকানা থেকে।"});
 /* who is drawn: the course learnt depends on the app's language, since not
    every course is taught from every language. The course reviewed is Telugu */
 const P={
- en:{own:'Español',name:'Spanish',glyph:'E',size:'4.4 MB',tel:'Telugu',word:'qué',ipa:'/ke/',mean:'what',pos:'pronoun',set:'Questions: who, what, where, when and how much',opts:['why','what','what for','who'],words:[['qué','what'],['quién','who'],['dónde','where'],['cuándo','when'],['cuánto','how much']],gm:'Good morning!',date:'Sunday, December 27',days:['M','T','W','T','F','S','S'],me:'English',ex:'¿Qué es esto?',exm:'What is this?',note:'Written with an accent in a question.',expl:['en'],w2:'water',second:'Marathi'},
- hi:{own:'বাংলা',name:'बांग्ला',glyph:'ব',size:'6.0 MB',tel:'तेलुगु',word:'কী',ipa:'/ki/',mean:'क्या',pos:'सर्वनाम',set:'सवाल: कौन, क्या, कहाँ, कब और कितना',opts:['क्यों','क्या','किसलिए','कौन'],words:[['কী','क्या'],['কে','कौन'],['কোথায়','कहाँ'],['কখন','कब'],['কত','कितना']],gm:'सुप्रभात!',date:'रविवार, 27 दिसंबर',days:['सो','मं','बु','गु','शु','श','र'],me:'हिंदी',ex:'এটা কী?',exm:'यह क्या है?',note:'सवाल पूछने का शब्द।',expl:['hi','en'],w2:'पानी',scr:'बांग्ला लिपि',second:'मराठी'},
- bn:{own:'हिन्दुस्तानी',name:'হিন্দুস্তানি',glyph:'हि',size:'7.6 MB',tel:'তেলুগু',word:'क्या',ipa:'/kjaː/',mean:'কী',pos:'সর্বনাম',set:'প্রশ্ন: কে, কী, কোথায়, কখন আর কত',opts:['কেন','কী','কী জন্য','কে'],words:[['क्या','কী'],['कौन','কে'],['कहाँ','কোথায়'],['कब','কখন'],['कितना','কত']],gm:'সুপ্রভাত!',date:'রবিবার, ২৭ ডিসেম্বর',days:['সো','ম','বু','বৃ','শু','শ','র'],me:'বাংলা',ex:'यह क्या है?',exm:'এটা কী?',note:'প্রশ্ন করার শব্দ।',expl:['bn','en'],w2:'জল',scr:'দেবনাগরী লিপি',second:'ইংরেজি',scripts:[['हिन्दुस्तानी','দেবনাগরী'],['ہندوستانی','ফার্সি-আরবি']]}
+ en:{own:'Español',name:'Spanish',glyph:'E',size:'4.4 MB',tel:'Telugu',word:'qué',ipa:'/ke/',mean:'what',pos:'pronoun',set:'Questions: who, what, where, when and how much',opts:['why','what','what for','who'],words:[['qué','what'],['quién','who'],['dónde','where'],['cuándo','when'],['cuánto','how much']],gm:'Good morning!',date:'Sunday, December 27',days:['M','T','W','T','F','S','S'],me:'English',tsize:'5.6 MB',sown:'मराठी',sg:'म',tested:'January 3',quiz:['water','milk','rice','house'],ex:'¿Qué es esto?',exm:'What is this?',note:'Written with an accent in a question.',expl:['en'],w2:'water',second:'Marathi'},
+ hi:{own:'বাংলা',name:'बांग्ला',glyph:'ব',size:'6.0 MB',tel:'तेलुगु',word:'কী',ipa:'/ki/',mean:'क्या',pos:'सर्वनाम',set:'सवाल: कौन, क्या, कहाँ, कब और कितना',opts:['क्यों','क्या','किसलिए','कौन'],words:[['কী','क्या'],['কে','कौन'],['কোথায়','कहाँ'],['কখন','कब'],['কত','कितना']],gm:'सुप्रभात!',date:'रविवार, 27 दिसंबर',days:['सो','मं','बु','गु','शु','श','र'],me:'हिंदी',tsize:'7.9 MB',sown:'मराठी',sg:'म',tested:'3 जनवरी',quiz:['पानी','दूध','चावल','घर'],ex:'এটা কী?',exm:'यह क्या है?',note:'सवाल पूछने का शब्द।',expl:['hi','en'],w2:'पानी',scr:'बांग्ला लिपि',second:'मराठी'},
+ bn:{own:'हिन्दुस्तानी',name:'হিন্দুস্তানি',glyph:'हि',size:'7.6 MB',tel:'তেলুগু',word:'क्या',ipa:'/kjaː/',mean:'কী',pos:'সর্বনাম',set:'প্রশ্ন: কে, কী, কোথায়, কখন আর কত',opts:['কেন','কী','কী জন্য','কে'],words:[['क्या','কী'],['कौन','কে'],['कहाँ','কোথায়'],['कब','কখন'],['कितना','কত']],gm:'সুপ্রভাত!',date:'রবিবার, ২৭ ডিসেম্বর',days:['সো','ম','বু','বৃ','শু','শ','র'],me:'বাংলা',tsize:'7.8 MB',sown:'English',sg:'E',tested:'৩ জানুয়ারি',quiz:['জল','দুধ','ভাত','বাড়ি'],ex:'यह क्या है?',exm:'এটা কী?',note:'প্রশ্ন করার শব্দ।',expl:['bn','en'],w2:'জল',scr:'দেবনাগরী লিপি',second:'ইংরেজি',scripts:[['हिन्दुस्तानी','দেবনাগরী'],['ہندوستانی','ফার্সি-আরবি']]}
 };
 const APPS={en:'English',bn:'বাংলা',gu:'ગુજરાતી',hi:'हिंदी',ta:'தமிழ்',te:'తెలుగు'};
 
-const st={d:'c',th:'dark',tx:'1',col:'forest',ui:'en',who:'can',mk:'on',i:{now:'app',c:'app'},answered:'',from:'',ret:'',expl:'',reason:'',asked:-1,none:false,pick:{},reads:false};
+const st={d:'c',th:'dark',tx:'1',col:'forest',ui:'en',who:'can',mk:'on',i:{now:'app',c:'app'},answered:'',from:'',ret:'',expl:'',reason:'',asked:-1,none:false,pick:{},reads:false,tested:false};
 /* shown where a control leads somewhere this file does not draw */
 const MOCK={na:'Mockup: an existing page, not drawn.',nafile:'Mockup: the phone’s file picker opens, then the app’s “Restore this backup?”.',naui:'Mockup: drawn in English, Hindi and Bengali only.',level:'Mockup: the app’s level test opens.',micyes:'Mockup: the phone asks for the microphone, then the lesson starts.',micno:'Mockup: the lesson starts without speaking.',notify:'Mockup: the phone asks to allow notifications.',widgetbox:'Mockup: the phone’s “Add widget” box opens.',otherdl:'Mockup: the same download screen, for this course.',share:'Mockup: the phone’s share sheet opens with the backup file.',hidden:'Mockup: the Latin letters are hidden.'};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
@@ -347,7 +359,7 @@ const hear=label=>`<button class="ib sv hear" data-go="" aria-label="${esc(label
 const heading=(text,icon='',say=false)=>`<div class="sh">${icon?I(icon):''}<h1 class="hs">${text}</h1>${say?hear('♪ '+text):''}</div>`;
 const plate=(cls='')=>`<span class="plate ${cls}" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="${COOKIE}"/></svg><b>F</b></span>`;
 const COOKIE=(()=>{let d='';for(let i=0;i<=360;i+=3){const a=i*Math.PI/180,r=46+4*Math.cos(9*a);d+=(i?'L':'M')+(50+r*Math.cos(a)).toFixed(2)+' '+(50+r*Math.sin(a)).toFixed(2);}return d+'Z';})();
-const hcard=(badge,title,sub,inner,cls='')=>`<div class="hcard ${cls}"><div class="band">${badge}<span class="h"><span class="tm">${title}</span>${sub?`<span class="bs">${sub}</span>`:''}</span></div>${inner?`<div class="cbody">${inner}</div>`:''}</div>`;
+const hcard=(badge,title,sub,inner,cls='',trail='')=>`<div class="hcard ${cls}"><div class="band">${badge}<span class="h"><span class="tm">${title}</span>${sub?`<span class="bs">${sub}</span>`:''}</span>${trail}</div>${inner?`<div class="cbody">${inner}</div>`:''}</div>`;
 const glyph=(icon,cls='')=>`<span class="glyph ${cls}" aria-hidden="true">${I(icon)}</span>`;
 const row=(icon,title,sub,go='',trail='chev',cls='')=>`<li class="${cls}"><button class="row" data-go="${go}">${icon?I(icon):''}<span class="tx"><span class="ts">${title}</span>${sub?`<span class="bs sv">${sub}</span>`:''}</span>${trail==='chev'?`<span class="sv">${I('chev')}</span>`:trail}</button></li>`;
 const snack=text=>`<p class="snack bm" role="status">${text}</p>`;
@@ -421,9 +433,9 @@ function learnAskHi(of){
 function knownScreen(of,at,design){
  const me=APPS[st.ui],skills=[t('skillUnderstand'),t('skillSpeak'),t('skillRead'),t('skillWrite')].join(', ');
  if(design==='page'||design==='none'){
-  const item=(g,title,sub)=>`<li><button class="row" data-go="na"><span class="glyph sm" aria-hidden="true">${g}</span><span class="tx"><span class="ts">${title}</span><span class="bs sv">${sub}</span></span><span class="sv">${I('chev')}</span></button></li>`;
+  const item=(g,title,sub,go='na')=>`<li><button class="row" data-go="${go}"><span class="glyph sm" aria-hidden="true">${g}</span><span class="tx"><span class="ts">${title}</span><span class="bs sv">${sub}</span></span><span class="sv">${I('chev')}</span></button></li>`;
   const spoken=[t('skillUnderstand'),t('skillSpeak')].join(', '),letters=[t('skillRead'),t('skillWrite')].join(', ');
-  const more=design==='page'?(can()?item('తె','తెలుగు',skills+': '+t('levelWell')):'')
+  const more=design==='page'?(can()?item('తె','తెలుగు',skills+': '+t('levelWell'),'kpage'):'')
    :st.ui==='en'?item('हि','हिन्दुस्तानी',spoken+': '+t('levelWell')+' · '+letters+' (Perso-Arabic): '+t('levelWell'))
    :item('E','Español',skills+': '+t('levelWell'));
   return status()+`<div class="abar"><button class="ib" data-go="${design==='page'?'knownback':'today1'}" aria-label="Back">${I('back')}</button><h1 class="ts">${t('knownTitle')}</h1></div>`+body(`
@@ -507,7 +519,7 @@ function downloadState(phase){
 /* the app's offer screen: today after setup; in C for a course added later */
 function offerScreen(design){
  const P1=p(),added=design!=='now';
- return status()+body(`<span class="round">${I('chart',44)}</span><h1 class="hs${added?' nu':''}">${t('offerLevelTitle',{language:P1.name})}</h1><p class="bl sv">${t('offerLevelBody')}</p>`,'mid')+bbar(btn(t('languagesFindLevel'),added?'level':'next')+btn(t('placementStartAtBeginning'),added?'today1':'next','line'))+gbar();
+ return status()+body(`<span class="round">${I('chart',44)}</span><h1 class="hs${added?' nu':''}">${t('offerLevelTitle',{language:P1.name})}</h1><p class="bl sv">${t('offerLevelBody')}</p>`,'mid')+bbar(btn(t('languagesFindLevel'),added?'level':'next')+btn(t('placementStartAtBeginning'),added?'tlevel':'next','line'))+gbar();
 }
 
 /* ---- lesson ---- */
@@ -539,10 +551,10 @@ const invite=(icon,title,sub,text,yes,go,no='',nogo='today1')=>hcard(glyph(icon)
 function card(kind){
  const P1=p();
  switch(kind){
-  case 'level': return invite('chart',t('offerLevelTitle',{language:P1.name}),'',t('offerLevelBody'),t('languagesFindLevel'),'level');
+  case 'level': return invite('chart',t('offerLevelTitle',{language:P1.name}),'',t('offerLevelBody'),t('languagesFindLevel'),'level','','tlevel');
   case 'remind': return invite('bell',t('settingsReminder'),'',t('settingsRemindersAbout'),n('remindMe'),'notify');
   case 'ask': return hcard(glyph('review'),n('askTitle'),'',`<p class="bm">${n('askBody',{a:P1.tel,b:P1.me})}</p><p class="bs sv">${n('askNote')}</p><div class="acts"><button class="tbtn ts" data-go="updno">${t('reviewQuestionNo')}</button><button class="fill ts" data-go="updyes">${t('reviewQuestionYes')}</button></div>`,'nu');
-  case 'askyes': return hcard(glyph('check'),askOn(),'',`<p class="bm">${askWhere()}</p>`,'nu');
+  case 'askyes': return hcard(glyph('review'),n('testTitle'),'',`<p class="bm">${n('testBody',{language:P1.tel})}</p><p class="bm">${n('forCheck',{language:P1.tel,size:P1.tsize})}</p><div class="acts"><button class="tbtn ts" data-go="later">${t('webInstallLater')}</button><button class="fill ts" data-go="rtget">${n('takeTest')}</button></div>`,'nu');
   case 'langs': return invite('translate',n('langsTitle'),'',n('langsBody'),t('knownAdd'),'knownpage',n('noOther'));
   case 'widget': return invite('widget',n('widgetTitle'),'',n('widgetBody'),n('addIt'),'widgetbox');
   case 'backup': return invite('save',n('backupTitle'),'',n('backupBody'),n('backUp'),'share');
@@ -583,14 +595,14 @@ function todayBand(kind){
 const shorterCard=()=>hcard(glyph('tune'),n('shortTitle'),'',`<p class="bm">${n('shortBody',{n:10})}</p>${btn(n('useMin',{n:10}),'today1','sm')}${tbtn(n('keepMin',{n:15}),'today1')}`,'nu');
 function decksScreen(entry){
  const P1=p();
- const review=entry&&can()?`<ul class="group nu">${row('review',t('reviewSettingsSwitch'),p().tel+' · '+n('from',{language:APPS[st.ui]}),'rpage')}</ul>`:'';
+ const review=entry&&can()?`<ul class="group nu">${row('review',t('reviewSettingsSwitch'),entry==='wait'?n('waitDecks',{language:p().tel}):p().tel+' · '+n('from',{language:APPS[st.ui]}),'rpage')}</ul>`:'';
  return status()+`<div class="abar"><h1 class="hs" style="padding-inline-start:12px">${t('navDecks')}</h1></div>`+body(`${review}
   ${hcard(`<span class="glyph" aria-hidden="true">${P1.glyph}</span>`,P1.own,P1.name,`<p class="bm sv">${t('deckUnreviewed',{language:P1.name})}</p>${tbtn(t('deckUnreviewedReport'),'na')}`)}`)+nav(1)+gbar();
 }
-function settingsScreen(design){
+function settingsScreen(design,wait=false){
  const changed=design!=='now';
  return status()+`<div class="abar"><h1 class="hs" style="padding-inline-start:12px">${t('navSettings')}</h1></div>`+body(`
-  <ul class="group">${row('translate',t('settingsRowLanguages'),'','na')}${row('tune',t('settingsRowActivities'),'','na')}${row('eye',t('settingsRowLook'),'','na')}${row('layers',t('settingsRowDecks'),'','na')}${row('review',changed?t('reviewSettingsSwitch'):t('settingsRowReviewing'),changed?n('rowSub'):'',changed?'rpage':'revoff','chev',changed?'nu':'')}${row('download',t('settingsRowData'),'','na')}</ul>`)+nav(4)+gbar();
+  <ul class="group">${row('translate',t('settingsRowLanguages'),'','na')}${row('tune',t('settingsRowActivities'),'','na')}${row('eye',t('settingsRowLook'),'','na')}${row('layers',t('settingsRowDecks'),'','na')}${row('review',changed?t('reviewSettingsSwitch'):t('settingsRowReviewing'),changed?n(wait?'waitRow':'rowSub'):'',changed?(wait?'rpagew':'rpage'):'revoff','chev',changed?'nu':'')}${row('download',t('settingsRowData'),'','na')}</ul>`)+nav(4)+gbar();
 }
 /* today's page, off or on */
 function revNow(on){
@@ -599,12 +611,18 @@ function revNow(on){
  return status()+appbar(t('settingsRowReviewing'))+body(`${sw}${rows}<ul class="group">${row('info',t('reviewSettingsHow'),'','guide')}</ul>`)+gbar();
 }
 /* the new page: a card for each course that can be reviewed, else why not.
-   With reviewing on, a card asks for the download only */
-function reviewPage(eligible,on=true){
+   mode: 'off'; 'wait' (wants to review, no code yet); 'done' (code, test
+   taken); 'up' (an update: code, no test taken) */
+function reviewPage(eligible,mode='done'){
  const title=t('reviewSettingsSwitch');
  if(!eligible)return status()+appbar(title)+body(`<div class="nu ctr" style="display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:24px"><span class="round">${I('review',44)}</span><h2 class="tm">${n('none')}</h2><p class="bm sv">${n('noneWhy')}</p></div>`)+bbar(btn(t('knownAdd'),'knownpage','nu'))+gbar();
- const course=hcard(`<span class="glyph" aria-hidden="true">తె</span>`,p().tel,n('from',{language:APPS[st.ui]}),`<p class="bm">${t('languagesVerifiedNoneDetail')}</p>${btn(n('one'),on?'getit':'turn','sm')}`,'nu');
- return status()+appbar(title)+body(`${course}<ul class="group">${row('',t('reviewSettingsSwitch'),on?t('reviewSettingsSwitchOn'):t('reviewSettingsSwitchOff'),on?'':'turn',`<span class="sw ${on?'on':''}" aria-hidden="true"></span>`)}</ul><ul class="group">${row('info',t('reviewSettingsHow'),'','na')}</ul>`)+gbar();
+ const code=mode==='done'||mode==='up',on=mode!=='off';
+ const ask=`<p class="bs sv nu">${t('setupSize',{size:p().tsize})}</p>${btn(n('takeTest'),'rtget','sm nu')}`;
+ const act={off:ask,wait:ask,done:`<p class="bs sv nu">${n('takenOn',{date:p().tested})}</p>${btn(n('one'),'q','sm')}${tbtn(n('takeAgain'),'rtget','nu')}`,up:`${btn(n('one'),'q','sm')}${tbtn(n('takeTest'),'rtget','nu')}`}[mode];
+ const course=hcard(`<span class="glyph" aria-hidden="true">తె</span>`,p().tel,n('from',{language:APPS[st.ui]}),`<p class="bm">${t('languagesVerifiedNoneDetail')}</p>${act}`,'nu');
+ const sw=row('',t('reviewSettingsSwitch'),code?t('reviewSettingsSwitchOn'):on?n('codeAfter'):t('reviewSettingsSwitchOff'),on?'':'turn',`<span class="sw ${on?'on':''}" aria-hidden="true"></span>`,mode==='wait'?'nu':'');
+ const rows=on?`<ul class="group">${code?row('key',t('reviewSettingsCode'),'FL-XXXX-XXXX-C','na',''):''}${row('translate',t('reviewSettingsLanguages'),'','na')}</ul>`:'';
+ return status()+appbar(title)+body(`${course}<ul class="group">${sw}</ul>${rows}<ul class="group">${row('info',t('reviewSettingsHow'),'','na')}</ul>`)+gbar();
 }
 /* a known language with no answer about its script blocks every course */
 function reviewUnanswered(){
@@ -615,11 +633,11 @@ function dialogOn(under,title,paras,acts){
 }
 function turnScreen(design,phase='ask'){
  const now=design==='now',title=t('reviewTurnOnTitle');
- const ask=`<p class="bm">${t('reviewTurnOnBody')}</p>${now?`<p class="bm">${t('reviewTurnOnMany')}</p>`:''}<p class="bm">${t('reviewTurnOnPublic')}</p>${now?'':`<p class="bm banner nu">${n('forCheck',{language:p().tel,size:'5.8 MB'})}</p>`}`;
- const paras={ask,get:`<p class="bm" role="status">${t('deckDownloadsRowDownloading')}</p>${bar(35,p().tel)}<p class="bs sv">${t('firstSize',{done:'2.0 MB',total:'5.8 MB'})}</p>`,fail:`<p class="bm" role="alert">${t('downloadsOffline')}</p>`}[phase];
+ const ask=`<p class="bm ${now?'':'nu'}">${now?t('reviewTurnOnBody'):n('turnBody')}</p>${now?`<p class="bm">${t('reviewTurnOnMany')}</p>`:''}<p class="bm">${t('reviewTurnOnPublic')}</p>${now?'':`<p class="bm banner nu">${n('forCheck',{language:p().tel,size:p().tsize})}</p>`}`;
+ const paras={ask,get:`<p class="bm" role="status">${t('deckDownloadsRowDownloading')}</p>${bar(35,p().tel)}<p class="bs sv">${t('firstSize',{done:'2.0 MB',total:p().tsize})}</p>`,fail:`<p class="bm" role="alert">${t('downloadsOffline')}</p>`}[phase];
  const under=appbar(now?t('settingsRowReviewing'):t('reviewSettingsSwitch'));
  const cancel=`<button class="tbtn ts" data-go="back">${t('commonCancel')}</button>`;
- return dialogOn(under,title,paras,cancel+{ask:`<button class="fill ts" data-go="${now?'next':'q'}">${t('reviewTurnOn')}</button>`,get:'',fail:`<button class="fill ts" data-go="turnget">${t('commonRetry')}</button>`}[phase]);
+ return dialogOn(under,title,paras,cancel+{ask:`<button class="fill ts" data-go="${now?'next':'rtget'}">${now?t('reviewTurnOn'):n('takeTest')}</button>`,get:'',fail:`<button class="fill ts" data-go="turnget">${t('commonRetry')}</button>`}[phase]);
 }
 /* ---- the reviewing question ---- */
 const askOn=()=>n('askOnTitle',{review:t('reviewSettingsSwitch')});
@@ -627,19 +645,79 @@ const askWhere=()=>n('askWhere',{settings:t('navSettings'),decks:t('navDecks')})
 /* what it is asked over: Languages I know, Review decks where the language was
    added from there, or Settings after setup again */
 const fromReview=()=>st.from==='rpage'||st.from==='rpagescr';
-const askUnder=(on=false)=>st.from==='restart'?bare(settingsScreen('c')):st.from==='hindi'?hindiUnder():fromReview()?bare(reviewPage(true,on)):bare(knownScreen(0,0,'page'));
+const askUnder=(on=false)=>st.from==='restart'?bare(settingsScreen('c',on)):st.from==='hindi'?hindiUnder():fromReview()?bare(reviewPage(true,on?'wait':'off')):bare(knownScreen(0,0,'page'));
 const hindiUnder=()=>appbar(t('knownTitle'))+body(`<ul class="group">${row('','English',t('settingsAppLanguage'),'na')}${row('','हिन्दुस्तानी','Understand, Speak, Read, Write: I get by','na')}</ul>`);
 function askDialog(under,a,b){
  return dialogOn(under,n('askTitle'),`<p class="bm nu">${n('askBody',{a,b})}</p><p class="bs sv nu">${n('askNote')}</p>`,`<button class="tbtn ts nu" data-go="askno">${t('reviewQuestionNo')}</button><button class="fill ts nu" data-go="askyes">${t('reviewQuestionYes')}</button>`);
 }
+/* after Yes: one short test, then the code */
 function askedYes(){
+ const language=st.from==='hindi'?'Hindustani':p().tel,size=st.from==='hindi'?'7.2 MB':p().tsize;
+ return dialogOn(askUnder(true),n('testTitle'),`<p class="bm nu">${n('testBody',{language})}</p><p class="bm banner nu">${n('forCheck',{language,size})}</p>`,`<button class="tbtn ts nu" data-go="later">${t('webInstallLater')}</button><button class="fill ts nu" data-go="rtget">${n('takeTest')}</button>`);
+}
+/* a course whose language has no level test: as before, on at once */
+function askedOn(){
  return dialogOn(askUnder(true),askOn(),`<p class="bm nu">${askWhere()}</p>`,`<button class="fill ts" data-go="gotit">${t('commonGotIt')}</button>`);
+}
+
+/* ---- the review test ---- */
+function rtGet(){
+ const name=n('shortTest',{language:p().tel});
+ return dialogOn(appbar(name),name,`<p class="bm nu" role="status">${n('rtGetting')}</p>${bar(35,p().tel)}<p class="bs sv">${t('firstSize',{done:'2.0 MB',total:p().tsize})}</p>`,`<button class="tbtn ts" data-go="testlater">${t('commonCancel')}</button>`);
+}
+/* the level test's own first page, with no "Beginner" */
+function rtDecl(){
+ const rows=['Expert','Advanced','Amateur'].map(k=>`<button data-go="rtq"><span class="tm">${t('findLevel'+k)}</span><span class="bm sv">${t('findLevel'+k+'Sub')}</span></button>`).join('');
+ return status()+`<div class="abar"><button class="ib" data-go="testlater" aria-label="Back">${I('back')}</button></div>`+body(`<h1 class="hs">${t('findLevelDeclarationTitle',{language:p().tel})}</h1><div class="outl nu">${rows}</div>`)+gbar();
+}
+function rtQ(){
+ const P1=p();
+ return status()+`<div class="drill"><button class="ib" data-go="testlater" aria-label="${esc(t('commonClose'))}">${I('close')}</button><span class="bar" aria-hidden="true"><i></i></span><span class="ts">${t('placementQuestionNumber',{number:1})}</span><button class="ib" data-go="" aria-label="${esc(t('cardReport'))}">${I('bug')}</button></div>`
+ +body(`${hcard(glyph('eye','rec'),t('skillRecognition'),P1.tel,`<p class="tm ctr sv">${t('findLevelWordMeaning')}</p><p class="big ctr">నీళ్ళు</p><p class="bm sv ctr">nīḷḷu</p>`)}${P1.quiz.map(o=>`<button class="opt bm" data-go="rtdone"><i aria-hidden="true"></i><span class="wr">${o}</span></button>`).join('')}`)+bbar(tbtn(t('findLevelSkipQuestion'),'rtdone'))+gbar();
+}
+/* no unit to start at, no Change: the code */
+function rtDone(){
+ return status()+body(`<div class="nu" style="display:flex;flex-direction:column;align-items:center;gap:12px;width:100%"><span class="round pri">${I('check',44)}</span><h1 class="hs">${n('finished')}</h1><div class="kcard" style="text-align:start">${I('key')}<span class="tx"><span class="bs sv">${t('reviewSettingsCode')}</span><span class="tm">FL-XXXX-XXXX-C</span></span></div><p class="bm sv">${n('goesWith')}</p></div>`,'mid')+bbar(btn(n('one'),'q','nu')+tbtn(t('commonDone'),'todayn'))+gbar();
+}
+
+/* ---- the test card on Today: one card, however many tests wait ---- */
+const levelTest=(own,g)=>[own,g,n('forLessons'),'level'];
+const reviewTest=()=>[p().tel,'తె',n('forReview',{size:p().tsize}),'rtget'];
+const waiting=kind=>{const P1=p(),a=levelTest(P1.name,P1.glyph),b=levelTest(P1.second,P1.sg);return kind==='many4'?[a,b,can()?reviewTest():levelTest('हिन्दुस्तानी','हि')]:[a,can()?reviewTest():b];};
+function testCard(kind){
+ const P1=p();
+ /* the cross is in the band, so it is in view with the title at any text size */
+ const card=(icon,title,inner,go)=>hcard(glyph(icon),title,'',inner,'nu',`<button class="ib bx" data-go="${go}" aria-label="${esc(t('todaySkillNotNow'))}" title="${esc(t('todaySkillNotNow'))}">${I('close')}</button>`);
+ if(kind==='level')return card('chart',t('offerLevelTitle',{language:P1.name}),`<p class="bm">${t('offerLevelBody')}</p>${btn(t('languagesFindLevel'),'level','sm')}`,'tlevelgone');
+ if(kind==='review'||kind==='review2')return card('review',n('shortTest',{language:P1.tel}),`<p class="bm">${n('cardBody',{size:P1.tsize})}</p>${btn(n('takeTest'),'rtget','sm')}`,kind==='review'?'tvgone':'tvgonelast');
+ const rows=waiting(kind).map(([name,g,sub,go])=>`<li><button class="row" data-go="${go}"><span class="glyph sm" aria-hidden="true">${g}</span><span class="tx"><span class="tm">${name}</span><span class="bs sv">${sub}</span></span><span class="ts pc">${t('todayDailyStart')}</span></button></li>`).join('');
+ return card('chart',n('shortTests'),`<ul class="group in">${rows}</ul>${kind==='many4'?tbtn(n('showAll'),'na'):''}`,'tmanygone');
+}
+/* after "Not now": where each test is, and whether it comes back */
+const levelWhere=(name,own)=>`<b>${name}:</b> ${[t('navSettings'),t('settingsRowLanguages'),own,t('languagesFindLevel')].join(' › ')}`;
+const reviewWhere=()=>`<b>${p().tel}:</b> ${[t('navSettings'),t('reviewSettingsSwitch')].join(' › ')}`;
+function whereCard(kind,back){
+ const P1=p();
+ const items=kind==='level'?[levelWhere(P1.name,P1.own)]:kind==='review'?[reviewWhere()]:[levelWhere(P1.name,P1.own),can()?reviewWhere():levelWhere(P1.second,P1.sown)];
+ return hcard(glyph('info'),n(items.length>1?'laterMany':'laterOne'),'',`${items.map(x=>`<p class="bm">${x}</p>`).join('')}${back?`<p class="bs sv">${n('comesBack')}</p>`:''}<div class="acts"><button class="fill ts" data-go="today1">${t('commonGotIt')}</button></div>`,'nu');
+}
+
+/* ---- where a known language's test starts ---- */
+const knownSkills=()=>[t('skillUnderstand'),t('skillSpeak'),t('skillRead'),t('skillWrite')];
+function langPage(taken){
+ return status()+appbar('తెలుగు')+body(`<ul class="group">${row('school',knownSkills().join(', '),t('levelWell'),'na')}</ul><ul class="group nu">${row('review',n('testRow',{language:p().tel}),taken?n('takenOn',{date:p().tested}):n('notTaken'),'rtget')}</ul>`)+gbar();
+}
+function skillSheet(){
+ return sheetOn(knownScreen(0,0,'page'),'తెలుగు',`<p class="bm">${knownSkills().join(', ')}: ${t('levelWell')}</p>${btn(n('takeToReview'),'rtget','sm nu')}`);
+}
+function unitDialog(){
+ return dialogOn(appbar(p().tel),n('testTitle'),`<p class="bm nu">${n('testBody',{language:p().tel})}</p>`,`<button class="tbtn ts" data-go="back">${t('todaySkillNotNow')}</button><button class="fill ts nu" data-go="rtget">${n('takeTest')}</button>`);
 }
 /* a card of the Review decks page, reviewing already on: the app's own
    download question, then the first daily question */
 function getDialog(phase='ask'){
  const under=appbar(t('reviewSettingsSwitch')),language=p().tel;
- const paras={ask:`<p class="bm">${t('reviewDownloadBody',{size:'5.8 MB',language})}</p>`,get:`<p class="bm" role="status">${t('deckDownloadsRowDownloading')}</p>${bar(35,language)}<p class="bs sv">${t('firstSize',{done:'2.0 MB',total:'5.8 MB'})}</p>`,fail:`<p class="bm" role="alert">${t('downloadsOffline')}</p>`}[phase];
+ const paras={ask:`<p class="bm">${t('reviewDownloadBody',{size:p().tsize,language})}</p>`,get:`<p class="bm" role="status">${t('deckDownloadsRowDownloading')}</p>${bar(35,language)}<p class="bs sv">${t('firstSize',{done:'2.0 MB',total:p().tsize})}</p>`,fail:`<p class="bm" role="alert">${t('downloadsOffline')}</p>`}[phase];
  const acts={ask:`<button class="fill ts" data-go="q">${t('reviewDownload')}</button>`,get:'',fail:`<button class="fill ts" data-go="getwait">${t('commonRetry')}</button>`}[phase];
  return dialogOn(under,t('reviewDownloadTitle',{language}),paras,`<button class="tbtn ts" data-go="back">${t('commonCancel')}</button>`+acts);
 }
@@ -650,11 +728,11 @@ function guideScreen(){
 function pairsScreen(){
  const title=t('reviewSettingsLanguages');
  if(!can())return status()+appbar(title)+body(`<p class="bl ctr sv">${t('reviewPairsNoneKnown')}</p>`,'mid')+gbar();
- return status()+appbar(title)+body(`<ul class="group">${row('',p().tel+' · '+n('from',{language:APPS[st.ui]}),t('setupSize',{size:'5.8 MB'}),'dl',`<span class="add" aria-hidden="true">${I('plus',20)}</span>`)}</ul>`)+gbar();
+ return status()+appbar(title)+body(`<ul class="group">${row('',p().tel+' · '+n('from',{language:APPS[st.ui]}),t('setupSize',{size:p().tsize}),'dl',`<span class="add" aria-hidden="true">${I('plus',20)}</span>`)}</ul>`)+gbar();
 }
 function dlScreen(){
  const under=appbar(t('reviewSettingsLanguages'));
- return dialogOn(under,t('reviewDownloadTitle',{language:p().tel}),`<p class="bm">${t('reviewDownloadBody',{size:'5.8 MB',language:p().tel})}</p>`,`<button class="tbtn ts" data-go="prev">${t('commonCancel')}</button><button class="fill ts" data-go="next">${t('reviewDownload')}</button>`);
+ return dialogOn(under,t('reviewDownloadTitle',{language:p().tel}),`<p class="bm">${t('reviewDownloadBody',{size:p().tsize,language:p().tel})}</p>`,`<button class="tbtn ts" data-go="prev">${t('commonCancel')}</button><button class="fill ts" data-go="next">${t('reviewDownload')}</button>`);
 }
 const WORDS=()=>[['శుభోదయం!','śubhōdayaṁ!',p().gm],['నీళ్ళు','nīḷḷu',p().w2]];
 function qScreen(design,k=0){
@@ -713,7 +791,9 @@ function listFor(d){
   ['sum1','After lesson 1: find your level',()=>summaryScreen('level')]
  ];
  const day1=[
-  ['today1','Day 1: Today, no checklist',()=>todayScreen('')],
+  ['tlevel','Day 1: skipped, so the level test waits on Today',()=>todayScreen(testCard('level'))],
+  ['tlevelgone','Day 1: after Not now, where to take it',()=>todayScreen(whereCard('level',false))],
+  ['today1','Day 1 on: Today, no checklist',()=>todayScreen('')],
   ['decks','Day 1: Decks, no row yet',()=>decksScreen(false)],
   ['settings','Day 1: Settings, the entry',()=>settingsScreen(d)],
   ['rpage','Day 1: Review decks, if opened',()=>reviewPage(false)]
@@ -721,39 +801,59 @@ function listFor(d){
  /* the question comes where the second language is listed; here, day 7 */
  const review=c?[
   ['ask','Day 7: on leaving, the question',()=>askDialog(askUnder(),p().tel,p().me)],
-  ['askyes','Day 7: after Yes, where it is',askedYes],
-  ['decks7','Day 7 on: Decks, the row appears',()=>decksScreen(true)],
-  ['rpage7','Day 7 on, by choice: Review decks',()=>reviewPage(true)],
-  ['getit','Day 7 on, by choice: download',()=>getDialog()],
+  ['askyes','Day 7: after Yes, one short test',askedYes],
+  ['rtget','Day 7, takes it: the decks download',rtGet],
+  ['rtdecl','Day 7, takes it: how well, no Beginner',rtDecl],
+  ['rtq','Day 7, takes it: up to 40 questions',rtQ],
+  ['rtdone','Day 7, takes it: finished, the code',rtDone],
   ['q','Then: one question',()=>qScreen(d)],
   ['saved','Then: answer saved',savedScreen],
   ['todayn','From then on: your own questions',()=>todayScreen(todayBand('questions'))],
+  ['decks7','With the code: Decks, the row',()=>decksScreen('done')],
+  ['rpage7','With the code: Review decks',()=>reviewPage(true,'done')],
+  ['kpaged','With the code: Telugu’s page, test taken',()=>langPage(true)],
   ['sendpage','Any day: reviews to send',()=>sendPage(false)],
-  ['sentpage','Any day: reviews sent',()=>sendPage(true)]
+  ['sentpage','Any day: reviews sent',()=>sendPage(true)],
+  ['tvtest','Day 7, puts it off: the card on Today',()=>todayScreen(testCard('review'))],
+  ['tvgone','Day 7: after Not now, where, and the return',()=>todayScreen(whereCard('review',true))],
+  ['tvback','Day 14: the card returns, 1 of 2',()=>todayScreen(testCard('review'))],
+  ['tvback2','Day 21: the card returns, 2 of 2',()=>todayScreen(testCard('review2'))],
+  ['tvgonelast','Day 21: after Not now, it does not return',()=>todayScreen(whereCard('review',false))],
+  ['settingsw','No code yet: Settings',()=>settingsScreen(d,true)],
+  ['rpagew','No code yet: Review decks',()=>reviewPage(true,'wait')],
+  ['decksw','No code yet: Decks, the row',()=>decksScreen('wait')],
+  ['unitw','No code yet: a unit’s Review button',unitDialog],
+  ['kpage','No code yet: Telugu’s page, test row',()=>langPage(false)],
+  ['sheetw','No code yet: Telugu’s skills sheet',skillSheet]
  ]:[];
+ const several=[
+  ['tmany','Day 7, level card still there: one card',()=>todayScreen(testCard('many'))],
+  ['tmanygone','Day 7: after Not now on that card',()=>todayScreen(whereCard('many',c))]
+ ];
  const middle=[
   ['mic','Day 3: speaking, before lesson',speakOffer],
   ['remind','Day 5: after the lesson, reminder',()=>summaryScreen('remind')],
   ['langs','Day 7: after the lesson, languages',()=>summaryScreen('langs')],
   ['knownpage','Day 7: Languages I know, after adding',()=>knownScreen(0,0,'page')],
-  ...review
+  ...review,
+  ...several
  ];
  const end=[
   ['widget','Day 12: after the lesson, widget',()=>summaryScreen('widget')],
   ['backup','Day 21: after the lesson, backup',()=>summaryScreen('backup')],
-  ['shorter','When lessons go unfinished',()=>todayScreen(shorterCard())],
+  ['shorter','Lessons unfinished: the test card waits',()=>todayScreen(shorterCard())],
   ['hard','When 3 cards keep slipping',()=>summaryScreen('hard')],
   ...(later?[['reading','When the script is learnt',()=>summaryScreen('reading')]]:[]),
   ['added','When a course is added: level',()=>offerScreen(d)],
   ['bar','With two courses: language bar',()=>todayScreen('',{bar:true})],
-  ...(c?[['upd','Updating: a later day, after lesson',()=>summaryScreen('ask')],['updyes','Updating: after Yes',()=>summaryScreen('askyes')],['updno','Updating: after No',()=>summaryScreen()]]:[]),
+  ...(c?[['rpageup','Updating: already reviews, test not needed',()=>reviewPage(true,'up')],['upd','Updating: a later day, after lesson',()=>summaryScreen('ask')],['updyes','Updating: after Yes',()=>summaryScreen('askyes')],['updno','Updating: after No',()=>summaryScreen()]]:[]),
   ['restart','Any time: run setup again',()=>restartScreen()],
   ...(c?[['restartadd','Setup again: after adding Telugu',()=>restartScreen(true)],['asksave','Setup again: on a Save that gives the first course',()=>askDialog(bare(settingsScreen(d)),p().tel,p().me)]]:[])
  ];
  const states=[
   ...(st.ui==='en'?[['script','State: a course in another script',()=>learnScreen(2,2,'c',true)],['skipletters','State: adds Hindustani: letters',()=>hindiAdded('skip')],['explainhi','State: then explaining',()=>hindiAdded('explain')],['askhi','State: then, last, the question',()=>askDialog(hindiUnder(),'Hindustani','English')]]:[]),
-  ['nocourse','State: no course: nothing asked',()=>knownScreen(0,0,'none')],
-  ...(c?[['rpageoff','State: said No, Review decks',()=>reviewPage(true,false)],['turn','State: said No: turn on',()=>turnScreen(d)],['rpagescr','State: a language with no script answer',reviewUnanswered]]:[]),
+  ['nocourse','State: no course: nothing asked',()=>knownScreen(0,0,'none')],['tmany4','State: more than three tests waiting',()=>todayScreen(testCard('many4'))],
+  ...(c?[['rpageoff','State: said No, Review decks',()=>reviewPage(true,'off')],['askon','State: language with no test, code at once',askedOn],['turn','State: said No: turn on',()=>turnScreen(d)],['rpagescr','State: a language with no script answer',reviewUnanswered]]:[]),
   ['explta','State: no course in Tamil',()=>explainTa(3),'ta'],['learnta','State: Tamil phone, then',()=>learnTa(3),'ta'],['learnask','State: course only in English',()=>learnAskHi(2),'hi'],
   ...(p().expl.length>1?[['explsheet','State: Change',()=>explainSheet(d)]]:[]),
   ['listwait','State: getting the list',()=>listScreen(false,2)],['listfail','State: no list',()=>listScreen(true,2)],
@@ -762,17 +862,20 @@ function listFor(d){
   ['listenno','State: nothing heard',()=>listenScreen(true)],['listenoff','State: listening turned off',()=>teachScreen(2,false,n('turnedOff'))],
   ['micref','State: microphone refused',()=>teachScreen(2,false,t('settingsSpeakingRefused'))],['micnone','State: no recogniser',()=>teachScreen(2,false,t('settingsSpeakingNoRecogniser'))],
   ['remref','State: notifications refused',reminderRefused],
-  ...(c?[['todays','State: 3 or more answers waiting',()=>todayScreen(todayBand('send'))],['getwait','State: review download',()=>getDialog('get')],['getfail','State: review download failed',()=>getDialog('fail')],['q2','State: after Skip',()=>qScreen(d,1)],['qno','State: after No',()=>reasonSheet(d)]]:[])
+  ...(c?[['todays','State: 3 or more answers waiting',()=>todayScreen(todayBand('send'))],['getit','State: a further course, not on the phone',()=>getDialog()],['getwait','State: review download',()=>getDialog('get')],['getfail','State: review download failed',()=>getDialog('fail')],['q2','State: after Skip',()=>qScreen(d,1)],['qno','State: after No',()=>reasonSheet(d)]]:[])
  ];
  return [...run,...lesson,...day1,...middle,...end,...states];
 }
 /* where a screen's button leads, where the list has no such step for this learner */
 const ALIAS={
- rpage:(d,at)=>st.answered==='no'?'rpageoff':st.answered==='yes'||at==='decks7'?'rpage7':'rpage',
+ rpage:(d,at)=>at==='decksw'?'rpagew':st.answered==='no'?'rpageoff':st.answered==='yes'&&!st.tested?'rpagew':st.answered==='yes'||at==='decks7'?'rpage7':'rpage',
  todayn:()=>can()?'todayn':'today1',
  /* leaving the language's page asks, once, where a course can be reviewed */
  knownback:d=>can()&&!st.answered?'ask':ALIAS.knowndone(d),
- knowndone:()=>fromReview()?(can()?(st.answered==='no'?'rpageoff':'rpage7'):'rpage'):(can()?'decks7':'today1'),
+ knowndone:()=>{const wait=st.answered==='yes'&&!st.tested;return fromReview()?(can()?(st.answered==='no'?'rpageoff':wait?'rpagew':'rpage7'):'rpage'):(can()?(wait?'decksw':'decks7'):'today1');},
+ /* "Later", and leaving the test: the card on Today, or the page it began on */
+ later:()=>fromReview()?'rpagew':'tvtest',
+ testlater:()=>fromReview()?'rpagew':'tvtest',
  done:()=>'settings',
  save:()=>st.answered?'settings':'asksave',
  askno:()=>st.from==='restart'?'settings':st.from==='hindi'?'today1':fromReview()?'rpageoff':'knownpage',
@@ -802,7 +905,7 @@ function goTo(d,id){st.i[d]=id;draw(d);if(d===st.d)jumpBar();}
 function hop(d,by){const list=listFor(d),i=Math.max(0,Math.min(list.length-1,indexOf(d)+by));goTo(d,list[i][0]);}
 const mark=d=>{st.d=d;all('.tab').forEach(t=>t.setAttribute('aria-selected',String(t.dataset.d===d)));all('.panel').forEach(p=>p.inert=pg.scrollWidth>pg.clientWidth+4&&p.dataset.d!==d);jumpBar();};
 function show(d,now){const p=$(`.panel[data-d="${d}"]`);pg.scrollTo({left:p.offsetLeft-pg.offsetLeft-(pg.clientWidth-p.offsetWidth)/2,behavior:now||matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});mark(d);}
-const reset=()=>{st.ret='';st.from='';st.reason='';st.asked=-1;st.none=false;st.pick={};st.reads=false;st.answered='';};
+const reset=()=>{st.ret='';st.from='';st.reason='';st.asked=-1;st.none=false;st.pick={};st.reads=false;st.answered='';st.tested=false;};
 
 scn.onchange=()=>{reset();goTo(st.d,scn.value);};
 all('[data-hop]').forEach(b=>b.onclick=()=>hop(st.d,+b.dataset.hop));
@@ -832,6 +935,7 @@ pg.addEventListener('click',e=>{
  if(to==='back')return has(st.from)?goTo(d,st.from):hop(d,-1);
  if(to==='askyes'||to==='updyes')st.answered='yes';
  if(to==='askno'||to==='updno')st.answered='no';
+ if(to==='rtdone')st.tested=true;
  if(at==='askhi')st.from='hindi';
  if(ALIAS[to])to=ALIAS[to](d,at);
  /* the question asked after setup again is over Settings */
@@ -845,6 +949,8 @@ pg.addEventListener('click',e=>{
  if(to==='turn'||to==='getit'||to==='explsheet'||(to==='knownpage'&&!['ask','askyes','asksave'].includes(at)))st.from=at;
  if(to==='qno')st.reason='';
  goTo(d,to);
+ /* as in the app, the test starts by itself once the decks are in */
+ if(to==='rtget')setTimeout(()=>{if(st.i[d]==='rtget')goTo(d,'rtdecl');},1200);
 });
 function say(d,key){const ph=phoneOf(d);ph.querySelector('.snack.mock')?.remove();ph.insertAdjacentHTML('beforeend',`<p class="snack mock bm" role="status">${MOCK[key]}</p>`);}
 let sto;pg.addEventListener('scroll',()=>{clearTimeout(sto);sto=setTimeout(()=>{if(pg.scrollWidth<=pg.clientWidth+4)return;const m=pg.scrollLeft+pg.clientWidth/2;mark(all('.panel').map(p=>[Math.abs(p.offsetLeft-pg.offsetLeft+p.offsetWidth/2-m),p.dataset.d]).sort((a,b)=>a[0]-b[0])[0][1]);},80);},{passive:true});

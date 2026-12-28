@@ -21,7 +21,8 @@ The wiki is the source of truth for documentation: https://github.com/aaronified
 - `onboarding.html` (`onboarding.md`): first run and what is introduced after it,
   design C (start at once) beside today's screens, each step labelled with when
   it happens; includes the question asked when a second language is listed ("do
-  you want to review decks?") and where "Review decks" is found
+  you want to review decks?"), where "Review decks" is found, and the two
+  placement tests (lessons and reviewing) with their card on Today
   (`wiki/Plan-Onboarding.md`, issue #2611). Waiting: approval.
 
 ## Current and approved
