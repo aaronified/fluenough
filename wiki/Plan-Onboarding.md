@@ -325,7 +325,8 @@ whoever reads the reviews, not proof.
   has a test:** Yes, or turning reviewing on, then makes it at once, as today.
   If that becomes true while someone waits, it is made then. It is never made
   this way before the deck list has arrived, and it is kept when a language with
-  a test comes later.
+  a test comes later. Someone waiting who can review no course at all, as after
+  lowering a level, goes on waiting: that is no way past the test.
 - Where they can review a course with a test, ticking a course without one does
   not make the code. Its card on Review decks says **No test for {language} yet.
   A short test in another language gets you your code.**

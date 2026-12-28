@@ -9,19 +9,30 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/language_offer.dart';
 import 'package:fluenough/app/memory_progress.dart';
+import 'package:fluenough/app/placement_credit.dart';
+import 'package:fluenough/app/placement_outcomes.dart';
+import 'package:fluenough/app/placement_recheck.dart';
+import 'package:fluenough/app/placement_run_setup.dart';
+import 'package:fluenough/app/review_courses.dart';
 import 'package:fluenough/app/review_tests.dart';
 import 'package:fluenough/app/settings.dart';
+import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/onboarding/review_test.dart';
 import 'package:fluenough/core/placement/assurance_model.dart';
+import 'package:fluenough/core/placement/outcome_log.dart';
+import 'package:fluenough/core/placement/placement_check.dart'
+    show kV2PlacementModel;
 import 'package:fluenough/core/placement/placement_questions.dart'
     show PlacementSkill;
 import 'package:fluenough/core/placement/v3_result.dart';
+import 'package:fluenough/core/placement/v3_session.dart';
 import 'package:fluenough/core/review/review_pairs.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/decks/unit_page.dart';
 import 'package:fluenough/features/languages/language_page.dart';
 import 'package:fluenough/features/languages/language_skills_sheet.dart';
 import 'package:fluenough/features/languages/language_views.dart';
+import 'package:fluenough/features/placement/v3_run_page.dart';
 import 'package:fluenough/features/review/review_course_actions.dart'
     show tickReviewCourse;
 import 'package:fluenough/features/review/review_decks.dart';
@@ -78,9 +89,10 @@ Future<AppState> _onCourse(
 }
 
 /// Someone who speaks English and knows Spanish, with the bundled decks.
-Future<AppState> _spanishKnower() async {
+Future<AppState> _spanishKnower({DateTime? now}) async {
   final state = AppState.test(
     bankRunner: (_, _, _, _) async => smallV3Bank(),
+    now: now,
     settings: SettingsNotifier(
       spokenLanguages: const <String>['en', 'es'],
       learningChosen: true,
@@ -111,13 +123,80 @@ Future<void> _tapShown(WidgetTester tester, Finder finder) async {
   await tester.pumpAndSettle();
 }
 
+/// What an earlier level test of Spanish left behind: credit nobody has
+/// confirmed, a Verified mark, a paused run, and an outcome with reviews
+/// since, mostly missed, to learn from.
+Future<void> _seedLevelTest(AppState state) async {
+  await state.ensureLoaded('es');
+  final decks = state.placementRunPlan('es')!.decks;
+  state.creditPlacement(
+    'es',
+    placed: <String>{decks.first.id},
+    model: kV2PlacementModel,
+  );
+  state.settings
+    ..setVerifiedSkills('es', <String>{'read'})
+    ..setPlacementRun('es', '{"events":[]}')
+    ..setPlacementOutcomes('es', <PlacementOutcome>[
+      PlacementOutcome(
+        language: 'es',
+        day: state.now().toUtc().millisecondsSinceEpoch ~/ 86400000 - 30,
+        profileVersion: 1,
+        band: 'a1',
+        skills: const <String, SkillOutcome>{
+          'read': SkillOutcome(start: 6, low: 4, high: 8, label: 'sure'),
+        },
+      ),
+    ]);
+  for (final deck in decks.take(6)) {
+    for (final card in deck.cards) {
+      state.progress.record(
+        deckId: deck.id,
+        cardId: card.id,
+        mode: DrillMode.recognition,
+        grade: 1,
+        now: state.now().add(const Duration(minutes: 1)),
+        elapsed: const Duration(seconds: 3),
+      );
+    }
+  }
+}
+
+/// Answers the question on screen rightly where it is a pick or a typed word,
+/// else "I don't know".
+Future<void> _answer(WidgetTester tester, V3Run run) async {
+  final question = run.question!;
+  switch (question.mode) {
+    case V3Mode.pick:
+      final right = question.item!.correct;
+      await _tapShown(
+        tester,
+        find.byKey(ValueKey<String>('find-level-option-$right')),
+      );
+    case V3Mode.type:
+      await tester.enterText(
+        find.byKey(const ValueKey<String>('find-level-answer')),
+        question.item!.accepted.first,
+      );
+      await tester.pump();
+      await _tapShown(
+        tester,
+        find.byKey(const ValueKey<String>('find-level-check')),
+      );
+    default:
+      await _tapShown(tester, _dontKnow);
+  }
+}
+
 /// Spanish's page, then its test row, which opens "How well do you know
-/// Spanish?". [before] is told the settings as they were before the tap.
+/// Spanish?". [on] is the learner, else a fresh one. [before] is told the
+/// settings as they were before the tap.
 Future<AppState> _startSpanishTest(
   WidgetTester tester, {
+  AppState? on,
   void Function(AppState state)? before,
 }) async {
-  final state = await _spanishKnower();
+  final state = on ?? await _spanishKnower();
   await pumpScreen(
     tester,
     withLanguageList(
@@ -223,6 +302,25 @@ void main() {
       expect(state.settings.reviewPairs, isEmpty);
     });
 
+    test(
+      'still waits where a lowered level leaves nothing to review',
+      () async {
+        final state = await _onCourse(_reviewer());
+        state.settings.reviewWish = true;
+        await pumpEventQueue();
+
+        // Telugu is taken back. No course to review is not a course with no
+        // test, so this is no way to a code.
+        state.settings.spokenLanguages = const <String>['en'];
+        await pumpEventQueue();
+
+        expect(reviewableCoursesOf(state), isEmpty);
+        expect(state.reviewing.code, isNull);
+        expect(state.reviewing.on, isFalse);
+        expect(state.settings.reviewWish, isTrue);
+      },
+    );
+
     test('is made when the test is finished, and only that is kept', () async {
       final state = await _onCourse(_reviewer());
       final before = state.settings.toStored();
@@ -280,6 +378,47 @@ void main() {
       expect(state.progress.withdrawals, isEmpty);
       expect(state.settings.placementRunOf('es'), isNull);
       expect(state.settings.reviewTestRunOf('es'), isNull);
+    });
+
+    testWidgets('after an earlier level test, answered rightly, leaves all '
+        'that test wrote as it was', (tester) async {
+      usePhone(tester);
+      // A date after the check of unconfirmed credit began.
+      final state = await _spanishKnower(now: DateTime(2026, 12, 20, 19));
+      await _seedLevelTest(state);
+      expect(state.unconfirmedMomentsOf('es'), isNotEmpty);
+      late Map<String, String> before;
+      late String log;
+      await _startSpanishTest(
+        tester,
+        on: state,
+        before: (state) {
+          before = state.settings.toStored();
+          log = (state.progress as MemoryProgress).exportJsonl();
+        },
+      );
+
+      await tester.tap(find.byKey(const ValueKey<String>('find-level-expert')));
+      await tester.pumpAndSettle();
+      final run = tester.widget<V3RunPage>(find.byType(V3RunPage)).run;
+      for (var i = 0; i < 60 && _dontKnow.evaluate().isNotEmpty; i++) {
+        await _answer(tester, run);
+      }
+
+      expect(find.byType(ReviewTestDonePage), findsOneWidget);
+      expect(run.rightAnswers, greaterThan(0));
+      // Reading is asked, though the level test verified it.
+      expect(state.settings.reviewTests['es']!.result, contains('read '));
+      expect(_changedSince(before, state), isEmpty);
+      expect((state.progress as MemoryProgress).exportJsonl(), log);
+      expect(state.progress.withdrawals, isEmpty);
+      // There was something to learn from the outcome, which a run that
+      // looked would have written.
+      state.refreshPlacementSignals('es', state.placementRunPlan('es')!);
+      expect(
+        state.settings.placementOutcomesOf('es').single.signals,
+        isNotEmpty,
+      );
     });
 
     testWidgets('left part-way, is kept in a setting of its own, past a '

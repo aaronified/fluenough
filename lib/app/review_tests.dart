@@ -89,8 +89,9 @@ extension ReviewTests on AppState {
 
   /// Sets right what someone waiting for a test has: reviewing is off until a
   /// test is finished, and the code is made where none is needed (a good
-  /// key, a test already taken) or where no course the person can review has
-  /// a test, never before the deck list has arrived.
+  /// key, a test already taken) or where the courses the person can review
+  /// have no test, never before the deck list has arrived. With no course
+  /// they can review at all, they go on waiting.
   void settleReviewWish() {
     if (!settings.reviewWish && !settings.reviewDecks) return;
     if (reviewing.code != null) return;
@@ -103,17 +104,17 @@ extension ReviewTests on AppState {
     if ((settings.reviewerKey ?? '').isNotEmpty) return;
     if (!deckListArrived) return;
     final reviewable = reviewableCoursesOf(this);
-    if (settings.reviewTests.isEmpty && reviewable.any(hasReviewTest)) {
+    // Nothing to review, as when a level is lowered or a script not yet
+    // answered for, is not the same as courses that have no test: lowering a
+    // level must not be a way past the test.
+    if (settings.reviewTests.isEmpty &&
+        (reviewable.isEmpty || reviewable.any(hasReviewTest))) {
       // Reviewing left on with no code, as a restore can leave it, is the
       // wish to review.
       if (settings.reviewDecks) {
         settings.reviewWish = true;
         settings.reviewDecks = false;
       }
-      return;
-    }
-    // Which courses can be reviewed is not known before the scripts are.
-    if (reviewable.isEmpty && unansweredScript(reviewerLanguages()) != null) {
       return;
     }
     reviewing.turnOn();
