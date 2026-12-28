@@ -395,6 +395,35 @@ void main() {
       expect(state.settings.showRomanisation, isFalse);
       expect(_offer(state, IntroId.reading('ta'))?.outcome, IntroOutcome.done);
     });
+
+    testWidgets('not while another course still needs it, as it is one switch '
+        'for them all', (tester) async {
+      usePhone(tester);
+      final progress = MemoryProgress()
+        ..record(
+          deckId: 'ta-en-script',
+          cardId: 'ta-9001',
+          mode: DrillMode.recognition,
+          grade: 4,
+          now: _today,
+        );
+      final state = await _state(
+        _learner(learning: const <String>['ta', 'mr']),
+        decks: <String, String>{..._tamil, ..._marathi},
+        progress: progress,
+        practised: const <int>[],
+      );
+      await _openSummary(tester, state, language: 'ta');
+      expect(_card, findsNothing);
+
+      // Marathi's script is then said to be read without help.
+      state.settings.setLanguageLevels('mr', <String, int>{
+        const SkillKey(SkillKind.read, 'devanagari').id: SkillLevel.getBy,
+      });
+      await _openSummary(tester, state, language: 'ta');
+      await scrollListTo(tester, _card);
+      expect(find.text(l10nOf(tester).readingHideBody), findsOneWidget);
+    });
   });
 
   group('the languages known', () {
@@ -532,6 +561,30 @@ void main() {
       // The widget's own wait before it stores what it shows.
       await tester.pump(const Duration(seconds: 11));
     });
+
+    testWidgets('one already on the home screen is not offered, even once '
+        'taken off', (tester) async {
+      usePhone(tester);
+      final phone = FakeHomeWidgetGateway()..added = true;
+      final state = await _state(
+        _learner(
+          intros: _past().ended(IntroId.languages, IntroOutcome.refused),
+          reminder: true,
+        ),
+        practised: _last(12),
+        widget: phone,
+      );
+      await state.homeWidget.checkCanAdd();
+      expect(_offer(state, IntroId.widget)?.outcome, IntroOutcome.done);
+
+      phone
+        ..added = false
+        ..addable = true;
+      await state.homeWidget.checkCanAdd();
+      await _openSummary(tester, state);
+      expect(_card, findsNothing);
+      await tester.pump(const Duration(seconds: 11));
+    });
   });
 
   group('a backup', () {
@@ -597,6 +650,23 @@ void main() {
       await _tap(tester, _key('today-shorter-keep'));
       expect(state.settings.dailyMinutesFor('te'), 15);
       expect(_key('today-shorter'), findsNothing);
+      expect(state.shorterDaysOffer(catchingUp: false), isNull);
+    });
+
+    testWidgets('is not first offered on the day the offers were filled', (
+      tester,
+    ) async {
+      final settings =
+          _learner(
+              intros: Intros(
+                version: kIntroVersion,
+                filled: _today,
+              ).ended(IntroId.level('te'), IntroOutcome.done),
+            )
+            ..noteDayOpened('te', _today.subtract(const Duration(days: 2)), 15)
+            ..noteDayOpened('te', _today.subtract(const Duration(days: 1)), 15);
+      final state = await _state(settings, practised: _last(4));
+      expect(state.shorterDaysDue('te'), isTrue);
       expect(state.shorterDaysOffer(catchingUp: false), isNull);
     });
 

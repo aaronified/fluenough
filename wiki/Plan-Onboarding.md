@@ -938,15 +938,23 @@ keeps the intent; say so to change one.
   summary, Today, a language's page, the offer after setup, the download
   screen), "Beginner" included. The summary offers it after a lesson or the
   day's session, not after practice.
+- **The level offer does not wait for the day after the offers were filled**
+  (pace rule 3). A new install is filled that day too, so it would never come
+  after lesson 1. An update or a restore marks the courses already started as
+  offered, so it brings none for them.
 - **A course added from Languages** is offered it on a screen like the one
   after setup, over the page it was added on.
 - **"Hide them" turns off the Latin reading** the app already has a switch for:
-  there is none for reading cards alone, or for one language.
+  there is none for reading cards alone, or for one language. So it is offered
+  only when every other course learned can do without it: written in Latin
+  letters, its letters learned in lessons, or its scripts read "I get by" or
+  better.
 - **"Changed by hand"** is a change in Settings, on a language's sheet or in
   setup; for history from before, any minutes other than 15.
 - **"Make the day shorter?"** offers 5 minutes less and stays for the rest of
   the day it is first shown.
 - **The widget** is asked about only where the phone said it can add one, which
-  the app asks at launch and on each return.
+  the app asks at launch and on each return. One seen on the home screen then
+  marks the offer done, so it is not offered after being taken off.
 - **Cards kept missing** are counted by card, not by card and skill.
 

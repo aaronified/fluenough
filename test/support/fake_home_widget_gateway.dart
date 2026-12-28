@@ -32,11 +32,20 @@ class FakeHomeWidgetGateway implements HomeWidgetGateway {
   @override
   Future<bool> launchedByStart() async => startedByStart;
 
+  /// What [isAdded] answers: the widget is on the home screen.
+  bool added = false;
+
   /// What [canAdd] answers.
   bool addable = false;
 
   /// How many times the add-widget box was asked for.
   int adds = 0;
+
+  @override
+  Future<bool> isAdded() async {
+    if (failing) throw StateError('no widget');
+    return added;
+  }
 
   @override
   Future<bool> canAdd() async {

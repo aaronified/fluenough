@@ -31,6 +31,7 @@ import 'package:fluenough/features/drill/drill_page.dart';
 import 'package:fluenough/features/drill/teach_drill.dart';
 import 'package:fluenough/features/onboarding/onboarding_flow.dart';
 import 'package:fluenough/features/onboarding/speaking_offer_page.dart';
+import 'package:fluenough/features/summary/summary_page.dart';
 import 'package:fluenough/features/today/today_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/script_name.dart';
@@ -358,6 +359,49 @@ void main() {
         }
         // The retry timer of the download screen goes with it.
         await tester.pumpWidget(const SizedBox());
+      });
+    }
+
+    // The download screen's link is for the first course picked only, and a
+    // fresh install is stamped on the day of its first lesson.
+    for (final (course, name) in const <(String, String)>[
+      ('es', 'Spanish'),
+      ('te', 'Telugu'),
+    ]) {
+      testWidgets('after a lesson of $name on the first day, its level is '
+          'offered', (tester) async {
+        usePhone(tester);
+        final state = _downloading(levels: true);
+        await _openSetup(tester, state);
+        await _tapKey(tester, 'setup-next');
+        await _tapKey(tester, 'add-es');
+        await _tapKey(tester, 'add-te');
+        await _tapKey(tester, 'setup-next');
+        await _tapKey(tester, 'setup-first-action');
+        expect(find.byType(DrillPage), findsOneWidget);
+        expect(state.settings.intros.filled, DateTime(2026, 9, 28));
+
+        await pumpScreen(
+          tester,
+          SummaryPage(
+            result: SessionResult(
+              answers: const <SessionAnswer>[
+                SessionAnswer(
+                  skill: Skill.recognition,
+                  grade: 4,
+                  time: Duration(seconds: 4),
+                ),
+              ],
+              startedAt: _today.subtract(const Duration(minutes: 2)),
+              endedAt: _today,
+              language: course,
+              dayDone: true,
+            ),
+          ),
+          state: state,
+        );
+        await scrollListTo(tester, _byKey('summary-invitation'));
+        expect(find.text(l10nOf(tester).offerLevelTitle(name)), findsOneWidget);
       });
     }
 

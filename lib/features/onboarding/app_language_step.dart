@@ -1,5 +1,5 @@
 /// The first screen: the language the app is in, joined with the welcome
-/// (wiki/Plan-Onboarding.md, section 5; the mockup `onboarding`).
+/// (wiki/Plan-Onboarding.md, section 5).
 library;
 
 import 'dart:async';

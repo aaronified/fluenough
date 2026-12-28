@@ -293,6 +293,11 @@ class AppState extends ChangeNotifier {
       clock: now,
       // The medium widget's Start button opens Today, as a reminder does.
       onStart: () => unawaited(reminderOpened()),
+      // One already there is never offered, even after it is taken off.
+      onAdded: () => this.settings.intros = this.settings.intros.ended(
+        IntroId.widget,
+        IntroOutcome.done,
+      ),
       log: (message) => this.log.warning(message),
     );
     // What is pending follows progress, settings and this state's own

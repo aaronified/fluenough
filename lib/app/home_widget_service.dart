@@ -30,6 +30,7 @@ class HomeWidgetService {
     this.debounce = const Duration(seconds: 10),
     this.timer = _realTimer,
     this.onStart,
+    this.onAdded,
     this.log,
   }) {
     if (gateway.supported) {
@@ -62,6 +63,10 @@ class HomeWidgetService {
   /// Opens Today, where the due session is: the learner tapped the medium
   /// widget's Start button.
   final void Function()? onStart;
+
+  /// Told that the widget is on the home screen, each time it is seen there
+  /// ([checkCanAdd]).
+  final void Function()? onAdded;
   final DateTime Function() clock;
 
   /// How long progress must be quiet before it is stored.
@@ -83,12 +88,15 @@ class HomeWidgetService {
   bool get canAdd => active && _canAdd;
   bool _canAdd = false;
 
-  /// Asks the phone whether the widget can be added: at launch and each time
-  /// the app is opened. Never throws.
+  /// Asks the phone whether the widget is there, and if not whether it can be
+  /// added: at launch and each time the app is opened. Never throws.
   Future<void> checkCanAdd() async {
     if (!active) return;
     try {
-      _canAdd = await gateway.canAdd();
+      final added = await gateway.isAdded();
+      if (_disposed) return;
+      if (added) onAdded?.call();
+      _canAdd = !added && await gateway.canAdd();
     } on Object catch (error) {
       _canAdd = false;
       log?.call('Home widget error: $error');

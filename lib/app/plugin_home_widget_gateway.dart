@@ -43,9 +43,12 @@ class PluginHomeWidgetGateway implements HomeWidgetGateway {
   );
 
   @override
+  Future<bool> isAdded() async =>
+      (await HomeWidget.getInstalledWidgets()).isNotEmpty;
+
+  @override
   Future<bool> canAdd() async =>
-      (await HomeWidget.isRequestPinWidgetSupported() ?? false) &&
-      (await HomeWidget.getInstalledWidgets()).isEmpty;
+      await HomeWidget.isRequestPinWidgetSupported() ?? false;
 
   @override
   Future<void> add() =>

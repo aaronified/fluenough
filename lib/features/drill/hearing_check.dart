@@ -1,6 +1,6 @@
 /// "Can you hear this?", before the first listening card
-/// (wiki/Plan-Onboarding.md, section 8; the mockup `onboarding`): what the
-/// sound check of setup asked, asked where it matters.
+/// (wiki/Plan-Onboarding.md, section 8): what the sound check of setup asked,
+/// asked where it matters.
 library;
 
 import 'package:flutter/material.dart';

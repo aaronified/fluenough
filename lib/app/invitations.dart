@@ -142,13 +142,41 @@ extension Invitations on AppState {
           .length;
 
   /// Whether "You can read X now" is due for [code]: its letters were learned
-  /// in lessons and the Latin reading is still shown.
+  /// in lessons, the Latin reading is still shown, and no other course learned
+  /// still needs it, as "Hide them" turns it off for every course.
   bool readingOfferDue(String code) =>
       settings.showRomanisation &&
       settings.intros[IntroId.reading(code)] == null &&
       primaryScript(code) != latinScript &&
       courseUnits(code).any(isScriptUnit) &&
-      scriptLearned(code);
+      scriptLearned(code) &&
+      learningCodes.every(
+        (other) => other == code || _readsWithoutLatin(other),
+      );
+
+  /// Whether [course] can do without the Latin reading: it is written in Latin
+  /// letters, its letters were learned in lessons, or each script it practises
+  /// is read "I get by" or better. A course whose decks are not read shows
+  /// nothing of its lessons, so it goes by what is said of its scripts.
+  bool _readsWithoutLatin(String course) {
+    final primary = primaryScript(course);
+    if (primary == latinScript) return true;
+    if (courseUnits(course).any(isScriptUnit) && scriptLearned(course)) {
+      return true;
+    }
+    final rules = lessonRulesOf(course);
+    final levels = settings.languageLevelsOf(course) ?? const <String, int>{};
+    final practised = <String>[
+      for (final script in rules.scripts)
+        if (script != latinScript && rules.practises(script)) script,
+    ];
+    return (practised.isEmpty ? <String>[primary] : practised).every(
+      (script) =>
+          rules.readKnown.contains(script) ||
+          (levels[SkillKey(SkillKind.read, script).id] ?? 0) >=
+              SkillLevel.getBy,
+    );
+  }
 
   /// Whether a language other than the app's, not being learned, is already
   /// said to be understood or spoken. One only read does not count.
@@ -218,11 +246,12 @@ extension Invitations on AppState {
           intro.days.single != today) {
         return null;
       }
-    } else if (!invitationAllowed(
-      today: today,
-      shownOn: invitationDays(settings.intros),
-      practised: practiceDays(progress.log),
-    )) {
+    } else if (!invitationDayReached(settings.intros.filled, today) ||
+        !invitationAllowed(
+          today: today,
+          shownOn: invitationDays(settings.intros),
+          practised: practiceDays(progress.log),
+        )) {
       return null;
     }
     return shorterDaysDue(code) ? code : null;
