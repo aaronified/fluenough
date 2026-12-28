@@ -104,6 +104,10 @@ class _FirstDownloadScreenState extends State<FirstDownloadScreen> {
     if (_leveling) return;
     setState(() => _leveling = true);
     try {
+      // The files are on the phone before the catalogue has read them, and
+      // the test would find no course.
+      await state.catalogSettled();
+      if (!mounted) return;
       final end = await openFindLevel(
         context,
         state: state,

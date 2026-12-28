@@ -5,11 +5,15 @@
 // the words too?" before a lesson of a later day. The questions setup still
 // holds, and setup gone through again, are in onboarding_test.dart.
 
+import 'dart:io';
+
 import 'package:fluenough/app.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/backup_store.dart';
 import 'package:fluenough/app/backup_files.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/deck_downloads.dart';
+import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/invitations.dart';
 import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/memory_progress.dart' hide SkillKey;
@@ -35,6 +39,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 
 import 'support/backup_fixture.dart';
+import 'support/deck_remote.dart';
 import 'support/harness.dart';
 import 'support/picker.dart';
 
@@ -122,6 +127,33 @@ AppState _fresh({
     tts: tts ?? FixedTtsEngine(const <String>{}),
     settings: settings ?? SettingsNotifier(),
     freshHints: freshHints,
+  );
+  addTearDown(state.dispose);
+  return state;
+}
+
+/// A phone that has not set up and downloads the two tiny courses; with
+/// [levels], the deck list says how far each is written, so that there is a
+/// level to find.
+AppState _downloading({bool levels = false}) {
+  final remote = FakeDeckRemote(_courses());
+  if (levels) remote.index = withUnits(indexFor(remote.files));
+  final phone = MemoryDownloadedDecks();
+  final state = AppState.test(
+    decks: DeckSources(<DeckSource>[
+      MemoryDeckSource(<String, String>{
+        'decks/themes.yaml': File('decks/themes.yaml').readAsStringSync(),
+      }),
+      phone,
+    ]),
+    deckDownloads: DeckDownloads(
+      fetcher: remote,
+      files: phone,
+      clock: () => _today,
+    ),
+    settings: SettingsNotifier(),
+    freshHints: true,
+    now: _today,
   );
   addTearDown(state.dispose);
   return state;
@@ -272,6 +304,57 @@ void main() {
           }
         },
       );
+    }
+
+    // Start marks the letters of a ticked script known. Where the answers are
+    // changed after it and the tick is gone, they are taught all the same.
+    for (final (name, closed, picked) in const <(String, bool, bool)>[
+      ('the tick taken off', false, false),
+      ('the course taken out and picked again', false, true),
+      ('the tick taken off once the app was closed', true, false),
+    ]) {
+      testWidgets('after Start, $name: the letters are taught', (tester) async {
+        usePhone(tester);
+        final state = _downloading();
+        await _openSetup(tester, state);
+        final l10n = l10nOf(tester);
+        const chip = 'setup-read-script-te-telugu';
+        await _tapKey(tester, 'setup-next');
+        await _tapKey(tester, 'add-te');
+        await _tapKey(tester, chip);
+        await _tapKey(tester, 'setup-next');
+        expect(_byKey('setup-first-action'), findsOneWidget);
+        if (closed) await _openSetup(tester, state);
+
+        // Back to the answers, as "Change my answers".
+        await tester.binding.handlePopRoute();
+        await tester.pumpAndSettle();
+        if (picked) {
+          await _tap(tester, find.byTooltip('${l10n.stopLearning}: Telugu'));
+          await _tapKey(tester, 'add-te');
+        } else {
+          await _tapKey(tester, chip);
+        }
+        await scrollListTo(tester, _byKey(chip));
+        expect(tester.widget<FilterChip>(_byKey(chip)).selected, isFalse);
+        await _tapKey(tester, 'setup-next');
+        await _tapKey(tester, 'setup-first-action');
+
+        expect(find.byType(TeachDrill), findsOneWidget);
+        expect(find.text('అ'), findsWidgets, reason: 'the letter');
+        final standing = state.standingOf(
+          pickerSpokenList.firstWhere((l) => l.code == 'te'),
+        );
+        for (final kind in <SkillKind>[SkillKind.read, SkillKind.write]) {
+          expect(
+            standing.level(SkillKey(kind, 'telugu')),
+            SkillLevel.notYet,
+            reason: '$kind',
+          );
+        }
+        // The retry timer of the download screen goes with it.
+        await tester.pumpWidget(const SizedBox());
+      });
     }
 
     testWidgets('a course in Latin letters offers no script chip', (
@@ -476,6 +559,21 @@ void main() {
       expect(find.byType(DrillPage), findsOneWidget);
     });
 
+    testWidgets('is not asked on the day the offers were filled, as an '
+        'update or a restore fills them', (tester) async {
+      await learner(
+        tester,
+        settings: SettingsNotifier(
+          spokenLanguages: const <String>['en'],
+          learningLanguages: const <String>['es'],
+          learningChosen: true,
+        )..intros = Intros(version: kIntroVersion, filled: _today),
+      );
+      await start(tester);
+      expect(find.byType(SpeakingOfferPage), findsNothing);
+      expect(find.byType(DrillPage), findsOneWidget);
+    });
+
     testWidgets('is due from the second day of practice', (tester) async {
       bool due(AppState state) => state.speakingOfferDue(
         state.languages.firstWhere((l) => l.code == 'es'),
@@ -538,6 +636,20 @@ void main() {
             _fresh(),
             scrollTo: 'setup-read-script-te-telugu',
             reason: 'what to learn, $code',
+          );
+          await fits(
+            OnboardingFlow(
+              startAt: SetupSteps.download,
+              draft: draft(),
+              choices: pickerSpokenList,
+            ),
+            _downloading(levels: true),
+            reason: 'first download, $code',
+          );
+          expect(
+            _byKey('setup-first-level').hitTestable(),
+            findsOneWidget,
+            reason: 'the level link, $code',
           );
           await fits(
             const SpeakingOfferPage(

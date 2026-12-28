@@ -7,6 +7,7 @@ import '../core/models/deck.dart' show LanguageInfo;
 import '../core/models/drill_mode.dart';
 import '../core/onboarding/intros.dart';
 import '../core/onboarding/pace.dart';
+import '../core/progress/streak.dart' show dateOnly;
 import 'app_state.dart';
 import 'features.dart';
 import 'language_offer.dart';
@@ -68,6 +69,8 @@ extension Invitations on AppState {
       return false;
     }
     final today = now();
+    // As on the summary: none on the day of an update or a restore.
+    if (!invitationDayReached(settings.intros.filled, today)) return false;
     final practised = practiceDays(progress.log);
     if (!practised.any((day) => day.isBefore(dateOnly(today))) ||
         learnedWords(code) == 0) {

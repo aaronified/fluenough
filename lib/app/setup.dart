@@ -661,6 +661,12 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
   bool ticked(String code, String script) =>
       draft.readScripts[code]?.contains(script) ?? false;
 
+  /// Whether an earlier Start marked [script] of [code] known for a tick,
+  /// which the next Start takes back: what is saved of it is no answer.
+  bool markedByStart(String code, String script) =>
+      draft.marked[code]?.any((id) => SkillKey.parse(id)?.script == script) ??
+      false;
+
   /// Ticks or unticks [script] of the course [code]: its letters are not
   /// taught to one who reads and writes them.
   void tickScript(String code, String script) {
@@ -958,6 +964,7 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
       ..explainingLanguage = usualExplaining == app ? '' : usualExplaining
       ..explainingAppAsked = app;
     release();
+    _unmark();
     _stopDropped();
     _saveKnown();
     // After the others are saved: the spoken list is never left empty.
@@ -976,8 +983,34 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     for (final code in draft.learn) {
       _start(code);
     }
+    // With what the courses' ticks marked.
+    settings.setupDraft = draft.toJson();
     settings.learningChosen = true;
     _download(draft.learn);
+  }
+
+  /// Takes back what an earlier Start marked known for a tick, before the
+  /// courses are started again and [_start] marks what is still ticked: a
+  /// tick since taken off, or a course taken out, leaves its letters to be
+  /// taught.
+  void _unmark() {
+    for (final MapEntry(key: code, value: ids) in draft.marked.entries) {
+      final language = _byCode[code];
+      if (language == null) continue;
+      final standing = state.standingOf(language);
+      state.applyStanding(
+        language,
+        LanguageStanding(
+          levels: <SkillKey, int>{
+            ...standing.levels,
+            for (final id in ids) ?SkillKey.parse(id): SkillLevel.notYet,
+          },
+          practised: standing.practised,
+          auto: standing.auto,
+        ),
+      );
+    }
+    draft.marked.clear();
   }
 
   /// After "Change my answers", stops the courses an earlier Start wrote and
@@ -1158,9 +1191,15 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
       state.learnLanguage(language, scripts: draft.scripts[code]?.toSet());
       final ticked = _tickedKeys(language);
       if (ticked.isNotEmpty) {
+        final standing = state.standingOf(language);
+        // What the tick alone makes known.
+        draft.marked[code] = <String>[
+          for (final key in ticked)
+            if (standing.level(key) != SkillLevel.well) key.id,
+        ];
         state.applyStanding(
           language,
-          state.standingOf(language).knowing(ticked, untaught: const {}),
+          standing.knowing(ticked, untaught: const {}),
         );
       }
     }

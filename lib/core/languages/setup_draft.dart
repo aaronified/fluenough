@@ -83,6 +83,10 @@ class SetupDraft {
   /// The scripts of a language to learn ticked as read and written already.
   final Map<String, List<String>> readScripts = <String, List<String>>{};
 
+  /// The skills a Start marked known for a tick in [readScripts], by id, so
+  /// that the next Start can take them back.
+  final Map<String, List<String>> marked = <String, List<String>>{};
+
   /// What explains one course, where the learner chose it for that course.
   final Map<String, String> natives = <String, String>{};
 
@@ -109,6 +113,7 @@ class SetupDraft {
     'learn': learn,
     'scripts': scripts,
     'read': readScripts,
+    'marked': marked,
     'natives': natives,
     'minutes': minutes,
     'skills': <String, Object?>{
@@ -174,6 +179,9 @@ class SetupDraft {
     }
     for (final MapEntry(:key, :value) in entries('read')) {
       draft.readScripts[key] = strings(value);
+    }
+    for (final MapEntry(:key, :value) in entries('marked')) {
+      draft.marked[key] = strings(value);
     }
     for (final MapEntry(:key, :value) in entries('natives')) {
       if (value is String) draft.natives[key] = value;

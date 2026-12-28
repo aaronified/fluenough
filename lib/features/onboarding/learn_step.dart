@@ -136,7 +136,10 @@ class LearnContent extends StatelessWidget {
     LanguageView view,
   ) {
     final code = view.code;
-    if (setup.before.learn.contains(code) || view.language.isNotation) {
+    // Every course of a first run is a new one, one an earlier Start wrote
+    // too.
+    if ((setup.redo && setup.before.learn.contains(code)) ||
+        view.language.isNotation) {
       return const <Widget>[];
     }
     final l10n = AppLocalizations.of(context)!;
@@ -152,7 +155,9 @@ class LearnContent extends StatelessWidget {
         if (script != latinScript &&
             script != own &&
             !(code == 'ja' && script == 'han') &&
-            (setup.ticked(code, script) || !known(script)))
+            (setup.ticked(code, script) ||
+                setup.markedByStart(code, script) ||
+                !known(script)))
           FilterChip(
             key: ValueKey<String>('setup-read-script-$code-$script'),
             avatar: setup.ticked(code, script) ? null : const Icon(Icons.add),
