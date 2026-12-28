@@ -13,6 +13,7 @@ import '../../app/review_tests.dart';
 import '../../core/onboarding/review_rules.dart';
 import '../../core/review/review_pairs.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/widgets/snack.dart';
 import 'review_course_actions.dart';
 import 'review_test_flow.dart';
 
@@ -108,7 +109,16 @@ Future<void> askAboutReviewing(
     },
   );
   state.answerReviewAsk(yes ?? false);
-  if (yes != true || !context.mounted) return;
+  // A toast's Undo stays above the dialog, and can have taken the course back:
+  // with it gone there is nothing to test, and no code is made without one.
+  if (yes != true ||
+      !context.mounted ||
+      !reviewableCoursesOf(state).contains(course)) {
+    return;
+  }
+  // Answered without a tap, as a screen reader answers, the Undo still shows:
+  // it goes, so that the course stays for what follows.
+  hideAppSnackBar();
   final test = state.reviewTestOffer(inQuestion: course);
   if (test == null) {
     state.reviewing.turnOn();

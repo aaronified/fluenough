@@ -17,11 +17,13 @@ import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/onboarding/intros.dart';
 import 'package:fluenough/core/onboarding/pace.dart';
 import 'package:fluenough/core/review/review_pairs.dart';
+import 'package:fluenough/features/placement/find_level_preparing.dart';
 import 'package:fluenough/features/summary/summary_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 
 import 'support/fake_reminder_scheduler.dart';
 import 'support/harness.dart';
+import 'support/picker.dart';
 import 'support/review_fixture.dart';
 import 'support/v3_small_bank.dart';
 
@@ -50,13 +52,16 @@ SettingsNotifier _reviewer() =>
       ..intros = _filled();
 
 /// An app [day] days after [_start], on the small Telugu course, with an
-/// answer on each of the days [practised], counted the same way.
+/// answer on each of the days [practised], counted the same way. Without
+/// [bankReady], a test's questions are never made, so it stays on the screen
+/// that says they are being made.
 Future<AppState> _state(
   SettingsNotifier settings, {
   int day = 0,
   List<int> practised = const <int>[0],
   ReminderScheduler? scheduler,
   bool testable = true,
+  bool bankReady = true,
 }) async {
   final progress = MemoryProgress();
   for (final at in practised) {
@@ -69,7 +74,7 @@ Future<AppState> _state(
     );
   }
   final state = AppState.test(
-    bankRunner: (_, _, _, _) async => smallV3Bank(),
+    bankRunner: bankReady ? (_, _, _, _) async => smallV3Bank() : null,
     decks: MemoryDeckSource(reviewCourse(testable: testable)),
     progress: progress,
     settings: settings,
@@ -202,15 +207,21 @@ void main() {
       expect(state.settings.reviewPairs, isNull);
     });
 
-    testWidgets('Take the test ticks the course and starts it', (tester) async {
+    testWidgets('Take the test ticks the course and opens it', (tester) async {
       usePhone(tester);
-      final state = await _state(_reviewer());
-      await _open(tester, state);
+      final state = await _state(_reviewer(), bankReady: false);
+      await pumpScreen(
+        tester,
+        withLanguageList(SummaryPage(result: _lesson(state))),
+        state: state,
+      );
       await scrollListTo(tester, _card);
       final l10n = l10nOf(tester);
       await _tap(tester, find.text(l10n.reviewQuestionYes));
       await _tap(tester, find.text(l10n.reviewTestTake));
-      expect(_card, findsNothing);
+      await settleAssets(tester);
+      // The first screen of the run, while its questions are made.
+      expect(find.byType(FindLevelPreparingPage), findsOneWidget);
       expect(state.settings.reviewPairs, <String>{
         const ReviewPair('te', 'en').key,
       });
@@ -235,6 +246,27 @@ void main() {
       expect(state.reviewing.code, isNotNull);
       await _tap(tester, find.text(l10n.commonGotIt));
       expect(_card, findsNothing);
+    });
+  });
+
+  group('the day the offers were filled', () {
+    testWidgets('as an update or a restore fills them, brings no invitation', (
+      tester,
+    ) async {
+      final settings = _learner()
+        ..intros = Intros(version: kIntroVersion, filled: _start);
+      final same = await _state(settings, practised: _fourDays);
+      expect(same.summaryInvitation(same.languages.single), isNull);
+
+      final next = await _state(
+        settings,
+        day: 1,
+        practised: <int>[..._fourDays, 1],
+      );
+      expect(
+        next.summaryInvitation(next.languages.single),
+        Introduction.reminder,
+      );
     });
   });
 

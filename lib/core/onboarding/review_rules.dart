@@ -120,12 +120,6 @@ bool reviewQuestionDue({
     !guideSeen &&
     reviewable.isNotEmpty;
 
-/// Whether the question may come as a card on [today]: never on the day the
-/// offers were [filled] from history, which is the day of the update that
-/// brought the question or of a restore, nor before they were.
-bool reviewCardDayReached(DateTime? filled, DateTime today) =>
-    filled != null && calendarDaysBetween(filled, today) > 0;
-
 /// Whether a change gave the first course to review: none [before], some
 /// [after]. What the question is asked on.
 bool gaveFirstCourse(Iterable<ReviewPair> before, Iterable<ReviewPair> after) =>

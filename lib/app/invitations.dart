@@ -6,8 +6,6 @@ library;
 import '../core/models/deck.dart' show LanguageInfo;
 import '../core/onboarding/intros.dart';
 import '../core/onboarding/pace.dart';
-import '../core/onboarding/review_rules.dart';
-import '../core/progress/streak.dart' show dateOnly;
 import 'app_state.dart';
 import 'features.dart';
 import 'review_ask.dart';
@@ -18,6 +16,8 @@ extension Invitations on AppState {
   /// the reviewing question before the daily reminder.
   Introduction? summaryInvitation(LanguageInfo language) {
     final today = now();
+    // The day of an update or a restore shows nothing from the plan.
+    if (!invitationDayReached(settings.intros.filled, today)) return null;
     final practised = practiceDays(progress.log);
     if (!invitationAllowed(
       today: today,
@@ -28,9 +28,7 @@ extension Invitations on AppState {
     )) {
       return null;
     }
-    if (reviewCardDayReached(settings.intros.filled, today) &&
-        reviewAskHeldOn != dateOnly(today) &&
-        reviewAskCourses().isNotEmpty) {
+    if (!reviewAskHeld && reviewAskCourses().isNotEmpty) {
       return Introduction.reviewing;
     }
     if (reminders.supported &&

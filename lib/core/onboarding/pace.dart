@@ -60,6 +60,12 @@ bool reminderOfferDue({
     practised.length >= kReminderPracticeDay &&
     mayOffer(asked, today: today, practised: practised);
 
+/// Whether an invitation may come on [today]: never on the day the offers were
+/// [filled] from history, which is the day of the update that brought them or
+/// of a restore (section 11), nor before they were.
+bool invitationDayReached(DateTime? filled, DateTime today) =>
+    filled != null && calendarDaysBetween(filled, today) > 0;
+
 /// The days with an answer in [log], oldest first, each at midnight. A level
 /// test's credit is no answer, so a day with nothing else is none.
 List<DateTime> practiceDays(Iterable<ReviewEvent> log) =>

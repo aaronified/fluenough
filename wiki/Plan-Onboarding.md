@@ -509,7 +509,9 @@ its moments). "Day 4" is the fourth such day, so time away never piles up asks.
    words today"), and none on Today while it is shown; another course's backlog
    blocks nothing. None on the first practice day back after more than 14 days
    away. None in an app open in which the What's New sheet, the deck update
-   question or the font check opened; the next open is not affected.
+   question or the font check opened; the next open is not affected. None on
+   the day the offers were filled, which is the day of an update or a restore
+   (section 11).
 4. Never a dialog at app open, never in the middle of a lesson, never a
    notification.
 5. "Not now", or leaving the screen without answering, ends that offer. Where a
@@ -609,7 +611,9 @@ done or refused. The ids are `level:<code>`, `shorter_days:<code>`,
 `reading:<code>` (per course), `hard_cards`, `speaking`, `review_ask` (with the
 answer), `reminder`, `languages`, `widget`, `backup`, and the hints (`swipe`,
 `sound`, `language_bar`, `no_voice:<code>`), and `level_card:<code>` and
-`review_card` for the test card (section 7). They are permanent. With them go the
+`review_card` for the test card (section 7), and `review_held`, the days the
+reviewing question's card was held back after a change of the app's language
+(section 6). They are permanent. With them go the
 version of the offers it was filled for and the day it was filled (section 11).
 It is written by `toStored()` and `restore()`, so backups carry it.
 

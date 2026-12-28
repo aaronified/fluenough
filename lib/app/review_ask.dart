@@ -4,6 +4,7 @@ library;
 
 import '../core/onboarding/intros.dart';
 import '../core/onboarding/review_rules.dart';
+import '../core/progress/streak.dart' show dateOnly;
 import '../core/review/review_pairs.dart';
 import 'app_state.dart';
 import 'review_courses.dart';
@@ -30,6 +31,18 @@ extension ReviewAsk on AppState {
       return const <ReviewPair>[];
     }
     return reviewable;
+  }
+
+  /// Whether the question's card waits for a later day ([holdReviewAsk]).
+  bool get reviewAskHeld =>
+      settings.intros[IntroId.reviewHeld]?.days.contains(dateOnly(now())) ??
+      false;
+
+  /// Holds the question's card back for the rest of today, where a change of
+  /// the app's language gave the first course to review (section 6). Kept with
+  /// the offers, so that it holds after a restart too.
+  void holdReviewAsk() {
+    settings.intros = settings.intros.shownOn(IntroId.reviewHeld, now());
   }
 
   /// Keeps the answer, so that the question is never asked again, and with

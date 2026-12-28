@@ -7,17 +7,20 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/invitations.dart';
 import 'package:fluenough/app/language_offer.dart';
 import 'package:fluenough/app/review_courses.dart';
 import 'package:fluenough/app/review_tests.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/languages/language_levels.dart';
 import 'package:fluenough/core/onboarding/intros.dart';
+import 'package:fluenough/core/onboarding/pace.dart';
 import 'package:fluenough/core/review/review_pairs.dart';
 import 'package:fluenough/features/languages/language_page.dart';
 import 'package:fluenough/features/languages/language_sheets.dart';
 import 'package:fluenough/features/languages/language_views.dart';
 import 'package:fluenough/features/onboarding/onboarding_flow.dart';
+import 'package:fluenough/features/placement/find_level_preparing.dart';
 import 'package:fluenough/features/review/review_ask.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 
@@ -191,6 +194,21 @@ void main() {
       expect(state.reviewTestsWaitingNow(), <ReviewPair>[_teEn]);
     });
 
+    testWidgets('Take the test ticks the course and opens it', (tester) async {
+      final state = await _pumpOpener(tester);
+      await _addTelugu(tester);
+      final l10n = l10nOf(tester);
+      await tester.tap(find.text(l10n.reviewQuestionYes));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text(l10n.reviewTestTake));
+      await tester.pumpAndSettle();
+      await settleAssets(tester);
+      // The first screen of the run, while its questions are made.
+      expect(find.byType(FindLevelPreparingPage), findsOneWidget);
+      expect(state.settings.reviewPairs, <String>{_teEn.key});
+      expect(state.reviewing.code, isNull);
+    });
+
     testWidgets('Yes turns reviewing on at once where no course has a test', (
       tester,
     ) async {
@@ -246,7 +264,14 @@ void main() {
     testWidgets('asks nothing there, and holds the card back until a later '
         'day', (tester) async {
       usePhone(tester);
-      final state = await _state(_english());
+      // An install some weeks old, whose offers were filled long ago.
+      final state = await _state(
+        _english()
+          ..intros = Intros(
+            version: kIntroVersion,
+            filled: DateTime(2026, 9, 1),
+          ),
+      );
       await pumpScreen(
         tester,
         Builder(
@@ -270,12 +295,30 @@ void main() {
       expect(reviewableCoursesOf(state), <ReviewPair>[_teEn]);
       expect(find.byType(AlertDialog), findsNothing);
       expect(_asked(state), isNull);
-      expect(state.reviewAskHeldOn, DateTime(2026, 9, 28));
+      expect(state.summaryInvitation(state.languages.single), isNull);
+
+      /// The app opened again on [day] of September, from what was stored.
+      Future<Introduction?> invitationOn(int day) async {
+        final again = AppState.test(
+          decks: MemoryDeckSource(reviewCourse(testable: true)),
+          settings: SettingsNotifier()..restore(state.settings.toStored()),
+          now: DateTime(2026, 9, day, 19),
+        );
+        addTearDown(again.dispose);
+        await again.load();
+        return again.summaryInvitation(again.languages.single);
+      }
+
+      // A restart the same day keeps the hold.
+      expect(await invitationOn(28), isNull);
+      expect(await invitationOn(29), Introduction.reviewing);
     });
   });
 
   group('a Save of setup gone through again', () {
-    testWidgets('asks when it gives the first course', (tester) async {
+    /// Goes through setup again from someone learning Spanish, adds Telugu as
+    /// known, and saves.
+    Future<AppState> saveTelugu(WidgetTester tester) async {
       _useTallPhone(tester);
       final settings = SettingsNotifier(
         appLocale: const Locale('en'),
@@ -333,7 +376,11 @@ void main() {
       await tapKey('setup-next');
       expect(find.byType(AlertDialog), findsNothing);
       await tapKey('setup-next');
+      return state;
+    }
 
+    testWidgets('asks when it gives the first course', (tester) async {
+      await saveTelugu(tester);
       expect(find.byType(OnboardingFlow), findsNothing);
       final l10n = l10nOf(tester);
       expect(find.text(l10n.reviewAskTitle), findsOneWidget);
@@ -341,6 +388,24 @@ void main() {
         find.text(l10n.reviewAskBody('Telugu', 'English')),
         findsOneWidget,
       );
+    });
+
+    testWidgets('makes no code where the toast\'s Undo took the course back '
+        'under the question', (tester) async {
+      final state = await saveTelugu(tester);
+      final l10n = l10nOf(tester);
+      await tester.tap(find.text(l10n.commonUndo));
+      await tester.pumpAndSettle();
+      expect(reviewableCoursesOf(state), isEmpty);
+      await tester.tap(find.text(l10n.reviewQuestionYes));
+      await tester.pumpAndSettle();
+
+      expect(find.byType(AlertDialog), findsNothing);
+      expect(state.reviewing.on, isFalse);
+      expect(state.reviewing.code, isNull);
+      // The answer is kept: they want to review, once there is a course.
+      expect(_asked(state)?.outcome, IntroOutcome.done);
+      expect(state.settings.reviewWish, isTrue);
     });
   });
 

@@ -345,11 +345,11 @@ void main() {
       expect(due(4, moved: true), isFalse);
     });
 
-    test('the question\'s card waits for a day after the offers were filled, '
-        'as an update or a restore fills them', () {
-      expect(reviewCardDayReached(null, _day(3)), isFalse);
-      expect(reviewCardDayReached(_day(3), _day(3)), isFalse);
-      expect(reviewCardDayReached(_day(3), _day(4)), isTrue);
+    test('an invitation waits for a day after the offers were filled, as an '
+        'update or a restore fills them', () {
+      expect(invitationDayReached(null, _day(3)), isFalse);
+      expect(invitationDayReached(_day(3), _day(3)), isFalse);
+      expect(invitationDayReached(_day(3), _day(4)), isTrue);
     });
   });
 
