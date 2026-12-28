@@ -8,9 +8,34 @@ import 'dart:convert';
 import '../progress/streak.dart' show dateOnly;
 
 /// The version of the offers this app brings. An install filled for an
-/// earlier one is filled from its history again at launch, so a change that
-/// brings a new offer raises this.
+/// earlier one is filled from its history again at launch, for the offers
+/// brought since, so a change that brings a new offer raises this and lists
+/// it in [kIntroSince].
 const int kIntroVersion = 1;
+
+/// The version of the offers that first brought each offer, by its id without
+/// what follows a colon.
+const Map<String, int> kIntroSince = <String, int>{
+  IntroId.hardCards: 1,
+  IntroId.speaking: 1,
+  IntroId.reviewAsk: 1,
+  IntroId.reviewCard: 1,
+  IntroId.reminder: 1,
+  IntroId.languages: 1,
+  IntroId.widget: 1,
+  IntroId.backup: 1,
+  IntroId.swipe: 1,
+  IntroId.sound: 1,
+  IntroId.languageBar: 1,
+  'level': 1,
+  'level_card': 1,
+  'shorter_days': 1,
+  'reading': 1,
+  'no_voice': 1,
+};
+
+/// The version of the offers that first brought [id].
+int introSince(String id) => kIntroSince[id.split(':').first] ?? kIntroVersion;
 
 /// The ids of the offers. They are stored, so they never change.
 abstract final class IntroId {
@@ -85,10 +110,19 @@ class Intros {
   }
 
   /// This filled from history on [day]: each of [done] where nothing was
-  /// decided, for the offers of [kIntroVersion].
-  Intros filledWith(Iterable<String> done, DateTime day) {
+  /// decided. History is read once for an offer, when a version first brings
+  /// it (section 11), so only those [since] the [version] last filled for are
+  /// marked, or every one [again], as after a restore. An offer shown and not
+  /// yet decided is left to come back.
+  Intros filledWith(
+    Iterable<String> done,
+    DateTime day, {
+    bool again = false,
+    int Function(String id) since = introSince,
+  }) {
     final next = <String, Intro>{...entries};
     for (final id in done) {
+      if (!again && since(id) <= version) continue;
       final old = next[id];
       if (old?.outcome != null) continue;
       next[id] = Intro(

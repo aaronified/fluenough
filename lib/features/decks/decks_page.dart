@@ -928,7 +928,9 @@ class _DecksPageState extends State<DecksPage> {
                                   s.token == null ? '${s.text} ' : s.text,
                                 ),
                               ),
-                          ] else ...<Widget>[
+                          ] else if (!searching) ...<Widget>[
+                            // Not over the results of a culture search, which
+                            // has no [outcome] either.
                             IgnorePointer(
                               ignoring: scrim,
                               child: Opacity(

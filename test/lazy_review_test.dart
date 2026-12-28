@@ -2,23 +2,29 @@
 // time (ADR-0062, Plan-Lazy-Language-Loading, P-C3): the courses a reviewer
 // reviews are listed from the language directory, the unit of a course is read
 // when a page of it opens, a word's partner is looked for in its own language,
-// the daily questions follow the units that are read, and placement of a
-// language not read yet reads it first.
+// the daily questions follow the units that are read, the question about one
+// course reads that course's unit itself, and placement of a language not
+// read yet reads it first.
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/catalog_set.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/deck_downloads.dart';
 import 'package:fluenough/app/deck_files.dart';
+import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/language_unit_job.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/summary_store.dart';
+import 'package:fluenough/core/review/review_pairs.dart';
 import 'package:fluenough/features/placement/placement_page.dart';
 import 'package:fluenough/features/review/daily_questions.dart';
+import 'package:fluenough/features/review/daily_questions_page.dart';
 import 'package:fluenough/features/review/review_page.dart';
 import 'package:fluenough/features/review/review_waiting.dart';
 import 'package:fluenough/features/review/review_words.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'support/deck_remote.dart';
 import 'support/harness.dart';
 import 'support/review_fixture.dart';
 
@@ -229,6 +235,52 @@ void main() {
     expect(lazy.reviewDeckById('fr-en-words'), isNull, reason: 'not loaded');
     await lazy.ensureLoaded('fr');
     expect(lazy.reviewDeckById('fr-en-words'), isNotNull);
+  });
+
+  testWidgets('the question about one course waits for its unit, which it '
+      'reads itself', (tester) async {
+    usePhone(tester);
+    final phone = _Phone();
+    final state = (await tester.runAsync(() async {
+      await _warm(phone);
+      // No course is ticked, so nothing but the page reads Telugu.
+      final state = AppState.test(
+        catalog: phone.catalog(),
+        settings: _settings()..reviewLanguages = const <String>{},
+        deckDownloads: DeckDownloads(
+          fetcher: FakeDeckRemote(const <String, String>{}),
+          files: MemoryDownloadedDecks(),
+          clock: () => DateTime(2026, 9, 28, 19),
+        ),
+      );
+      addTearDown(state.dispose);
+      await state.load();
+      await _settle();
+      state.reviewing.turnOn();
+      return state;
+    }))!;
+    expect(state.languageLoad('te').isLoaded, isFalse);
+    await pumpScreen(
+      tester,
+      const DailyQuestionsPage(course: ReviewPair('te', 'en')),
+      state: state,
+      settle: false,
+    );
+    expect(find.byType(CircularProgressIndicator), findsOneWidget);
+    final question = find.text(
+      l10nOf(tester).reviewQuestionYes,
+      skipOffstage: false,
+    );
+    await _loaded(tester, state, 'te');
+    // What follows the read may still wait for real time.
+    for (var i = 0; i < 50 && question.evaluate().isEmpty; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
+      await tester.pump();
+    }
+    expect(state.languageLoad('te').isLoaded, isTrue);
+    expect(question, findsOneWidget);
   });
 
   testWidgets('placement of a language not read yet reads it first', (

@@ -4,7 +4,6 @@
 // and "How reviewing works" at the first review of cards.
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:fluenough/app/app_state.dart';
@@ -12,8 +11,10 @@ import 'package:fluenough/app/deck_downloads.dart';
 import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/data/spoken_languages.dart';
+import 'package:fluenough/core/decks/deck_fetch.dart';
 import 'package:fluenough/core/review/review_pairs.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
+import 'package:fluenough/features/languages/verification_mark.dart';
 import 'package:fluenough/features/review/daily_questions_page.dart';
 import 'package:fluenough/features/review/how_reviewing_works.dart';
 import 'package:fluenough/features/review/review_decks.dart';
@@ -23,6 +24,7 @@ import 'package:fluenough/l10n/app_localizations.dart';
 
 import 'support/deck_remote.dart';
 import 'support/harness.dart';
+import 'support/picker.dart';
 import 'support/review_fixture.dart';
 
 const ReviewPair _teEn = ReviewPair('te', 'en');
@@ -79,11 +81,29 @@ Future<void> _tapShown(WidgetTester tester, Finder finder) async {
   await tester.pumpAndSettle();
 }
 
-void main() {
-  // The page reads the list of languages, which a widget test's clock does
-  // not finish reading: read once, it is at hand.
-  setUpAll(() => rootBundle.loadString(spokenLanguagesAsset));
+/// The Review decks page with the list of languages at hand, which its read
+/// of the asset is not in a widget test.
+Widget _page() => withLanguageList(const ReviewingPage());
 
+/// The line of a course card that says how far its language is checked, drawn
+/// once the page has read the list of languages.
+Finder _verificationLine(AppLocalizations l10n) {
+  final lines = <String>{
+    for (final state in NativeVerification.values)
+      verificationDetail(l10n, state),
+  };
+  return find.byWidgetPredicate(
+    (widget) => widget is Text && lines.contains(widget.data),
+  );
+}
+
+/// The button of the page where there is no course.
+Finder _emptyButton() => find.descendant(
+  of: find.byType(NoReviewCourses),
+  matching: find.byType(FilledButton),
+);
+
+void main() {
   group('the row at the top of Decks', () {
     testWidgets('is there for someone who can review, and opens the Review '
         'decks page with their course', (tester) async {
@@ -123,6 +143,22 @@ void main() {
       expect(find.byKey(ReviewDecksRow.rowKey), findsOneWidget);
     });
 
+    testWidgets('is not drawn over the results of a culture search', (
+      tester,
+    ) async {
+      usePhone(tester);
+      await pumpScreen(
+        tester,
+        const DecksPage(),
+        state: await _state(_person()),
+      );
+      expect(find.byKey(ReviewDecksRow.rowKey), findsOneWidget);
+      await tester.enterText(find.byType(TextField), 'year:1990 ');
+      await tester.pumpAndSettle();
+      expect(find.byType(InputChip), findsOneWidget);
+      expect(find.byKey(ReviewDecksRow.rowKey), findsNothing);
+    });
+
     testWidgets('is there for someone who learns nothing', (tester) async {
       usePhone(tester);
       await pumpScreen(
@@ -139,11 +175,7 @@ void main() {
       tester,
     ) async {
       usePhone(tester);
-      await pumpScreen(
-        tester,
-        const ReviewingPage(),
-        state: await _state(_englishOnly()),
-      );
+      await pumpScreen(tester, _page(), state: await _state(_englishOnly()));
       final l10n = l10nOf(tester);
       expect(find.text(l10n.reviewNoCourses), findsOneWidget);
       // No switch to turn on for nothing.
@@ -158,7 +190,7 @@ void main() {
       usePhone(tester);
       await pumpScreen(
         tester,
-        const ReviewingPage(),
+        _page(),
         state: await _state(_person(scripts: const <String, bool>{'en': true})),
       );
       final l10n = l10nOf(tester);
@@ -173,7 +205,7 @@ void main() {
       usePhone(tester);
       final state = await pumpScreen(
         tester,
-        const ReviewingPage(),
+        _page(),
         state: await _state(_person()),
       );
       final l10n = l10nOf(tester);
@@ -206,7 +238,7 @@ void main() {
       final remote = FakeDeckRemote(reviewCourse());
       final state = await pumpScreen(
         tester,
-        const ReviewingPage(),
+        _page(),
         state: await _awayCourse(remote),
       );
       final l10n = l10nOf(tester);
@@ -234,6 +266,30 @@ void main() {
       expect(state.settings.learningLanguages, isEmpty, reason: 'not learned');
       expect(state.settings.reviewPairs, <String>{_teEn.key});
     });
+
+    testWidgets('says why the decks did not come, and gets them on Retry', (
+      tester,
+    ) async {
+      usePhone(tester);
+      final remote = FakeDeckRemote(reviewCourse());
+      await pumpScreen(tester, _page(), state: await _awayCourse(remote));
+      final l10n = l10nOf(tester);
+      final question = find.text(l10n.reviewQuestionYes, skipOffstage: false);
+      remote.failAll = FetchFailure.offline;
+      await _tapShown(tester, find.byKey(ReviewCourseCard.oneKey(_teEn)));
+      await _tapShown(tester, find.text(l10n.reviewTurnOn));
+      expect(find.byType(DailyQuestionsPage), findsOneWidget);
+      expect(find.text(l10n.downloadsOffline), findsOneWidget);
+      expect(question, findsNothing);
+
+      remote.failAll = null;
+      await _tapShown(
+        tester,
+        find.widgetWithText(FilledButton, l10n.commonRetry),
+      );
+      expect(find.text(l10n.downloadsOffline), findsNothing);
+      expect(question, findsOneWidget);
+    });
   });
 
   group('"How reviewing works"', () {
@@ -241,7 +297,7 @@ void main() {
       usePhone(tester);
       final state = await pumpScreen(
         tester,
-        const ReviewingPage(),
+        _page(),
         state: await _state(_person()),
       );
       final l10n = l10nOf(tester);
@@ -275,7 +331,7 @@ void main() {
   group('at 1.4x text, in every app language', () {
     for (final mode in const <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {
       testWidgets('the Decks row, the course card, the turn-on dialog and the '
-          'empty page fit, ${mode.name}', (tester) async {
+          'empty pages fit, ${mode.name}', (tester) async {
         usePhone(tester, textScale: 1.4);
         addTearDown(tester.platformDispatcher.clearLocalesTestValue);
         for (final locale in AppLocalizations.supportedLocales) {
@@ -291,10 +347,11 @@ void main() {
 
           await pumpScreen(
             tester,
-            const ReviewingPage(),
+            _page(),
             state: await _awayCourse(FakeDeckRemote(reviewCourse())),
             themeMode: mode,
           );
+          expect(_verificationLine(l10nOf(tester)), findsOneWidget);
           expect(tester.takeException(), isNull, reason: 'card, $locale');
           await _tapShown(tester, find.byKey(ReviewCourseCard.oneKey(_teEn)));
           expect(find.byType(AlertDialog), findsOneWidget);
@@ -302,11 +359,23 @@ void main() {
 
           await pumpScreen(
             tester,
-            const ReviewingPage(),
+            _page(),
             state: await _state(_englishOnly()),
             themeMode: mode,
           );
+          expect(tester.widget<FilledButton>(_emptyButton()).enabled, isTrue);
           expect(tester.takeException(), isNull, reason: 'empty, $locale');
+
+          await pumpScreen(
+            tester,
+            _page(),
+            state: await _state(
+              _person(scripts: const <String, bool>{'en': true}),
+            ),
+            themeMode: mode,
+          );
+          expect(_emptyButton(), findsOneWidget);
+          expect(tester.takeException(), isNull, reason: 'script, $locale');
         }
       });
     }

@@ -332,6 +332,31 @@ void main() {
       expect(Intros.tryParse('not json'), isNull);
     });
 
+    test('a later version fills only the offers it brought, and leaves one '
+        'shown and undecided to come back', () {
+      // Filled for the first version, then a level card shown once.
+      final kept = const Intros()
+          .filledWith(const <String>[], _day(0))
+          .shownOn(IntroId.levelCard('te'), _day(1));
+      int since(String id) => id == 'brought_later' ? kIntroVersion + 1 : 1;
+      final filled = kept.filledWith(
+        <String>['brought_later', IntroId.levelCard('te'), IntroId.swipe],
+        _day(5),
+        since: since,
+      );
+      expect(filled['brought_later']!.outcome, IntroOutcome.done);
+      expect(filled[IntroId.levelCard('te')]!.outcome, isNull);
+      expect(filled[IntroId.levelCard('te')]!.days, <DateTime>[_day(1)]);
+      expect(filled[IntroId.swipe], isNull);
+      // A restore reads history for every offer again.
+      final restored = kept.filledWith(
+        <String>[IntroId.levelCard('te')],
+        _day(5),
+        again: true,
+      );
+      expect(restored[IntroId.levelCard('te')]!.outcome, IntroOutcome.done);
+    });
+
     test('filling never undoes a refusal', () {
       final intros = const Intros()
           .ended(IntroId.reminder, IntroOutcome.refused)

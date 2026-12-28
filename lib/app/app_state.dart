@@ -725,14 +725,18 @@ class AppState extends ChangeNotifier {
 
   /// Fills `intros` from what this install already did
   /// (wiki/Plan-Onboarding.md, section 11): once for each version of the
-  /// offers, and again [afterRestore]. A fresh install has nothing to fill,
-  /// and is only stamped with the version.
+  /// offers, for those it brought, and for every offer [afterRestore]. A
+  /// fresh install has nothing to fill, and is only stamped with the version.
   Future<void> _fillIntros({bool afterRestore = false}) async {
     try {
       if (!afterRestore && settings.intros.version >= kIntroVersion) return;
       final fresh = !settings.learningChosen && progress.log.isEmpty;
       final done = fresh ? const <String>[] : (await _introEvidence()).done;
-      settings.intros = settings.intros.filledWith(done, _clock());
+      settings.intros = settings.intros.filledWith(
+        done,
+        _clock(),
+        again: afterRestore,
+      );
     } on Object catch (e) {
       log.warning('Offers not filled: ${e.runtimeType}');
     }
