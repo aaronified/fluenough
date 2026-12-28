@@ -475,6 +475,7 @@ class Reviewing {
             made: made,
             reviewerKey: keyProof,
             passedFacets: flagged[deck.language] ?? const <String>[],
+            test: settings.reviewTests[deck.language],
             order: <String>[
               for (final card
                   in _deckById(deck.deckId)?.cards ?? const <Card>[])
@@ -492,6 +493,7 @@ class Reviewing {
             code: code,
             appVersion: AppInfo.version,
             made: made,
+            test: settings.reviewTests[language],
           ),
         ),
     ];

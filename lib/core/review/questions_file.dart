@@ -11,6 +11,7 @@ library;
 
 import 'dart:convert';
 
+import '../onboarding/intros.dart';
 import 'question_log.dart';
 import 'rater_code.dart';
 
@@ -31,19 +32,22 @@ abstract final class QuestionsFile {
       <String>{for (final a in answers) a.language}.toList();
 
   /// [language]'s part of [answers] as the file's text, made at [made] by
-  /// [code] with app [appVersion].
+  /// [code] with app [appVersion]. `review_test` is the review test taken of
+  /// [language], as in a review file.
   static String encode(
     Iterable<LoggedAnswer> answers, {
     required String language,
     required RaterCode code,
     required String appVersion,
     required DateTime made,
+    ReviewTestRecord? test,
   }) {
     return const JsonEncoder.withIndent('  ').convert(<String, Object?>{
       'format': format,
       'version': version,
       'rater_code': '$code',
       'language': language,
+      'review_test': test == null ? null : reviewTestToJson(test),
       'app_version': appVersion,
       'made': made.toUtc().toIso8601String(),
       'answers': <Object?>[

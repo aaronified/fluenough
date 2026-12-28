@@ -16,6 +16,7 @@ import '../../app/course_explaining.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/language_skills.dart';
 import '../../app/placement_recheck.dart';
+import '../../app/review_tests.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/decks/language_resources.dart';
 import '../../core/languages/language_levels.dart';
@@ -27,12 +28,15 @@ import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
+import '../decks/path_parts.dart' show joinParts;
 import '../downloads/download_text.dart';
 import '../placement/find_level_entry.dart';
 import '../placement/find_level_flow.dart';
 import '../placement/find_level_labels.dart';
 import '../placement/path_places.dart';
 import '../placement/skill_labels_line.dart';
+import '../review/review_test_flow.dart';
+import '../review/review_waiting.dart' show courseDownloadSize, courseOnPhone;
 import 'explaining_sheets.dart';
 import 'language_names.dart';
 import 'language_skills_sheet.dart';
@@ -514,11 +518,49 @@ class _LanguagePageState extends State<LanguagePage>
               const SizedBox(height: 16),
               GroupedList(children: rows),
             ],
+            if (!learning) ..._reviewTest(l10n, name),
             ..._resources(l10n, name, learning),
           ],
         ),
       ),
     );
+  }
+
+  /// On a known language's page, where the person can review a course of it
+  /// that has a test: the row that takes it, with when it was taken, or what
+  /// will download (wiki/Plan-Onboarding.md, section 7). It stays after the
+  /// code.
+  List<Widget> _reviewTest(AppLocalizations l10n, String name) {
+    final course = state.reviewTestOf(code);
+    if (course == null) return const <Widget>[];
+    final taken = state.settings.reviewTests[code];
+    return <Widget>[
+      const SizedBox(height: 16),
+      GroupedList(
+        children: <Widget>[
+          GroupedTile(
+            key: const ValueKey<String>('languages-review-test'),
+            leading: const Icon(Icons.rate_review_outlined),
+            title: l10n.reviewTestRow(name),
+            subtitle: taken != null
+                ? l10n.reviewTestTakenOn(
+                    MaterialLocalizations.of(context)
+                        .formatMediumDate(taken.day),
+                  )
+                : joinParts(l10n, <String>[
+                    l10n.reviewTestNotTaken,
+                    if (!courseOnPhone(state, course))
+                      l10n.setupSize(
+                        formatSize(l10n, courseDownloadSize(state, course)),
+                      ),
+                  ]),
+            subtitleMaxLines: 2,
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => takeReviewTest(context, state, course),
+          ),
+        ],
+      ),
+    ];
   }
 
   /// Where else to learn the language (#832), under the details: a line and a

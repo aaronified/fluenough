@@ -48,6 +48,7 @@ class _FontCheckPromptState extends State<FontCheckPrompt> {
       _showing = false;
       return;
     }
+    AppScope.read(context).promptedThisOpen.value = true;
     await showFontCheckSheet(context, script);
     _showing = false;
     if (mounted) _changed();

@@ -1217,6 +1217,11 @@ class AppState extends ChangeNotifier {
   /// True while the tab pages slide; see `TabPager.moving`.
   final ValueNotifier<bool> shellTabMoving = ValueNotifier<bool>(false);
 
+  /// True once What's New, the deck update question or the font check has
+  /// opened in this run of the app: Today then holds back what it would offer
+  /// (wiki/Plan-Onboarding.md, section 8). Not kept.
+  final ValueNotifier<bool> promptedThisOpen = ValueNotifier<bool>(false);
+
   // ---------------------------------------------------------------------------
   // Decks
 
@@ -6515,6 +6520,7 @@ class AppState extends ChangeNotifier {
       ..removeListener(_logTab)
       ..dispose();
     decksCultureRequest.dispose();
+    promptedThisOpen.dispose();
     updates.dispose();
     wallpaper.dispose();
     _fontCheck?.dispose();

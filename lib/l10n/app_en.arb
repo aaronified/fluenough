@@ -21435,5 +21435,19 @@
         "example": "Telugu"
       }
     }
+  },
+  "reviewTestPath": "{settings} › {page}",
+  "@reviewTestPath": {
+    "description": "Where a test is found, on the card Today shows after it is put off: the Settings tab's name, then the page in it.",
+    "placeholders": {
+      "settings": {
+        "type": "String",
+        "example": "Settings"
+      },
+      "page": {
+        "type": "String",
+        "example": "Review decks"
+      }
+    }
   }
 }

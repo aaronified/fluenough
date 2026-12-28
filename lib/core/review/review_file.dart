@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../onboarding/intros.dart';
 import 'deck_review.dart';
 import 'rater_code.dart';
 
@@ -38,6 +39,12 @@ abstract final class ReviewFile {
   /// file also carries `passed_facets`: the facet names the reviewer passed
   /// the check for, nothing else (no score, no count), for triage in the first
   /// mail of a course. Additive in the same way.
+  ///
+  /// `review_test` is the review test taken of the deck's language
+  /// (wiki/Plan-Onboarding.md, section 7): the day, the language its
+  /// questions were explained in and its result, or null where none was
+  /// taken. A note for whoever reads the reviews; the mail bot does not read
+  /// it, so no public issue shows it.
   static String encode(
     DeckReview deck, {
     required RaterCode code,
@@ -46,6 +53,7 @@ abstract final class ReviewFile {
     String? reviewerKey,
     List<String> passedFacets = const <String>[],
     List<String> order = const <String>[],
+    ReviewTestRecord? test,
   }) {
     final unsent = deck.unsentCards;
     final ids = <String>[
@@ -62,6 +70,7 @@ abstract final class ReviewFile {
         'reviewer_key': reviewerKey,
       if (passedFacets.isNotEmpty) 'passed_facets': passedFacets,
       'language': deck.language,
+      'review_test': test == null ? null : reviewTestToJson(test),
       'deck': deck.deckId,
       'app_version': appVersion,
       'made': made.toUtc().toIso8601String(),
