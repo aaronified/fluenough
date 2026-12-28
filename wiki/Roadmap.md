@@ -369,7 +369,7 @@ A plan with no tracking issue is flagged.
 - [Learn flow: what "learned" means, and the new rule](https://github.com/aaronified/fluenough/wiki/Plan-Learned-Rule), **no tracking issue**
 - [a listening tier in context](https://github.com/aaronified/fluenough/wiki/Plan-Listening-In-Context) (Written 2026-10-05), tracks #230
 - [offensive words, their level, and warnings on words like them](https://github.com/aaronified/fluenough/wiki/Plan-Offensive-Words) (Written 2026-10-09), tracks #96, #97
-- [onboarding](https://github.com/aaronified/fluenough/wiki/Plan-Onboarding), **no tracking issue**
+- [onboarding](https://github.com/aaronified/fluenough/wiki/Plan-Onboarding) (Written 2026-12-27; rewritten), **no tracking issue**
 - [placement, script first, then a three-skill check](https://github.com/aaronified/fluenough/wiki/Plan-Placement-V2), **no tracking issue**
 - [placement V3, find my level](https://github.com/aaronified/fluenough/wiki/Plan-Placement-V3), **no tracking issue**
 - [build entire languages as private decks (Your decks)](https://github.com/aaronified/fluenough/wiki/Plan-Private-Languages), **no tracking issue**
