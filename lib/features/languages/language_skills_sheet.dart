@@ -28,7 +28,8 @@ import '../downloads/download_text.dart';
 import '../placement/course_line.dart';
 import '../placement/language_row.dart';
 import '../placement/placed_review_choice.dart';
-import '../review/review_course_actions.dart' show reviewForCheckLine;
+import '../review/review_course_actions.dart'
+    show ReviewBanner, reviewForCheckLine;
 import '../review/review_test_flow.dart';
 import 'delete_language_data_dialog.dart';
 import 'language_views.dart';
@@ -710,7 +711,6 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     final course = _state.reviewTestOf(_code);
     if (course == null) return null;
     final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
     final forCheck = reviewForCheckLine(l10n, _state, course);
     return Padding(
       padding: const EdgeInsetsDirectional.only(top: 12),
@@ -718,8 +718,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         spacing: 8,
         children: <Widget>[
-          if (forCheck != null)
-            Text(forCheck, style: theme.textTheme.bodyMedium),
+          if (forCheck != null) ReviewBanner(forCheck),
           FilledButton(
             key: const ValueKey<String>('languages-review-take'),
             onPressed: () => takeReviewTest(context, _state, course),

@@ -3,7 +3,6 @@
 // and is offered wherever reviewing is found while there is no code.
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:fluenough/app/app_state.dart';
@@ -12,7 +11,6 @@ import 'package:fluenough/app/language_offer.dart';
 import 'package:fluenough/app/memory_progress.dart';
 import 'package:fluenough/app/review_tests.dart';
 import 'package:fluenough/app/settings.dart';
-import 'package:fluenough/core/data/spoken_languages.dart';
 import 'package:fluenough/core/onboarding/review_test.dart';
 import 'package:fluenough/core/placement/assurance_model.dart';
 import 'package:fluenough/core/placement/placement_questions.dart'
@@ -40,25 +38,26 @@ import 'support/v3_small_bank.dart';
 
 const ReviewPair _teEn = ReviewPair('te', 'en');
 
-/// The settings a level test writes, or that say what is being learned.
-const List<String> _lessonKeys = <String>[
-  'learning_languages',
-  'language_skills',
-  'language_levels',
-  'placed_decks',
-  'placed_review',
-  'placed_at',
-  'placed_by',
-  'placement_kept',
-  'verified_skills',
-  'skill_labels',
-  'skill_ranges',
-  'placement_profile',
-  'placement_outcomes',
-  'placement_correction',
-  'placement_runs',
-  'placement_offers',
-];
+/// The settings the review test may write: the wish, the course ticked, what
+/// was taken, and the reviewer code with reviewing on. Its paused run has a
+/// setting of its own, gone again once the test is finished.
+const Set<String> _reviewKeys = <String>{
+  'review_wish',
+  'review_pairs',
+  'review_tests',
+  'review_decks',
+  'rater_code',
+};
+
+/// The settings that differ from [before], the review test's own left out:
+/// none, where nothing is learned, placed or verified.
+Set<String> _changedSince(Map<String, String> before, AppState state) {
+  final after = state.settings.toStored();
+  return <String>{
+    for (final key in <String>{...before.keys, ...after.keys})
+      if (before[key] != after[key]) key,
+  }.difference(_reviewKeys);
+}
 
 /// Someone who speaks English and Telugu, learns Telugu and can review it.
 SettingsNotifier _reviewer() => SettingsNotifier(
@@ -112,24 +111,27 @@ Future<void> _tapShown(WidgetTester tester, Finder finder) async {
   await tester.pumpAndSettle();
 }
 
-/// Spanish's page, then its test row, then "Expert": the first question.
-Future<AppState> _startSpanishTest(WidgetTester tester) async {
+/// Spanish's page, then its test row, which opens "How well do you know
+/// Spanish?". [before] is told the settings as they were before the tap.
+Future<AppState> _startSpanishTest(
+  WidgetTester tester, {
+  void Function(AppState state)? before,
+}) async {
   final state = await _spanishKnower();
   await pumpScreen(
     tester,
-    LanguagePage(view: _spanish(state), all: pickerSpokenList),
+    withLanguageList(
+      LanguagePage(view: _spanish(state), all: pickerSpokenList),
+    ),
     state: state,
   );
   await scrollListTo(tester, _testRow);
+  before?.call(state);
   await _tapShown(tester, _testRow);
   return state;
 }
 
 void main() {
-  // The test reads the list of languages, which a widget test's clock does
-  // not finish reading: read once, it is at hand.
-  setUpAll(() => rootBundle.loadString(spokenLanguagesAsset));
-
   group('the rules of the review test', () {
     test('there is no "Beginner" to answer', () {
       expect(reviewDeclarationOptions(1), <PlacementDeclaration>[
@@ -223,9 +225,9 @@ void main() {
 
     test('is made when the test is finished, and only that is kept', () async {
       final state = await _onCourse(_reviewer());
+      final before = state.settings.toStored();
       state.settings.reviewWish = true;
       await pumpEventQueue();
-      final before = state.settings.toStored();
 
       state.recordReviewTest(_teEn, 'read fluent 50%, 20 questions');
 
@@ -236,10 +238,7 @@ void main() {
         native: 'en',
         result: 'read fluent 50%, 20 questions',
       ));
-      final after = state.settings.toStored();
-      for (final key in _lessonKeys) {
-        expect(after[key], before[key], reason: key);
-      }
+      expect(_changedSince(before, state), isEmpty);
       expect(state.progress.log, isEmpty);
     });
   });
@@ -248,10 +247,16 @@ void main() {
     testWidgets('writes no learning data: it keeps that it was taken, and '
         'ends on the code', (tester) async {
       usePhone(tester);
-      final state = await _startSpanishTest(tester);
+      late Map<String, String> before;
+      late String log;
+      final state = await _startSpanishTest(
+        tester,
+        before: (state) {
+          before = state.settings.toStored();
+          log = (state.progress as MemoryProgress).exportJsonl();
+        },
+      );
       final l10n = l10nOf(tester);
-      final before = state.settings.toStored();
-      final log = (state.progress as MemoryProgress).exportJsonl();
 
       await tester.tap(find.byKey(const ValueKey<String>('find-level-expert')));
       await tester.pumpAndSettle();
@@ -270,10 +275,7 @@ void main() {
       expect(taken.native, 'en');
       expect(taken.result, endsWith('questions'));
 
-      final after = state.settings.toStored();
-      for (final key in _lessonKeys) {
-        expect(after[key], before[key], reason: key);
-      }
+      expect(_changedSince(before, state), isEmpty);
       expect((state.progress as MemoryProgress).exportJsonl(), log);
       expect(state.progress.withdrawals, isEmpty);
       expect(state.settings.placementRunOf('es'), isNull);
@@ -352,7 +354,11 @@ void main() {
         findsOneWidget,
       );
 
-      await pumpScreen(tester, const ReviewingPage(), state: state);
+      await pumpScreen(
+        tester,
+        withLanguageList(const ReviewingPage()),
+        state: state,
+      );
       l10n = l10nOf(tester);
       await scrollListTo(tester, find.byKey(ReviewCourseCard.testKey(_teEn)));
       expect(find.byKey(ReviewCourseCard.testKey(_teEn)), findsOneWidget);

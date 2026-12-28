@@ -31,9 +31,11 @@ Future<void> takeReviewTest(
   ReviewPair course,
 ) async {
   // What follows is shown over the navigator, not from the button that asked:
-  // the button may be gone by then.
+  // the button may be gone by then. The list of languages is read through the
+  // bundle of the page that asked.
   final navigator = Navigator.of(context);
   final host = navigator.context;
+  final bundle = DefaultAssetBundle.of(context);
   state.settings.reviewWish = true;
   tickReviewCourse(state, course);
   final l10n = AppLocalizations.of(host)!;
@@ -50,10 +52,7 @@ Future<void> takeReviewTest(
     return;
   }
   if (!host.mounted) return;
-  final directory = await loadLanguageDirectory(
-    DefaultAssetBundle.of(host),
-    state,
-  );
+  final directory = await loadLanguageDirectory(bundle, state);
   if (!host.mounted) return;
   final language = directory.where((l) => l.code == code).firstOrNull;
   if (language == null) {

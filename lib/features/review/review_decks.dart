@@ -148,7 +148,7 @@ class ReviewCourseCard extends StatelessWidget {
                 child: Text(l10n.reviewTestTake, textAlign: TextAlign.center),
               )
             else if (noTest)
-              Text(l10n.reviewTestNone(name))
+              ReviewBanner(l10n.reviewTestNone(name))
             else ...<Widget>[
               FilledButton(
                 key: oneKey(pair),

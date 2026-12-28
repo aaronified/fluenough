@@ -83,7 +83,7 @@ void tickReviewCourse(AppState state, ReviewPair pair, {bool on = true}) {
 
 /// Asks once before reviewing is turned on. With a [test] to take first it
 /// offers that, and says there is no reviewer code until then; with a code or
-/// a key it says only what reviewing is. [forCheck] says, above, what will
+/// a key it says only what reviewing is. [forCheck] says, below, what will
 /// download for it.
 Future<bool> confirmTurnOnReviewing(
   BuildContext context,
@@ -105,7 +105,6 @@ Future<bool> confirmTurnOnReviewing(
             crossAxisAlignment: CrossAxisAlignment.start,
             spacing: 12,
             children: <Widget>[
-              if (forCheck != null) _Banner(forCheck),
               Text(switch ((test, hasCode)) {
                 (_?, _) => l10n.reviewTurnOnTestBody,
                 (null, true) => l10n.reviewTurnOnCodeBody,
@@ -113,6 +112,7 @@ Future<bool> confirmTurnOnReviewing(
               }, style: muted),
               if (test == null) Text(l10n.reviewTurnOnMany, style: muted),
               Text(l10n.reviewTurnOnPublic, style: muted),
+              if (forCheck != null) ReviewBanner(forCheck),
             ],
           ),
         ),
@@ -214,9 +214,9 @@ TextStyle _mutedStyle(BuildContext context) {
   );
 }
 
-/// What a dialog says above its text, on a tinted box.
-class _Banner extends StatelessWidget {
-  const _Banner(this.text);
+/// What is said about a review download or test, on a tinted box.
+class ReviewBanner extends StatelessWidget {
+  const ReviewBanner(this.text, {super.key});
 
   final String text;
 
@@ -264,7 +264,7 @@ Future<void> offerReviewTestForUnit(
           spacing: 12,
           children: <Widget>[
             Text(l10n.reviewTestOfferBody(name)),
-            if (forCheck != null) _Banner(forCheck),
+            if (forCheck != null) ReviewBanner(forCheck),
           ],
         ),
       ),

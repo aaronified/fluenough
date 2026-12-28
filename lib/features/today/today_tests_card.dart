@@ -7,11 +7,13 @@ import 'package:flutter/semantics.dart';
 
 import '../../app/app_state.dart';
 import '../../app/review_tests.dart';
+import '../../core/models/deck.dart' show LanguageInfo;
 import '../../core/onboarding/intros.dart';
 import '../../core/onboarding/pace.dart';
 import '../../core/onboarding/review_rules.dart';
 import '../../core/review/review_pairs.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/widgets/deck_tile.dart' show DeckGlyph;
 import '../../ui/widgets/header_card.dart';
 import '../../ui/widgets/whole_words.dart';
 import '../downloads/download_text.dart';
@@ -115,7 +117,11 @@ class _TodayTestsCardState extends State<TodayTestsCard> {
     final one = waiting.length == 1 ? waiting.single : null;
     return HeaderCard(
       key: const ValueKey<String>('today-tests'),
-      badge: const CardBadge(icon: Icons.rate_review_outlined),
+      badge: CardBadge(
+        icon: one == null
+            ? Icons.assessment_outlined
+            : Icons.rate_review_outlined,
+      ),
       title: WholeWords(
         child: Text(
           one == null
@@ -173,6 +179,7 @@ class _TodayTestsCardState extends State<TodayTestsCard> {
         for (final course in _all ? waiting : waiting.take(_kRows))
           ListTile(
             key: ValueKey<String>('today-test-${course.target}'),
+            leading: _glyph(course.target),
             title: Text(reviewLanguageName(l10n, state, course.target)),
             subtitle: Text(
               courseOnPhone(state, course)
@@ -198,6 +205,26 @@ class _TodayTestsCardState extends State<TodayTestsCard> {
             ),
           ),
       ],
+    );
+  }
+
+  /// [code]'s mark, as its course's card on Review decks draws it.
+  Widget _glyph(String code) {
+    final state = widget.state;
+    final name = reviewLanguageName(AppLocalizations.of(context)!, state, code);
+    final language = LanguageInfo(
+      code: code,
+      iso639_3: code,
+      name: name,
+      script: 'latin',
+    );
+    final known = state.glyphOf(language);
+    return DeckGlyph(
+      glyph:
+          state.deckDownloads?.index?.language(code)?.icon ??
+          (known.isEmpty ? name.characters.first : known),
+      language: language,
+      size: 40,
     );
   }
 
