@@ -28,6 +28,25 @@ void showAppSnackBar(
 }) {
   final overlay = Overlay.maybeOf(context, rootOverlay: true);
   if (overlay == null) return;
+  showAppSnackBarOn(
+    overlay,
+    message,
+    actionLabel: actionLabel,
+    onAction: onAction,
+    atBottom: atBottom,
+  );
+}
+
+/// [showAppSnackBar] on [overlay], the root one, for a caller whose own
+/// screen may be gone by the time it has something to say.
+void showAppSnackBarOn(
+  OverlayState overlay,
+  String message, {
+  String? actionLabel,
+  VoidCallback? onAction,
+  bool atBottom = false,
+}) {
+  if (!overlay.mounted) return;
   hideAppSnackBar();
   late final OverlayEntry entry;
   entry = OverlayEntry(

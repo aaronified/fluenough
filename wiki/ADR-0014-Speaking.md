@@ -59,6 +59,10 @@ The maintainer decided, on 2 October 2026:
   recorded, a beep tests the sound. Try again asks for the microphone
   once more, as Android allows. Passing the step without checking changes
   nothing. The maintainer chose both packages and the Try again.
+  **Update (2026-12-28, owner):** setup no longer checks either
+  ([Plan-Onboarding](Plan-Onboarding)). The first listening card asks "Can
+  you hear this?", and speaking is offered before a lesson from the second
+  day of practice.
 - **Otherwise the microphone is asked for once speaking is switched on.**
   Speaking starts off. Switching it on, in Settings or on the Voices page,
   asks for the permission and then which languages the recogniser knows.

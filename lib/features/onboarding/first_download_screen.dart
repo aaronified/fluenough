@@ -1,5 +1,6 @@
-/// After Start: the first lessons of each course come down before the app
-/// opens (wiki/Plan-Language-Selection.md, the mockup `language-selection`).
+/// After Start: the first lessons of each course come down before the first
+/// lesson opens, and one who knows some of the course finds their level
+/// first (wiki/Plan-Onboarding.md, section 5; the mockup `onboarding`).
 library;
 
 import 'dart:async';
@@ -9,7 +10,10 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/deck_downloads.dart';
+import '../../app/language_offer.dart';
 import '../../app/setup.dart';
+import '../../core/onboarding/intros.dart';
+import '../../core/placement/declaration_options.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/deck_tile.dart';
@@ -18,6 +22,8 @@ import '../downloads/download_text.dart';
 import '../downloads/update_escape.dart';
 import '../languages/language_names.dart';
 import '../languages/language_views.dart';
+import '../placement/find_level_entry.dart';
+import '../placement/find_level_flow.dart';
 
 /// How often a download that stopped for want of internet is tried again.
 const Duration firstRetryEvery = Duration(seconds: 20);
@@ -53,6 +59,9 @@ class _FirstDownloadScreenState extends State<FirstDownloadScreen> {
   /// How many times the learner has asked to try again.
   int _retries = 0;
 
+  /// Whether Find my level is being started.
+  bool _leveling = false;
+
   List<String> get _codes => widget.setup.draft.learn;
 
   @override
@@ -87,6 +96,33 @@ class _FirstDownloadScreenState extends State<FirstDownloadScreen> {
       if (!downloads.isReady(code, spoken) && !downloads.hasJob(code)) {
         unawaited(state.downloadLanguage(code));
       }
+    }
+  }
+
+  /// "I already know some {language}": Find my level, and then the lessons.
+  Future<void> _findLevel(AppState state, String code, String name) async {
+    if (_leveling) return;
+    setState(() => _leveling = true);
+    try {
+      // The files are on the phone before the catalogue has read them, and
+      // the test would find no course.
+      await state.catalogSettled();
+      if (!mounted) return;
+      final end = await openFindLevel(
+        context,
+        state: state,
+        code: code,
+        name: name,
+      );
+      if (end == FindLevelEnd.cancelled || !mounted) return;
+      // Asked and answered: it is not offered again after the first lesson.
+      state.settings.intros = state.settings.intros.ended(
+        IntroId.level(code),
+        IntroOutcome.done,
+      );
+      widget.onStart();
+    } finally {
+      if (mounted) setState(() => _leveling = false);
     }
   }
 
@@ -158,6 +194,13 @@ class _FirstDownloadScreenState extends State<FirstDownloadScreen> {
             firstView.language,
             widget.setup.courseStanding(firstView.language).practised,
           );
+    // A course with a level written to its end can be checked.
+    final levelled =
+        phase == _Phase.ready &&
+        first != null &&
+        firstView != null &&
+        !firstView.language.isNotation &&
+        state.builtLevelOf(first) >= builtA1;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
@@ -237,10 +280,13 @@ class _FirstDownloadScreenState extends State<FirstDownloadScreen> {
                 style: AppButtonStyles.tall(context),
                 onPressed: switch (phase) {
                   _Phase.downloading => null,
-                  _Phase.ready => () {
-                    state.haptics.confirm();
-                    widget.onStart();
-                  },
+                  _Phase.ready =>
+                    _leveling
+                        ? null
+                        : () {
+                            state.haptics.confirm();
+                            widget.onStart();
+                          },
                   _ => () {
                     state.haptics.tap();
                     setState(() => _retries++);
@@ -253,6 +299,22 @@ class _FirstDownloadScreenState extends State<FirstDownloadScreen> {
                   _ => l10n.commonRetry,
                 }, textAlign: TextAlign.center),
               ),
+              if (levelled)
+                TextButton(
+                  key: const ValueKey<String>('setup-first-level'),
+                  onPressed: _leveling
+                      ? null
+                      : () {
+                          state.haptics.tap();
+                          unawaited(
+                            _findLevel(state, first, firstView.nameIn(l10n)),
+                          );
+                        },
+                  child: Text(
+                    l10n.setupKnowSome(firstView.nameIn(l10n)),
+                    textAlign: TextAlign.center,
+                  ),
+                ),
               if (phase != _Phase.ready)
                 TextButton(
                   key: const ValueKey<String>('setup-first-change'),

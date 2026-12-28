@@ -13,10 +13,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **A short test before you review.** Where a course has a test, you now get your reviewer code after taking it, and until then a card on Today and the language's page offer it.
 - **The app asks whether you want to review decks.** It asks once, when you add a language that gives you a course to review, or in a card after a lesson.
 - **The app offers a daily reminder.** From your fourth day of practice, a card after a lesson can turn on one reminder a day.
+- **Skip the letters you already read.** When you add a course, you can say you read its script, and your lessons start with words.
+- **The app asks if you want to say the words too.** From your second day of practice, it offers to turn on speaking before a lesson.
+- **Restore a backup from the first screen.** A new phone can bring back your progress before you answer any setup question.
 
 ### Changed
 
 - **Reviewing is now called Review decks.** The guide to how reviewing works now opens at your first review of cards, not when you turn reviewing on.
+- **Setting up is much shorter.** After two screens your first lesson opens, with help on the cards as you go instead of a tour and a sound check.
+- **Running setup again starts from your answers.** It opens on a summary, where you change only what you want.
 
 ## [0.19.0] - 2026-12-27
 

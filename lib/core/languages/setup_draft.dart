@@ -6,14 +6,12 @@ library;
 
 import 'dart:convert';
 
-/// The steps of setup, by id. The five numbered ones are [app], [explain],
-/// [known], [learn] and [check]; welcome, tour and sound check come after the
-/// first, and [download] after Start.
+/// The steps of setup, by id. The first run asks [app] and [learn], and
+/// [explain] only where no course is made in the app's language; [known] and
+/// [check] are for setup gone through again, and [download] comes after Start
+/// (wiki/Plan-Onboarding.md, section 5).
 abstract final class SetupSteps {
   static const String app = 'app';
-  static const String welcome = 'welcome';
-  static const String tour = 'tour';
-  static const String sound = 'sound';
   static const String explain = 'explain';
   static const String known = 'known';
   static const String learn = 'learn';
@@ -82,6 +80,13 @@ class SetupDraft {
   /// The scripts picked for a language to learn that has several.
   final Map<String, List<String>> scripts = <String, List<String>>{};
 
+  /// The scripts of a language to learn ticked as read and written already.
+  final Map<String, List<String>> readScripts = <String, List<String>>{};
+
+  /// The skills a Start marked known for a tick in [readScripts], by id, so
+  /// that the next Start can take them back.
+  final Map<String, List<String>> marked = <String, List<String>>{};
+
   /// What explains one course, where the learner chose it for that course.
   final Map<String, String> natives = <String, String>{};
 
@@ -91,7 +96,7 @@ class SetupDraft {
   /// The skills of a course, where changed on the last step.
   final Map<String, DraftSkills> skills = <String, DraftSkills>{};
 
-  /// What the sound check found, or null when it was not run.
+  /// What a sound check found, from a setup begun before it left setup.
   Map<String, Object?>? sound;
 
   String toJson() => jsonEncode(<String, Object?>{
@@ -107,6 +112,8 @@ class SetupDraft {
     'removed': removed.toList(),
     'learn': learn,
     'scripts': scripts,
+    'read': readScripts,
+    'marked': marked,
     'natives': natives,
     'minutes': minutes,
     'skills': <String, Object?>{
@@ -169,6 +176,12 @@ class SetupDraft {
     }
     for (final MapEntry(:key, :value) in entries('scripts')) {
       draft.scripts[key] = strings(value);
+    }
+    for (final MapEntry(:key, :value) in entries('read')) {
+      draft.readScripts[key] = strings(value);
+    }
+    for (final MapEntry(:key, :value) in entries('marked')) {
+      draft.marked[key] = strings(value);
     }
     for (final MapEntry(:key, :value) in entries('natives')) {
       if (value is String) draft.natives[key] = value;

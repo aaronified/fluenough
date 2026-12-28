@@ -32,6 +32,8 @@ Future<AppState> _app({
     settings: settings ?? SettingsNotifier(),
     progress: progress,
     now: _now,
+    // As on a phone: no hint counts as met before anything was answered.
+    freshHints: true,
   );
   addTearDown(state.dispose);
   await state.load();

@@ -1,14 +1,20 @@
-/// Setup's fourth question: what to learn (wiki/Plan-Language-Selection.md,
-/// the mockup `language-selection`).
+/// What to learn (wiki/Plan-Onboarding.md, section 5; the mockup
+/// `onboarding`): the finder, and under each course picked what it is
+/// explained in and the scripts the learner may read already.
 library;
+
+import 'dart:async';
 
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/setup.dart';
+import '../../core/languages/language_levels.dart';
+import '../../core/languages/language_skills.dart';
 import '../../core/languages/setup_draft.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/script_name.dart';
 import '../languages/explaining_sheets.dart';
 import '../languages/language_names.dart';
 import '../languages/language_page.dart' show askScript;
@@ -16,6 +22,7 @@ import '../languages/language_pick_list.dart';
 import '../languages/language_views.dart';
 import '../languages/read_ask_box.dart';
 import 'onboarding_step.dart';
+import 'setup_sheets.dart';
 import 'step_widgets.dart';
 
 final OnboardingStep learnStep = OnboardingStep(
@@ -23,8 +30,8 @@ final OnboardingStep learnStep = OnboardingStep(
   content: (context, at) => LearnContent(setup: at.setup, lead: at.lead),
 );
 
-/// The finder, what is picked above it, and the question about a language a
-/// course is explained in that was never asked about.
+/// The finder, what is picked above it, and, under a course picked, the
+/// question about a language it is explained in that was never asked about.
 class LearnContent extends StatelessWidget {
   const LearnContent({super.key, required this.setup, this.lead});
 
@@ -71,28 +78,103 @@ class LearnContent extends StatelessWidget {
         },
       );
     }
-    final use = setup.explaining(code, setup.made[code] ?? const <String>[]);
-    if (use == null) return null;
-    final why = explainWhyLine(
-      AppLocalizations.of(context)!,
-      state,
-      setup.all,
-      code,
-      use,
-      reading: setup,
-    );
-    if (why.isEmpty) return null;
+    final made = setup.made[code] ?? const <String>[];
     final theme = Theme.of(context);
+    final l10n = AppLocalizations.of(context)!;
+    final use = setup.explaining(code, made);
+    final why = use == null
+        ? ''
+        : explainWhyLine(l10n, state, setup.all, code, use, reading: setup);
+    final chips = _scriptChips(context, state, view);
+    if (why.isEmpty && made.length < 2 && chips.isEmpty) return null;
     return Padding(
       padding: const EdgeInsetsDirectional.fromSTEB(64, 0, 16, 12),
-      child: Text(
-        why,
-        key: ValueKey<String>('why-$code'),
-        style: theme.textTheme.bodySmall!.copyWith(
-          color: theme.colorScheme.onSurfaceVariant,
-        ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          if (why.isNotEmpty)
+            Text(
+              why,
+              key: ValueKey<String>('why-$code'),
+              style: theme.textTheme.bodySmall!.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+              ),
+            ),
+          if (made.length > 1)
+            TextButton(
+              key: ValueKey<String>('setup-change-$code'),
+              style: TextButton.styleFrom(
+                padding: EdgeInsets.zero,
+                alignment: AlignmentDirectional.centerStart,
+              ),
+              onPressed: () {
+                state.haptics.tap();
+                unawaited(showSetupExplainSheet(context, setup, view));
+              },
+              child: Text(
+                l10n.setupChangeExplained,
+                semanticsLabel:
+                    '${l10n.setupChangeExplained}: ${view.nameIn(l10n)}',
+              ),
+            ),
+          if (chips.isNotEmpty)
+            Padding(
+              padding: const EdgeInsetsDirectional.only(top: 4),
+              child: Wrap(spacing: 8, runSpacing: 4, children: chips),
+            ),
+        ],
       ),
     );
+  }
+
+  /// A chip for each script of a course picked that is neither Latin nor the
+  /// app's own: one who reads and writes it says so, and is not taught its
+  /// letters. Japanese kanji stay in the lessons.
+  List<Widget> _scriptChips(
+    BuildContext context,
+    AppState state,
+    LanguageView view,
+  ) {
+    final code = view.code;
+    // Every course of a first run is a new one, one an earlier Start wrote
+    // too.
+    if ((setup.redo && setup.before.learn.contains(code)) ||
+        view.language.isNotation) {
+      return const <Widget>[];
+    }
+    final l10n = AppLocalizations.of(context)!;
+    final standing = setup.courseStanding(view.language);
+    final own = scriptOfApp(setup.appLanguageCode);
+    bool known(String script) =>
+        const <SkillKind>[SkillKind.read, SkillKind.write].every(
+          (kind) => standing.levels[SkillKey(kind, script)] == SkillLevel.well,
+        );
+    final scripts = <String>{for (final key in standing.practised) ?key.script};
+    return <Widget>[
+      for (final script in scripts)
+        if (script != latinScript &&
+            script != own &&
+            !(code == 'ja' && script == 'han') &&
+            (setup.ticked(code, script) ||
+                setup.markedByStart(code, script) ||
+                !known(script)))
+          FilterChip(
+            key: ValueKey<String>('setup-read-script-$code-$script'),
+            avatar: setup.ticked(code, script) ? null : const Icon(Icons.add),
+            label: Text(
+              l10n.setupReadScript(
+                l10n.scriptNameOr(script, view.nameIn(l10n)),
+              ),
+              maxLines: 3,
+              softWrap: true,
+            ),
+            selected: setup.ticked(code, script),
+            onSelected: (_) {
+              state.haptics.select();
+              setup.tickScript(code, script);
+            },
+          ),
+    ];
   }
 
   @override

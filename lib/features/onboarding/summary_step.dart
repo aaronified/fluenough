@@ -12,7 +12,6 @@ import '../../app/app_state.dart';
 import '../../app/course_explaining.dart';
 import '../../app/language_skills.dart';
 import '../../app/setup.dart';
-import '../../core/languages/explaining.dart';
 import '../../core/languages/language_levels.dart';
 import '../../core/languages/language_skills.dart';
 import '../../core/languages/setup_draft.dart';
@@ -32,6 +31,7 @@ import '../languages/language_views.dart';
 import '../languages/skill_sliders.dart';
 import '../settings/daily_minutes.dart';
 import 'onboarding_step.dart';
+import 'setup_sheets.dart';
 import 'step_widgets.dart';
 
 final OnboardingStep summaryStep = OnboardingStep(
@@ -430,7 +430,7 @@ class _CourseCard extends StatelessWidget {
             semanticsLabel: l10n.courseTileExplained(course, explainer),
             onTap: use == null
                 ? null
-                : () => felt(() => _explainSheet(context)),
+                : () => felt(() => showSetupExplainSheet(context, setup, view)),
           ),
           CardTile(
             key: ValueKey<String>('setup-minutes-$code'),
@@ -439,8 +439,9 @@ class _CourseCard extends StatelessWidget {
             value: Text(minutes),
             semanticsLabel: l10n.courseTileMinutes(course, minutes),
             onTap: () => felt(
-              () => _sheet(
+              () => showSetupSheet(
                 context,
+                setup,
                 l10n.minutesSheetTitle(course),
                 (context) => DailyMinutes(
                   language: code,
@@ -461,8 +462,9 @@ class _CourseCard extends StatelessWidget {
             ),
             wide: true,
             onTap: () => felt(
-              () => _sheet(
+              () => showSetupSheet(
                 context,
+                setup,
                 course,
                 (context) => _Skills(setup: setup, view: view),
               ),
@@ -472,125 +474,6 @@ class _CourseCard extends StatelessWidget {
       ),
     );
   }
-
-  Future<void> _explainSheet(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
-    final code = view.code;
-    final title = l10n.explainSheetTitle(
-      languageTitle(
-        l10n,
-        view.language,
-        setup.courseStanding(view.language),
-        view.nameIn(l10n),
-      ),
-    );
-    return _sheet(context, title, (context) {
-      final state = AppScope.of(context);
-      final made = setup.made[code] ?? const <String>[];
-      final own = setup.draft.natives[code];
-      final usual = setup.usualExplaining;
-      final follows = made.contains(usual);
-      final chosen = own ?? (follows ? '' : setup.explaining(code, made));
-      void choose(String value) {
-        state.haptics.select();
-        setup.chooseCourseNative(code, value.isEmpty ? null : value);
-        Navigator.of(context).pop();
-      }
-
-      Widget row(String value, String name, [String? subtitle]) => GroupedTile(
-        key: ValueKey<String>('setup-explain-in-$value'),
-        title: name,
-        subtitle: subtitle,
-        onTap: () => choose(value),
-        leading: Radio<String>(
-          value: value,
-          materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
-          visualDensity: const VisualDensity(
-            horizontal: VisualDensity.minimumDensity,
-            vertical: VisualDensity.minimumDensity,
-          ),
-        ),
-      );
-      return RadioGroup<String>(
-        groupValue: chosen,
-        onChanged: (value) {
-          if (value != null) choose(value);
-        },
-        child: GroupedList(
-          children: <Widget>[
-            if (follows) row('', explainerName(state, setup.all, usual)),
-            for (final native in made)
-              if (!follows || native != usual)
-                row(
-                  native,
-                  explainerName(state, setup.all, native),
-                  _readNote(l10n, native),
-                ),
-          ],
-        ),
-      );
-    });
-  }
-
-  String? _readNote(AppLocalizations l10n, String code) {
-    if (code == setup.appLanguageCode) return null;
-    return switch (setup.readLevelOf(code)) {
-      ReadLevel.little => l10n.levelReadLittle,
-      ReadLevel.notYet => l10n.levelReadNot,
-      _ => null,
-    };
-  }
-
-  /// A sheet with [title] and a Close button, redrawn as the answers change.
-  Future<void> _sheet(BuildContext context, String title, WidgetBuilder body) =>
-      showModalBottomSheet<void>(
-        context: context,
-        isScrollControlled: true,
-        useSafeArea: true,
-        showDragHandle: true,
-        builder: (_) => ListenableBuilder(
-          listenable: setup,
-          builder: (context, _) {
-            final l10n = AppLocalizations.of(context)!;
-            return SafeArea(
-              top: false,
-              child: SingleChildScrollView(
-                padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 16),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  spacing: 12,
-                  children: <Widget>[
-                    Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: <Widget>[
-                        Expanded(
-                          child: Padding(
-                            padding: const EdgeInsetsDirectional.only(top: 8),
-                            child: Semantics(
-                              header: true,
-                              child: Text(
-                                title,
-                                style: Theme.of(context).textTheme.titleLarge,
-                              ),
-                            ),
-                          ),
-                        ),
-                        IconButton(
-                          key: const ValueKey<String>('sheet-close'),
-                          tooltip: l10n.commonClose,
-                          onPressed: () => Navigator.of(context).pop(),
-                          icon: const Icon(Icons.close),
-                        ),
-                      ],
-                    ),
-                    Builder(builder: body),
-                  ],
-                ),
-              ),
-            );
-          },
-        ),
-      );
 }
 
 /// A course's skill cards, held in the answers.

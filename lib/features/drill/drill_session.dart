@@ -1029,6 +1029,15 @@ class DrillSession extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// "Can you hear this?" was answered yes: the card under it is drawn, and
+  /// its clock starts again, so that the question is not timed as an answer.
+  void checkedSound() {
+    _watch
+      ..reset()
+      ..start();
+    notifyListeners();
+  }
+
   int? _choice;
 
   /// The choice made on the current question, from 0, once it is made.

@@ -6072,175 +6072,55 @@
   },
   "onboardingWelcomeTagline": "Fluent enough.",
   "@onboardingWelcomeTagline": {
-    "description": "First screen of the first launch, under the app's name: its motto, a play on the name (fluent + enough), meaning good enough to get by. Translate the idea; the pun need not survive."
-  },
-  "onboardingWelcomeBody": "Learn the basics of a new language with drills that come back just before you’d forget them.",
-  "@onboardingWelcomeBody": {
-    "description": "First screen of the first launch, under the motto: what the app does, in one sentence. 'Drills' are short exercises on words and sentences; they are scheduled by spaced repetition."
+    "description": "First screen of a new install, after the app's name: its motto, a play on the name (fluent + enough), meaning good enough to get by. Translate the idea; the pun need not survive."
   },
   "onboardingWelcomeNote": "No account needed. Works offline once your language is downloaded.",
   "@onboardingWelcomeNote": {
-    "description": "First screen of the first launch, small print above Get started, beside an offline icon. Both are true: there is no sign-in, and the app needs the internet to download a language's decks the first time it is chosen; after that it works offline."
-  },
-  "onboardingStart": "Get started",
-  "@onboardingStart": {
-    "description": "Main button on the first screen of the first launch. Opens the tour of the app."
+    "description": "First screen of a new install, small print under the app languages, beside an offline icon. Both are true: there is no sign-in, and the app needs the internet to download a language's decks the first time it is chosen; after that it works offline."
   },
   "onboardingNext": "Next",
   "@onboardingNext": {
-    "description": "Main button of the first launch on a tour slide, or on a question that is not the last one. Goes on to the next."
+    "description": "Main button of setup on a question that is not the last one, and of how reviewing works. Goes on to the next."
   },
   "onboardingSkip": "Skip",
   "@onboardingSkip": {
-    "description": "Top of each tour slide but the last. Leaves the tour and goes on to the first question; nothing is skipped but the tour."
-  },
-  "onboardingTourPosition": "Slide {current} of {total}: {title}",
-  "@onboardingTourPosition": {
-    "description": "Not shown: what a screen reader says for the tour's page dots, announced each time the slide changes, by button, swipe or back.",
-    "placeholders": {
-      "current": {
-        "type": "int",
-        "example": "2"
-      },
-      "total": {
-        "type": "int",
-        "example": "4"
-      },
-      "title": {
-        "type": "String",
-        "example": "Back just before you forget"
-      }
-    }
-  },
-  "onboardingTourSkillsTitle": "Four ways to practise",
-  "@onboardingTourSkillsTitle": {
-    "description": "Tour slide 1, title: the four kinds of drill."
-  },
-  "onboardingTourSkillsBody": "Recognise a word, type it, catch it by ear and put it in the right form, each on its own schedule.",
-  "@onboardingTourSkillsBody": {
-    "description": "Tour slide 1, body: one clause per drill, in the order of the labels above it (recognition, production, listening, grammar), then that each skill is scheduled separately."
-  },
-  "onboardingTourReviewsTitle": "Back just before you forget",
-  "@onboardingTourReviewsTitle": {
-    "description": "Tour slide 2, title: spaced repetition, in plain words."
-  },
-  "onboardingTourReviewsBody": "Cards you know wait longer each time, cards you miss come back sooner, and Today shows what’s due.",
-  "@onboardingTourReviewsBody": {
-    "description": "Tour slide 2, body. 'Today' is the first tab (navToday): use the same word."
-  },
-  "onboardingTourPhoneTitle": "Yours, on this phone",
-  "@onboardingTourPhoneTitle": {
-    "description": "Tour slide 3, title: where the learner’s progress is kept."
-  },
-  "onboardingTourPhoneBody": "Your progress is kept on this phone, with no account and no server, and you can export it from Settings whenever you like.",
-  "@onboardingTourPhoneBody": {
-    "description": "Tour slide 3, body. The app has no account and no server of its own; it does not promise the phone's own backups leave the data alone. 'Settings' is the last tab (navSettings): use the same word. The export is Settings' 'Export review log' (settingsExport)."
-  },
-  "onboardingTourFactsTitle": "A fact a day",
-  "@onboardingTourFactsTitle": {
-    "description": "Tour slide 4, title: the daily fact on the Today tab."
-  },
-  "onboardingTourFactsBody": "Most languages here come with a short fact each day, shown on Today in the languages you know.",
-  "@onboardingTourFactsBody": {
-    "description": "Tour slide 4, body. 'Most' because not every language has facts yet. Leads into the next screen, which asks which languages the learner speaks."
-  },
-  "onboardingSoundTitle": "Check your microphone and sound",
-  "@onboardingSoundTitle": {
-    "description": "First launch, sound check (#89): title."
-  },
-  "onboardingSoundBody": "Speaking drills listen to you, and listening drills read words aloud. Record two seconds and hear them back. Your phone will ask to let Fluenough use the microphone.",
-  "@onboardingSoundBody": {
-    "description": "First launch, sound check: what it is for, and that the phone will ask for the microphone."
-  },
-  "onboardingSoundBodyWeb": "Speaking drills listen to you, and listening drills read words aloud. Record two seconds and hear them back. Your browser will ask to let Fluenough use the microphone.",
-  "@onboardingSoundBodyWeb": {
-    "description": "First launch, sound check in the web app: what it is for, and that the browser will ask for the microphone."
-  },
-  "onboardingSoundHint": "Tap the microphone, then say anything.",
-  "@onboardingSoundHint": {
-    "description": "First launch, sound check: under the microphone button, before recording."
-  },
-  "onboardingSoundRecord": "Record two seconds",
-  "@onboardingSoundRecord": {
-    "description": "First launch, sound check: the microphone button's spoken label."
-  },
-  "onboardingSoundRecording": "Recording… say something",
-  "@onboardingSoundRecording": {
-    "description": "First launch, sound check: while it records."
-  },
-  "onboardingSoundPlaying": "Playing it back…",
-  "@onboardingSoundPlaying": {
-    "description": "First launch, sound check: while the recording plays back."
-  },
-  "onboardingSoundBeeping": "Playing a beep…",
-  "@onboardingSoundBeeping": {
-    "description": "First launch, sound check: there was no recording, so a beep tests the sound."
-  },
-  "onboardingSoundHeardYou": "Did you hear yourself?",
-  "@onboardingSoundHeardYou": {
-    "description": "First launch, sound check: asked after the recording played back."
-  },
-  "onboardingSoundHeardBeep": "Did you hear a beep?",
-  "@onboardingSoundHeardBeep": {
-    "description": "First launch, sound check: asked after the beep played."
+    "description": "Top of each screen of how reviewing works but the last: leaves it."
   },
   "onboardingSoundYes": "Yes, I heard it",
   "@onboardingSoundYes": {
-    "description": "First launch, sound check: answer, the sound worked."
+    "description": "\"Can you hear this?\" (drillHearQuestion), answered yes."
   },
   "onboardingSoundNo": "No, I heard nothing",
   "@onboardingSoundNo": {
-    "description": "First launch, sound check: answer, the sound didn't work."
+    "description": "\"Can you hear this?\" (drillHearQuestion), answered no."
   },
-  "onboardingSoundSpeakingOn": "Speaking is on: your microphone works.",
-  "@onboardingSoundSpeakingOn": {
-    "description": "First launch, sound check: result, speaking drills will run."
+  "drillSwipeHint": "Swipe, or tap the arrow, to go on.",
+  "@drillSwipeHint": {
+    "description": "Under the first new word ever taught: how to go on, as there is no button. Shown until the learner has gone on once."
   },
-  "onboardingSoundRefused": "Speaking stays off: Fluenough wasn’t allowed to use the microphone. Try again to be asked once more.",
-  "@onboardingSoundRefused": {
-    "description": "First launch, sound check: result, the microphone permission was refused."
+  "drillHearQuestion": "Can you hear this?",
+  "@drillHearQuestion": {
+    "description": "Asked once, before the first listening question, as a word plays: answered by onboardingSoundYes or onboardingSoundNo."
   },
-  "onboardingSoundRefusedForGood": "Speaking stays off: Fluenough still can’t use the microphone, and Android won’t ask again. Allow it in your phone’s settings, under Apps, Fluenough, Permissions, then try again.",
-  "@onboardingSoundRefusedForGood": {
-    "description": "First launch, sound check: result after a second refusal, when Android no longer shows the permission dialog."
+  "drillCheckVolume": "Check the volume, then try again.",
+  "@drillCheckVolume": {
+    "description": "After \"No, I heard nothing\" to drillHearQuestion, over Try again and Turn listening off."
   },
-  "onboardingSoundRefusedForGoodWeb": "Speaking stays off: Fluenough still can’t use the microphone, and your browser won’t ask again. Allow it for this site in your browser, then try again.",
-  "@onboardingSoundRefusedForGoodWeb": {
-    "description": "First launch, sound check in the web app: the microphone was refused twice, so the browser no longer asks."
+  "drillTurnListeningOff": "Turn listening off",
+  "@drillTurnListeningOff": {
+    "description": "A button after nothing was heard: switches the listening questions off."
   },
-  "onboardingSoundSilent": "Speaking stays off: only silence was recorded. Is the microphone covered or muted?",
-  "@onboardingSoundSilent": {
-    "description": "First launch, sound check: result, the recording was silent."
+  "drillListeningOff": "Listening is turned off. You can turn it on in Settings.",
+  "@drillListeningOff": {
+    "description": "A SnackBar after drillTurnListeningOff. Settings is the tab navSettings."
   },
-  "onboardingSoundNotRecorded": "Speaking stays off: the microphone didn’t record.",
-  "@onboardingSoundNotRecorded": {
-    "description": "First launch, sound check: result, recording failed."
+  "speakingOfferTitle": "Say the words too?",
+  "@speakingOfferTitle": {
+    "description": "Title of the screen asked once, before a lesson, whether to add speaking questions."
   },
-  "onboardingSoundNoRecogniser": "Speaking stays off: the microphone works, but this phone has no speech recogniser.",
-  "@onboardingSoundNoRecogniser": {
-    "description": "First launch, sound check: result, recorded fine but there is no recogniser."
-  },
-  "onboardingSoundNoRecogniserWeb": "Speaking stays off: the microphone works, but this browser has no speech recogniser.",
-  "@onboardingSoundNoRecogniserWeb": {
-    "description": "First launch, sound check in the web app: result, recorded fine but the browser has no recogniser."
-  },
-  "onboardingSoundListeningOn": "Listening is on: your sound works.",
-  "@onboardingSoundListeningOn": {
-    "description": "First launch, sound check: result, listening drills will run."
-  },
-  "onboardingSoundListeningOff": "Listening stays off: the sound didn’t reach you. Check the volume and try again.",
-  "@onboardingSoundListeningOff": {
-    "description": "First launch, sound check: result, playback failed or wasn't heard."
-  },
-  "onboardingSoundLater": "You can switch speaking and listening on or off later, in {settings}.",
-  "@onboardingSoundLater": {
-    "description": "First launch, sound check: note under the check. {settings} is the Settings tab's name.",
-    "placeholders": {
-      "settings": {
-        "type": "String",
-        "example": "Settings"
-      }
-    }
+  "speakingOfferBody": "Fluenough needs the microphone to hear you say it.",
+  "@speakingOfferBody": {
+    "description": "Under speakingOfferTitle: why the phone asks for the microphone after Continue."
   },
   "onboardingSpokenTitle": "Which languages do you already know?",
   "@onboardingSpokenTitle": {
@@ -6262,7 +6142,7 @@
   },
   "spokenTitle": "Languages you know",
   "@spokenTitle": {
-    "description": "Title of the screen opened from Settings where the learner picks and ranks the languages they know, and says whether they read each one's script (#462). The first launch asks the same question as onboardingSpokenTitle. Was “Languages you speak”."
+    "description": "Title of the screen opened from Settings where the learner picks and ranks the languages they know, and says whether they read each one's script (#462). Was “Languages you speak”."
   },
   "spokenBody": "They decide your daily facts and which decks you can review.",
   "@spokenBody": {
@@ -6374,7 +6254,7 @@
   },
   "knownSave": "Save",
   "@knownSave": {
-    "description": "Languages you know, opened from Settings: the button that keeps the answers. The first launch has Continue instead."
+    "description": "Languages you know, opened from Settings: the button that keeps the answers. Setup gone through again has Done instead."
   },
   "settingsSpoken": "Languages I know",
   "@settingsSpoken": {
@@ -13328,10 +13208,6 @@
   "factLanguagesLast": "At least one stays checked",
   "@factLanguagesLast": {
     "description": "Shown under the one language still checked in the fact languages sheet, which cannot be unchecked (#926)."
-  },
-  "hintRecord": "Record",
-  "@hintRecord": {
-    "description": "Hint shown on a long press on the round microphone button of the sound check, which records two seconds. One word, no full stop."
   },
   "hintReport": "Report",
   "@hintReport": {
@@ -21092,6 +20968,34 @@
       }
     }
   },
+  "setupHaveBackup": "I have a backup file",
+  "@setupHaveBackup": {
+    "description": "First screen of a new install, a text button under the app languages: restores a backup made before, in place of setting up anew."
+  },
+  "setupChangeExplained": "Change",
+  "@setupChangeExplained": {
+    "description": "Setup, under a course picked: a text button beside the line saying which language it is explained in; opens the choice of that language."
+  },
+  "setupReadScript": "I already read and write {script}",
+  "@setupReadScript": {
+    "description": "Setup, under a course picked: a chip, off, that marks the script as read and written already, so that its letters are not taught. {script} is the script's own name, scriptName (#551).",
+    "placeholders": {
+      "script": {
+        "type": "String",
+        "example": "Devanagari"
+      }
+    }
+  },
+  "setupKnowSome": "I already know some {language}",
+  "@setupKnowSome": {
+    "description": "Setup's last screen, a text button under Start: takes the level test of the course before the first lesson.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Spanish"
+      }
+    }
+  },
   "setupListen": "Hear this read aloud",
   "@setupListen": {
     "description": "Tooltip of the speaker button that reads a heading aloud."
@@ -21099,10 +21003,6 @@
   "setupSafe": "Nothing changes until you save. You will not lose progress.",
   "@setupSafe": {
     "description": "Note at the top of setup gone through again: nothing is lost."
-  },
-  "setupStraight": "Go straight to the last step",
-  "@setupStraight": {
-    "description": "Chip on that note: skip to the summary."
   },
   "setupWas": "Was: {value}",
   "@setupWas": {

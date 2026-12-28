@@ -5,13 +5,16 @@ import 'package:flutter/semantics.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/daily_plan.dart';
+import '../../app/invitations.dart';
 import '../../app/routes.dart';
 import '../../app/session.dart';
+import '../../core/onboarding/pace.dart';
 import '../../core/scheduling/daily_budget.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../downloads/course_download_note.dart';
+import '../onboarding/speaking_offer_page.dart';
 
 /// The size of the ring and of the button inside it.
 const double _ringSize = 200;
@@ -64,8 +67,22 @@ class _Daily extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final code = plan.language.code;
-    void start() =>
-        AppNavigator.startDrill(context, DrillRequest.daily(language: code));
+    // Before a lesson not yet begun, speaking may be offered once.
+    void start() {
+      final request = DrillRequest.daily(language: code);
+      final state = AppScope.read(context);
+      if (plan.inProgress || !state.speakingOfferDue(plan.language)) {
+        AppNavigator.startDrill(context, request);
+        return;
+      }
+      state.invitationShown(Introduction.speaking);
+      Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          builder: (_) => SpeakingOfferPage(request: request),
+        ),
+      );
+    }
+
     // The day has ended: the greyed ring opens the same summary the session
     // ended on (#1007).
     void openSummary() => AppNavigator.openSummary(

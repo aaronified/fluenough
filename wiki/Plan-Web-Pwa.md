@@ -58,7 +58,7 @@ iPhone users try Fluenough from Safari, with progress kept on the phone.
    |---|---|
    | Speech | `flutter_tts` uses the browser's Web Speech API, which Safari has. Its voices differ from Android's, so the Voices page must show what the browser offers. |
    | Speaking drill | Built, #1039: `WebSpeechEngine` runs over the browser's Web Speech API. It is online-only, and it asks the learner before audio leaves the device (also in Find my level and placement). Chrome, Edge and Safari have a recogniser, partly in Safari; Firefox has none, so Say is not tested there and the drill says so. |
-   | Phone volume | `flutter_volume_controller` has no web support, and its code reads `dart:io`'s `Platform`, which throws on the web. `SystemVolumeMonitor` must not start on the web (`kIsWeb`). The sound check runs on the web (#1039). |
+   | Phone volume | `flutter_volume_controller` has no web support, and its code reads `dart:io`'s `Platform`, which throws on the web. `SystemVolumeMonitor` must not start on the web (`kIsWeb`). The setup sound check that ran on the web (#1039) left setup with the shorter first run ([Plan-Onboarding](Plan-Onboarding)). |
    | Reminders | Hidden on the web through `FeatureRegistry.web()` (#1039). |
    | Updates | The OTA update check and installer are Android-only, so the Updates and What's new rows are hidden on the web (`FeatureRegistry.web()`, #1039). The service worker brings the new version. |
    | Deck import and log export | `file_picker` works on the web: downloads and uploads instead of the file system. |

@@ -229,7 +229,7 @@ theme only.
 | Downloads and update prompts | `downloads/download_page.dart`, `language_download_row.dart`, `update_escape.dart`, `deck_update_prompt.dart`, `app_update_needed.dart` | theme only |
 | Download note under the language bar | `downloads/course_download_note.dart` | none: a bar, not a card |
 | Script guide, What's new | `script/script_guide_page.dart`, `whats_new/whats_new_prompt.dart` | theme only |
-| Welcome, tour, sound check | `onboarding/welcome_step.dart`, `tour_step.dart`, `sound_check_step.dart` | theme only |
+| Speaking offer, setup's script sheet, hearing check | `onboarding/speaking_offer_page.dart`, `setup_sheets.dart`, `drill/hearing_check.dart` | theme only |
 | Find my level | `placement/find_level_*.dart`, `placement_page.dart`, `v3_*.dart`, `placed_review_choice.dart`, `onboarding_placement.dart`, `online_speech_ask.dart` | theme only; its questions are drill cards, and have no band where there is no deck or skill |
 | Splash | `splash/splash_gate.dart` | none: the mark alone |
 | Gallery | `gallery/` | none: debug builds only |

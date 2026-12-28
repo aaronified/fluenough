@@ -8,7 +8,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:fluenough/app.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/settings.dart';
-import 'package:fluenough/features/onboarding/tour_step.dart';
 
 import 'support/harness.dart';
 import 'support/accessibility_shared.dart';
@@ -46,11 +45,9 @@ void main() {
             find.byKey(const ValueKey<String>('setup-app-en')),
           );
           await tester.pumpAndSettle();
-          // The app's language, the welcome, the tour's slides, the sound
-          // check (#89), what explains lessons and the languages known.
-          for (var i = 0; i < 5 + tourSlides.length; i++) {
-            await next();
-          }
+          // The app's language with the welcome under it, then what to
+          // learn: the two screens of a first run.
+          await next();
           await tester.enterText(
             find.byKey(const ValueKey<String>('languages-add-search')),
             'Bengali',
@@ -59,8 +56,7 @@ void main() {
           await expectLater(tester, meetsGuideline(textContrastGuideline));
           await tapShown(tester, find.byKey(const ValueKey<String>('add-bn')));
           await tester.pumpAndSettle();
-          await next(); // what to learn
-          await next(); // the summary, and Start
+          await next(); // what to learn, and Start
         }
       }
     }
