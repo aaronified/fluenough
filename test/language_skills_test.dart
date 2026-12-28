@@ -202,19 +202,6 @@ void main() {
     expect(levelCovers(levelFound: false, taught: false, locked: true), isTrue);
   });
 
-  test('the fit-your-level line shows only with review on', () {
-    final s = LanguageSkills(<SkillKey, SkillState>{speak: SkillState.know});
-    bool line(bool on, bool found) => needsLevelFit(
-      reviewOn: on,
-      skills: s,
-      rows: <SkillKey>[speak],
-      covered: (_) => found,
-    );
-    expect(line(true, false), isTrue);
-    expect(line(false, false), isFalse);
-    expect(line(true, true), isFalse);
-  });
-
   test('a change to Learn owes one sound test and one check per script', () {
     final owed = checksOwed(<SkillKey>[
       speak,

@@ -6,6 +6,7 @@ import '../../app/app_info.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/features.dart';
+import '../../app/review_tests.dart';
 import '../../app/routes.dart';
 import '../../app/skill.dart';
 import '../../l10n/app_localizations.dart';
@@ -200,7 +201,9 @@ class SettingsPage extends StatelessWidget {
         context,
         icon: Icons.rate_review_outlined,
         title: l10n.reviewSettingsSwitch,
-        line: l10n.reviewRowLine,
+        line: state.waitsForReviewCode
+            ? l10n.reviewWaitingRow
+            : l10n.reviewRowLine,
         route: AppRoutes.settingsReviewing,
       ),
     ];

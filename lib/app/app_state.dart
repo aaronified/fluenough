@@ -113,6 +113,7 @@ import 'repository_decks.dart';
 import 'backup_files.dart';
 import 'backup_store.dart';
 import 'backups.dart';
+import 'review_tests.dart';
 import 'reviewing.dart';
 import 'session.dart';
 import 'settings.dart';
@@ -323,6 +324,8 @@ class AppState extends ChangeNotifier {
       };
     this.settings.addListener(_reviewerToDownloads);
     _reviewerToDownloads();
+    this.settings.addListener(_settleReviewSoon);
+    deckDownloads?.addListener(_reviewIndexChanged);
     this.settings.addListener(_languageShownChanged);
     addListener(_rememberShown);
     addListener(_ensureShownLoaded);
@@ -457,6 +460,28 @@ class AppState extends ChangeNotifier {
   /// A reviewer is offered a deck update when only proposals changed, as
   /// they see them; a learner is not (#444).
   void _reviewerToDownloads() => deckDownloads?.reviewer = settings.reviewDecks;
+
+  bool _reviewSettling = false;
+  DeckIndex? _reviewIndex;
+
+  /// [ReviewTests.settleReviewWish], once what changed has been taken in:
+  /// someone waiting for a review test may no longer have one to wait for.
+  void _settleReviewSoon() {
+    if (_reviewSettling) return;
+    _reviewSettling = true;
+    scheduleMicrotask(() {
+      _reviewSettling = false;
+      if (!_disposed) settleReviewWish();
+    });
+  }
+
+  /// The deck list arrived or changed: it may say which courses have a test.
+  void _reviewIndexChanged() {
+    final index = deckDownloads?.index;
+    if (identical(index, _reviewIndex)) return;
+    _reviewIndex = index;
+    _settleReviewSoon();
+  }
 
   /// Logs the tab the shell settled on. While the pages slide the bar
   /// follows them through tabs nobody opened, so nothing is logged until
@@ -1191,6 +1216,11 @@ class AppState extends ChangeNotifier {
 
   /// True while the tab pages slide; see `TabPager.moving`.
   final ValueNotifier<bool> shellTabMoving = ValueNotifier<bool>(false);
+
+  /// True once What's New, the deck update question or the font check has
+  /// opened in this run of the app: Today then holds back what it would offer
+  /// (wiki/Plan-Onboarding.md, section 8). Not kept.
+  final ValueNotifier<bool> promptedThisOpen = ValueNotifier<bool>(false);
 
   // ---------------------------------------------------------------------------
   // Decks
@@ -2643,6 +2673,7 @@ class AppState extends ChangeNotifier {
       _logKindProblems();
       unawaited(_afterLaunch());
       if (_perLanguage) unawaited(_verifyCaches());
+      _settleReviewSoon();
     } catch (error, stack) {
       _loadError = error;
       _status = CatalogStatus.failed;
@@ -6472,6 +6503,7 @@ class AppState extends ChangeNotifier {
     settings
       ..removeListener(_forgetPending)
       ..removeListener(_reviewerToDownloads)
+      ..removeListener(_settleReviewSoon)
       ..removeListener(_languageShownChanged);
     progress.removeListener(_forgetPending);
     progress.removeListener(_progressChanged);
@@ -6488,11 +6520,13 @@ class AppState extends ChangeNotifier {
       ..removeListener(_logTab)
       ..dispose();
     decksCultureRequest.dispose();
+    promptedThisOpen.dispose();
     updates.dispose();
     wallpaper.dispose();
     _fontCheck?.dispose();
     deckDownloads
-      ?..onFilesChanged = null
+      ?..removeListener(_reviewIndexChanged)
+      ..onFilesChanged = null
       ..onSharedChanged = null;
     dictionaries.dispose();
     tuner.dispose();

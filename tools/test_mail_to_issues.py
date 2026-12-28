@@ -144,7 +144,9 @@ def review_file(code: str | None = CODE, language: str = "te",
             "cards": [{"card": "te-0384", "at": "2026-10-09T09:40:00.000Z",
                        "suggestion": {"part": "notes", "now": "Formally",
                                       "text": "SECRET SUGGESTION",
-                                      "why": "As common"}}]}
+                                      "why": "As common"}}],
+            "review_test": {"day": "2026-10-01", "native": "en",
+                            "result": "read fluent 45-70%, 31 questions"}}
     if code is not None:
         data["rater_code"] = code
     return data
@@ -274,7 +276,8 @@ class ReviewIssueFrom(unittest.TestCase):
         self.assertIn("Language: te", issue["body"])
         for private in ("SECRET SUGGESTION", "As common", "te-family",
                         "te-0384", "reviewer@example.com", "A Reviewer",
-                        "12 reviews"):
+                        "12 reviews", "review_test", "45-70%",
+                        "31 questions"):
             self.assertNotIn(private, str(issue))
 
 

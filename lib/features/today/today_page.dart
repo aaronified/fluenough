@@ -25,6 +25,7 @@ import 'situations_card.dart';
 import 'speech_online_card.dart';
 import 'streak_card.dart';
 import 'today_numbers.dart';
+import 'today_tests_card.dart';
 import '../private/private_notes.dart';
 
 /// Today: each language's one button for the day (#521), cards due by
@@ -167,8 +168,14 @@ class _TodayContent extends StatelessWidget {
         if (numbers.hasDecks) ...<Widget>[
           DailyCard(plans: numbers.daily),
           const SizedBox(height: 24),
-          DueCard(numbers: numbers),
         ] else ...<Widget>[const _NoDecks(), const SizedBox(height: 16)],
+        // The review tests waiting, after the day's button.
+        TodayTestsCard(
+          key: const ValueKey<String>('today-tests-slot'),
+          state: state,
+          catchingUp: numbers.daily.any((plan) => plan.split.catchingUp),
+        ),
+        if (numbers.hasDecks) DueCard(numbers: numbers),
         const SpeechOnlineCard(),
         StreakCard(numbers: numbers),
         const SizedBox(height: 24),

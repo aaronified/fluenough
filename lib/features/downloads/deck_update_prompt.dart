@@ -55,6 +55,7 @@ class _DeckUpdatePromptState extends State<DeckUpdatePrompt> {
     downloads.markAsked();
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.read(context);
+    state.promptedThisOpen.value = true;
     final names = <String, String>{
       for (final language in state.languagesOnOffer)
         language.code: l10n.languageNameOf(language.code, language.name),

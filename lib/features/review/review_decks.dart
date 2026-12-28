@@ -9,6 +9,7 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/language_skills.dart';
 import '../../app/review_courses.dart';
+import '../../app/review_tests.dart';
 import '../../app/routes.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/models/deck.dart';
@@ -27,6 +28,7 @@ import '../languages/language_sheets.dart';
 import '../languages/language_views.dart';
 import '../languages/verification_mark.dart' show verificationDetail;
 import 'review_course_actions.dart';
+import 'review_test_flow.dart';
 import 'review_waiting.dart';
 
 /// The courses the Review decks page and the Decks row show: Fluenough's own
@@ -43,7 +45,8 @@ List<ReviewPair> reviewDecksCourses(AppState state) {
 }
 
 /// A course to review: its language and the one it is explained in, how far
-/// it is checked, its download where it is not on the phone, and one question.
+/// it is checked, its download where it is not on the phone, and one question
+/// or the review test (wiki/Plan-Onboarding.md, section 7).
 class ReviewCourseCard extends StatelessWidget {
   const ReviewCourseCard({super.key, required this.pair, this.view});
 
@@ -55,6 +58,10 @@ class ReviewCourseCard extends StatelessWidget {
 
   static Key oneKey(ReviewPair pair) =>
       ValueKey<String>('review-one-${pair.key}');
+
+  /// The key of "Take the test", or "Take again".
+  static Key testKey(ReviewPair pair) =>
+      ValueKey<String>('review-test-${pair.key}');
 
   @override
   Widget build(BuildContext context) {
@@ -70,6 +77,18 @@ class ReviewCourseCard extends StatelessWidget {
     final coming =
         downloads != null &&
         (downloads.isDownloading(code) || downloads.failureOf(code) != null);
+    // With a code or a key no test is needed, and one already taken can be
+    // taken again. Without, a course with a test offers it in the question's
+    // place; one with none says so where another has one, and else the code
+    // comes with the question, as before.
+    final identity = state.needsNoReviewTest;
+    final hasTest = state.hasReviewTest(pair);
+    final taken = state.settings.reviewTests[code];
+    final testFirst = !identity && hasTest;
+    final noTest =
+        !identity &&
+        !hasTest &&
+        reviewableCoursesOf(state).any(state.hasReviewTest);
     return HeaderCard(
       badge: DeckGlyph(
         glyph:
@@ -108,18 +127,46 @@ class ReviewCourseCard extends StatelessWidget {
                 style: muted,
               ),
               LanguageDownloadActions(code: code, name: name),
-            ] else if (!courseOnPhone(state, pair))
+            ] else if (!courseOnPhone(state, pair) && !noTest)
               Text(
                 l10n.setupSize(
                   formatSize(l10n, courseDownloadSize(state, pair)),
                 ),
                 style: muted,
               ),
-            FilledButton(
-              key: oneKey(pair),
-              onPressed: () => answerOneQuestion(context, state, pair),
-              child: Text(l10n.reviewAnswerOne, textAlign: TextAlign.center),
-            ),
+            if (taken != null)
+              Text(
+                l10n.reviewTestTakenOn(
+                  MaterialLocalizations.of(context).formatMediumDate(taken.day),
+                ),
+                style: muted,
+              ),
+            if (testFirst)
+              FilledButton(
+                key: testKey(pair),
+                onPressed: () => takeReviewTest(context, state, pair),
+                child: Text(l10n.reviewTestTake, textAlign: TextAlign.center),
+              )
+            else if (noTest)
+              ReviewBanner(l10n.reviewTestNone(name))
+            else ...<Widget>[
+              FilledButton(
+                key: oneKey(pair),
+                onPressed: () => answerOneQuestion(context, state, pair),
+                child: Text(l10n.reviewAnswerOne, textAlign: TextAlign.center),
+              ),
+              if (identity && hasTest)
+                TextButton(
+                  key: testKey(pair),
+                  onPressed: () => takeReviewTest(context, state, pair),
+                  child: Text(
+                    taken == null
+                        ? l10n.reviewTestTake
+                        : l10n.reviewTestTakeAgain,
+                    textAlign: TextAlign.center,
+                  ),
+                ),
+            ],
           ],
         ),
       ),
@@ -170,7 +217,8 @@ class NoReviewCourses extends StatelessWidget {
 }
 
 /// The row at the top of Decks, for a person who can review: it opens the
-/// Review decks page. Nothing for anyone else.
+/// Review decks page. Nothing for anyone else. While a test is to be taken
+/// first, the row says so, naming the test that would be offered.
 class ReviewDecksRow extends StatelessWidget {
   const ReviewDecksRow({super.key});
 
@@ -195,16 +243,21 @@ class ReviewDecksRow extends StatelessWidget {
     if (courses.isEmpty) return const SizedBox.shrink();
     final l10n = AppLocalizations.of(context)!;
     String name(String code) => reviewLanguageName(l10n, state, code);
-    final line = switch (courses) {
-      [final only] => joinParts(l10n, <String>[
-        name(only.target),
-        l10n.reviewCourseFrom(name(only.native)),
-      ]),
-      _ => joinParts(l10n, <String>[
-        for (final course in courses)
-          l10n.reviewPairName(name(course.target), name(course.native)),
-      ]),
-    };
+    final waiting = state.waitsForReviewCode
+        ? state.reviewTestOffer(tickedFirst: true)
+        : null;
+    final line = waiting != null
+        ? l10n.reviewWaitingDecks(name(waiting.target))
+        : switch (courses) {
+            [final only] => joinParts(l10n, <String>[
+              name(only.target),
+              l10n.reviewCourseFrom(name(only.native)),
+            ]),
+            _ => joinParts(l10n, <String>[
+              for (final course in courses)
+                l10n.reviewPairName(name(course.target), name(course.native)),
+            ]),
+          };
     return Padding(
       padding: const EdgeInsetsDirectional.only(bottom: 12),
       child: GroupedList(

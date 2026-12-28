@@ -3,10 +3,10 @@
 Source of truth: this wiki page.
 
 Status: approved (owner, 2026-12-28: "Seems okay. Build this."), being built
-(issue #2611). Work packages 1 and 2 of section 15 are built: the rules, and
-Review decks findable. Turning reviewing on still makes the code at once; the
-review test and the code after it (3 to 6) are next, and until then a course
-card's button is always "Answer one question". Written 2026-12-27; rewritten
+(issue #2611). Work packages 1 to 6 of section 15 are built: the rules, Review
+decks findable, the review test and the reviewer code after it, its card on
+Today and the result in the review files. The reviewing question and the rest
+(7 to 11) are next. Written 2026-12-27; rewritten
 2026-12-28 for design C alone, against `main` at 02d6b5670 (release 0.19.0),
 with the two placement tests (section 7) added the same day. Mockup:
 `docs/mockups/onboarding.html`, notes in `onboarding.md`.
@@ -325,7 +325,8 @@ whoever reads the reviews, not proof.
   has a test:** Yes, or turning reviewing on, then makes it at once, as today.
   If that becomes true while someone waits, it is made then. It is never made
   this way before the deck list has arrived, and it is kept when a language with
-  a test comes later.
+  a test comes later. Someone waiting who can review no course at all, as after
+  lowering a level, goes on waiting: that is no way past the test.
 - Where they can review a course with a test, ticking a course without one does
   not make the code. Its card on Review decks says **No test for {language} yet.
   A short test in another language gets you your code.**

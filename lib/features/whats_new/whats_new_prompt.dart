@@ -71,6 +71,7 @@ class _WhatsNewPromptState extends State<WhatsNewPrompt> {
     }
     settings.lastSeenVersion = widget.version;
     if (headlines.isEmpty || !mounted) return;
+    AppScope.read(context).promptedThisOpen.value = true;
     await showWhatsNewSheet(context, widget.version, headlines);
   }
 

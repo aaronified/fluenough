@@ -10,6 +10,7 @@ import '../../app/language_data_deletion.dart';
 import '../../app/language_offer.dart';
 import '../../app/language_skills.dart';
 import '../../app/placement_recheck.dart';
+import '../../app/review_tests.dart';
 import '../../core/data/spoken_languages.dart' show SpokenLanguage;
 import '../../core/decks/culture_options.dart';
 import '../../core/decks/language_catalog.dart';
@@ -27,6 +28,9 @@ import '../downloads/download_text.dart';
 import '../placement/course_line.dart';
 import '../placement/language_row.dart';
 import '../placement/placed_review_choice.dart';
+import '../review/review_course_actions.dart'
+    show ReviewBanner, reviewForCheckLine;
+import '../review/review_test_flow.dart';
 import 'delete_language_data_dialog.dart';
 import 'language_views.dart';
 import 'pictures_download_tile.dart';
@@ -571,6 +575,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                   _learningBlock(context),
                   _cultureBlock(context),
                 ],
+                if (!_isDraft && !_skills.anyLearn) ?_reviewTestBlock(context),
                 if (_isDraft && _view.language.isSign) ...<Widget>[
                   _Heading(
                     icon: SkillKind.gesture.icon,
@@ -695,6 +700,38 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     );
   }
 
+  /// On a known language's sheet, while reviewing waits for a test and this
+  /// language has one not taken (wiki/Plan-Onboarding.md, section 7): what
+  /// will download, and the button that takes it. Null otherwise.
+  Widget? _reviewTestBlock(BuildContext context) {
+    if (!_state.waitsForReviewCode ||
+        _state.settings.reviewTests.containsKey(_code)) {
+      return null;
+    }
+    final course = _state.reviewTestOf(_code);
+    if (course == null) return null;
+    final l10n = AppLocalizations.of(context)!;
+    final forCheck = reviewForCheckLine(l10n, _state, course);
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(top: 12),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        spacing: 8,
+        children: <Widget>[
+          if (forCheck != null) ReviewBanner(forCheck),
+          FilledButton(
+            key: const ValueKey<String>('languages-review-take'),
+            onPressed: () => takeReviewTest(context, _state, course),
+            child: Text(
+              l10n.reviewTestSheetButton,
+              textAlign: TextAlign.center,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _placedRow(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final settings = _state.settings;
@@ -714,7 +751,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
   }
 
   /// One row: its tile, its title and its one [pill] (for the stored [keys]),
-  /// with what is known from elsewhere or still to fit under it.
+  /// with what is known from elsewhere under it.
   Widget _skillRow(
     BuildContext context, {
     required Widget tile,
@@ -740,15 +777,6 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
           subs.add(l10n.languagesKnownFrom(k.kind.label(l10n), _auto[k]!));
         }
       }
-    }
-    if (needsLevelFit(
-      // A notation has no level to find.
-      reviewOn: _state.settings.reviewDecks && !_view.language.isNotation,
-      skills: _skills,
-      rows: keys,
-      covered: (k) => _covers(k.script),
-    )) {
-      subs.add(l10n.languagesFitLevel);
     }
     return Padding(
       padding: const EdgeInsetsDirectional.symmetric(vertical: 4),

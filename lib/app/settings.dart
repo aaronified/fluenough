@@ -178,6 +178,7 @@ class SettingsNotifier extends ChangeNotifier {
       const <String, List<PlacementOutcome>>{};
   Map<String, double> _placementCorrection = const <String, double>{};
   Map<String, String> _placementRuns = const <String, String>{};
+  Map<String, String> _reviewTestRuns = const <String, String>{};
   Set<String> _waitingOpen = const <String>{};
   Map<Skill, DateTime> _pausedUntil = const <Skill, DateTime>{};
   Map<Skill, Set<String>> _offFor = const <Skill, Set<String>>{};
@@ -1492,6 +1493,25 @@ class SettingsNotifier extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// [language]'s paused review test as the JSON `SavedV3Run` writes it, or
+  /// null (`review_runs`, wiki/Plan-Onboarding.md, section 7). It has a
+  /// setting of its own so that it never meets a level test of the same
+  /// language. Kept until the test ends or it is a week old.
+  String? reviewTestRunOf(String language) => _reviewTestRuns[language];
+
+  /// Saves [json] as [language]'s paused review test, or drops it when null.
+  void setReviewTestRun(String language, String? json) {
+    if (_reviewTestRuns[language] == json) return;
+    final next = <String, String>{..._reviewTestRuns};
+    if (json == null) {
+      next.remove(language);
+    } else {
+      next[language] = json;
+    }
+    _reviewTestRuns = Map<String, String>.unmodifiable(next);
+    notifyListeners();
+  }
+
   /// Forgets what placement found for [language] (#861): the moments it
   /// credited words and their model stamps and kept moments, the skills it verified and their labels, a paused run,
   /// and the decks it marked placed. The course then asks for placement
@@ -2025,6 +2045,7 @@ class SettingsNotifier extends ChangeNotifier {
         },
     }),
     'placement_runs': jsonEncode(_placementRuns),
+    'review_runs': jsonEncode(_reviewTestRuns),
     'collapsed_levels': jsonEncode(<String, List<String>>{
       for (final MapEntry(:key, :value) in _collapsedLevels.entries)
         key: value.toList()..sort(),
@@ -2525,6 +2546,13 @@ class SettingsNotifier extends ChangeNotifier {
       for (final MapEntry(:key, :value) in v.entries) {
         if (RegExp(r'^[a-z]{2,3}$').hasMatch(key) && value is String) {
           setPlacementRun(key, value);
+        }
+      }
+    }
+    if (pick('review_runs', _parseJsonMap) case final v?) {
+      for (final MapEntry(:key, :value) in v.entries) {
+        if (RegExp(r'^[a-z]{2,3}$').hasMatch(key) && value is String) {
+          setReviewTestRun(key, value);
         }
       }
     }

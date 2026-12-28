@@ -5,6 +5,7 @@ import 'package:flutter/material.dart' hide Card;
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/deck_catalog.dart';
+import '../../app/review_tests.dart';
 import '../../app/routes.dart';
 import '../../app/shell_tab.dart';
 import '../../app/session.dart';
@@ -15,6 +16,7 @@ import '../../core/models/deck.dart';
 import '../../core/private/private_ids.dart' show languageOfId;
 import '../../core/progress/mastery.dart' show kKnownRecall;
 import '../../core/progress/unlocks.dart';
+import '../../core/review/review_pairs.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
@@ -28,6 +30,7 @@ import '../../ui/widgets/stat_tile.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
 import '../culture/culture_cards.dart';
+import '../review/review_course_actions.dart' show offerReviewTestForUnit;
 import '../review/review_flow_page.dart' show showReviewUnit;
 import '../review/review_source.dart' show mayReviewDeck, queueCardsOf;
 import '../review/review_waiting.dart' show pairOf, reviewPairsOf;
@@ -126,28 +129,42 @@ class _UnitPageState extends State<UnitPage> {
     });
   }
 
-  /// Opens the unit's review, or with reviewing off, says to turn it on in
-  /// Settings first.
+  /// Opens the unit's review. With reviewing off it says to turn it on in
+  /// Settings first; someone waiting for the reviewer code is offered the
+  /// review test instead (wiki/Plan-Onboarding.md, section 7).
   Future<void> _review(
     BuildContext context,
     AppState state,
     LanguageInfo language,
+    ReviewPair course,
   ) async {
     if (state.reviewing.on && state.reviewing.code != null) {
       await AppNavigator.openReview(context, widget.deckId);
+      return;
+    }
+    final test = state.needsNoReviewTest
+        ? null
+        : state.reviewTestOffer(inQuestion: course);
+    if (state.waitsForReviewCode && test != null) {
+      await offerReviewTestForUnit(context, state, test);
       return;
     }
     final settings = await showDialog<bool>(
       context: context,
       builder: (context) {
         final l10n = AppLocalizations.of(context)!;
+        final name = l10n.languageNameOf(language.code, language.name);
         return AlertDialog(
           icon: const Icon(Icons.fact_check_outlined),
           title: Text(l10n.reviewFirstTitle),
           content: Text(
-            l10n.reviewFirstBody(
-              l10n.languageNameOf(language.code, language.name),
-            ),
+            // A code is promised only to someone who has none, and after a
+            // test only where there is one to take.
+            state.needsNoReviewTest
+                ? l10n.reviewFirstBodyCode(name)
+                : test != null
+                ? l10n.reviewFirstBody(name)
+                : l10n.reviewFirstBodyNoTest(name),
           ),
           actions: <Widget>[
             TextButton(
@@ -251,7 +268,8 @@ class _UnitPageState extends State<UnitPage> {
                 IconButton(
                   tooltip: l10n.unitReview,
                   icon: const Icon(Icons.fact_check_outlined),
-                  onPressed: () => _review(context, state, language),
+                  onPressed: () =>
+                      _review(context, state, language, pairOf(first)),
                 )
               else if (reviews)
                 Padding(
@@ -269,7 +287,8 @@ class _UnitPageState extends State<UnitPage> {
                       tapTargetSize: MaterialTapTargetSize.padded,
                       textStyle: Theme.of(context).textTheme.labelLarge,
                     ),
-                    onPressed: () => _review(context, state, language),
+                    onPressed: () =>
+                        _review(context, state, language, pairOf(first)),
                     icon: const Icon(Icons.fact_check_outlined, size: 20),
                     label: Text(l10n.unitReview),
                   ),

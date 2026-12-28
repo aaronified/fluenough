@@ -9173,7 +9173,7 @@
   "@reviewGuideCodeTitle": {
     "description": "Title of step 2 of How reviewing works, the walkthrough that opens the first time reviewing is turned on (docs/REVIEWING.md says the same)."
   },
-  "reviewGuideCodeBody": "Turning on reviewing makes your reviewer code on this phone, like FL-XXXX-XXXX-C. Nothing is sent when you turn it on. You can copy the code from Settings.",
+  "reviewGuideCodeBody": "Your reviewer code is made on this phone when you finish your first review test, like FL-XXXX-XXXX-C. Nothing is sent when you turn reviewing on. You can copy the code from Settings.",
   "@reviewGuideCodeBody": {
     "description": "First paragraph of step 2 of How reviewing works, the walkthrough that opens the first time reviewing is turned on (docs/REVIEWING.md says the same). FL-XXXX-XXXX-C is the shape of a code, not words: keep it as it is."
   },
@@ -9313,7 +9313,7 @@
   "@reviewFirstTitle": {
     "description": "Title of the dialog from a unit's Review button while reviewing is off."
   },
-  "reviewFirstBody": "Reviewing is for {language} speakers who check units before they ship. Turn on “Review decks” in Settings and the app makes your reviewer code. Then come back here.",
+  "reviewFirstBody": "Reviewing is for {language} speakers who check units before they ship. Turn on “Review decks” in Settings and take a short test. Then come back here.",
   "@reviewFirstBody": {
     "description": "Body of the Turn on reviewing first dialog. The quoted name must match reviewSettingsSwitch.",
     "placeholders": {
@@ -13701,10 +13701,6 @@
         "example": "Hindustani"
       }
     }
-  },
-  "languagesFitLevel": "Fit your level to be able to review",
-  "@languagesFitLevel": {
-    "description": "Under a known skill when review is on and no level covers it."
   },
   "languagesFindLevel": "Find my level",
   "@languagesFindLevel": {
@@ -21237,5 +21233,221 @@
   "firstChange": "Change my answers",
   "@firstChange": {
     "description": "Button under the download that goes back to the answers."
+  },
+  "reviewTestOfferTitle": "First, one short test",
+  "@reviewTestOfferTitle": {
+    "description": "The review test: heading of the dialog that offers it."
+  },
+  "reviewTestOfferBody": "Take a test in {language}, about five minutes. When you finish it you get your reviewer code, and the result goes with your reviews.",
+  "@reviewTestOfferBody": {
+    "description": "The review test: what the dialog that offers it says. {language} is the language reviewed.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Telugu"
+      }
+    }
+  },
+  "reviewTestTake": "Take the test",
+  "@reviewTestTake": {
+    "description": "Button that starts the review test."
+  },
+  "reviewTestShort": "Short test: {language}",
+  "@reviewTestShort": {
+    "description": "Heading of Today's card with one review test waiting, and of its download. {language} is the language reviewed.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Telugu"
+      }
+    }
+  },
+  "reviewTestsShortMany": "Short tests waiting",
+  "@reviewTestsShortMany": {
+    "description": "Heading of Today's card with two or more tests waiting."
+  },
+  "reviewTestCardBody": "About five minutes. When you finish it you get your reviewer code.",
+  "@reviewTestCardBody": {
+    "description": "Today's card with one review test, its decks on the phone."
+  },
+  "reviewTestCardBodySize": "About five minutes. When you finish it you get your reviewer code. {size} to download.",
+  "@reviewTestCardBodySize": {
+    "description": "Today's card with one review test whose decks are still to download. {size} is such as 5.6 MB.",
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "5.6 MB"
+      }
+    }
+  },
+  "reviewTestCardRow": "For reviewing",
+  "@reviewTestCardRow": {
+    "description": "Under a language's name in Today's card: what its test is for, its decks on the phone."
+  },
+  "reviewTestCardRowSize": "For reviewing, {size} to download",
+  "@reviewTestCardRowSize": {
+    "description": "Under a language's name in Today's card: what its test is for, and what downloads. {size} is such as 5.6 MB.",
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "5.6 MB"
+      }
+    }
+  },
+  "reviewTestShowAll": "Show all",
+  "@reviewTestShowAll": {
+    "description": "Button on Today's card that shows the tests past the third."
+  },
+  "reviewTestLaterOne": "You can take it later",
+  "@reviewTestLaterOne": {
+    "description": "Today's card after Not now, with one test: its heading."
+  },
+  "reviewTestLaterMany": "You can take them later",
+  "@reviewTestLaterMany": {
+    "description": "Today's card after Not now, with several tests: its heading."
+  },
+  "reviewTestComesBack": "The review test will show here again in a week.",
+  "@reviewTestComesBack": {
+    "description": "Today's card after Not now, while the review test will be shown again."
+  },
+  "reviewTestInSettings": "In Settings:",
+  "@reviewTestInSettings": {
+    "description": "Today's card after Not now, with three or more tests: above the short lines of where each kind is."
+  },
+  "reviewTestsLabel": "Review tests",
+  "@reviewTestsLabel": {
+    "description": "Today's card after Not now: the kind of test that is found on the Review decks page."
+  },
+  "reviewWaitingRow": "One short test to go",
+  "@reviewWaitingRow": {
+    "description": "Under the Settings row Review decks while a test is still to take for the reviewer code."
+  },
+  "reviewWaitingDecks": "{language}: one short test to go",
+  "@reviewWaitingDecks": {
+    "description": "Under Review decks at the top of Decks while a test is still to take. {language} is the language of that test.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Telugu"
+      }
+    }
+  },
+  "reviewCodeAfter": "Your reviewer code comes after one short test",
+  "@reviewCodeAfter": {
+    "description": "Under the Review decks switch while a test is still to take for the reviewer code."
+  },
+  "reviewTestFinished": "Test finished",
+  "@reviewTestFinished": {
+    "description": "Heading at the end of the review test."
+  },
+  "reviewTestGoesWith": "The result goes with your reviews.",
+  "@reviewTestGoesWith": {
+    "description": "At the end of the review test, under the reviewer code."
+  },
+  "reviewTestRow": "Test to review {language}",
+  "@reviewTestRow": {
+    "description": "Row on a known language's page that starts its review test. {language} is that language.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Telugu"
+      }
+    }
+  },
+  "reviewTestNotTaken": "Not taken",
+  "@reviewTestNotTaken": {
+    "description": "Under that row where the test was never taken."
+  },
+  "reviewTestTakenOn": "Taken {date}",
+  "@reviewTestTakenOn": {
+    "description": "When the review test was last taken. {date} is a date such as Sep 28, 2026.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "Sep 28, 2026"
+      }
+    }
+  },
+  "reviewTestTakeAgain": "Take again",
+  "@reviewTestTakeAgain": {
+    "description": "Button that takes a review test again."
+  },
+  "reviewTestSheetButton": "Take the test to review",
+  "@reviewTestSheetButton": {
+    "description": "Button on a known language's skills sheet that starts its review test."
+  },
+  "reviewTestDownloading": "Downloading the decks, then the test starts.",
+  "@reviewTestDownloading": {
+    "description": "Shown while the decks of a review test download."
+  },
+  "reviewTurnOnTestBody": "You get a reviewer code after one short test. Send your reviews to Fluenough from your own mail, always from the same mail address.",
+  "@reviewTurnOnTestBody": {
+    "description": "The turn-on dialog for someone with no reviewer code yet and a test to take."
+  },
+  "reviewTurnOnCodeBody": "Send your reviews to Fluenough from your own mail, always from the same mail address.",
+  "@reviewTurnOnCodeBody": {
+    "description": "The turn-on dialog for someone who already has a reviewer code or key."
+  },
+  "reviewTestNone": "No test for {language} yet. A short test in another language gets you your code.",
+  "@reviewTestNone": {
+    "description": "A course card whose language has no test, while another has one. {language} is the card's language.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Bhojpuri"
+      }
+    }
+  },
+  "reviewTestPaused": "Paused. Take the test again within 7 days to carry on.",
+  "@reviewTestPaused": {
+    "description": "Toast after the person leaves a review test part-way."
+  },
+  "reviewTestResumeBody": "You paused the test for {language} after {count} questions.",
+  "@reviewTestResumeBody": {
+    "description": "Asked when a paused review test is waiting. {language} is the language tested, {count} the questions answered.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Telugu"
+      },
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "reviewFirstBodyNoTest": "Reviewing is for {language} speakers who check units before they ship. Turn on “Review decks” in Settings and the app makes your reviewer code. Then come back here.",
+  "@reviewFirstBodyNoTest": {
+    "description": "The unit's Review button with reviewing off, where no course the person can review has a test: the code is made at turn-on. {language} is the unit's language.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Telugu"
+      }
+    }
+  },
+  "reviewFirstBodyCode": "Reviewing is for {language} speakers who check units before they ship. Turn on “Review decks” in Settings. Then come back here.",
+  "@reviewFirstBodyCode": {
+    "description": "The unit's Review button with reviewing off, for someone who already has a reviewer code or key. {language} is the unit's language.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Telugu"
+      }
+    }
+  },
+  "reviewTestPath": "{settings} › {page}",
+  "@reviewTestPath": {
+    "description": "Where a test is found, on the card Today shows after it is put off: the Settings tab's name, then the page in it.",
+    "placeholders": {
+      "settings": {
+        "type": "String",
+        "example": "Settings"
+      },
+      "page": {
+        "type": "String",
+        "example": "Review decks"
+      }
+    }
   }
 }

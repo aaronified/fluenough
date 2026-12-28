@@ -580,18 +580,6 @@ SkillMark spokenMarkOf(SpokenLevel level, {required bool covered}) =>
         covered ? SkillMark.knowBothCovered : SkillMark.knowBoth,
     };
 
-/// Whether the sheet says "Fit your level to be able to review" under
-/// [rows]: only with review turned on in Settings, and for a Know skill the
-/// level does not cover.
-bool needsLevelFit({
-  required bool reviewOn,
-  required LanguageSkills skills,
-  required Iterable<SkillKey> rows,
-  required bool Function(SkillKey key) covered,
-}) =>
-    reviewOn &&
-    rows.any((k) => skills.stateOf(k) == SkillState.know && !covered(k));
-
 /// One test run before a skill changed to Learn is left standing.
 sealed class SkillCheck {
   const SkillCheck();

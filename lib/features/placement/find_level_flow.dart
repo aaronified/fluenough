@@ -14,6 +14,7 @@ import '../../core/data/course_path.dart' show Milestone;
 import '../../core/languages/language_levels.dart';
 import '../../core/languages/language_skills.dart';
 import '../../core/placement/assurance_model.dart';
+import '../../core/onboarding/review_test.dart';
 import '../../core/placement/declaration_options.dart';
 import '../../core/placement/placement_questions.dart';
 import '../../core/placement/item_bank.dart' show ItemBank;
@@ -101,6 +102,22 @@ enum FindLevelEnd {
   done,
 }
 
+/// A review test (wiki/Plan-Onboarding.md, section 7): the same run, of the
+/// course explained in [native], that records only that it was taken. It
+/// reads and writes nothing the level test does: no review, placed deck,
+/// verified mark, label, calibration outcome or profile version, and its
+/// paused run is kept apart (`review_runs`).
+class ReviewTestMode {
+  const ReviewTestMode({required this.native, required this.onTaken});
+
+  /// The language the reviewed course is taught from, whose questions are
+  /// explained in it.
+  final String native;
+
+  /// Told what the finished run found. Throws when it cannot be kept.
+  final ValueChanged<V3Result> onTaken;
+}
+
 /// Find my level, after the decks are on the phone (wiki/Plan-Placement-V2.md,
 /// steps 3 and 4): a paused run is offered back; else the declaration
 /// ("How well do you know it?"), whose Back cancels everything and writes
@@ -125,6 +142,7 @@ Future<FindLevelEnd> startFindLevel(
   required LanguageSkills skills,
   required List<SkillKey> shape,
   PlacementDeclaration? declared,
+  ReviewTestMode? review,
 }) async {
   state.beginLesson();
   try {
@@ -137,6 +155,7 @@ Future<FindLevelEnd> startFindLevel(
       skills: skills,
       shape: shape,
       declared: declared,
+      review: review,
     );
   } finally {
     state.endLesson();
@@ -153,11 +172,12 @@ Future<FindLevelEnd> _checkLevel(
   required LanguageSkills skills,
   required List<SkillKey> shape,
   PlacementDeclaration? declared,
+  ReviewTestMode? review,
 }) async {
   final l10n = AppLocalizations.of(context)!;
   final navigator = Navigator.of(context);
   if (built < builtA1) return FindLevelEnd.cancelled;
-  final native = state.courseNative(code);
+  final native = review?.native ?? state.courseNative(code);
   final planned = state.placementRunPlan(code, native: native);
   // One language at a time (ADR-0062): a language whose decks are not read
   // yet is read first, behind a spinner, and placement goes on from it.
@@ -206,13 +226,23 @@ Future<FindLevelEnd> _checkLevel(
   );
   if (!context.mounted) return FindLevelEnd.cancelled;
   final settings = state.settings;
-  final pick = findLevelSkillsOf(
-    state,
-    code,
-    skills: skills,
-    shape: shape,
-    scripts: <String>[for (final script in plan.scripts) script.script],
-  );
+  final scripts = <String>[for (final script in plan.scripts) script.script];
+  // A review test asks what the person says they know, whatever a level test
+  // once verified or a script known from elsewhere.
+  final pick = review == null
+      ? findLevelSkillsOf(
+          state,
+          code,
+          skills: skills,
+          shape: shape,
+          scripts: scripts,
+        )
+      : selectFindLevelSkills(
+          skills.stateOf,
+          shape,
+          verified: const <String>{},
+          scripts: scripts,
+        );
   // Hear needs sound on and a voice, or its questions could not be heard.
   final canPlay = settings.soundOn && state.hasVoice(plan.language);
   // Say needs the recogniser for the language, and the long sentences are
@@ -222,13 +252,17 @@ Future<FindLevelEnd> _checkLevel(
       state.canHearAfterAsking(plan.native);
   // A Check again: the credit an earlier version wrote and the learner has not
   // confirmed (point 17). The run is the same, and its end shows both levels.
-  final unconfirmed = state.unconfirmedMomentsOf(code).isNotEmpty;
+  // A review test has nothing to do with credit.
+  final unconfirmed =
+      review == null && state.unconfirmedMomentsOf(code).isNotEmpty;
   final before = unconfirmed
       ? state.creditedLevelsOf(code, plan)
       : const <PlacementSkill, int>{};
   // What any earlier check credited: a result below it asks before it takes
   // the credit above it back (#2417).
-  final held = state.creditedLevelsOf(code, plan, all: true);
+  final held = review == null
+      ? state.creditedLevelsOf(code, plan, all: true)
+      : const <PlacementSkill, int>{};
   bool lowers(V3Result result, Map<PlacementSkill, int> overrides) =>
       result.skills.any(
         (s) =>
@@ -236,13 +270,25 @@ Future<FindLevelEnd> _checkLevel(
             (s.placed || s.status == V3Status.needsScript) &&
             (overrides[s.skill] ?? s.startUnit) - 1 < (held[s.skill] ?? -1),
       );
-  final deckSet = placementDeckSetKey(plan.data);
+  // A review test begun in one explaining language is not carried on in
+  // another, so the language is part of what its paused run must fit.
+  final deckSet = review == null
+      ? placementDeckSetKey(plan.data)
+      : '${placementDeckSetKey(plan.data)}|${review.native}';
   int nowSeconds() => state.now().millisecondsSinceEpoch ~/ 1000;
+  // A review test's paused run has a setting of its own, so that it never
+  // meets a level test of the same language.
+  String? pausedRun() => review == null
+      ? settings.placementRunOf(code)
+      : settings.reviewTestRunOf(code);
+  void keepRun(String? json) => review == null
+      ? settings.setPlacementRun(code, json)
+      : settings.setReviewTestRun(code, json);
 
   // A run paused within the last 7 days, on the same decks and app version.
   SavedV3Run? saved;
   var droppedForDevice = false;
-  if (settings.placementRunOf(code) case final json?) {
+  if (pausedRun() case final json?) {
     try {
       saved = SavedV3Run.fromJson(jsonDecode(json));
     } on FormatException {
@@ -255,7 +301,7 @@ Future<FindLevelEnd> _checkLevel(
           appVersion: AppInfo.version,
           profile: fileProfile.version,
         )) {
-      settings.setPlacementRun(code, null);
+      keepRun(null);
       saved = null;
     } else if (!saved.fitsDevice(audio: canPlay, recogniser: canSpeak)) {
       // A voice or recogniser the run was begun with is gone: its answers
@@ -273,7 +319,9 @@ Future<FindLevelEnd> _checkLevel(
       builder: (context) => AlertDialog(
         title: Text(l10n.findLevelResumeTitle),
         content: Text(
-          l10n.findLevelResumeBody(
+          (review == null
+              ? l10n.findLevelResumeBody
+              : l10n.reviewTestResumeBody)(
             name,
             saved!.events.where((e) => e != 'k' && e != 'm').length,
           ),
@@ -292,7 +340,7 @@ Future<FindLevelEnd> _checkLevel(
     );
     if (carryOn == null || !context.mounted) return FindLevelEnd.cancelled;
     if (!carryOn) {
-      settings.setPlacementRun(code, null);
+      keepRun(null);
       saved = null;
     }
   } else {
@@ -303,7 +351,9 @@ Future<FindLevelEnd> _checkLevel(
   // (a new run only: a resumed run keeps the constants it began with), and the
   // profile is moved one bounded step further toward the language's edge when
   // the evidence is enough.
-  if (saved == null) state.refreshPlacementSignals(code, plan);
+  if (saved == null && review == null) {
+    state.refreshPlacementSignals(code, plan);
+  }
   final profile = state.correctedPlacementProfile(code, fileProfile);
   final PlacementDeclaration? declaration;
   final Set<PlacementSkill> inPlay;
@@ -319,7 +369,13 @@ Future<FindLevelEnd> _checkLevel(
     recogniser = saved.recogniser;
     scriptStart = saved.scriptStart;
   } else {
-    final wanted = <PlacementSkill>{...pick.skills, ...before.keys};
+    // A review test with nothing marked checks everything the language has.
+    final wanted = <PlacementSkill>{
+      ...pick.skills,
+      ...before.keys,
+      if (review != null && pick.skills.isEmpty)
+        ...placementSkillsOf(shape, scripts: scripts),
+    };
     if (wanted.isEmpty) {
       showAppSnackBar(context, l10n.findLevelNothingToCheck);
       return FindLevelEnd.cancelled;
@@ -331,17 +387,26 @@ Future<FindLevelEnd> _checkLevel(
       showAppSnackBar(context, l10n.findLevelNothingToCheckNoVoice(name));
       return FindLevelEnd.cancelled;
     }
+    // A review test has no "Beginner": where one answer is left there is
+    // nothing to ask.
+    final options = review == null
+        ? declarationOptionsFor(built)
+        : reviewDeclarationOptions(built);
     final answer =
         declared ??
-        await navigator.push<PlacementDeclaration>(
-          MaterialPageRoute<PlacementDeclaration>(
-            settings: const RouteSettings(name: '/find-level-declaration'),
-            builder: (_) => FindLevelDeclarationPage(
-              language: name,
-              options: declarationOptionsFor(built),
-            ),
-          ),
-        );
+        (review != null && options.length == 1
+            ? options.single
+            : await navigator.push<PlacementDeclaration>(
+                MaterialPageRoute<PlacementDeclaration>(
+                  settings: const RouteSettings(
+                    name: '/find-level-declaration',
+                  ),
+                  builder: (_) => FindLevelDeclarationPage(
+                    language: name,
+                    options: options,
+                  ),
+                ),
+              ));
     // Back: the whole of Find my level is cancelled and nothing is written.
     if (answer == null || !context.mounted) return FindLevelEnd.cancelled;
     // Beginner skips the run: nothing is asked or credited, and the learner
@@ -439,8 +504,7 @@ Future<FindLevelEnd> _checkLevel(
   var currentStart = scriptStart;
   var currentSeed = seed;
 
-  void save(V3Run now) => settings.setPlacementRun(
-    code,
+  void save(V3Run now) => keepRun(
     jsonEncode(
       SavedV3Run(
         language: code,
@@ -462,7 +526,7 @@ Future<FindLevelEnd> _checkLevel(
 
   // The run that no longer fits this phone is replaced now that the new one
   // begins.
-  if (droppedForDevice) settings.setPlacementRun(code, null);
+  if (droppedForDevice) keepRun(null);
   String? toast;
   final done = await navigator.push<bool>(
     MaterialPageRoute<bool>(
@@ -484,7 +548,10 @@ Future<FindLevelEnd> _checkLevel(
           return current;
         },
         onProgress: save,
-        places: PathPlaces.of(state, code, native: native),
+        onTaken: review?.onTaken,
+        places: review == null
+            ? PathPlaces.of(state, code, native: native)
+            : PathPlaces.none,
         // The skills the learner has in play that this phone cannot check.
         untested: <PlacementSkill>[
           for (final skill in pick.skills)
@@ -547,7 +614,8 @@ Future<FindLevelEnd> _checkLevel(
     ),
   );
   if (done != true) return FindLevelEnd.cancelled;
-  if (context.mounted) {
+  // A review test says it is finished on a page of its own.
+  if (review == null && context.mounted) {
     showAppSnackBar(context, toast ?? l10n.languagesToastLevel(name));
   }
   return FindLevelEnd.done;

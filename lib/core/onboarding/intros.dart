@@ -280,16 +280,21 @@ class IntroEvidence {
 /// explained in, and its result.
 typedef ReviewTestRecord = ({DateTime day, String native, String result});
 
+/// [test] as the setting and the review files write it: the day, the language
+/// its questions were explained in, and its result.
+Map<String, Object?> reviewTestToJson(ReviewTestRecord test) =>
+    <String, Object?>{
+      'day': _text(test.day),
+      'native': test.native,
+      'result': test.result,
+    };
+
 /// The setting `review_tests`: [tests] by the language tested. Empty for none.
 String reviewTestsToStored(Map<String, ReviewTestRecord> tests) {
   if (tests.isEmpty) return '';
   return jsonEncode(<String, Object?>{
     for (final code in tests.keys.toList()..sort())
-      code: <String, Object?>{
-        'day': _text(tests[code]!.day),
-        'native': tests[code]!.native,
-        'result': tests[code]!.result,
-      },
+      code: reviewTestToJson(tests[code]!),
   });
 }
 

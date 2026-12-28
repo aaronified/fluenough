@@ -47,7 +47,8 @@ const String teluguRegions = '''
 /// [bases], a card's `bases:` list (#410), if given, and the rater codes
 /// [checkedBy] in its `checked_by` (#449). The rude deck carries the `rated`
 /// tag unless [rudeRated] is false: a deck no native speaker has rated is
-/// seen by the Offensive words review alone (#630).
+/// seen by the Offensive words review alone (#630). With [testable], the
+/// path marks its first unit as A1, so that the course has a review test.
 Map<String, String> reviewCourse({
   List<String> authors = const <String>[],
   bool more = false,
@@ -57,6 +58,7 @@ Map<String, String> reviewCourse({
   String? bases,
   List<String> checkedBy = const <String>[],
   bool rudeRated = true,
+  bool testable = false,
 }) {
   const header = '''
 language: { code: te, iso639_3: tel, name: Telugu, script: telugu }
@@ -108,7 +110,7 @@ id: te-path
 language: te
 ${regions.isEmpty ? '' : 'regions:\n$regions'}
 units:
-  - [te-review-words${more ? ', te-review-more' : ''}]
+${testable ? '  - decks: [te-review-words${more ? ', te-review-more' : ''}]\n    words: 2\n    milestone: "A1"' : '  - [te-review-words${more ? ', te-review-more' : ''}]'}
   - [te-review-rude]
 ''',
   };
@@ -129,6 +131,7 @@ Future<AppState> reviewState({
   MailShare share = const NullMailShare(),
   bool reviewing = false,
   bool adult = true,
+  bool testable = false,
   SettingsNotifier? settings,
 }) async {
   final state = AppState.test(
@@ -142,6 +145,7 @@ Future<AppState> reviewState({
         bases: bases,
         checkedBy: checkedBy,
         rudeRated: rudeRated,
+        testable: testable,
       ),
     ),
     tts: tts,

@@ -60,7 +60,11 @@ extension LanguageOffer on AppState {
   /// How many levels of [code]'s course, in the language it is taught from
   /// here, are written to their end ([B1Progress.builtLevel]): what Find my
   /// level can check. 0 when nothing is known of the course.
-  int builtLevelOf(String code) {
+  int builtLevelOf(String code) => builtLevelIn(code, courseNative(code));
+
+  /// As [builtLevelOf], of the course explained in [native]: what a review
+  /// test of it can check, whether or not it is on the phone.
+  int builtLevelIn(String code, String? native) {
     final spoken = settings.spokenLanguages;
     final entry = deckDownloads?.index?.language(code);
     final language = entry == null
@@ -70,10 +74,7 @@ extension LanguageOffer on AppState {
             spoken: spoken,
             chain: (native) => courseChain(code, native),
           );
-    return language
-            .progressFor(spoken, native: courseNative(code))
-            ?.builtLevel ??
-        0;
+    return language.progressFor(spoken, native: native)?.builtLevel ?? 0;
   }
 
   /// What downloading [entry]'s course takes, in bytes: of the language that
