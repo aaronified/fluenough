@@ -2,415 +2,432 @@
 
 Source of truth: this wiki page.
 
-Status: proposed, nothing built (issue #2611). Written 2026-12-27 against `main`
-at af2f5c72c, and revised the same day after review. Mockup:
+Status: proposed, nothing built (issue #2611). Written 2026-12-27, rewritten
+2026-12-28 against `main` at d81009730 (release 0.19.0). Mockup:
 `docs/mockups/onboarding.html`, notes in `onboarding.md`.
 
 The owner, 2026-12-27: "The review option is buried in and the onboarding (this
 needs to be tackled sooner than review) doesn't much talk about it. Plan a
 proper onboarding for the app. Survey all major language learning apps."
 
-This comes before #2610 (streamlining the review itself). It changes how
-checking is found, not how a card is checked.
+The owner, 2026-12-28, on the three designs: "B is needlessly complicated. A and
+C looks fine. Refine them further. In C, it jump starts learning. And that is
+fine. We may introduce reviews after a while actually. Not everything needs to be
+dumped asap. Think on those lines, and flesh out the two options."
+
+Design B (two doors) is dropped: "B is needlessly complicated."
+
+"Reviews" here means reviewing decks, not spaced repetition. The feature keeps
+its name, **Review decks**. This comes before #2610 (streamlining the review
+itself): it changes when and how reviewing is found, not how a card is reviewed.
 
 ## 1. What is wrong today
 
-Walked in a web build of the open pull request #2609 (it changes levels and
-labels, not the steps), app in English, one new language, nothing else known.
+Walked in a web build on 2026-12-27.
 
-- 14 screens come before the first exercise and it takes 17 taps to answer it
+- 14 screens come before the first exercise, and it takes 17 taps to answer it
   with the tour skipped, 20 with the tour read.
-- No setup step, level offer, Today card or first-run prompt names deck
-  checking. It is under Settings, Checking decks, off by default.
-- A person who can check needs about 10 taps from Today to a first question.
-  One who must first add the language needs about 21.
-- One feature has three names ("Checking decks", "Review decks", "Review"), and
-  "review" on Today means spaced repetition.
-- Setup offers no restore from a backup file.
+- No setup step, level offer, Today card or prompt names deck reviewing. It is
+  under Settings, "Checking decks", off by default.
+- From Today, a person who can review needs about 10 taps to a first question,
+  and about 21 if the language they know is not listed yet.
+- A course added after setup gets no "Find my level" offer.
+- The daily reminder, the home-screen widget, backup and hard cards are never
+  mentioned. Setup offers no restore from a backup file.
 
 ## 2. What binds the design
 
 Checked in the code.
 
-| Claim | Holds | Evidence, and the limit |
-|---|---|---|
-| No account is needed | Yes | No sign-in code in `lib/`. Checking uses a code made on the phone and the reviewer's own mail |
-| Works offline once decks are downloaded | Yes for lessons | A first run needs the network for the course list and the decks. Some phones recognise speech only online (`speech_online_card.dart`). Sending checks needs mail |
-| The interface is in six languages: en, bn, gu, hi, ta, te | Yes | Six `.arb` files; every setup and review key is in each |
-| Three of the six explain no course | Yes | `decks-live` index on 2026-12-27: of 95 courses, 94 are explained in English, 32 in Hindi, 32 in Bengali, none in Gujarati, Tamil or Telugu |
-| Speaking starts off | Yes | `Skill.onByDefault` (`lib/app/skill.dart`). Only the sound check (`SetupAnswers._saveSound`) or Settings turns it on, and sessions draw only on skills that are on |
-| Text is capped at 1.4x | Yes | `AppSizes.maxTextScale`, applied in `capTextScale` (`lib/app.dart`) |
-| Setup can be restarted without losing progress | Yes | `OnboardingFlow(redo: true)` writes nothing until Save. A dropped course loses its decks, not its review log. A language taken off "known" loses its stated levels |
+| Claim | Evidence, and the limit |
+|---|---|
+| No account is needed, and lessons work offline once decks are downloaded | A first run needs the network for the course list and the decks. Some phones recognise speech only online |
+| The interface is in six languages: en, bn, gu, hi, ta, te | Three of them explain no course: on 2026-12-27, of 95 courses 94 were explained in English, 32 in Hindi, 32 in Bengali, none in Gujarati, Tamil or Telugu |
+| Speaking starts off, listening starts on | `Skill.onByDefault` (`lib/app/skill.dart`) |
+| Text is capped at 1.4x | `AppSizes.maxTextScale` |
+| Setup can be run again without losing progress | `OnboardingFlow(redo: true)` writes nothing until Save |
+| No install date or app-open count is stored | The clock is the review log: its days survive backup and restore |
 
-Who can check a course: someone who knows both its languages, the one taught
-and the one it is taught from, and reads both scripts
-(`ReviewerLanguages.canReview`, `lib/core/review/review_pairs.dart`). "Knows"
-means Understand, Speak, and Read and Write in one script, each at "I get by"
-or better (`_knowsFully`, `lib/app/language_skills.dart`). The app's language
-counts. A learner who knows only English and learns Spanish cannot check
-anything.
+**Who can review a course:** someone who knows both its languages and reads both
+scripts (`ReviewerLanguages.canReview`). "Knows" means understand, speak, and
+read and write in one script, each at "I get by" or better
+(`lib/app/language_skills.dart`). The app's language counts, and since 0.19.0
+the letters of its script count as read and written. So somebody who knows only
+English and learns Spanish can review nothing.
 
-`AppState.reviewerLanguages()` reads the saved settings, and during a first run
-the answers are only a draft, saved at Start. So the first work package makes
-one pure function in `lib/core/review` that takes the known languages with
-their skills, the scripts read and the app's language, and gives the courses
-that can be checked. The draft and the saved settings both call it. Every
-screen below uses it and no rule of its own.
+## 3. What the research supports
 
-It follows that people almost never learn a course they can check. A button on
-a lesson card or on a learnt deck would almost never show, so none is planned;
-the card's Report button stays for everyone.
-
-## 3. Goals and metrics
-
-The app sends nothing home, so completion, drop-off and time spent cannot be
-measured. The metrics are counted from the screens, plus one from the decks.
-
-| Goal | Metric and definition | Today | Target |
-|---|---|---|---|
-| A new learner practises sooner | **M1.** Taps from first launch to the answer of the first exercise. Fresh install, app in the phone's language, one new language explained in it, no other known language, "start at the beginning", tour skipped | 17 (20 with the tour read) | 9. 11 where the app's language explains no course |
-| | **M2.** Screens before the first exercise, same walk | 14 | 7. 8 where it explains none |
-| Everyone who can check hears of it, nobody else is asked | **M3.** Of test profiles that can check some course, the share shown an invitation in setup or by the second time they see Today. And the same share for profiles that cannot | 0% and 0% | 100% and 0% |
-| Checking is near | **M4.** Taps from the offer, or from Today, to the first check question, for someone who added the language in setup | About 10 (counted from screens and code, not run as one path) | 2, plus the download |
-| Checks arrive | **M5.** Distinct reviewer codes in `review-answers/` and in `checked_by` on `decks-live` | 1, the same code in both (`checked_by`: 20 lines in 4 files, two courses). `assets/languages.yaml` marks no course as checked | The owner's to set. Suggested: 5 codes three months after release |
-
-M1 to M4 can each be a widget test. Guard rails, pass or fail: no account,
-lessons work offline, restart keeps progress, no overflow at 1.4x.
-
-**What M5 does not say.** A one-question answer lands in `review-answers/`. It
-does not mark a deck checked: `WRITE_VERIFIED` (`tools/question_answers.py`)
-and `WRITE_FACET_CHECKS` (`tools/proposals.py`) are off, and a "yes" settles
-only when a second code agrees. Marking decks depends on #2610 and on those
-flags.
-
-## 4. What the survey supports
-
-19 language apps and 7 community-checking projects. No app was installed. The
-claims below marked "read" come from the page or the source file itself; the
-rest from search summaries, so weigh them less.
+19 language apps and 7 community-checking projects were surveyed on 2026-12-27,
+and platform guidance on pacing on 2026-12-28. No app was installed. "Read" means
+the page or source file itself was opened; the rest rests on search summaries.
 
 | Finding | Source | Read |
 |---|---|---|
-| Keep onboarding fast and optional, teach by doing, prefer tips in context to one flow | [Apple](https://developer.apple.com/design/human-interface-guidelines/onboarding) | Yes |
-| Explain a thing when it is needed; collect only what is critical; a walkthrough must be skippable | [Android](https://developer.android.com/design/ui/mobile/guides/patterns/onboarding) | Yes |
-| Ask for a permission in context | [Android](https://developer.android.com/training/permissions/requesting), [Apple](https://developer.apple.com/design/human-interface-guidelines/privacy) | Yes |
-| For notifications, let people get familiar first, or ask from their own action | [Android](https://developer.android.com/develop/ui/views/notifications/notification-permission) | Yes |
-| Slide tutorials did not improve task success in one usability study | [NN/g](https://www.nngroup.com/articles/mobile-tutorials/) | No |
-| Placement is a choice beside "start from the beginning" | [Duolingo](https://blog.duolingo.com/duolingo-101-how-to-learn-a-language-on-duolingo/) | No |
+| Teach by doing, prefer tips in context to one flow, postpone setup that is not essential | [Apple](https://developer.apple.com/design/human-interface-guidelines/onboarding), [Android](https://developer.android.com/design/ui/mobile/guides/patterns/onboarding) | Yes |
+| Pace tips, "for example, once every 24 hours"; not to people who already used the feature; a dismissed tip stays dismissed | [Apple, help](https://developer.apple.com/design/human-interface-guidelines/offering-help), [TipKit](https://developer.apple.com/documentation/tipkit/highlightingappfeatureswithtipkit) | Yes |
+| Ask for a favour (a rating) only after engagement, at a natural break, "at least a week or two" apart | [Apple, ratings](https://developer.apple.com/design/human-interface-guidelines/ratings-and-reviews) | Yes |
+| Ask for a permission in context; for notifications, let people get familiar first | [Android](https://developer.android.com/develop/ui/views/notifications/notification-permission) | Yes |
+| Ask to contribute after a person has shown they know or use the thing: Google Maps after a visit, Wikipedia two days after sign-up | [Google Maps](https://support.google.com/maps/answer/7421661), [Wikimedia](https://www.mediawiki.org/wiki/Growth/Constructive_activation_experimentation) | No |
 | A tool can ask nothing at first run | [AnkiDroid](https://github.com/ankidroid/Anki-Android/blob/da0cc42cb818075a3f526e1a29aca5e0a85e9bfa/AnkiDroid/src/main/java/com/ichi2/anki/IntroductionActivity.kt) | Yes |
-| Let people contribute first; ask for more after (three answers, then log in) | [StreetComplete](https://github.com/streetcomplete/StreetComplete/blob/8a61d028ac731db2ff1f44c9231292c2be8485ac/app/src/commonMain/kotlin/de/westnordost/streetcomplete/screens/main/MainViewModelImpl.kt) | Yes |
-| Ask about the person after their first submission | [Common Voice](https://github.com/common-voice/common-voice/blob/9ea6a76f2475d2787395f7ec546224d0fbe15124/web/src/components/pages/contribution/speak/speak.tsx) | Yes |
-| All suggested edits are held back until an English-language user has made 3 edits, with a message and a "Learn more" link | [Wikipedia Android](https://github.com/wikimedia/apps-android-wikipedia/blob/605cf785dcf36a1f429582e40fc72d99e2f35376/app/src/main/java/org/wikipedia/suggestededits/SuggestedEditsTasksFragment.kt) | Yes |
-| You correct others after listing the languages you speak well | [Busuu](https://help.busuu.com/hc/en-us/articles/16721992566417-How-can-I-correct-other-learners-exercises) | No |
 | Avoid: review switched off under experimental settings | [Tatoeba](https://github.com/Tatoeba/tatoeba2/blob/c9fca2c86a1a879f137d001a68ef917f627b47ae/templates/User/settings.php) | Yes |
 
-My reading of these: ask only what the first lesson needs, explain at the
-moment of use, and give checking a home that does not need hunting. Offering it
-after a first lesson, and only to people who qualify, is my own judgement:
-none of the sources says it. StreetComplete and Common Voice ask for more only
-after a first contribution; A does not copy that. It asks before the first
-question, because the questions are made from the course's decks, which are not
-on the phone, so a download of several megabytes for a course the person is not
-learning needs a yes, and switching checking on is where the app says there is
-a reviewer code and that mail is sent. Both are in one dialog.
+No source gives a day-by-day schedule for a language app, or says when to invite
+a learner to review course content. The days and limits below are my judgement.
+They cannot be measured: the app sends nothing home.
 
-**Not surveyed:** India-focused or non-English-first language apps, translation
-review platforms (Weblate, Pontoon, Crowdin), and onboarding for readers of
-non-Latin scripts. Those are this app's hardest cases, so what this plan says
-about them rests on the app's code, not on the survey.
+## 4. The two designs
 
-## 5. Designs
+Both share everything after the first run. They differ in what is asked before
+the first lesson.
 
-Three designs, ranked. Each is in the mockup.
+| | A. Lesson first | C. Start at once |
+|---|---|---|
+| Asked before the first lesson | App language, languages you know, course, level | App language, course |
+| Languages you know | On the first run | A card after a lesson, around the 7th practice day |
+| Level | On the download screen | A quiet link there, and a card after lesson 1 |
+| Screens before the first exercise | 7 | 6 |
+| Taps to answer it | 9 | 8 |
+| Review decks entry without prompting | Settings from day 1; a row on Decks from day 1 for those who can review | Settings from day 1; the Decks row once the other language is listed |
+| Review decks invitation | 7th practice day | 9th practice day |
+| Main downside | Everyone answers "What languages do you know?" before seeing a word | More cards in the first two weeks, and until the question the app does not know what you already read |
 
-### A. Lesson first, ask later (recommended)
+Neither has a checklist on Today. Neither mentions reviewing during setup.
 
-Three questions (app language, languages known, what to learn), then straight
-into a lesson. A fourth, how well a teaching language is read, only where the
-app's language explains no course. Someone who can check reads one line during
-setup, then is offered one question after the first session and on Today, and
-finds checking on Decks.
+## 5. First run, screen by screen
 
-**Main downside:** the offer waits for a lesson. Someone who installs only to
-check must pick a language to learn (the button is held until one is chosen),
-unless decision D2 is yes, wait for its first decks, then finish or leave the
-lesson before they are asked; the line in setup has nothing to tap. It also
-removes steps of the approved five-step setup
-([Plan-Language-Selection](Plan-Language-Selection)).
+Copy the app has today is in quotes. **Bold** copy is new, a draft. Hindi and
+Bengali drafts are in `docs/mockups/onboarding.md`. Speaker buttons stay where
+the app has them.
 
-A "Check now" button on the setup line was considered. It would put the consent
-and the download in the middle of setup, so it is not in the first build.
+| Screen | A | C |
+|---|---|---|
+| App language and welcome | "Choose the app's language", six tiles, the phone's one picked. "Fluenough", "Fluent enough.", "No account needed. Works offline once your language is downloaded." "Next". **I have a backup file** | The same |
+| Languages you know | "What languages do you know?" "Check the levels, then add any other language you know, even a little." "Next" | Not asked |
+| Only where no course is explained in the app's language | Today's explain step: "No course is explained in {language} yet", "Which of these can you read?" | The same |
+| What to learn | "What do you want to learn?", the course finder, "Explained in ..." under the pick, **Change** where a course is made in more than one language, and today's question where it is explained in a language never asked about. "Start Español" | The same, plus, only where the course's script is neither Latin nor the app's own: a chip **I already read {script}**, off |
+| Download | Today's download screen and its states. When the decks arrive, where the course has a test: "Do you already know some Spanish?" "A short test, about five minutes, finds where you should start. You can also take it later from Settings." "Start at the beginning", "Find my level" | When the decks arrive: "Start Español", and under it a text button **I already know some Spanish** (the level test) |
+| First teach card | The card, and **Swipe, or tap the arrow, to go on.** | The same |
+| Teach cards, first exercise | As today | As today |
+| First listening card | **Can you hear this?** "Yes, I heard it", "No, I heard nothing" (listening stays off, and says so) | The same |
+| End of lesson 1 | Today's summary, nothing added | Summary plus one card: "Do you already know some Spanish?", "Find my level", "Not now" |
 
-### B. Two doors
+Notes.
 
-After the app language: "Learn a language", "Check a language I know", or both.
-Checkers get their own short path: languages known, course, consent, first
-question.
+- **C asks only what the first lesson cannot do without.** The app language is
+  kept although the phone usually knows it: a phone set to English may belong to
+  someone who reads Hindi, and every later screen depends on it. The script chip
+  is there because it decides what the first lesson is (letters or words). It
+  costs no tap for someone who does not read the script.
+- Not shown on a first run in either: the welcome as its own screen, the four
+  tour slides, the sound check, "Should lessons be explained in ... too?" and
+  "Check your choices". The sound check's two halves move to the first listening
+  card and to the speaking offer. Minutes a day stay 15, skills their defaults.
+- "Find my level" starts the existing test. With two or more courses picked, A
+  keeps today's offer per language; C offers each after that course's first
+  lesson.
 
-**Main downside:** everyone, mostly learners, is asked about a role that many
-cannot take, and someone who picks "Check" without qualifying hits a dead end.
-Two first-run paths to build and keep working.
+## 6. After the first run: the introduction schedule
 
-### C. Start on Today
+Two kinds, so the limits bite only where they should.
 
-Two questions, then Today with a "Finish setting up" card: languages you know,
-find your level, test the sound, check decks.
+- A **hint** is one line or one question in place, about what the learner is
+  doing right now. It is not counted.
+- An **invitation** asks them to try something they did not just ask for. The
+  rules below apply to it.
 
-**Main downside:** the app does not know what you know when the first lesson
-starts, so it cannot pick the explanation language well or tell who can check.
-A checklist is easy to ignore, which buries checking again.
+A **practice day** is a day with at least one answer in the review log. "Day 4"
+is the fourth such day, so time away never piles up asks.
 
-### Also considered, not drawn
+### Pace
 
-- **Keep the five steps, add only the invitation and the new entries.** This is
-  work packages 1 to 3 below, and it is the fallback if D1 is no. It leaves M1
-  and M2 as they are.
-- A slide about checking in the tour: tours are skipped, and it would be shown
-  to people who cannot check.
-- A sixth tab for checking: five is the navigation bar's limit, and many people
-  would have an empty tab.
+1. At most one invitation a day, and never two on one screen.
+2. At least one practice day with none between two invitations. After the 14th
+   practice day, at least 7 days.
+3. None on a day any course is catching up ("Catching up: no new words today"),
+   none on the first day back after 7 or more days away, none on a day the What's
+   New sheet, the deck update question or the font check opens.
+4. Never a dialog at app open, never in the middle of a lesson, never a
+   notification.
+5. "Not now", or leaving the screen without answering, ends that offer. Where a
+   second offer is allowed it comes no sooner than 30 days and 10 practice days
+   later. There is never a third.
+6. Using a feature cancels its invitation for good. Running setup again brings
+   none back.
 
-### Comparison
+**When two are due**, the first in this list wins and the others wait: find your
+level, shorter days, hard cards, reading without Latin letters; speaking; Review
+decks; daily reminder; languages you know; widget; backup. Learning help comes
+before habit, and habit before keeping things. Review decks sits high only so
+that it is first for someone updating (section 9); for a new learner its day does
+not collide.
 
-"Taps" is M1's walk. "Offer" is where an eligible person first hears of
-checking.
+### Invitations
 
-| Criterion | Today | A | B | C |
-|---|---|---|---|---|
-| Taps to the first answered exercise | 17 | 9 | 10 | 9 |
-| Screens before it | 14 | 7 | 8 | 7 |
-| Offer | Never | One line in setup; then after lesson 1 and on Today | Second screen | When "Languages you know" is done on Today |
-| Someone who cannot check is asked about it | No | No | Yes | No |
-| Taps from the offer to a question | About 10 (from Today) | 2 | 6, including adding the language and picking the course | 2 |
-| Languages known before the first lesson | Yes | Yes | Yes | No |
-| Change to the approved setup | None | Removes steps | Adds a fork | Removes most |
-| Build size (relative, my estimate) | None | Large | Large, two paths | Medium |
+| Invitation | When | Where | Copy | Not now | Offered again | Never shown when |
+|---|---|---|---|---|---|---|
+| Find your level (C only) | Day 1, the first finished lesson; the course has a test | Card on the summary | "Do you already know some Spanish?" "A short test, about five minutes, finds where you should start. You can also take it later from Settings." "Find my level", "Not now" | Ends it; Settings keeps the button | No | Test taken or level placed; declined on the download link |
+| Shorter days | Day 3 or later, 2 of the last 3 practice days not finished, more than 5 minutes set | Card on Today | **Make the day shorter?** **The last days did not fit. Try {less} minutes?** **Use {less} minutes**, **Keep {minutes}** | Keeps the minutes | Once | Minutes changed by hand |
+| Hard cards | The first time 3 cards are leeches | Card on the summary | **{count} cards you keep missing** **See them together, to reset them or set them aside.** **See them**, "Not now" | Ends it; Progress keeps the row | No | Already offered |
+| Reading without Latin letters | "Script learned" is earned and the Latin reading is on | Card on the summary | **You can read {script} now** **Hide the Latin letters on reading cards?** **Hide them**, **Keep them** | Keeps them | No | Already hidden; course in Latin script |
+| Speaking | Day 2, a word learnt, speaking off, the phone can recognise the language | One screen after "Start", before the lesson | **Say the words too?** **Fluenough needs the microphone to hear you say it.** "Continue" (the phone then asks), "Not now" | Lesson starts without speaking | Once | Speaking on, or used and switched off; no recogniser; microphone refused |
+| Review decks | Day 7; can review a course; reviewing off | Card on the summary; if left unanswered, a band on Today on the next 2 practice days | **Review the Telugu decks?** "No native speaker has checked this course." **You know Telugu and English. One question takes a few seconds.** **Answer one question**, "Not now" | Ends it; the Decks row and Settings stay | Once | Reviewing on; cannot review; two refusals |
+| Daily reminder | Day 4; off; not the web app | Card on the summary | "Daily reminder" "One reminder a day, only on days with cards due, at the time you pick." **Remind me**, "Not now" | Ends it; Settings keeps the switch | Once | On, or time changed; web |
+| Languages you know (C only) | Day 6; only the app's language listed | Card on the summary | **Do you know another language well?** **Lessons can be explained in it, and a script you read is not treated as new.** "Add a language you know", **Only English** | "Only English" is final; leaving the card ends this offer | Once, unless "Only English" | Another language listed |
+| Home-screen widget | Day 12; Android; the phone reports no widget and can add one | Card on the summary | **Put today on your home screen?** **A widget shows what is due and opens your lesson.** **Add it**, "Not now" | Ends it | No | A widget is there; web |
+| Backup | Day 21; no backup saved by hand | Card on the summary | **Save a copy of your progress?** **A backup file can move it to another phone.** **Back up**, "Not now" | Ends it | No | Saved by hand, or restored from a file |
 
-Ranking rule, in order: does not slow or confuse a new learner; an eligible
-person reliably hears of checking; build size and distance from what is
-approved. B hears of checking earliest but fails the first. C ties on speed and
-fails the second.
+"Remind me" turns the reminder on at 19:30, asks for the notification
+permission, and shows the app's "Notifications are off" if refused. "Add it"
+uses the phone's own "add widget" box.
 
-## 6. Design A, screen by screen
+### Hints, shown in place and not counted
 
-Copy the app has today is in quotes. **Bold** copy is new, a draft. The speaker
-buttons the app has today (under each language tile, beside the question
-headings) stay.
-
-| # | Screen and who | Copy | Actions |
+| Hint | When | Copy | Gone for good |
 |---|---|---|---|
-| 1 | App language and welcome. Everyone | "Choose the app’s language", six tiles, the phone's one picked. Under them "Fluenough", "Fluent enough." and "No account needed. Works offline once your language is downloaded." | "Next". **I have a backup file** |
-| 2 | Languages you know. Everyone | "What languages do you know?" "Check the levels, then add any other language you know, even a little." The app's language, then chips. If eligible: **You can check the {language} decks. We will ask after your first lesson.** (several: **You can check {count} courses.**) | "Next" |
-| 2b | Only where no course is explained in the app's language (Gujarati, Tamil, Telugu today) | Today's explain step, unchanged: "No course is explained in {language} yet", "Which of these can you read?", "How well do you read it?", "I read none of these" | "Next" |
-| 3 | What to learn. Everyone | "What do you want to learn?", the course finder. Each course's row already says "Explained in English". Under the picked one: today's question or line (below), and **Change** where the course is made in more than one language | "Start Español" |
-| 4 | Download and level. Everyone | Today's download screen, with all its states, unchanged until the decks arrive. Then, where the course has a level test: "Do you already know some Spanish?" "A short test, about five minutes, finds where you should start. You can also take it later from Settings." | "Start at the beginning" and "Find my level"; without a test, "Start Español". With two or more courses, today's offer per language stays |
-| 5 | First teach card. Once | The card, and **Swipe, or tap the arrow, to go on.** | Swipe or arrow |
-| 6, 7 | Teach cards | As today | As today |
-| 8 | First exercise | As today: "What does it mean?" | Tap an answer |
-| 9 | First card that plays. Once | **Can you hear this?** with a play button. "No" turns listening off and says where to turn it on | "Yes, I heard it". "No, I heard nothing" |
-| 9b | Speaking, asked before a session | **Say the words too?** **Fluenough needs the microphone to hear you say it.** | "Continue" (the phone then asks). "Can’t speak now" |
-| 10 | Summary of the first finished session. Eligible | As today, plus a card: **Check the Telugu decks?** "No native speaker has checked this course." **One question takes a few seconds.** | **Answer one question**. "Not now" |
-| 10b | Summary on a later day. Once | As today, plus a card: "Daily reminder" "One reminder a day, only on days with cards due, at the time you pick." | **Remind me**. "Not now" |
-| 11 | Turn on | **Check decks?** "You get a reviewer code, made on this phone. Send your reviews to Fluenough from your own mail, always from the same mail address." "Reviewer codes are public, to thank you. Your mail address is not." **Telugu decks, 5.8 MB, for checking only. You will not be learning it.** Then "Downloading decks…", or "No connection. …" | "Cancel". "Turn on". On failure "Try again" |
-| 12 | One question | "Is this the right meaning of {word}?" with the word and its meaning. "No" opens today's sheet, "What is wrong with it?" | "Yes". "No". "Skip this question" |
-| 13 | After it | **Saved on this phone. Send your answers when you like, from your own mail.** | "Send 1 answer". **Another question**. "Done" |
-| 14 | Today's "Reviews to send" page | The answers waiting, then "Sent" with the date | "Send 1 answer" |
+| Swipe | First teach card ever | **Swipe, or tap the arrow, to go on.** | After the first swipe |
+| Sound | First listening card | **Can you hear this?** | After an answer |
+| Level for an added course | A course added after setup that has a test, in both designs (today it gets none) | "Do you already know some {language}?" | Once per course |
+| Language bar | The first time Today has two courses | **Tap the name, or swipe it, to change language.** | After the first switch |
+| Script chip (C) | Under a picked course, as above | **I already read {script}** | With setup |
 
-**Explaining language (rows 2b and 3).** The rule stays the one in
-[Plan-Language-Selection](Plan-Language-Selection) ("Which language explains a
-course"). Where the app's language has courses, the standalone question "Should
-lessons be explained in … too?" goes: yes is the default, and the course's row
-says what explains it. Two things the app does today stay:
+The hints the app has stay as they are: the script guide, the HeliBoard line on
+the first typed answer, "Long-press the speaker", the "no voice" tile, "Can't
+speak or listen now", "Speech is recognised online only", "Catching up", the
+info dot on the skill tiles and the unreviewed-deck notice.
 
-- Where no course at all is explained in the app's language, screen 2b asks
-  which teaching language is read. It sits after screen 2 because the course
-  list is needed there anyway.
-- Under a picked course that is explained in another language never answered
-  about, "It is explained in English. How well do you read English?" holds
-  Start until answered (one more tap). Once answered, today's line says why
-  where there is something to say, such as "Not made in Tamil yet. You don’t
-  read English yet; words have sound."
+### Never prompted, only found by looking
 
-"Change" is new on this screen, since the question before it goes. It shows
-under the picked course only where the course is made in more than one
-language, and opens today's "Explain {language} in" sheet.
+| What | Where it is found |
+|---|---|
+| Daily minutes, up or down | The buttons on Today's card; Your languages |
+| Practising one skill, pace arrows, How you learn | Today's skill tiles, with the hint and info dot they have |
+| Streak, progress, achievements | Today's card, Progress; "New badge" on the summary |
+| Learn or relearn a unit, Keep going, another lesson | Unit and deck pages; the summary |
+| Voices, autoplay, speech rate, pausing a skill, "Adjust to me" (on already) | Settings, Activities and memory; the buttons on a card |
+| Romanisation and IPA settings, fonts, appearance, app language | Your languages; Look and language |
+| A second language, stopping one, explained-in | The language bar's Add; Your languages. The app never pushes a second course |
+| Path search, why a unit is closed, number practice, topics | Decks and unit pages |
+| Culture, recommended works, situations, the daily fact | Their own cards on Today, which show themselves |
+| Dictionary | The Words tab, and its download pane |
+| Deck updates and offline, own decks, private languages | Your languages and Settings; the update question as today |
+| Report a mistake, review a unit or a card | The notice on a deck; buttons that appear once reviewing is on |
+| Adult content (18+) | Your languages. Never suggested |
+| Run setup again, restore, export the review log | Your languages; Your data; the link on the first screen |
+| App updates, app log, report a problem, support | Settings |
+| Web only: install on the home screen | Today's card, as today |
 
-**The course list.** Setup already asks for it as it begins
-(`OnboardingFlow._begin`). Screen 2's line appears when the list is in and is
-left out without one. Screens 2b and 3 need it and show today's wait and
-failure ("Getting the list of courses…", "Couldn’t get the list of courses",
-"Try again").
+Profiles, PIN, cloud backup and CSV import are marked incoming and are not
+introduced. The reviewer key is hidden.
 
-**Speaking (row 9b).** Without the sound check something else must ask, or a
-new learner never gets a speaking card. It cannot be a card in a session,
-because no speaking card is queued while speaking is off. So it is one screen
-before a session: before the first session after a word has been learnt (in
-practice the second), where speaking is off and has not been asked, and the
-language can be drilled by speaking. "Continue" calls
-`AppState.setSpeaking(true)`, which asks for the microphone: ready, and the
-session is built with speaking on; refused, the app's "Speaking needs the
-microphone, so it stays off. Allow the microphone to switch it on."; no
-recogniser, "This phone has no speech recogniser, so speaking stays off."
-"Can’t speak now" asks once more on a later day, then leaves it to Settings.
-The count of asks is a new stored value. The same work package removes the
-sound check and adds this, so no release has one without the other.
+### What is stored
 
-**Turn on (row 11).** It downloads the course, ticks the named course pair in
-"Languages you review", then opens the question. Without the tick the question
-page has nothing to ask.
+One new setting, `intros`: for each id (`level`, `shorter_days`, `hard_cards`,
+`reading`, `speaking`, `review`, `reminder`, `languages`, `widget`, `backup`,
+and the hints) the days it was offered and whether it is done or refused. The ids
+are permanent. It is written by `toStored()` and `restore()`, so backups carry
+it. Widget, microphone, notification permission and backup files are per phone:
+they are read from the phone, not from the flag.
 
-Not shown on a first run any more: the welcome as its own screen, the four tour
-slides, the sound check, "Should lessons be explained in…" and "Check your
-choices". What they did:
+## 7. Review decks: always there, asked later
 
-- Some of the tour's points show where they happen (the next due cards on the
-  summary, backup on Your data, facts on Today). The four ways to practise are
-  met by doing them.
-- The sound check's two halves are rows 9 and 9b.
-- "Check your choices" stays as the home of restart (section 9).
-- Minutes a day and skills keep their defaults and stay on Languages.
+**Entry, from the first day, with no badge or dot.**
 
-**Reminders.** Setup does not ask, and the first summary belongs to checking.
-A new install is offered the reminder once (row 10b), on the summary of the
-first finished session of a later day, where it is off, the platform supports
-it (not a browser) and no checking card is on that summary; otherwise on the
-next one. "Remind me" asks for the notification permission then, and a refusal
-shows the app's "Notifications are off". "Not now" ends the offer; Settings
-keeps the switch. Existing users are not asked.
+| Entry | Who | What it does |
+|---|---|---|
+| Settings row **Review decks** (today "Checking decks"), with "Help review decks in languages you know" | Everyone | Opens the page |
+| Row at the top of Decks, **Review decks** | Those who can review | Opens the page |
+| Support page's "Review decks" button | Everyone, as today | Opens the page |
 
-## 7. How checking is introduced, and unburied
+**The page.** Where a course qualifies: a card per course ("Telugu, taught from
+English", "No native speaker has checked this course.", **Answer one
+question**), then today's switch and "How reviewing works". Where none does: "No
+courses you can review yet", why, and "Add a language you know".
 
-During setup: one line on screen 2, only for people who qualify, with no action
-and no extra tap. After setup:
+**One question.** "Answer one question" opens today's turn-on dialog with the
+download added (**Telugu decks, 5.8 MB, for reviewing only. You will not be
+learning it.**), ticks the course, downloads and shows a daily question. So 2
+taps from the invitation to a question. "How reviewing works" waits for the
+first full card review instead of opening before this question.
 
-| Place | Who sees it | What it does | Can it go away |
+**Why the 7th practice day.** It is a week of use: long enough to have answered
+many cards and to know what a wrong one looks like, after speaking and the
+reminder, which serve the learner, and at the near end of "at least a week or
+two" that Apple gives for asking a favour. Later than two weeks would leave it
+buried. It is one number to change. Someone who practises every other day gets
+it after about two weeks.
+
+**Someone who came only to review** opens Settings, then Review decks: 2 taps
+from Today, from the first minute. There is no door for them in setup (that was
+B), so they pick any course first and close the lesson. In A the Decks row is
+there already (Decks, Review decks, "Answer one question", "Turn on"): the
+question is 15 taps from first launch. In C the page first sends them to "Add a
+language you know": 16 taps. Both counts assume the language is one tap away
+among the chips and each of four levels is one tap; two taps may do, as a card's
+two knobs move together (read in the code, not tried). The reviewing guide in
+the repository should name the path.
+
+**After reviewing is on**, Today may show one quiet band for the learner's own
+work ("Telugu: 10 questions today", or answers waiting to be sent from 3 up),
+with a close button that hides the band for good. It is not an invitation.
+
+## 8. The first two weeks, day by day
+
+Assumed: Android, practises every day and finishes, no catching up, no update
+prompts, declines every invitation except the one noted. **New**: app in
+English, knows only English, learns Spanish. **No English**: app in Hindi, knows
+only Hindi, learns Bengali. **Reviewer**: app in English, also knows Telugu,
+learns Spanish, and says yes to reviewing. A dash is a day with no prompt at all.
+
+| Day | A New | A No English | A Reviewer | C New | C No English | C Reviewer |
+|---|---|---|---|---|---|---|
+| 1 | Setup: 4 questions. Swipe, sound | The same, in Hindi | The same. Decks row and Settings row | Setup: 2 questions. Swipe, sound. Level card | The same, in Hindi | The same as New. Settings row only |
+| 2 | Speaking | Speaking | Speaking | - | - | - |
+| 3 | - | - | - | Speaking | Speaking | Speaking |
+| 4 | Reminder | Reminder | Reminder | - | - | - |
+| 5 | - | - | - | Reminder | Reminder | Reminder |
+| 6 | - | - | - | - | - | - |
+| 7 | - | - | Review decks card: yes, one question | Another language? "Only English" | Another language? "Only Hindi" | Another language? Adds Telugu. Decks row appears |
+| 8 | - | - | Own questions on Today | - | - | - |
+| 9 | - | - | Own questions on Today | - | - | Review decks card: yes, one question |
+| 10, 11 | - | - | Own questions on Today | - | - | Own questions on Today |
+| 12 | Widget | Widget | Widget | Widget | Widget | Widget |
+| 13, 14 | - | - | Own questions on Today | - | - | Own questions on Today |
+| Invitations | 3 | 3 | 4 | 5 | 5 | 6 |
+
+Outside the table: day 21 brings the backup card. A course in a script brings
+"You can read ... now" when the script is learnt, and hard cards or shorter days
+come when their condition is met; each takes that day's one place and pushes the
+rest along. A reader of only Gujarati, Tamil or Telugu has no course explained in
+their language: no onboarding fixes that.
+
+## 9. Updating from 0.19.0 with history
+
+Both designs do the same, since setup has already run.
+
+- No setup, and nothing before Today changes.
+- The update day shows What's New and nothing else from this plan.
+- At once, and without prompting: the Settings row is named "Review decks", a
+  Decks row appears for those who can review, and the page has its course cards.
+- `intros` is filled from history, once, and again after restoring a backup:
+
+| Marked done | Evidence |
+|---|---|
+| Swipe, sound, language bar | Any answer in the log |
+| Find your level, languages you know | Setup offered both |
+| Speaking | Setup's sound check asked |
+| Daily reminder | On, or the time changed |
+| Review decks | Reviewing on, a reviewer code, or the guide seen |
+| Hard cards, reading | Already true at the update: the learner has lived with them |
+| Widget, backup | Read from the phone |
+
+- Then what is left, at least 7 days apart, from the first finished lesson after
+  the update day: Review decks (if they can review), daily reminder, widget,
+  backup. Shorter days only when its condition is met.
+- Already reviewing: code, ticked courses and unsent answers are untouched.
+- A backup holding a reminder, restored on a phone without the notification
+  permission, has the reminder switched off with no word (seen in code, not
+  tried). That is a fix of its own, not part of this plan.
+
+## 10. Running setup again
+
+"Go through onboarding again" opens "Check your choices", today's last step,
+instead of walking from the first question. Each row opens its question and
+comes back. Nothing changes until Save, with Undo, as today. A new course gets
+the level offer. No hint or invitation comes back.
+
+## 11. Comparison and recommendation
+
+Counted from the mockup and the schedule, not measured. "Today" is the walk of
+2026-12-27. Taps are for one new language explained in the app's language, "start
+at the beginning".
+
+| Criterion | Today | A | C |
 |---|---|---|---|
-| Card on the summary (screen 10) | New install, eligible, once | Screen 11 | "Not now" closes it |
-| Band on Today, under the streak | Eligible. One compact band: invitation, then "{count} questions today", then "{count} answers to send" | Screen 11, the questions, or Reviews to send | Close button ("Hide"), for good |
-| Row at the top of Decks, "Check decks" | Eligible, always | The Check decks page | No |
-| Settings row, "Check decks" | Everyone, as today | The page. Where nothing qualifies it says why and offers "Add a language you know" | No |
+| Screens before the first exercise | 14 | 7 | 6 |
+| Taps to answer it | 17 | 9 | 8 |
+| Questions before it | 7 | 4 | 2 |
+| Invitations and sound question in the first 14 practice days, new learner | 0 | 4 | 6 |
+| The same, someone who can review | 0 | 5 | 7 |
+| Everything asked, setup and 14 days, new learner | 7 | 8 | 8 |
+| Practice day of the Review decks invitation | Never | 7 | 9 |
+| Practice day of the Decks row, for someone who can review | Never | 1 | 7 |
+| Taps from first launch to a review question, came only to review | About 27 | 15 | 16 |
+| Scripts known through another language skipped from lesson 1 | Yes | Yes | Only if ticked on the course |
 
-**The invitation's state.** `check_invite` stores three things: whether the
-summary card has been shown, the day it was shown, and whether "Hide" was used.
-Whether checking is on is read from the settings.
+Today's 7 questions are app language, sound check, explained-in, languages
+known, course, check your choices and level. "About 27" is 12 taps to Today, 5 to list the language in setup and about 10
+from Today; it was not run as one path. Where the app's language explains no
+course, A and C each add a screen and two taps.
 
-| Who | Summary card | Today band | "Not now" on the card | "Hide" on the band | Checking turned on |
-|---|---|---|---|---|---|
-| New install, eligible at setup | Once, on the first finished session | Whenever Today shows, except on the day of the card | Closes the card; the band comes from the next day | Band gone for good | Band shows only while questions or unsent answers wait |
-| Existing user, eligible, not checking | Never | From the first open after the update | Not shown to them | Gone for good | Same |
-| Already checking | Never | Only while questions or unsent answers wait | Not shown to them | Gone for good | Already on |
-| Not eligible | Never | Never | | | |
-| Becomes eligible later | Never | From the next time Today shows | | Gone for good | Same |
+**Recommended: A.** Both ask the same number of things; C only asks them later.
+For one screen and one tap, A knows from the first lesson what you read and what
+explains it, shows reviewers their row from day one, offers reviewing two
+practice days earlier and interrupts two times fewer.
 
-So the band never depends on the summary: a session left early has no summary,
-and the band is there when Today shows. There is one ask a day. "Hide" leaves
-the Decks row and the Settings row.
+**Its main downside:** every new learner answers "What languages do you know?"
+before the first word, including those who know only the app's language, for
+whom the screen gives nothing. If starting at once matters more than the points
+above, take C: everything shared is built first either way.
 
-Nothing interrupts a lesson. With several eligible courses, the invitation
-names the first in the course list; the others are ticked on the page.
-
-**What the reviewer hears after sending.** "Send 1 answer" on screen 13 opens
-"Reviews to send". Sending opens the mail app and says "Your mail app is open.
-Send the mail from there. Fluenough cannot tell if it went: Send again, in
-Reviews to send, puts it back.", and the mail is listed under "Sent" with its
-date. Nothing confirms receipt or says what became of an answer, and "Decks you
-helped build" does not list the deck, since one-question answers write no
-`checked_by`. The survey notes advise showing checkers what happened to what
-they sent; that is not part of this plan and needs #2610.
-
-One name, "Check decks", for the switch, the page, the buttons and the rows, if
-D5 is yes. "Review" keeps meaning spaced repetition.
-
-## 8. What existing users see
-
-- No setup. Nothing before Today changes.
-- The What's new sheet after the update, from the changelog.
-- What section 7's table says: the Today band and the Decks row if eligible,
-  and no summary card.
-- Already checking: their code, ticked courses and unsent checks are untouched.
-- Not eligible: nothing new, except the fuller text on the Settings page.
-- Someone who knows a language they never listed is not asked. The Settings
-  page tells them how to add it.
-- No reminder offer and no speaking offer: setup has asked them about sound,
-  and Settings holds both switches.
-
-## 9. Restart
-
-"Go through onboarding again" opens "Check your choices", the existing last
-step, instead of walking from the first question. Each row, "Lessons explained
-in" among them, opens its question and comes back. Nothing changes until Save,
-with Undo after, as today. A newly added course gets the level offer, as today.
-The swipe line, the sound card, the speaking and reminder offers and the
-checking invitation do not come back; the Decks row is always there.
-
-## 10. Accessibility
+## 12. Accessibility and localisation
 
 - Layout tests at 1.4x, in all six languages, for every new or changed screen.
-  Screens scroll; buttons wrap between words. The six language tiles and the
-  Today band must be in view without scrolling at 1.4x.
-- Touch targets 48 dp. Icon buttons carry a tooltip, per
-  [Design-Guidelines](Design-Guidelines).
-- The speaker buttons stay, for people who read the app's language poorly.
-- The line on screen 2 is read as part of the language card. The invitation is
-  a card in the reading order, not a pop-up that takes focus.
-- No state is shown by colour alone, and nothing advances or disappears on a
-  timer. The swipe line stays until the first swipe.
-- Animations stop when the phone asks.
-- The sound card and the speaking offer have buttons for "no", so a learner who
-  cannot hear or speak is never stuck.
-- Still to check on a phone: TalkBack through screens 1 to 14.
+  Screens scroll; buttons wrap between words.
+- Touch targets 48 dp. Icon buttons carry a tooltip
+  ([Design-Guidelines](Design-Guidelines)).
+- A card on the summary is in the reading order and takes no focus. Nothing
+  disappears on a timer. No state is shown by colour alone.
+- "Can you hear this?" and the speaking offer have buttons for "no".
+- About 30 new strings in six `.arb` files, counts through ICU plurals, language
+  names through `languageNameOf`. The Settings row takes the switch's existing
+  name. Hindi and Bengali drafts need a reader; Gujarati, Tamil and Telugu are
+  not drafted.
 
-## 11. Localisation
+## 13. Work packages
 
-- About 20 new strings, in six `.arb` files. If D5 is yes, also a rename of
-  "Review decks" and its neighbours, and of `docs/REVIEWING.md`: a test holds it
-  in step with "How reviewing works".
-- Language names through `languageNameOf`; counts through ICU plurals; never a
-  sentence joined from parts.
-- The mockup has Hindi and Bengali drafts. They need a reader's check, and
-  Gujarati, Tamil and Telugu are not drafted.
-
-## 12. Work packages
-
-Each is one pull request, with its tests (run in CI) and its changelog line.
-Sizes are relative.
+Each is one pull request with its tests (run in CI) and its changelog line.
+Sizes are relative. 1 to 6 are shared by both designs, so the choice between A
+and C can wait until 7.
 
 | # | Package | Size | Needs |
 |---|---|---|---|
-| 1 | The pure "who can check what" function, used by the draft and the saved settings; Decks row; a helpful empty state; the rename | Medium | D5 for the rename |
-| 2 | Invitation: summary card, Today band, one turn-on dialog with the download and its states, ticking the course, one question, "Send" after it; the stored `check_invite` state | Medium | 1; D3, D4 |
-| 3 | The line on "Languages you know"; a test that it matches what is eligible after Start | Small | 1, and #2609 merged |
-| 4 | First run: welcome joined to app language with preselection; tour and summary steps off; explain step only where no course is explained in the app's language; level choice on the download screen; straight into the lesson; restart opens the summary; sound check replaced by the listening card and the speaking offer; the swipe line | Large | D1, #2609 |
-| 5 | Reminder offer on a later summary | Small | 4 |
-| 6 | "I have a backup file" on screen 1, using the restore sheet | Small | Check that a restore ends setup |
-| 7 | Widget tests for M1 to M4; wiki guides | Small | With 1 to 6 |
+| 1 | The pure "who can review" function for draft and saved settings; the pace rules as pure Dart; the `intros` setting; seeding on update and restore | Medium | |
+| 2 | Review decks findable: the row's name, the Decks row, the page's course cards and empty state, turn on with its download, the guide moved to the first full review | Medium | 1 |
+| 3 | Invitation card on the summary and band on Today; Review decks, speaking (before a lesson), reminder | Medium | 1, 2 |
+| 4 | First run: welcome joined to app language; no tour, sound check or summary step; explain step only where needed; straight into the lesson; swipe and sound hints; restart opens the summary; backup link. Ships with 3's speaking offer, so no release loses speaking | Large | 3 |
+| 5 | Level offer for a course added later; language bar hint | Small | |
+| 6 | Shorter days, hard cards, reading, widget, backup | Medium | 3 |
+| 7A | A: level choice on the download screen | Small | 4 |
+| 7C | C: no languages step on a first run; script chip; level link and card; languages card | Medium | 4 |
 
-Packages 1 to 3 give checking its entries without touching the approved setup,
-so they can ship first.
+Packages 1 to 3 make reviewing findable without touching the approved setup, so
+they can ship first. Widget tests for the counted rows of section 11 go with the
+package that makes each true.
 
-## 13. Decisions for the owner
+## 14. Decision for the owner
 
-| # | Question | Recommendation | Downside of it |
-|---|---|---|---|
-| D1 | May the approved five-step setup be shortened (no tour; no "Check your choices" on a first run; the explain step only where the app's language explains no course; sound check moved to first use)? | Yes | Fewer chances to notice a wrong choice before the first lesson. If no: packages 1 to 3, 6 and 7 only |
-| D2 | May someone finish setup to check only, learning nothing? | Not in the first build | Pure checkers must pick a course to learn. Yes needs an empty Today designed |
-| D3 | May "How reviewing works" stop opening by itself before the first one-tap question, and open at the first full card check instead? | Yes | A first answer is given before the five rules are read |
-| D4 | May Today carry the "Check decks" band? | Yes, dismissible | One more item on a screen kept deliberately sparse. If no: Decks row and summary card only |
-| D5 | May "Review decks" be renamed "Check decks"? On 2026-10-09 you said the switch is called "Review decks" everywhere ([Plan-Reviewing-Scope](Plan-Reviewing-Scope)) | Yes: Settings already says "Checking decks", and "review" on Today means spaced repetition | Setup already uses "check" ("Check the levels", "Check your choices"), and unless they are renamed too these keep "review": "Your reviewer code", "I have a reviewer key", "Reviews to send", "How reviewing works", "Languages you review", "Waiting for review", "Review cards", "Review this unit" and "card", "Send review", "Reviewed and sent", "To review". If no: the new entries say "Review decks" |
+| Question | Recommendation | Downside of it |
+|---|---|---|
+| A or C? | A (section 11) | One more screen before the first lesson |
 
-Defaults taken without asking (say so to change one): the first Start goes
-straight into a lesson, not Today; the level test is a button on the download
-screen when there is one course; "Not now" closes that day's card and "Hide"
-is respected for good; the reminder is offered once, to new installs; the
-download size is always shown before downloading; restart opens "Check your
-choices".
+Taken as defaults, say so to change one: setup may be shortened (I read "A and C
+looks fine" as yes, both shorten the approved five steps); Review decks is
+offered on the 7th practice day, at most twice; Today may carry its band for 2
+more days; the Settings row is renamed to "Review decks"; "How reviewing works" waits
+for the first full card review; there is no setup that skips learning.
 
-## 14. What was and was not checked
+## 15. What was and was not checked
 
-- Today's numbers come from a walk of a web build of #2609 (390x844, light,
-  English, 1x) and from the code. Android, a real phone, 1.4x, dark, other interface
-  languages and TalkBack were not walked.
-- The counts for A, B and C are counted from the mockup. Nothing is built.
-- The survey installed no app, and left out what section 4 lists.
-- How many users could check is unknown: the app reports nothing.
+- Today's numbers come from a walk of a web build on 2026-12-27 (the branch of
+  #2609, since merged; 390x844, light, English, 1x) and from the code. Android, a real phone, TalkBack and other
+  interface languages were not walked.
+- The numbers for A and C are counted from the mockup and the schedule. Nothing
+  is built, and no app code changed.
+- Triggers were checked against what the code stores, by reading it. Not checked:
+  whether an older app keeps an unknown `intros` key when it saves again; what a
+  restored "speaking on" does without the microphone permission; how many taps
+  adding a known language takes on a real phone.
+- The survey installed no app. It did not cover India-focused apps, translation
+  review platforms or onboarding for readers of non-Latin scripts.
+- How many users could review is unknown: the app reports nothing.
 - No tests and no deck validator were run.
