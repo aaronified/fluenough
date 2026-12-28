@@ -227,9 +227,11 @@ void main() {
       gateway.failing = true;
       final service = build();
       await service.flush();
-      expect(logged, hasLength(1));
-      expect(logged.single, startsWith('Home widget error:'));
-      expect(logged.single, contains('no widget storage'));
+      expect(service.canAdd, isFalse, reason: 'a phone that cannot say');
+      // The look for the widget at launch failed, and so did the store.
+      expect(logged, everyElement(startsWith('Home widget error:')));
+      expect(logged, contains(contains('no widget storage')));
+      expect(logged, hasLength(2));
     });
 
     test('does not stop the next store', () async {
@@ -237,9 +239,10 @@ void main() {
       final service = build();
       await service.flush();
       gateway.failing = false;
+      logged.clear();
       await service.flush();
       expect(gateway.saves, 1);
-      expect(logged, hasLength(1));
+      expect(logged, isEmpty);
     });
   });
 

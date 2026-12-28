@@ -16,9 +16,9 @@ import '../../core/onboarding/review_rules.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/review/review_pairs.dart';
 import '../../l10n/app_localizations.dart';
-import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/widgets/snack.dart';
+import '../languages/explaining_sheets.dart' show courseName;
 import 'review_course_actions.dart';
 import 'review_test_flow.dart';
 
@@ -55,7 +55,7 @@ Future<void> askAfterLanguages(
     }
     for (final offer in state.explainOffersFor(saved.code)) {
       if (moves.contains(offer.course) || !navigator.mounted) continue;
-      await _askExplain(navigator.context, state, offer);
+      await _askExplain(navigator.context, state, all, offer);
     }
   }
   if (!navigator.mounted ||
@@ -64,10 +64,6 @@ Future<void> askAfterLanguages(
   }
   await askAboutReviewing(navigator.context, state, justSaved: justSaved);
 }
-
-/// The name of the course of [code], as the app says it.
-String _courseName(AppLocalizations l10n, AppState state, String code) =>
-    l10n.languageNameOf(code, state.summaryOf(code)?.info.name ?? code);
 
 /// "Skip the Devanagari letters in Marathi?"
 Future<void> _askSkipLetters(
@@ -85,7 +81,10 @@ Future<void> _askSkipLetters(
       final script = l10n.scriptNameOr(skip.script, skip.script);
       return AlertDialog(
         title: Text(
-          l10n.lettersSkipTitle(script, _courseName(l10n, state, skip.course)),
+          l10n.lettersSkipTitle(
+            script,
+            courseName(l10n, state, all, skip.course),
+          ),
         ),
         content: SingleChildScrollView(
           child: Text(l10n.lettersSkipBody(script)),
@@ -106,26 +105,30 @@ Future<void> _askSkipLetters(
   if (yes == true) state.skipLetters(course, skip.script);
 }
 
-/// "Explain Marathi in Hindustani?"
+/// "Explain Marathi in Hindustani?" The languages that explain need not be
+/// courses, so they are named from [all].
 Future<void> _askExplain(
   BuildContext context,
   AppState state,
+  List<SpokenLanguage> all,
   ExplainOffer offer,
 ) async {
   final yes = await showDialog<bool>(
     context: context,
     builder: (context) {
       final l10n = AppLocalizations.of(context)!;
-      final to = _courseName(l10n, state, offer.to);
+      final to = courseName(l10n, state, all, offer.to);
       return AlertDialog(
         title: Text(
-          l10n.explainInTitle(_courseName(l10n, state, offer.course), to),
+          l10n.explainInTitle(courseName(l10n, state, all, offer.course), to),
         ),
         content: SingleChildScrollView(child: Text(l10n.explainNoLoss)),
         actions: <Widget>[
           TextButton(
             onPressed: () => Navigator.of(context).pop(false),
-            child: Text(l10n.explainKeep(_courseName(l10n, state, offer.from))),
+            child: Text(
+              l10n.explainKeep(courseName(l10n, state, all, offer.from)),
+            ),
           ),
           FilledButton(
             onPressed: () => Navigator.of(context).pop(true),

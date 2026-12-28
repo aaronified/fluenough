@@ -361,7 +361,11 @@ void main() {
       await scrollListTo(tester, _card);
       final l10n = l10nOf(tester);
       expect(find.text(l10n.hardCardsTitle(3)), findsOneWidget);
-      await _tap(tester, find.text(l10n.hardCardsSee));
+      // The achievements on the same page have a "See them" of their own.
+      await _tap(
+        tester,
+        find.descendant(of: _card, matching: find.text(l10n.hardCardsSee)),
+      );
       expect(find.byType(LeechesPage), findsOneWidget);
       expect(_offer(state, IntroId.hardCards)?.outcome, IntroOutcome.done);
     });
@@ -531,6 +535,12 @@ void main() {
       await _tap(tester, find.text('save'));
       final l10n = l10nOf(tester);
       expect(find.text(l10n.explainNoLoss), findsOneWidget);
+      // Neither English nor Bengali is a course here: both are still named.
+      expect(
+        find.text(l10n.explainInTitle('Hindustani', 'Bengali')),
+        findsOneWidget,
+      );
+      expect(find.text(l10n.explainKeep('English')), findsOneWidget);
       await _tap(tester, find.text(l10n.cardSwitch('Bengali')));
       expect(state.settings.courseNative('hi'), 'bn');
     });
