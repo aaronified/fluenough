@@ -161,6 +161,8 @@ class AppBackup {
     'rater_code',
     'reviewer_key',
     'review_intro_shown',
+    'review_wish',
+    'review_tests',
     'reviews',
   };
 

@@ -177,7 +177,7 @@ The 149 recurring terms of the interface that must be rendered the same way ever
 
 | Term | Meaning in this app | Where | Example keys |
 |---|---|---|---|
-| **review (of a deck), reviewing** | A speaker checks that cards are right. SENSE 3. Never the learner's review. | Settings, Reviewing | `reviewSettingsSwitch`, `unitReview`, `reviewGuideWhatTitle` |
+| **review (of a deck), reviewing** | A speaker checks that cards are right. SENSE 3. Never the learner's review. | Settings, Review decks | `reviewSettingsSwitch`, `unitReview`, `reviewGuideWhatTitle` |
 | **reviewer** | The volunteer who checks. | Reviewing | `reviewSettingsCode`, `reviewKeyTitle` |
 | **check (a card)** | Confirm a card is right. SENSE 2 of check. | Reviewing | `reviewCheck`, `reviewWaitingCardsLeft` |
 | **check for updates, short check** | Ask whether something is new / a short test. SENSE 3 of check. | Settings, Languages | `settingsUpdateCheck`, `deckDownloadsCheck` |

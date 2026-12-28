@@ -8522,10 +8522,6 @@
   "@localeOwnIso639_3": {
     "description": "The ISO 639-3 code of THIS translation's language: hin, urd. Shown beside localeOwnName in the language picker. Not translated."
   },
-  "reviewSettingsSection": "Checking decks",
-  "@reviewSettingsSection": {
-    "description": "Settings heading over Review decks, the reviewer code and How reviewing works (docs/plans/deck-browser.md)."
-  },
   "reviewSettingsSwitch": "Review decks",
   "@reviewSettingsSwitch": {
     "description": "Settings switch that turns reviewer mode on: the reviewer checks cards and sends reviews by mail. The app calls this switch Review decks everywhere."
@@ -8537,6 +8533,37 @@
   "reviewSettingsSwitchOff": "No reviewing on this phone. Switching on asks first",
   "@reviewSettingsSwitchOff": {
     "description": "Under Review decks, while it is off. Switching it on shows a dialog first. Shown while the switch is off: says what happens now, and changes the moment it is flipped."
+  },
+  "reviewRowLine": "Help review decks in languages you know",
+  "@reviewRowLine": {
+    "description": "Settings, under the Review decks row: what the row is for."
+  },
+  "reviewAnswerOne": "Answer one question",
+  "@reviewAnswerOne": {
+    "description": "Button on a course card of the Review decks page: opens one question about that course's words."
+  },
+  "reviewCourseFrom": "from {language}",
+  "@reviewCourseFrom": {
+    "description": "Under a course's name on the Review decks page and its row on Decks: the language the course is explained in, such as “from English”.",
+    "placeholders": {
+      "language": {"type": "String"}
+    }
+  },
+  "reviewForCheck": "{language} decks, {size}, for reviewing only. You will not be learning it.",
+  "@reviewForCheck": {
+    "description": "Banner in the dialog that turns reviewing on for a course whose decks are not on the phone. {language} is the language reviewed, {size} the download, such as 2.4 MB.",
+    "placeholders": {
+      "language": {"type": "String"},
+      "size": {"type": "String"}
+    }
+  },
+  "reviewNoCourses": "No courses you can review yet",
+  "@reviewNoCourses": {
+    "description": "Heading of the Review decks page when the person can review no course."
+  },
+  "reviewNoCoursesWhy": "You can review a course when you know both its languages and read both scripts.",
+  "@reviewNoCoursesWhy": {
+    "description": "Under reviewNoCourses: who can review a course."
   },
   "reviewSettingsCode": "Your reviewer code",
   "@reviewSettingsCode": {
@@ -11054,10 +11081,6 @@
   "@settingsRowLook": {
     "description": "A row of the Settings tab, and its page: theme, colours, card text size and the app language."
   },
-  "settingsRowReviewing": "Checking decks",
-  "@settingsRowReviewing": {
-    "description": "A row of the Settings tab, and its page: reviewing decks for the project."
-  },
   "settingsRowDecks": "Your decks",
   "@settingsRowDecks": {
     "description": "A row of the Settings tab, and its page: the decks the learner added."
@@ -11158,14 +11181,6 @@
         "type": "String"
       }
     }
-  },
-  "settingsSumReviewingOn": "On",
-  "@settingsSumReviewingOn": {
-    "description": "Under Reviewing on the Settings tab, while reviewing is on."
-  },
-  "settingsSumReviewingOff": "Off",
-  "@settingsSumReviewingOff": {
-    "description": "Under Reviewing on the Settings tab, while reviewing is off."
   },
   "settingsSumDecks": "{count, plural, =0{No decks of your own} =1{1 deck of your own} other{{count} decks of your own}}",
   "@settingsSumDecks": {
@@ -14365,11 +14380,11 @@
   "@reviewGuideQuestionsBody": {
     "description": "First paragraph of the daily questions step of How reviewing works (docs/REVIEWING.md says the same)."
   },
-  "reviewGuideQuestionsSend": "Answers wait on your phone until you send them. They go in the same mail as your reviews that wait: tap Send answers here, or send from Settings under Checking decks, and one mail carries everything, a file for each deck and for each language. A data point is settled when another speaker agrees. When one says a point is wrong, that opens a proposal, and the next reviewer decides it: the same answer merges it, a Yes closes it for good. A recording can only be flagged when it is bad, and the card then uses text-to-speech.",
+  "reviewGuideQuestionsSend": "Answers wait on your phone until you send them. They go in the same mail as your reviews that wait: tap Send answers here, or send from Settings under Review decks, and one mail carries everything, a file for each deck and for each language. A data point is settled when another speaker agrees. When one says a point is wrong, that opens a proposal, and the next reviewer decides it: the same answer merges it, a Yes closes it for good. A recording can only be flagged when it is bad, and the card then uses text-to-speech.",
   "@reviewGuideQuestionsSend": {
     "description": "Second paragraph of the daily questions step of How reviewing works (docs/REVIEWING.md says the same). “Send answers” must match reviewQuestionsSend."
   },
-  "reviewGuideQuestionsCount": "How many a day is up to you. Pick it here and change it any time in Settings under Checking decks. What you do not answer waits for the next day.",
+  "reviewGuideQuestionsCount": "How many a day is up to you. Pick it here and change it any time in Settings under Review decks. What you do not answer waits for the next day.",
   "@reviewGuideQuestionsCount": {
     "description": "Third paragraph of the daily questions step of How reviewing works, above the choice of how many a day (docs/REVIEWING.md says the same)."
   },

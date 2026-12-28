@@ -50,7 +50,7 @@ class ReviewQueuePage extends StatelessWidget {
           length: 2,
           child: Scaffold(
             appBar: AppBar(
-              title: Text(l10n.settingsRowReviewing),
+              title: Text(l10n.reviewSettingsSwitch),
               bottom: TabBar(
                 // Each tab as wide as its name: the second is too long for
                 // half a phone.

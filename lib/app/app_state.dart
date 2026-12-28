@@ -29,6 +29,7 @@ import '../core/models/script_guide.dart';
 import '../core/models/sound_contrasts.dart';
 import '../core/notes/note_rotation.dart';
 import '../core/numbers/number_practice.dart';
+import '../core/onboarding/intros.dart';
 import '../core/scheduling/lesson_rules.dart';
 import '../core/scheduling/picture_choice.dart';
 import '../core/scheduling/placed_review.dart';
@@ -671,7 +672,10 @@ class AppState extends ChangeNotifier {
   /// lists that are not on the phone download, one after another, with the
   /// usual progress.
   void _downloadRestored(List<String> languages) {
-    final moved = _migrateLanguages();
+    // What was offered is worked out again, from what the restore left.
+    final moved = _migrateLanguages().then((_) async {
+      if (!_disposed) await _fillIntros(afterRestore: true);
+    });
     final downloads = deckDownloads;
     if (downloads == null) return;
     unawaited(() async {
@@ -717,6 +721,81 @@ class AppState extends ChangeNotifier {
     for (final code in read) {
       if (code != shownLanguage) deckCatalog.catalogSet.drop(code);
     }
+  }
+
+  /// Fills `intros` from what this install already did
+  /// (wiki/Plan-Onboarding.md, section 11): once for each version of the
+  /// offers, and again [afterRestore]. A fresh install has nothing to fill,
+  /// and is only stamped with the version.
+  Future<void> _fillIntros({bool afterRestore = false}) async {
+    try {
+      if (!afterRestore && settings.intros.version >= kIntroVersion) return;
+      final fresh = !settings.learningChosen && progress.log.isEmpty;
+      final done = fresh ? const <String>[] : (await _introEvidence()).done;
+      settings.intros = settings.intros.filledWith(done, _clock());
+    } on Object catch (e) {
+      log.warning('Offers not filled: ${e.runtimeType}');
+    }
+  }
+
+  Future<IntroEvidence> _introEvidence() async {
+    final practised = <String>{
+      for (final event in progress.log) languageOfId(event.deckId),
+    };
+    // A course whose level offer is still queued has not started.
+    final started = <String>{...learningCodes, ...practised}
+      ..removeAll(settings.placementOffers);
+    return IntroEvidence(
+      answered: progress.log.practised.isNotEmpty,
+      started: started,
+      setUp: settings.learningChosen,
+      reviewing:
+          settings.reviewDecks ||
+          settings.raterCode != null ||
+          settings.reviewerKey != null ||
+          settings.reviewIntroShown,
+      reminder:
+          settings.reminder ||
+          settings.reminderTime != SettingsNotifier.defaultReminderTime,
+      hardCards: progress.index.leeches().length >= 3,
+      readingWithoutLatin: await _readingWithoutLatin(started, practised),
+      backup: await backups.hasOneOfTheirs(),
+    );
+  }
+
+  /// The courses among [started] that need no offer to hide the Latin
+  /// readings: hidden already, or a script already learnt. Read one language
+  /// at a time, a course that was [practised] is read for this and let go.
+  Future<Set<String>> _readingWithoutLatin(
+    Set<String> started,
+    Set<String> practised,
+  ) async {
+    if (!settings.showRomanisation) return started;
+    final done = <String>{};
+    for (final code in started.intersection(practised)) {
+      // A course with no letter decks has no script to have learnt, and is
+      // not read for this.
+      if (deckDownloads?.index?.language(code)?.scriptDecks == false) continue;
+      var read = false;
+      if (_perLanguage) {
+        final set = deckCatalog.catalogSet;
+        if (!set.loadOf(code).isLoaded) {
+          if (!_onPhone(code)) continue;
+          try {
+            await set.ensureLoaded(code);
+          } on Object {
+            continue; // Told in the log by the catalog set.
+          }
+          read = true;
+          _forgetPending();
+        }
+      }
+      if (courseUnits(code).any(isScriptUnit) && scriptLearned(code)) {
+        done.add(code);
+      }
+      if (read && code != shownLanguage) deckCatalog.catalogSet.drop(code);
+    }
+    return done;
   }
 
   /// Where a deck to add is read from, and its template saved to (#22).
@@ -2545,6 +2624,7 @@ class AppState extends ChangeNotifier {
       await recommendationProgress.load();
       // Before anything is drawn or removed (ADR-0064).
       await _migrateLanguages();
+      await _fillIntros();
       // What each finished language is finished for, before a choice can
       // move it.
       downloads?.wantsChanged(settings.spokenLanguages);

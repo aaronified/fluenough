@@ -18,6 +18,7 @@ import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
 import '../decks/checked_by_line.dart';
 import '../decks/path_model.dart';
+import 'how_reviewing_works.dart' show FirstReviewGuide;
 import 'proposal_card.dart';
 import 'review_loader.dart';
 import 'review_sheets.dart';
@@ -50,9 +51,11 @@ class ReviewPage extends StatelessWidget {
   /// One language at a time, the unit of the deck's language is read as the
   /// screen opens (ADR-0062): the screen draws a spinner until it is there.
   @override
-  Widget build(BuildContext context) => ReviewLoader(
-    languages: (_) => <String>{languageOfId(deckId)},
-    child: Builder(builder: _screen),
+  Widget build(BuildContext context) => FirstReviewGuide(
+    child: ReviewLoader(
+      languages: (_) => <String>{languageOfId(deckId)},
+      child: Builder(builder: _screen),
+    ),
   );
 
   Widget _screen(BuildContext context) {

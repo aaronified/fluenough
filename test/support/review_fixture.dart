@@ -157,6 +157,11 @@ Future<AppState> reviewState({
   await state.load();
   // A reviewer reads the offensive words with adult content on (#628).
   state.settings.adultContent = adult;
-  if (reviewing) state.reviewing.turnOn();
+  if (reviewing) {
+    state.reviewing.turnOn();
+    // "How reviewing works" has had its one showing, so that it does not
+    // open over the screen under test.
+    state.settings.reviewIntroShown = true;
+  }
   return state;
 }

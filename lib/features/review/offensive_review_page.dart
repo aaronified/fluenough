@@ -17,6 +17,7 @@ import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
+import 'how_reviewing_works.dart' show FirstReviewGuide;
 import 'review_page.dart' show ReviewFoot, ReviewInfo;
 import 'review_sheets.dart';
 import 'review_waiting.dart' show hasReviewsToSend;
@@ -105,9 +106,11 @@ class _OffensiveReviewPageState extends State<OffensiveReviewPage> {
           onConfirmed: () => setState(() => _step = _Step.words),
         ),
       ),
-      _Step.words => ListenableBuilder(
-        listenable: state.settings,
-        builder: (context, _) => _words(context, state, language, title),
+      _Step.words => FirstReviewGuide(
+        child: ListenableBuilder(
+          listenable: state.settings,
+          builder: (context, _) => _words(context, state, language, title),
+        ),
       ),
     };
   }

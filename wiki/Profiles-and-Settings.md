@@ -13,7 +13,7 @@ Settings is a list of pages.
 | Your languages | Languages, one list for the languages you know and the ones you learn (see below). Switches for Latin-letter readings, IPA and Adult content. Which language to learn a course from, where a course has more than one. Sources. |
 | Activities and memory | Switches for Written words, Heard words, Spoken words and Reading, and for playing words automatically. Pause hearing or speaking for an hour, or turn them off per language. Speech rate and Voices. Adjust to me and Adjust automatically fit your reviews to how you remember. |
 | Look and language | Theme, pure black, colour, contrast, card text size and the app language. |
-| Reviewing | Reviewer mode for speakers who check decks. See the [Reviewing guide](Reviewing-Guide). |
+| Review decks | Reviewer mode for speakers who check decks: a card for each course you can review, with a question to answer, then the switch and what goes with it. People who can review also find it at the top of the Decks tab. See the [Reviewing guide](Reviewing-Guide). |
 | Your decks | Upload a deck file, get a template, send a deck to the project, remove a deck you added. |
 | Reminders | One reminder a day, only on days with cards due. See [The daily reminder](#the-daily-reminder). |
 | Your data | Backup and restore, the review log. See [Backup and restore](Backup-and-Restore). |

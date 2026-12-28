@@ -141,7 +141,6 @@ class SettingsPage extends StatelessWidget {
           !(state.features.isAvailable(skill.feature) &&
               settings.isEnabled(skill)),
     ].where((off) => off).length;
-    final reviewing = state.reviewing.on && state.reviewing.code != null;
     return <Widget>[
       _row(
         context,
@@ -200,10 +199,8 @@ class SettingsPage extends StatelessWidget {
       _row(
         context,
         icon: Icons.rate_review_outlined,
-        title: l10n.settingsRowReviewing,
-        line: reviewing
-            ? l10n.settingsSumReviewingOn
-            : l10n.settingsSumReviewingOff,
+        title: l10n.reviewSettingsSwitch,
+        line: l10n.reviewRowLine,
         route: AppRoutes.settingsReviewing,
       ),
     ];

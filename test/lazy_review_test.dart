@@ -123,6 +123,8 @@ Future<AppState> _launch(_Phone phone, {bool lazy = true}) async {
   await state.load();
   await _settle();
   state.reviewing.turnOn();
+  // The guide has had its one showing: it does not open over the screen.
+  state.settings.reviewIntroShown = true;
   return state;
 }
 

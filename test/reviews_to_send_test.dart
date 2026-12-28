@@ -90,6 +90,8 @@ Future<AppState> _state({FixedMailShare? share, String proposed = ''}) async {
   );
   await state.load();
   state.reviewing.turnOn();
+  // The guide has had its one showing: it does not open over the screen.
+  state.settings.reviewIntroShown = true;
   addTearDown(state.dispose);
   return state;
 }

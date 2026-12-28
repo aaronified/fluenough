@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
@@ -9,6 +11,7 @@ import '../../core/review/facets.dart';
 import '../../core/review/review_pairs.dart' show ReviewPair;
 import '../../core/review/review_question.dart';
 import '../../l10n/app_localizations.dart';
+import '../downloads/download_text.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
@@ -17,14 +20,14 @@ import 'daily_questions.dart';
 import 'facet_labels.dart';
 import 'review_languages_page.dart' show NoReviewLanguages;
 import 'review_loader.dart';
-import 'review_waiting.dart' show reviewPairsOf;
+import 'review_waiting.dart' show pairOf, reviewPairsOf;
 
-/// Opens the daily questions (#519).
-Future<void> showDailyQuestions(BuildContext context) =>
+/// Opens the daily questions (#519), or those of one [course].
+Future<void> showDailyQuestions(BuildContext context, {ReviewPair? course}) =>
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         settings: const RouteSettings(name: '/daily-questions'),
-        builder: (_) => const DailyQuestionsPage(),
+        builder: (_) => DailyQuestionsPage(course: course),
       ),
     );
 
@@ -54,7 +57,11 @@ String reasonLabel(AppLocalizations l10n, String reason) => switch (reason) {
 /// is not answered waits for the next day. At the end, Send answers opens
 /// the mail app with the answers, one file per language.
 class DailyQuestionsPage extends StatefulWidget {
-  const DailyQuestionsPage({super.key});
+  const DailyQuestionsPage({super.key, this.course});
+
+  /// The one course asked about, or null for every course reviewed. Its
+  /// decks may still be on their way: the page waits for them.
+  final ReviewPair? course;
 
   @override
   State<DailyQuestionsPage> createState() => _DailyQuestionsPageState();
@@ -79,9 +86,42 @@ class _DailyQuestionsPageState extends State<DailyQuestionsPage> {
     if (_queue != null) return;
     final state = AppScope.read(context);
     _madeFrom = state.decks;
-    _pairs = reviewPairsOf(state);
-    _queue = dailyQuestionsOf(state);
+    _pairs = _pairsOf(state);
+    _queue = _questionsOf(state);
     _readBuilderQuestions(state);
+    _state = state;
+    if (widget.course != null) {
+      state.addListener(_readCourse);
+      state.deckDownloads?.addListener(_readCourse);
+      WidgetsBinding.instance.addPostFrameCallback((_) => _readCourse());
+    }
+  }
+
+  @override
+  void dispose() {
+    _state?.removeListener(_readCourse);
+    _state?.deckDownloads?.removeListener(_readCourse);
+    super.dispose();
+  }
+
+  AppState? _state;
+
+  Set<ReviewPair> _pairsOf(AppState state) => switch (widget.course) {
+    final course? => <ReviewPair>{course},
+    null => reviewPairsOf(state),
+  };
+
+  List<ReviewQuestion> _questionsOf(AppState state) =>
+      dailyQuestionsOf(state, only: widget.course);
+
+  /// Reads the one course's unit as soon as its decks are on the phone, and
+  /// draws the page again.
+  void _readCourse() {
+    final state = _state;
+    if (state == null || !mounted) return;
+    final target = widget.course!.target;
+    if (state.isLanguageReading(target)) unawaited(state.ensureLoaded(target));
+    setState(() {});
   }
 
   /// The courses [_queue] was made for: none while no language to review is
@@ -92,9 +132,11 @@ class _DailyQuestionsPageState extends State<DailyQuestionsPage> {
   /// nothing has been answered or put off on this screen: what is asked
   /// never shifts under the reviewer's thumb.
   void _refreshQueue(AppState state) {
-    if (!state.readsPerLanguage || identical(_madeFrom, state.decks)) return;
+    if (identical(_madeFrom, state.decks)) return;
+    // Read whole, the decks change only when one course's arrive.
+    if (!state.readsPerLanguage && widget.course == null) return;
     _madeFrom = state.decks;
-    if (_past.isEmpty) _queue = dailyQuestionsOf(state);
+    if (_past.isEmpty) _queue = _questionsOf(state);
   }
 
   /// Reads the deck builders' questions again. A card already on screen
@@ -106,7 +148,35 @@ class _DailyQuestionsPageState extends State<DailyQuestionsPage> {
     if (downloads == null || !state.reviewing.on) return;
     if (!await downloads.refreshReviewQueue() || !mounted) return;
     if (_queue!.isNotEmpty || _past.isNotEmpty) return;
-    setState(() => _queue = dailyQuestionsOf(state));
+    setState(() => _queue = _questionsOf(state));
+  }
+
+  /// While the one course's decks are not here yet: how far their download
+  /// has got, or why it failed, with a way to try again. Null once they are.
+  Widget? _waitingForCourse(BuildContext context, AppState state) {
+    final course = widget.course;
+    final downloads = state.deckDownloads;
+    if (course == null || downloads == null) return null;
+    if (state.decks.any((deck) => pairOf(deck) == course)) return null;
+    final l10n = AppLocalizations.of(context)!;
+    final target = course.target;
+    if (downloads.failureOf(target) case final failure?
+        when !downloads.hasJob(target)) {
+      return EmptyState(
+        icon: Icons.cloud_off_outlined,
+        title: downloadFailureText(l10n, failure),
+        action: FilledButton(
+          onPressed: () => unawaited(state.downloadLanguage(target)),
+          child: Text(l10n.commonRetry),
+        ),
+      );
+    }
+    if (!downloads.hasJob(target) && !state.isLanguageReading(target)) {
+      return null;
+    }
+    return Center(
+      child: CircularProgressIndicator(semanticsLabel: l10n.commonLoadingDecks),
+    );
   }
 
   LanguageInfo _languageOf(AppState state, String code) => state.languages
@@ -196,12 +266,13 @@ class _DailyQuestionsPageState extends State<DailyQuestionsPage> {
         body: l10n.reviewQuestionsOffBody,
       );
     }
-    final pairs = reviewPairsOf(state);
+    final pairs = _pairsOf(state);
     if (pairs.isEmpty) return const NoReviewLanguages();
+    if (_waitingForCourse(context, state) case final waiting?) return waiting;
     if (_pairs.isEmpty) {
       _pairs = pairs;
       _madeFrom = state.decks;
-      _queue = dailyQuestionsOf(state);
+      _queue = _questionsOf(state);
     }
     final waiting = reviewing.unsentAnswers.length;
     final left = reviewing.questionsLeftToday;

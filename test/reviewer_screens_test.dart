@@ -68,6 +68,8 @@ Future<AppState> _reviewer({
   await state.load();
   state.settings.adultContent = true;
   if (reviewing) state.reviewing.turnOn();
+  // The guide has had its one showing: it does not open over the screen.
+  state.settings.reviewIntroShown = true;
   return state;
 }
 

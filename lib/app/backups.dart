@@ -3,6 +3,8 @@ import 'package:flutter/foundation.dart';
 import '../core/backup/app_backup.dart';
 import '../core/data/database.dart';
 import '../core/models/completed_work.dart';
+import '../core/onboarding/intros.dart';
+import '../core/review/rater_code.dart';
 import 'app_info.dart';
 import 'app_log.dart';
 import 'backup_files.dart';
@@ -134,6 +136,12 @@ class Backups extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Whether a backup the learner made, or read from a file, is among those
+  /// kept.
+  Future<bool> hasOneOfTheirs() async => (await _store.list()).any(
+    (backup) => backup.kind == BackupKind.you || backup.kind == BackupKind.file,
+  );
+
   /// The app as it is now.
   AppBackup snapshot(BackupKind kind, {String? forVersion}) => AppBackup(
     appVersion: appVersion,
@@ -232,8 +240,17 @@ class Backups extends ChangeNotifier {
     await _store.add(backup);
     await _prune();
     _log.event('Backup saved');
+    _backedUp();
     return true;
   }
+
+  /// The learner has a backup of their own: the backup offer is met. Kept
+  /// in `intros`, since the backups kept are pruned and cannot say later
+  /// (wiki/Plan-Onboarding.md).
+  void _backedUp() => settings.intros = settings.intros.ended(
+    IntroId.backup,
+    IntroOutcome.done,
+  );
 
   /// Download: offers the kept [backup]'s file to save, as it was made.
   Future<bool> download(StoredBackup backup) async {
@@ -260,7 +277,9 @@ class Backups extends ChangeNotifier {
 
   /// Replaces everything the learner has with [backup]: the review log,
   /// the settings (a setting it lacks goes back to its default), and the
-  /// reviewer's code and answers. A copy of what it replaces is kept first.
+  /// reviewer's code and answers. What this phone was offered, its wish to
+  /// review and its review tests stay, with the backup's added
+  /// (wiki/Plan-Onboarding.md). A copy of what it replaces is kept first.
   /// A [fromFile] backup is kept as it was read. Then the languages it
   /// lists download again.
   ///
@@ -332,9 +351,25 @@ class Backups extends ChangeNotifier {
       ...backup.settings,
     };
     defaults.dispose();
+    final intros = settings.intros;
+    final wished = settings.reviewWish;
+    final tests = settings.reviewTests;
     settings.restore(stored);
+    settings.intros = intros.mergedWith(settings.intros);
+    // Where both have a test for a language, this phone's stands.
+    settings.reviewTests = <String, ReviewTestRecord>{
+      ...settings.reviewTests,
+      ...tests,
+    };
+    // Reviewing left on with no code is a wish to review.
+    settings.reviewWish =
+        wished ||
+        settings.reviewWish ||
+        (settings.reviewDecks &&
+            RaterCode.tryParse(settings.raterCode ?? '') == null);
     _log.event('Restored from a backup: ${backup.reviews.length} reviews');
     if (fromFile) {
+      _backedUp();
       try {
         await _store.add(backup.copyAs(BackupKind.file, _clock()));
         await _prune();

@@ -16,6 +16,8 @@ import '../core/languages/explaining.dart';
 import '../core/languages/language_levels.dart';
 import '../core/languages/language_skills.dart';
 import '../core/languages/setup_draft.dart';
+import '../core/onboarding/review_rules.dart';
+import '../core/review/review_pairs.dart';
 import '../core/sound/sound_check.dart';
 import 'app_state.dart';
 import 'course_explaining.dart';
@@ -206,6 +208,35 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
                     : language.readKey(skill.script!):
                 true,
   };
+
+  /// The learner as a reviewer, as these answers would leave them
+  /// (wiki/Plan-Onboarding.md, section 6), before anything is saved.
+  ReviewerLanguages get reviewer {
+    final app = appLanguageCode;
+    final script = scriptOfApp(app);
+    final read = scriptsRead;
+    final appScripts = <String, String>{};
+    final known = <String, Map<String, int>>{};
+    for (final MapEntry(key: code, value: levels) in draft.known.entries) {
+      final language = _byCode[code];
+      // A notation is not a language anyone reviews in.
+      if (language == null || language.isNotation) continue;
+      known[code] = levels;
+      // The app's letters are read and written already in every language.
+      if (code != app &&
+          state.skillShape(language).any((key) => key.script == script)) {
+        appScripts[code] = script;
+        read[language.readKey(script)] = true;
+      }
+    }
+    return reviewerFromAnswers(
+      known: known,
+      learning: draft.learn.toSet(),
+      scriptsRead: read,
+      app: app,
+      appScripts: appScripts,
+    );
+  }
 
   @override
   Map<String, int>? languageLevelsOf(String code) =>

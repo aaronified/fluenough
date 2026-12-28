@@ -1,0 +1,84 @@
+/// When an introduction may be shown (wiki/Plan-Onboarding.md, section 8):
+/// the pace rules, counted on the days the learner practised. Pure Dart.
+library;
+
+import '../models/review_event.dart';
+import '../progress/streak.dart' show dateOnly;
+import 'intros.dart';
+
+/// The introductions, the one that wins first where two are due together.
+enum Introduction {
+  level,
+  shorterDays,
+  hardCards,
+  reading,
+  speaking,
+  reviewing,
+  reminder,
+  languages,
+  widget,
+  backup,
+}
+
+/// The days with an answer in [log], oldest first, each at midnight. A level
+/// test's credit is no answer, so a day with nothing else is none.
+List<DateTime> practiceDays(Iterable<ReviewEvent> log) =>
+    <DateTime>{for (final event in log.practised) dateOnly(event.at.toLocal())}
+        .toList()
+      ..sort();
+
+/// Whether an invitation may be shown on [today]: [shownOn] are the days one
+/// was, [practised] the days practised. [catchingUp] is a course behind, and
+/// [busyOpen] an app open in which What's New, the deck update question or
+/// the font check came.
+bool invitationAllowed({
+  required DateTime today,
+  required Iterable<DateTime> shownOn,
+  required List<DateTime> practised,
+  bool catchingUp = false,
+  bool busyOpen = false,
+}) {
+  if (catchingUp || busyOpen) return false;
+  final now = dateOnly(today);
+  final before = <DateTime>[
+    for (final day in practised)
+      if (day.isBefore(now)) day,
+  ];
+  // Not on the first day of practice after more than 14 days away.
+  if (before.isNotEmpty && calendarDaysBetween(before.last, now) > 14) {
+    return false;
+  }
+  DateTime? last;
+  for (final day in shownOn) {
+    final shown = dateOnly(day);
+    if (last == null || shown.isAfter(last)) last = shown;
+  }
+  if (last == null) return true;
+  final latest = last;
+  // One a day.
+  if (!latest.isBefore(now)) return false;
+  // A day of practice with none between two.
+  if (!before.any((day) => day.isAfter(latest))) return false;
+  // After the 14th day of practice, a week apart.
+  return before.length < 14 || calendarDaysBetween(latest, now) >= 7;
+}
+
+/// Whether the offer [intro] stands for may be shown on [today]: never
+/// after it was taken or refused; after "Not now", once more, at least 30
+/// days and 10 days of practice later; never a third time.
+bool mayOffer(
+  Intro? intro, {
+  required DateTime today,
+  required List<DateTime> practised,
+}) {
+  if (intro == null) return true;
+  if (intro.outcome != null || intro.days.length > 1) return false;
+  if (intro.days.isEmpty) return true;
+  final first = dateOnly(intro.days.single);
+  final now = dateOnly(today);
+  return calendarDaysBetween(first, now) >= 30 &&
+      practised
+              .where((day) => day.isAfter(first) && !day.isAfter(now))
+              .length >=
+          10;
+}
