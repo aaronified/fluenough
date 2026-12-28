@@ -1,14 +1,25 @@
-# Onboarding: the present one and two designs
+# Onboarding: the present one and design C
 
-Companion to `onboarding.html`. Awaiting approval (issue #2611). No app code is changed. The plan is `wiki/Plan-Onboarding.md`: the two designs screen by screen, the introduction schedule, the day-by-day walk, the comparison and the work packages.
+Companion to `onboarding.html`. Awaiting approval (issue #2611). No app code is changed. The plan is `wiki/Plan-Onboarding.md`: the design screen by screen, the reviewing question, the introduction schedule, the day-by-day walk, the numbers and the work packages.
 
 Owner, 2026-12-27: "The review option is buried in and the onboarding (this needs to be tackled sooner than review) doesn't much talk about it. Plan a proper onboarding for the app. Survey all major language learning apps."
 
-Owner, 2026-12-28: "B is needlessly complicated. A and C looks fine. Refine them further. In C, it jump starts learning. And that is fine. We may introduce reviews after a while actually. Not everything needs to be dumped asap. Think on those lines, and flesh out the two options."
+Owner, 2026-12-28: "C. But how will we get into reviewing? When people select their known languages, just get their intent then and there (if you want to participate in making fluenough better, you can review decks where you know both target and native languages. Do you want to do that) once they have selected at least 2 languages as known."
+
+Design A, drawn here before, is dropped: the owner chose C.
 
 ## Using it
 
-Swipe, or tap a tab, to go between Present, A and C. The list under the tabs picks a step, and the arrows beside it go through them. A and C run in the order a learner meets them: "First run", "Lesson 1", "After lesson 1", then "Day 1", "Day 2" and on, then moments that depend on the learner ("When ..."), then other states of those screens ("State:"). A day is a practice day. The phone's own buttons work too; one that leads to a page this file does not draw says so. It opens on A, at 1x, dark. Under the gear: theme, text 1x or 1.4x, app language (English, Hindi, Bengali), the learner (also knows Telugu, or only the app's language), colours (Forest, or those of the owner's phone) and marking of changes. A dashed outline marks what is new or changed in A and C. With the app in English, C ends with a second example: someone who started Marathi without the script chip adds Hindi, and is asked the two questions that follow.
+Swipe, or tap a tab, to go between Present and C. The list under the tabs picks a step, and the arrows beside it go through them. It opens on C, at 1x, dark. Every step says when it happens: "First run", "Lesson 1", "After lesson 1", then "Day 1", "Day 3" and on (a day is a practice day), then moments that depend on the learner ("When ...", "With two courses"), "Updating", "Setup again", and other states of those screens ("State:"). The phone's own buttons work too; one that leads to a page this file does not draw says so. Under the gear: theme, text 1x or 1.4x, app language (English, Hindi, Bengali), the learner (also knows Telugu, or only the app's language), colours (Forest, or those of the owner's phone) and marking of changes. A dashed outline marks what is new or changed in C.
+
+The reviewing question, in order:
+
+- **Day 7: after the lesson, languages**, "Add a language you know", then **Day 7: on leaving, the question**, then **after Yes, where it is**.
+- **Updating: a later day, after lesson**: the same question as a card, for someone who already knows both.
+- **Setup again: on Save, if not asked**.
+- **State: adds Hindustani** (app in English only): someone who started Marathi without the script chip adds Hindustani, is asked about the letters and about explaining, then the reviewing question.
+- **State: no course: nothing asked**: two known languages with no course to review between them.
+- **State: said No, Review decks**: the way in stays.
 
 The learner who is drawn:
 
@@ -18,39 +29,40 @@ The learner who is drawn:
 | Hindi | Bengali | Telugu, taught from Hindi |
 | Bengali | Hindustani | Telugu, taught from Bengali |
 
-Hindustani is written in two scripts, so picking it opens today's "Which script?" sheet, drawn in all three.
-
-A asks what languages the learner knows on the first run. C does not, so there the Telugu speaker adds Telugu from the card on day 7, and reviewing is offered on day 9. With "App language only", every offer to review is gone and the Review decks page says why.
+Hindustani is written in two scripts, so picking it opens today's "Which script?" sheet. C does not ask what languages the learner knows on the first run, so the Telugu speaker adds Telugu from the card on day 7 and is asked about reviewing there. With "App language only", the question never comes and the Review decks page says why.
 
 ## The designs
 
 - **Present.** Today's first run as walked, then the screens to a first review question (Settings, Checking decks, turn on, the guide, languages you review, download, question).
-- **A, lesson first (recommended).** App language, languages you know, course, level, then the lesson. **Main downside:** everyone answers "What languages do you know?" before seeing a word.
-- **C, start at once.** App language and course, then the lesson. Level and other languages are asked later, one card at a time. **Main downside:** more cards in the first two weeks, and until the languages question the app does not know what the learner already reads.
+- **C, start at once.** App language and course, then the lesson. Level and other languages are asked later, one card at a time. The reviewing question comes when a second language is saved. **Main downside:** more cards in the first two weeks, and until the languages card the app does not know what the learner already reads.
 
-Both share the rest: at most one card a day, a day free between two, no checklist, and nothing about reviewing during setup.
+At most one invitation a day, a day free between two, no checklist, and nothing about reviewing in the first run.
 
 ## Taps and screens, counted
 
 Fresh install, app in the phone's language, one new language explained in it, no other known language, "start at the beginning".
 
-| | Present | A | C |
-|---|---|---|---|
-| Screens before the first exercise | 14 | 7 | 6 |
-| Taps to its answer | 17 | 9 | 8 |
-| Invitations and the sound question, first 14 practice days | 0 | 4 | 6 |
+| | Present | C |
+|---|---|---|
+| Screens before the first exercise | 14 | 6 |
+| Taps to its answer | 17 | 8 |
+| Questions before it | 7 | 2 |
+| Invitations and the sound question, first 14 practice days | 0 | 6 |
+| The same for someone who can review, the reviewing question counted | 0 | 7 |
+| Taps from first launch to a review question, came only to review | about 27 | 18 |
 
-Present is from the walk of the app (tour skipped). A and C are counted from the mockup: the phone's buttons, plus one tap to pick the course (drawn already picked) and one to answer. Where the app's language explains no course (Gujarati, Tamil, Telugu), today's explain step adds a screen and two taps. A course with a choice of script (Hindustani here) adds one tap for its sheet, today and in A and C.
+Present is from the walk of the app (tour skipped). C is counted from the mockup: the phone's buttons, plus one tap to pick the course (drawn already picked) and one to answer. Where the app's language explains no course (Gujarati, Tamil, Telugu), today's explain step adds a screen and two taps. A course with a choice of script (Hindustani here) adds one tap for its sheet, today and in C. The "about 27" was not run as one path; section 12 of the plan says how both review counts are made up.
 
 ## What is drawn from the app, and what is approximate
 
 - Strings the app has are read from `lib/l10n` (en, hi, bn; ta for the two Tamil states) as they are on `main`. New ones are drafts, listed below.
-- Drawn after screens the app has today: the explain step, the question and line under a course, the "Explain ... in" sheet, the wait for the course list and its failure, the download screen's states, the level offer, "Languages I know", the script sheet, the line for a phone with no voice, the buttons for moving lessons, the turn-on dialog, the reason sheet on "No", "Reviews to send", and the speaker buttons under the language tiles and beside two headings. Sizes, dates and progress figures are made up.
-- The course list is cut down: the app's rows also show the level and size and carry a report button, and the list has filters. "Languages you know" and "Languages I know" follow 0.19.0; adding a language there is drawn as a chip or a row, and its level knobs are not drawn. "Check your choices" leaves out the skill cards 0.19.0 draws on it.
+- Drawn after screens the app has today: the explain step, the question and line under a course, the "Explain ... in" sheet, the wait for the course list and its failure, the download screen's states, the level offer, "Languages I know", the script sheet, the line for a phone with no voice, the buttons for moving lessons, the turn-on dialog, the download question, the reason sheet on "No", "Reviews to send", and the speaker buttons under the language tiles and beside two headings. Sizes, dates and progress figures are made up.
+- The reviewing question is drawn as the app's dialog, and as the app's header card on the summary.
+- The two languages in the question, and the course reviewed, are picked for the drawing; the app would take them from the first course in its list the person can review.
+- The course list is cut down: the app's rows also show the level and size and carry a report button, and the list has filters. "Languages you know" and "Languages I know" follow 0.19.0; adding a language there is drawn as a row, and its level knobs are not drawn, so the question is drawn one step after the adding. "Check your choices" leaves out the skill cards 0.19.0 draws on it.
 - Today, Decks, the summary and the Settings list are cut down to what the plan touches. The logo, icons and situation tiles are stand-ins.
 - The phone's own boxes (microphone, notifications, add widget, file picker, share) and the level test are not drawn; the button says what would open.
-- The course reviewed is picked for the drawing; the app would take the first eligible one in its list.
-- In the real app, choosing the app's language is a tap on a tile and then the button. In A and C the phone's language is already picked.
+- In the real app, choosing the app's language is a tap on a tile and then the button. In C the phone's language is already picked.
 
 ## Self-check
 
@@ -58,20 +70,21 @@ Run with Playwright in Chromium on 2026-12-28 at viewports 390 and 360 wide, wit
 
 | Check | Result |
 |---|---|
-| Renders: every step of all three, x 3 app languages, x 1x and 1.4x, x both learners, x both themes, x both colour sets | 5840 at each width |
+| Renders: every step of both, x 3 app languages, x 1x and 1.4x, x both learners, x both themes, x both colour sets | 3784 at each width |
 | Anything outside the phone's sides | None |
 | Text or content cut off sideways | None |
 | Body squeezed under 300 px, or a bottom bar below the phone | None |
-| A string left unfilled or missing | None |
+| A string left unfilled or missing, or a new string not used | None |
 | Buttons under 48 x 48 | None |
-| Every step reached with the arrows, matching the list | English: Present 26, A 52, C 57. Hindi: 26, 54, 56. Bengali: 27, 55, 57 |
-| Paths walked with the phone's own buttons, each step landing where expected | 35 of 35: both first runs to the end of lesson 1, also with the script sheet; "nothing heard", both ways; review from the card, the Today band, Decks and Settings; C's languages card and the Marathi example; "Not now", "Cancel", "No", "Skip"; restart |
+| Every step reached with the arrows, matching the list | English: Present 26, C 65. Hindi: 26, 63. Bengali: 27, 64. App language only: 24 and 44, 24 and 42, 25 and 43 |
+| Paths walked with the phone's own buttons, each step landing where expected | 33 of 33: the first run to the end of lesson 1; the question after the card, for someone who came to review, after setup again and on update, each with Yes and No; nobody asked who has no other language or no course; the Hindustani example; turn on and download, also cancelled; restart |
+| Both answers of the question, and where it says Review decks is, in view without scrolling (dialog and card, 1x and 1.4x, three languages) | Yes |
 | Screen 1 at 1x and 1.4x, three languages: six tiles and their speakers in view without scrolling | Yes |
-| The band on Today at 1x and 1.4x, three languages, in view without scrolling | Yes |
-| A swipe moves to the next design | Yes |
+| The band on Today, and both buttons of "Make the day shorter?", at 1x and 1.4x, three languages | In view without scrolling |
+| A swipe moves to the other design | Yes |
 | Console errors or warnings | None |
 
-Lowest contrast found (WCAG ratio; 4.5 is needed for text, 3 for icons). Text under a dialog's scrim is not counted.
+Lowest contrast found (WCAG ratio; 4.5 is needed for text, 3 for icons). Text under a dialog's scrim is not counted. The lowest text in light is on a screen of Present.
 
 | Theme | Colours | Text | Icons |
 |---|---|---|---|
@@ -82,8 +95,7 @@ Lowest contrast found (WCAG ratio; 4.5 is needed for text, 3 for icons). Text un
 What scrolls:
 
 - At 1.4x screen 1 scrolls in all three languages: "I have a backup file" is below the edge (the "No account needed" line is in view). A fade shows there is more, and "Next" stays.
-- The "Make the day shorter?" card on Today scrolls with Today. At 1x both its buttons are in view.
-- Today with a band or card, the language bar hint and the Tamil explain step scroll.
+- Today with a band or a card, the language bar hint and the Tamil explain step scroll. At 1.4x "What to learn" also scrolls a little in Hindi and Bengali.
 
 ## Not checked
 
@@ -94,10 +106,15 @@ What scrolls:
 
 ## New strings (drafts)
 
-The keys are the mockup's, not the app's. Words in braces are filled in.
+The keys are the mockup's, not the app's. Words in braces are filled in. The five starting `ask` are the reviewing question.
 
 | Key | English | Hindi | Bengali |
 |---|---|---|---|
+| `askTitle` | Help make Fluenough better? | Fluenough को बेहतर बनाने में मदद करेंगे? | Fluenough-কে আরও ভালো করতে সাহায্য করবেন? |
+| `askBody` | You can review decks where you know both languages. You know {a} and {b}. Do you want to do that? | जिन डेक की दोनों भाषाएँ आपको आती हैं, उन्हें आप जाँच सकते हैं। आपको {a} और {b} आती हैं। क्या आप ऐसा करना चाहेंगे? | যে ডেকের দুটো ভাষাই আপনি জানেন, সেটা যাচাই করতে পারেন। আপনি {a} আর {b} জানেন। করবেন? |
+| `askNote` | You send your reviews from your own mail. Your reviewer code is public, your mail address is not. | जाँच आप अपने मेल से भेजते हैं। आपका जाँच कोड सबको दिखता है, मेल पता नहीं। | যাচাইগুলো আপনি নিজের মেল থেকে পাঠান। আপনার যাচাইকারী কোড সবাই দেখতে পায়, মেল ঠিকানা নয়। |
+| `askOnTitle` | {review} is on | “{review}” चालू है | “{review}” চালু হয়েছে |
+| `askWhere` | You find it in {settings}, and at the top of {decks}. | यह {settings} में और {decks} के सबसे ऊपर मिलेगा। | {settings} থেকে, আর {decks} পাতার একেবারে ওপরে পাবেন। |
 | `backup` | I have a backup file | मेरे पास बैकअप फ़ाइल है | আমার কাছে ব্যাকআপ ফাইল আছে |
 | `change` | Change | बदलें | বদলান |
 | `swipe` | Swipe, or tap the arrow, to go on. | आगे बढ़ने के लिए स्वाइप करें या तीर पर टैप करें। | এগোতে সোয়াইপ করুন বা তীরে ট্যাপ করুন। |
@@ -106,9 +123,6 @@ The keys are the mockup's, not the app's. Words in braces are filled in.
 | `sayToo` | Say the words too? | शब्द बोलकर भी देखें? | শব্দগুলো বলেও দেখবেন? |
 | `mic` | Fluenough needs the microphone to hear you say it. | आपको बोलते हुए सुनने के लिए Fluenough को माइक चाहिए। | আপনার বলা শুনতে Fluenough-এর মাইক্রোফোন লাগবে। |
 | `remindMe` | Remind me | मुझे याद दिलाएँ | মনে করিয়ে দিন |
-| `invite` | Review the {language} decks? | {language} के डेक जाँचेंगे? | {language} ডেকগুলো যাচাই করবেন? |
-| `youKnow` | You know {a} and {b}. | आपको {a} और {b} आती हैं। | আপনি {a} আর {b} জানেন। |
-| `secs` | One question takes a few seconds. | एक सवाल में कुछ ही सेकंड लगते हैं। | একটা প্রশ্নে কয়েক সেকেন্ডই লাগে। |
 | `one` | Answer one question | एक सवाल का जवाब दें | একটা প্রশ্নের উত্তর দিন |
 | `forCheck` | {language} decks, {size}, for reviewing only. You will not be learning it. | {language} के डेक, {size}, सिर्फ़ जाँचने के लिए। आप इसे सीखेंगे नहीं। | {language} ডেক, {size}, শুধু যাচাইয়ের জন্য। আপনি এটা শিখবেন না। |
 | `saved` | Saved on this phone. Send your answers when you like, from your own mail. | इसी फ़ोन पर सेव हो गया। जब चाहें, अपने मेल से जवाब भेजें। | এই ফোনে সেভ হয়েছে। যখন খুশি নিজের মেল থেকে উত্তর পাঠান। |
@@ -153,4 +167,4 @@ The keys are the mockup's, not the app's. Words in braces are filled in.
 
 ## Question for the owner
 
-A or C? Recommended: A (section 11 of the plan). Its downside is one more screen before the first lesson. The other choices are taken as defaults and listed in section 14.
+Approve C as drawn? The choices taken as defaults are in section 15 of the plan. The one to look at first: after "Yes" the app says where Review decks is and nothing more, so no reminder follows until the person opens it and picks a course.
