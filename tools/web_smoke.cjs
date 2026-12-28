@@ -268,7 +268,9 @@ async function main() {
       await waitForToday('the tab bar', 150000);
       await page.waitForTimeout(1000);
       const tabs = [
-        ['Today', 'Start'],
+        // The first lesson was opened and closed: the seconds its clock ran
+        // are spent of today's minutes (#886), so the button reads Continue.
+        ['Today', 'Continue'],
         // The hours show only once the whole course has arrived from GitHub.
         ['Decks', 'hours left', 150000],
         ['Progress', 'No reviews yet'],

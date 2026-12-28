@@ -46,8 +46,10 @@ import 'support/picker.dart';
 /// The day the speaking tests run on.
 final DateTime _today = DateTime(2026, 9, 28, 19);
 
-/// A tiny Spanish course of three words, and a tiny Telugu one of a letter
-/// and a word, both taught from English. The card ids are test-only.
+/// A tiny Spanish course of three words, and a tiny Telugu one of two letters
+/// and two words, both taught from English: with fewer cards a lesson can
+/// teach nothing, as a card is chosen among two others. The card ids are
+/// test-only.
 Map<String, String> _courses() => const <String, String>{
   'decks/es/es-path.yaml': '''
 schema: 1
@@ -90,6 +92,7 @@ license: CC0-1.0
 tags: [script]
 cards:
   - { id: te-9001, target: "అ", native: "a", reading: "a" }
+  - { id: te-9003, target: "ఆ", native: "aa", reading: "ā" }
 ''',
   'decks/te/te-en-words.yaml': '''
 schema: 1
@@ -100,6 +103,7 @@ native: { code: en, iso639_3: eng, name: English }
 license: CC0-1.0
 cards:
   - { id: te-9002, target: "అమ్మ", native: "mother", reading: "amma" }
+  - { id: te-9004, target: "నాన్న", native: "father", reading: "nānna" }
 ''',
 };
 
