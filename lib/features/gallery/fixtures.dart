@@ -11,6 +11,7 @@ import '../../app/settings.dart';
 import '../../app/skill.dart';
 import '../../core/models/deck.dart';
 import '../../core/models/drill_mode.dart';
+import '../../core/onboarding/intros.dart';
 import '../../core/scheduling/fsrs.dart';
 import '../../core/speech/speech_engine.dart';
 import '../../core/tts/fixed_tts_engine.dart';
@@ -73,7 +74,7 @@ abstract final class GalleryFixtures {
   }) {
     final progress = MemoryProgress();
     if (history) seedHistory(progress, app.decks, app.now());
-    return AppState(
+    final state = AppState(
       catalog: app.deckCatalog,
       progress: progress,
       tts: FixedTtsEngine(voices),
@@ -94,6 +95,15 @@ abstract final class GalleryFixtures {
       // Progress's numbers at once too.
       progressRunner: progressRunner,
     );
+    // Past the hints of a first lesson, so that a drill is drawn as one of
+    // someone who has drilled.
+    final intros = state.settings.intros;
+    if (intros.version == 0 && intros.entries.isEmpty) {
+      state.settings.intros = intros
+          .ended(IntroId.swipe, IntroOutcome.done)
+          .ended(IntroId.sound, IntroOutcome.done);
+    }
+    return state;
   }
 
   /// [state] with Spanish fitted to its learner, as Settings' "Adjust to

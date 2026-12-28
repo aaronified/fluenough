@@ -79,7 +79,9 @@ class _HearButtonState extends State<HearButton> {
 }
 
 /// A step's question. It scrolls with the answers, and grows at most one and
-/// a half times, as `QuestionHeading` does.
+/// a half times, as Android's own scaling does for large type, so that the
+/// first answers stay in view; on a narrow phone with large text it is a
+/// smaller title altogether (#2434).
 class StepHeading extends StatelessWidget {
   const StepHeading(this.title, {super.key, this.voice, this.leading});
 

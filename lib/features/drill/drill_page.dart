@@ -6,11 +6,13 @@ import '../../app/daily_plan.dart' show DailyRun;
 import '../../app/routes.dart';
 import '../../app/session.dart';
 import '../../app/situations.dart';
+import '../../app/skill.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../core/models/drill_mode.dart';
 import '../../core/models/reading.dart';
 import '../../core/models/script_guide.dart';
+import '../../core/onboarding/intros.dart';
 import '../../core/scheduling/session_queue.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/drill_frame.dart'
@@ -24,6 +26,7 @@ import 'cloze_drill.dart';
 import 'drill_preset.dart';
 import 'drill_session.dart';
 import 'grammar_drill.dart';
+import 'hearing_check.dart';
 import 'match_drill.dart';
 import 'rearrange_drill.dart';
 import 'reading_drill.dart';
@@ -385,8 +388,24 @@ class _DrillPageState extends State<DrillPage> {
     );
   }
 
+  /// Whether "Can you hear this?" comes before the current card: the first
+  /// listening card there ever is.
+  bool _asksHearing(DrillSession session) =>
+      session.skill == Skill.listening &&
+      session.phase == DrillPhase.prompt &&
+      !session.readOnly &&
+      session.canPlay &&
+      AppScope.read(context).settings.intros[IntroId.sound]?.outcome == null;
+
   /// The drill for the session's current item.
   Widget _drill(DrillSession session) {
+    if (_asksHearing(session)) {
+      return HearingCheck(
+        key: ValueKey<String>('hearing-${session.position}'),
+        session: session,
+        onClose: _close,
+      );
+    }
     return switch (session.item.mode) {
       // A reading question, read or heard (#98).
       _ when session.item.card is QuestionCard => ReadingDrill(

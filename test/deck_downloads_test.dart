@@ -30,9 +30,11 @@ import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/updates/release_check.dart';
 import 'package:fluenough/features/decks/import_page.dart';
 import 'package:fluenough/features/downloads/download_page.dart';
+import 'package:fluenough/features/drill/drill_page.dart';
 import 'package:fluenough/features/placement/onboarding_placement.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
 import 'package:fluenough/features/report/report_page.dart';
+import 'package:fluenough/ui/language_name.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/widgets/target_text.dart';
 import 'package:flutter/material.dart';
@@ -415,7 +417,7 @@ void main() {
 
     group('first launch', () {
       testWidgets('lists every language on GitHub, downloads the one chosen '
-          'at Start, then places', (tester) async {
+          'at Start, then opens its first lesson', (tester) async {
         // As the real index does, it says how much of each course is written.
         remote.index = withUnits(indexFor(remote.files));
         final state = await pump(
@@ -438,12 +440,22 @@ void main() {
           reason: 'nothing is fetched before Start',
         );
         await tapKey(tester, 'setup-next');
-        await tapKey(tester, 'setup-next');
         expect(remote.asked, contains('decks/es/es-path.yaml'));
+        // Ready after the first decks, with the level check as a link.
+        expect(
+          find.byKey(const ValueKey<String>('setup-first-level')),
+          findsOneWidget,
+        );
+        expect(
+          find.text(l10n.setupKnowSome(l10n.languageNameOf('es', 'Spanish'))),
+          findsOneWidget,
+        );
         await tapKey(tester, 'setup-first-action');
 
-        // Ready after the first decks: the level check is offered.
-        expect(find.byType(OnboardingPlacementOffer), findsOneWidget);
+        // Straight into the first lesson: no level offer is queued.
+        expect(find.byType(DrillPage), findsOneWidget);
+        expect(find.byType(OnboardingPlacementOffer), findsNothing);
+        expect(state.settings.placementOffers, isEmpty);
         expect(find.byType(DownloadPage), findsNothing);
         expect(state.languages.map((l) => l.code), <String>['es']);
         expect(

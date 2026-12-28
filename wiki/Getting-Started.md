@@ -10,23 +10,22 @@ The app comes with no decks. It downloads a language's decks the first time you 
 
 ## The first run
 
-The first launch sets up the app in five numbered steps, with a few screens before them. Back goes to the previous screen or step. Skip is offered on the tour only.
+The first launch asks two things and opens your first lesson. Back goes to the previous screen.
 
-1. **Choose the app's language.** The language the menus and messages use.
-2. **Welcome.** One screen on what the app is. No account is needed.
-3. **A short tour.** Four slides: the four ways to practise, how words come back just before you forget them, that your progress stays on your phone, and that most languages have a fact a day.
-4. **Check your microphone and sound.** Speaking drills listen to you and listening drills read words aloud. You record two seconds and hear them back. Android asks to let Fluenough use the microphone. If you refuse, speaking stays off. You can switch speaking and listening on or off later, under Settings > Activities and memory. See [Speaking and listening](Speaking-and-Listening).
-5. **Lessons explained in.** Should lessons be explained in your app language too? If not, choose another language you read. You can change this for any course, any time.
-6. **Languages you already know.** Set your level in each language you know, and add any other language you know, even a little. Each language you add needs a level, or can be removed.
-7. **What do you want to learn?** Choose the languages to learn. Choose at least one.
-8. **Check your choices.** A summary of every answer. Each line opens its step, so you can change it. Nothing is saved until you press **Start learning**.
-9. **Your first lessons.** After Start, the first lessons of each course you chose come down. When they are here, the button reads **Start** with the course's name. You can change your answers while they download.
+1. **Choose the app's language.** The language the menus and messages use, with your phone's picked. Under it is what the app is (no account is needed), and **I have a backup file**, which restores a [backup](Backup-and-Restore) in place of setting up.
+2. **What do you want to learn?** Choose the languages to learn, at least one. Under each is what its lessons are explained in, with **Change** where the course is made in more than one language. A course written in more than one script asks which. Where a course has a script you may already read, tick **I already read and write** that script to start with words and skip its letters.
 
-Then the app offers **Find my level** for each language you chose to learn, before it opens. See [The placement test](#the-placement-test).
+Where no course is explained in the app's language, a screen in between asks which other language you can read.
+
+After **Start**, the first lessons of each course you chose come down, and you can change your answers while they do. When they are here, the button reads **Start** with the course's name and opens your first lesson. **I already know some** of that language, under the button, runs [the placement test](#the-placement-test) first. The download needs a connection.
+
+The cards show how to go on as you reach them, and your first listening card asks whether you can hear it. **No, I heard nothing** lets you try again after checking the volume, or turns listening off, which you can turn back on in Settings. Where your phone has no voice for the language, a line says so. From your second day of practice, the app may ask, before a lesson, whether you want to say the words too; if you continue, the phone asks to use the microphone. After **Not now** it asks only once more, a month or more later. See [Speaking and listening](Speaking-and-Listening).
+
+The languages you already know are not asked here. Add them on the Languages page.
 
 ### Go through onboarding again
 
-You can go through the setup again at any time: on the Languages page, tap **Go through onboarding again**. Under it is **You will not lose progress.** The welcome, tour and sound check are left out, and your answers are filled in from what is saved. Nothing changes until you press **Save**, and Undo is offered afterwards. Closing it asks first only if you have changed something.
+You can go through the setup again at any time: on the Languages page, tap **Go through onboarding again**. Under it is **You will not lose progress.** It opens a summary of your answers, filled in from what is saved; each line opens its question and comes back. Nothing changes until you press **Save changes**, and Undo is offered afterwards. Closing it asks first only if you have changed something.
 
 ## Choose what to learn
 
@@ -38,7 +37,7 @@ If a course is explained in more than one language, you choose which, and can ch
 
 ## The placement test
 
-When you choose to learn a language, a short check finds where to start. It asks nothing you have already said: the scripts you read come from your skills, and on the first launch each language you learn can be started at the beginning instead.
+A short check finds where to start. It asks nothing you have already said: the scripts you read come from your skills. On the first launch you start at the beginning unless you ask for the check.
 
 - It asks a few words from each part of the course, until one is new to you.
 - For a script you read it asks you to match letters and to write words in Latin letters, and if you pass, the script lessons are skipped. A word is written only when it is a single word with one spelling; sentences are put together from their words.

@@ -16,9 +16,9 @@ import '../core/languages/explaining.dart';
 import '../core/languages/language_levels.dart';
 import '../core/languages/language_skills.dart';
 import '../core/languages/setup_draft.dart';
+import '../core/onboarding/intros.dart';
 import '../core/onboarding/review_rules.dart';
 import '../core/review/review_pairs.dart';
-import '../core/sound/sound_check.dart';
 import 'app_state.dart';
 import 'course_explaining.dart';
 import 'language_skills.dart';
@@ -85,8 +85,9 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
   SpokenLanguage? language(String code) => _byCode[code];
 
   /// Starts from what is saved, or from the draft kept, once [catalog] is
-  /// read.
-  void begin(List<SpokenLanguage> catalog) {
+  /// read. A first run picks [phone], the phone's language, where the app is
+  /// written in it and no language was tapped.
+  void begin(List<SpokenLanguage> catalog, {String? phone}) {
     if (begun) return;
     all = catalog;
     _byCode = <String, SpokenLanguage>{for (final l in catalog) l.code: l};
@@ -98,6 +99,7 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     final early = draft.app;
     draft = kept?.copy() ?? before.copy();
     if (early != null) draft.app = early;
+    if (!redo) draft.app ??= phone;
     _hold();
     notifyListeners();
   }
@@ -390,16 +392,6 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
   }
 
   // ---------------------------------------------------------------------------
-  // The sound check
-
-  SoundCheckResult? get soundCheck => SoundCheckResult.fromMap(draft.sound);
-
-  set soundCheck(SoundCheckResult? result) {
-    draft.sound = result?.toMap();
-    _changed();
-  }
-
-  // ---------------------------------------------------------------------------
   // Step 1
 
   void chooseApp(String code) {
@@ -660,7 +652,36 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     draft.natives.remove(code);
     draft.skills.remove(code);
     draft.minutes.remove(code);
+    draft.readScripts.remove(code);
     _changed();
+  }
+
+  /// Whether [script] of the course [code] was ticked as read and written
+  /// already.
+  bool ticked(String code, String script) =>
+      draft.readScripts[code]?.contains(script) ?? false;
+
+  /// Ticks or unticks [script] of the course [code]: its letters are not
+  /// taught to one who reads and writes them.
+  void tickScript(String code, String script) {
+    final held = <String>[...?draft.readScripts[code]];
+    if (!held.remove(script)) held.add(script);
+    held.isEmpty
+        ? draft.readScripts.remove(code)
+        : draft.readScripts[code] = held;
+    // Skills set on the summary were worked out without it.
+    draft.skills.remove(code);
+    _changed();
+  }
+
+  /// Read and Write of the scripts ticked for [language].
+  Set<SkillKey> _tickedKeys(SpokenLanguage language) {
+    final shape = state.skillShape(language);
+    return <SkillKey>{
+      for (final script in draft.readScripts[language.code] ?? const <String>[])
+        for (final kind in const <SkillKind>[SkillKind.read, SkillKind.write])
+          if (shape.contains(SkillKey(kind, script))) SkillKey(kind, script),
+    };
   }
 
   /// Undoes [unlearn] of a course that was learned before a redo.
@@ -784,7 +805,9 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
           locked: untaught,
           off: off,
         )
-        .knowing(locked, untaught: untaught);
+        .knowing(locked, untaught: untaught)
+        // Ticked letters are known, and their words still read and typed.
+        .knowing(_tickedKeys(language), untaught: const <SkillKey>{});
   }
 
   /// The skills of [language] shown as known and not to be changed, with the
@@ -950,11 +973,6 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     if (settings.spokenLanguages.isEmpty) {
       settings.spokenLanguages = <String>[app];
     }
-    // The offers are set before the lessons, which end the setup.
-    settings.placementOffers = <String>[
-      for (final code in draft.learn)
-        if (_byCode[code] case final l? when !l.isNotation) code,
-    ];
     for (final code in draft.learn) {
       _start(code);
     }
@@ -1086,12 +1104,19 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     state.settings.setupDraft = null;
   }
 
+  /// A setup begun while it still checked the sound keeps what the check
+  /// found, and its questions are not asked again.
   void _saveSound() {
-    final check = SoundCheckResult.fromMap(draft.sound);
+    final check = draft.sound;
     if (check == null) return;
-    state.settings.setSkillEnabled(Skill.speaking, check.speaks);
-    if (check.hears case final on?) {
-      state.settings.setSkillEnabled(Skill.listening, on);
+    final settings = state.settings;
+    settings
+      ..setSkillEnabled(Skill.speaking, check['speaks'] == true)
+      ..intros = settings.intros.ended(IntroId.speaking, IntroOutcome.done);
+    if (check['hears'] case final bool hears) {
+      settings
+        ..setSkillEnabled(Skill.listening, hears)
+        ..intros = settings.intros.ended(IntroId.sound, IntroOutcome.done);
     }
   }
 
@@ -1131,6 +1156,13 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
       state.applyStanding(language, courseStanding(language));
     } else {
       state.learnLanguage(language, scripts: draft.scripts[code]?.toSet());
+      final ticked = _tickedKeys(language);
+      if (ticked.isNotEmpty) {
+        state.applyStanding(
+          language,
+          state.standingOf(language).knowing(ticked, untaught: const {}),
+        );
+      }
     }
     final minutes = draft.minutes[code];
     if (minutes != null) settings.setDailyMinutes(code, minutes);
@@ -1148,74 +1180,5 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     for (final code in codes) {
       unawaited(state.downloadLanguage(code));
     }
-  }
-}
-
-/// What one run of the sound check found.
-@immutable
-class SoundCheckResult {
-  const SoundCheckResult({
-    required this.speaks,
-    required this.hears,
-    this.failure,
-    this.noRecogniser = false,
-    this.beep = false,
-    this.refusals = 0,
-  });
-
-  /// Whether speaking works: it recorded, and the phone has a recogniser.
-  final bool speaks;
-
-  /// Whether listening works: false if playback failed or wasn't heard,
-  /// null while the learner hasn't said whether they heard it.
-  final bool? hears;
-
-  /// Why the recording failed, or null if it worked.
-  final RecordFailure? failure;
-
-  /// It recorded, but the phone has no speech recogniser.
-  final bool noRecogniser;
-
-  /// A beep was played, there being no recording.
-  final bool beep;
-
-  /// How many times the microphone was refused, across tries. From the
-  /// second, Android no longer asks.
-  final int refusals;
-
-  SoundCheckResult heard(bool heard) => SoundCheckResult(
-    speaks: speaks,
-    hears: heard,
-    failure: failure,
-    noRecogniser: noRecogniser,
-    beep: beep,
-    refusals: refusals,
-  );
-
-  Map<String, Object?> toMap() => <String, Object?>{
-    'speaks': speaks,
-    'hears': hears,
-    'failure': failure?.name,
-    'noRecogniser': noRecogniser,
-    'beep': beep,
-    'refusals': refusals,
-  };
-
-  static SoundCheckResult? fromMap(Map<String, Object?>? map) {
-    if (map == null) return null;
-    return SoundCheckResult(
-      speaks: map['speaks'] == true,
-      hears: switch (map['hears']) {
-        final bool heard => heard,
-        _ => null,
-      },
-      failure: RecordFailure.values.asNameMap()[map['failure']],
-      noRecogniser: map['noRecogniser'] == true,
-      beep: map['beep'] == true,
-      refusals: switch (map['refusals']) {
-        final int n => n,
-        _ => 0,
-      },
-    );
   }
 }

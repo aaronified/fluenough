@@ -3,10 +3,12 @@
 Source of truth: this wiki page.
 
 Status: approved (owner, 2026-12-28: "Seems okay. Build this."), being built
-(issue #2611). Work packages 1 to 8 of section 15 are built: the rules, Review
+(issue #2611). Work packages 1 to 9 of section 15 are built: the rules, Review
 decks findable, the review test and the reviewer code after it, its card on
-Today, the result in the review files, the reviewing question and the daily
-reminder card. The shorter first run and the later offers (9 to 11) are next.
+Today, the result in the review files, the reviewing question, the daily
+reminder card and the shorter first run. The later offers (10 and 11) are next.
+Until 10 ships, a course is offered its level only by the link on the download
+screen.
 Written 2026-12-27; rewritten
 2026-12-28 for design C alone, against `main` at 02d6b5670 (release 0.19.0),
 with the two placement tests (section 7) added the same day. Mockup:

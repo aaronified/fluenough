@@ -309,7 +309,11 @@ class DrillFrame extends StatefulWidget {
     this.fade = false,
     this.snugCard = false,
     this.positionLabel,
+    this.aboveCard,
   });
+
+  /// A line above the card: a course with no voice, said once.
+  final Widget? aboveCard;
 
   /// A card with less padding and gap, for a result that adds rows under it
   /// (the answered Say screen).
@@ -470,6 +474,10 @@ class _DrillFrameState extends State<DrillFrame> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
+          if (widget.aboveCard case final above?) ...<Widget>[
+            above,
+            SizedBox(height: gap),
+          ],
           // Always this one widget, so that the card's own
           // widgets, such as a speaker that played as it
           // appeared, keep their state as needsSound changes.

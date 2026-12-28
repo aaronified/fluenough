@@ -66,6 +66,11 @@ class BackupSection extends StatefulWidget {
     };
   }
 
+  /// Restores from a file the learner picks, once they confirm it; true
+  /// once restored. Also "I have a backup file" on the first screen.
+  static Future<bool> restoreFromFile(BuildContext context, AppState state) =>
+      _BackupSectionState._restoreFromFile(context, state);
+
   @override
   State<BackupSection> createState() => _BackupSectionState();
 }
@@ -206,7 +211,7 @@ class _BackupSectionState extends State<BackupSection> {
     }
   }
 
-  static Future<void> _restoreFromFile(
+  static Future<bool> _restoreFromFile(
     BuildContext context,
     AppState state,
   ) async {
@@ -217,17 +222,17 @@ class _BackupSectionState extends State<BackupSection> {
     } on NewerBackupException catch (newer) {
       state.log.warning('Backup refused: made by a newer app');
       if (context.mounted) await showNewerBackupSheet(context, newer: newer);
-      return;
+      return false;
     } on Exception catch (e) {
       state.log.warning('Backup not read: ${e.runtimeType}');
       state.haptics.error();
       if (context.mounted) {
         showAppSnackBar(context, l10n.settingsDataRestoreNotBackup);
       }
-      return;
+      return false;
     }
-    if (backup == null || !context.mounted) return;
-    await _confirmAndRestore(
+    if (backup == null || !context.mounted) return false;
+    return _confirmAndRestore(
       context,
       state,
       backup,
@@ -276,7 +281,7 @@ class _BackupSectionState extends State<BackupSection> {
     );
   }
 
-  static Future<void> _confirmAndRestore(
+  static Future<bool> _confirmAndRestore(
     BuildContext context,
     AppState state,
     AppBackup backup, {
@@ -289,7 +294,12 @@ class _BackupSectionState extends State<BackupSection> {
       backup: backup,
       name: name,
     );
-    if (!confirmed) return;
+    if (!confirmed) return false;
+    // Kept now: restoring from the first screen of setup ends setup, and
+    // with it the screen that asked.
+    final overlay = context.mounted
+        ? Overlay.maybeOf(context, rootOverlay: true)
+        : null;
     try {
       await state.backups.restore(backup, fromFile: fromFile);
     } on Object catch (e) {
@@ -298,13 +308,13 @@ class _BackupSectionState extends State<BackupSection> {
       if (context.mounted) {
         showAppSnackBar(context, l10n.settingsDataRestoreFailed);
       }
-      return;
+      return false;
     }
     state.haptics.success();
     final skipped = state.backups.privateSkipped;
-    if (context.mounted) {
-      showAppSnackBar(
-        context,
+    if (overlay != null) {
+      showAppSnackBarOn(
+        overlay,
         skipped.isEmpty
             ? l10n.settingsDataRestored
             : l10n.settingsDataRestoredSkipped(
@@ -312,6 +322,7 @@ class _BackupSectionState extends State<BackupSection> {
               ),
       );
     }
+    return true;
   }
 }
 

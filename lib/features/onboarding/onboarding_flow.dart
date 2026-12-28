@@ -5,11 +5,14 @@ import 'dart:ui' show PlatformDispatcher;
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
+import '../../app/app_state.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/interface_locale.dart';
 import '../../app/language_directory_loader.dart';
 import '../../app/language_skills.dart';
 import '../../app/review_courses.dart';
+import '../../app/routes.dart';
+import '../../app/session.dart';
 import '../../app/setup.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/languages/setup_draft.dart';
@@ -17,6 +20,8 @@ import '../../core/onboarding/review_rules.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/snack.dart';
+import '../fonts/font_check_sheet.dart';
+import '../languages/language_names.dart';
 import '../review/review_ask.dart';
 import 'app_language_step.dart';
 import 'explain_step.dart';
@@ -24,21 +29,17 @@ import 'first_download_screen.dart';
 import 'known_step.dart';
 import 'learn_step.dart';
 import 'onboarding_step.dart';
-import 'sound_check_step.dart';
 import 'step_widgets.dart';
 import 'summary_step.dart';
-import 'tour_step.dart';
-import 'welcome_step.dart';
 
-/// Setup, in order (#118, wiki/Plan-Language-Selection.md): the app's
-/// language, the first launch's welcome, tour and sound check, then what
-/// explains lessons, the languages known, what to learn, and the summary.
-/// The first lessons and placement (#117) follow it (`lib/app.dart`).
+/// Setup, in order (#118, wiki/Plan-Onboarding.md, section 5): the app's
+/// language, what explains lessons, the languages known, what to learn, and
+/// the summary. The first run asks the app's language and what to learn, and
+/// what explains lessons only where no course is made in the app's language.
+/// Gone through again, it opens on the summary, whose rows open the others.
+/// The first lesson, or placement (#117), follows it.
 final List<OnboardingStep> onboardingSteps = <OnboardingStep>[
   appLanguageStep,
-  welcomeStep,
-  tourStep,
-  soundCheckStep,
   explainStep,
   knownStep,
   learnStep,
@@ -57,7 +58,6 @@ class OnboardingFlow extends StatefulWidget {
     super.key,
     this.steps,
     this.startAt,
-    this.page = 0,
     this.redo = false,
     this.draft,
     this.choices,
@@ -67,14 +67,10 @@ class OnboardingFlow extends StatefulWidget {
   final List<OnboardingStep>? steps;
 
   /// A step's id, for the gallery and tests. Null: the step the draft was
-  /// left on, else the first.
+  /// left on, else the first, or the summary where [redo].
   final String? startAt;
 
-  /// The page of [startAt] to open on.
-  final int page;
-
-  /// Going through setup again: the first launch's welcome, tour and sound
-  /// check are left out, and the answers are filled from what is saved.
+  /// Going through setup again: the answers are filled from what is saved.
   final bool redo;
 
   /// Answers to start from, for the gallery and tests. Null: the draft kept,
@@ -90,14 +86,10 @@ class OnboardingFlow extends StatefulWidget {
 }
 
 class _OnboardingFlowState extends State<OnboardingFlow> {
-  late final List<OnboardingStep> _steps = <OnboardingStep>[
-    for (final step in widget.steps ?? onboardingSteps)
-      if (!widget.redo || !step.firstRunOnly) step,
-  ];
+  late final List<OnboardingStep> _steps = widget.steps ?? onboardingSteps;
   SetupAnswers? _setup;
   DeckDownloads? _downloads;
   int _step = 0;
-  late int _page = widget.page;
 
   /// Whether the last step was left for an earlier one: the button then goes
   /// back to it.
@@ -106,13 +98,18 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
   /// Whether the answers are saved and the first lessons are coming.
   bool _downloading = false;
 
+  /// Whether setup is being left for the first lesson.
+  bool _opening = false;
+
   /// Which way the last step change went, for the transition.
   bool _forward = true;
 
-  /// The page each step was left on, so that Back returns to it.
-  final Map<String, int> _leftOn = <String, int>{};
-
+  /// The steps left so far.
   final Set<String> _visited = <String>{};
+
+  /// Whether what explains lessons was passed before this flow began: the
+  /// draft was left on a later step.
+  bool _passedExplain = false;
 
   SetupAnswers get setup => _setup!;
 
@@ -125,10 +122,21 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     final kept = widget.redo
         ? null
         : widget.draft ?? SetupDraft.fromJson(state.settings.setupDraft);
-    var at = widget.startAt ?? kept?.step;
+    var at = widget.startAt ?? (widget.redo ? SetupSteps.check : kept?.step);
+    _passedExplain = const <String>{
+      SetupSteps.known,
+      SetupSteps.learn,
+      SetupSteps.check,
+      SetupSteps.download,
+    }.contains(kept?.step);
     if (at == SetupSteps.download) {
       _downloading = true;
-      at = SetupSteps.check;
+      at = SetupSteps.learn;
+    } else if (!widget.redo &&
+        widget.startAt == null &&
+        (at == SetupSteps.known || at == SetupSteps.check)) {
+      // Left there by a setup that asked those on the first run.
+      at = SetupSteps.learn;
     }
     _step = math.max(0, _steps.indexWhere((s) => s.id == at));
     _downloads = state.deckDownloads?..addListener(_listed);
@@ -147,7 +155,7 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
   }
 
   void _begin(List<SpokenLanguage> choices) {
-    setup.begin(choices);
+    setup.begin(choices, phone: phoneAppLanguage());
     unawaited(setup.fetchListing());
     _listed();
   }
@@ -159,6 +167,7 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
       setup.settleExplaining();
     }
     _askUnderCourse();
+    _askToExplain();
   }
 
   /// A course's question is drawn only under it, on "What to learn": the last
@@ -166,6 +175,19 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
   void _askUnderCourse() {
     if (_downloading || _current.id != SetupSteps.check) return;
     if (setup.openQuestion != null) _jump(SetupSteps.learn);
+  }
+
+  /// The list of courses may arrive after the first run is past what
+  /// explains lessons: it goes back to ask where no course is made in the
+  /// app's language.
+  void _askToExplain() {
+    if (widget.redo || _downloading || _current.id != SetupSteps.learn) return;
+    if (_passedExplain ||
+        _visited.contains(SetupSteps.explain) ||
+        !_asks(SetupSteps.explain)) {
+      return;
+    }
+    _go(_indexOf(SetupSteps.explain), forward: false);
   }
 
   @override
@@ -183,17 +205,38 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
   }
 
   OnboardingStep get _current => _steps[_step];
-  bool get _atStart => _step == 0 && _page == 0 && !_returning;
+
+  /// Whether the first run asks [id]: the app's language, what to learn, and
+  /// what explains lessons where no course is made in the app's language.
+  bool _asks(String id) => switch (id) {
+    SetupSteps.app || SetupSteps.learn => true,
+    SetupSteps.explain =>
+      setup.begun &&
+          !setup.needsListing &&
+          setup.made.isNotEmpty &&
+          setup.courseCount(setup.appLanguageCode) == 0,
+    _ => false,
+  };
+
+  /// The steps the first run asks, by where they stand.
+  List<int> get _asked => <int>[
+    for (final (i, step) in _steps.indexed)
+      if (_asks(step.id)) i,
+  ];
+
+  bool get _atStart =>
+      !_returning &&
+      (widget.redo
+          ? _current.id == SetupSteps.check
+          : !_asked.any((i) => i < _step));
 
   int _indexOf(String id) => math.max(0, _steps.indexWhere((s) => s.id == id));
 
-  void _go(int step, int page, {required bool forward}) {
+  void _go(int step, {required bool forward}) {
     setState(() {
       _visited.add(_current.id);
-      _leftOn[_current.id] = _page;
       _forward = forward;
       _step = step;
-      _page = page;
     });
     setup.arrive(_current.id);
     _listed();
@@ -216,45 +259,38 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
 
   void _toSummary() {
     _returning = false;
-    _go(_indexOf(SetupSteps.check), 0, forward: true);
+    _go(_indexOf(SetupSteps.check), forward: true);
   }
 
   void _jump(String id) {
     _returning = true;
-    _go(_indexOf(id), 0, forward: false);
+    _go(_indexOf(id), forward: false);
   }
 
   /// [from] is where the button was drawn, so a second tap in the same frame
-  /// cannot also skip the next page or step.
-  void _next((int, int) from) {
-    if (from != (_step, _page)) return;
-    if (_page < _current.pages - 1) return setState(() => _page++);
+  /// cannot also skip the next step.
+  void _next(int from) {
+    if (from != _step) return;
     if (!_leave()) return;
     if (_returning) return _toSummary();
     if (_current.id == SetupSteps.check) return _finish();
-    if (_step < _steps.length - 1) _go(_step + 1, 0, forward: true);
+    if (widget.redo) return _toSummary();
+    final next = _asked.where((i) => i > _step).firstOrNull;
+    next == null ? _finish() : _go(next, forward: true);
   }
 
   void _back() {
     if (_downloading) return _change();
-    if (_page > 0) return setState(() => _page--);
     if (_returning) {
       if (setup.waitFor(_current.id) != null || !_leave()) return;
       return _toSummary();
     }
-    if (_step == 0) {
-      if (widget.redo) unawaited(_quit());
+    if (widget.redo) {
+      _current.id == SetupSteps.check ? unawaited(_quit()) : _toSummary();
       return;
     }
-    final previous = _steps[_step - 1];
-    _go(_step - 1, _leftOn[previous.id] ?? previous.pages - 1, forward: false);
-  }
-
-  /// [from] as for [_next]: a second tap before the next frame is ignored,
-  /// rather than skipping past the last step.
-  void _skip((int, int) from) {
-    if (from != (_step, _page) || _step >= _steps.length - 1) return;
-    _go(_step + 1, 0, forward: true);
+    final previous = _asked.where((i) => i < _step).lastOrNull;
+    if (previous != null) _go(previous, forward: false);
   }
 
   /// The last button: Start on the first launch, Save gone through again.
@@ -263,8 +299,12 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     if (!widget.redo) {
       state.haptics.confirm();
       setup.save();
-      if (state.deckDownloads == null) return setup.finish();
-      setState(() => _downloading = true);
+      _passedExplain = true;
+      if (state.deckDownloads == null) {
+        unawaited(_open());
+      } else {
+        setState(() => _downloading = true);
+      }
       return;
     }
     // A Save that gives the first course to review asks about it, over the
@@ -306,10 +346,53 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     }
   }
 
+  /// Setup is over: the phone's font is asked about where the course needs
+  /// it, the home takes setup's place, and the first lesson opens over it.
+  Future<void> _open() async {
+    if (_opening) return;
+    _opening = true;
+    final state = setup.state;
+    final code = setup.draft.learn.firstOrNull;
+    final navigator = Navigator.of(context);
+    // Asked over setup, not over the lesson.
+    while (mounted) {
+      final script = state.fontCheck.pending;
+      if (script == null) break;
+      state.promptedThisOpen.value = true;
+      await showFontCheckSheet(context, script);
+    }
+    if (!mounted) return;
+    setup.finish();
+    // A setup begun before this one queued a level offer, which comes first.
+    if (code == null || state.settings.placementOffers.isNotEmpty) return;
+    await _startLesson(state, navigator, code);
+  }
+
+  static Future<void> _startLesson(
+    AppState state,
+    NavigatorState navigator,
+    String code,
+  ) async {
+    final request = DrillRequest.daily(language: code);
+    await state.catalogSettled();
+    await state.ensureRequestLoaded(request);
+    final language = state.languageByCode(code);
+    if (!navigator.mounted ||
+        language == null ||
+        !state.dailyPlanFor(language).hasLessons) {
+      return;
+    }
+    unawaited(navigator.pushNamed(AppRoutes.drill, arguments: request));
+  }
+
   /// "Change my answers" on the download screen.
   void _change() {
-    setState(() => _downloading = false);
-    setup.arrive(SetupSteps.check);
+    setState(() {
+      _downloading = false;
+      _returning = false;
+      _step = _indexOf(SetupSteps.learn);
+    });
+    setup.arrive(SetupSteps.learn);
   }
 
   /// Closes setup gone through again; asked first only after an edit.
@@ -357,7 +440,7 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
                   builder: (context, _) => setup.begun
                       ? FirstDownloadScreen(
                           setup: setup,
-                          onStart: setup.finish,
+                          onStart: () => unawaited(_open()),
                           onChange: _change,
                         )
                       : const Center(child: CircularProgressIndicator()),
@@ -375,86 +458,77 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     );
   }
 
-  Widget _topBar(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
-    final step = _current;
-    final number = SetupSteps.numbered.indexOf(step.id);
-    final from = (_step, _page);
-    final skippable =
-        step.skippable && (_page < step.pages - 1 || step.pages == 1);
-    return ConstrainedBox(
-      constraints: const BoxConstraints(minHeight: 64),
-      // 8 + the button's 12 px inset puts the arrow's stroke on the 24 px
-      // line; 12 + Skip's own 12 puts its label's end on it too.
-      child: Padding(
-        padding: const EdgeInsetsDirectional.only(start: 8, end: 12),
-        child: Row(
-          children: <Widget>[
-            if (_atStart)
-              const SizedBox(width: AppSizes.iconButton)
-            else
-              BackButton(onPressed: _back),
-            Expanded(
-              child: number < 0
-                  ? const SizedBox.shrink()
-                  : Padding(
-                      padding: const EdgeInsetsDirectional.symmetric(
-                        horizontal: 8,
-                      ),
-                      child: _Steps(
-                        at: number,
-                        label: l10n.setupStep(
-                          number + 1,
-                          SetupSteps.numbered.length,
-                        ),
-                      ),
-                    ),
-            ),
-            if (skippable)
-              TextButton(
-                onPressed: () => _skip(from),
-                child: Text(l10n.onboardingSkip),
-              )
-            else if (widget.redo)
-              IconButton(
-                key: const ValueKey<String>('setup-close'),
-                tooltip: l10n.commonClose,
-                icon: const Icon(Icons.close),
-                onPressed: () => unawaited(_quit()),
-              )
-            else
-              const SizedBox(width: AppSizes.iconButton),
-          ],
+  Widget _topBar(BuildContext context) => ListenableBuilder(
+    listenable: _answers,
+    builder: (context, _) {
+      final l10n = AppLocalizations.of(context)!;
+      final Widget leading;
+      final Widget middle;
+      Widget trailing = const SizedBox(width: AppSizes.iconButton);
+      if (widget.redo) {
+        // A title and Close, with Back on a question opened from the summary.
+        final close = IconButton(
+          key: const ValueKey<String>('setup-close'),
+          tooltip: l10n.commonClose,
+          icon: const Icon(Icons.close),
+          onPressed: () => unawaited(_quit()),
+        );
+        if (_current.id == SetupSteps.check) {
+          leading = close;
+        } else {
+          leading = BackButton(onPressed: _back);
+          trailing = close;
+        }
+        middle = Text(
+          l10n.restartSetup,
+          style: Theme.of(context).textTheme.titleMedium,
+        );
+      } else {
+        leading = _atStart
+            ? const SizedBox(width: AppSizes.iconButton)
+            : BackButton(onPressed: _back);
+        final asked = _asked;
+        final at = asked.indexOf(_step);
+        middle = at < 0
+            ? const SizedBox.shrink()
+            : _Steps(
+                at: at,
+                of: asked.length,
+                label: l10n.setupStep(at + 1, asked.length),
+              );
+      }
+      return ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 64),
+        // 8 + the button's 12 px inset puts the arrow's stroke on the 24 px
+        // line.
+        child: Padding(
+          padding: const EdgeInsetsDirectional.only(start: 8, end: 12),
+          child: Row(
+            children: <Widget>[
+              leading,
+              Expanded(
+                child: Padding(
+                  padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
+                  child: middle,
+                ),
+              ),
+              trailing,
+            ],
+          ),
         ),
-      ),
-    );
-  }
+      );
+    },
+  );
 
-  /// The note at the top of each question of setup gone through again.
-  Widget? _lead(AppLocalizations l10n, OnboardingStep step) {
-    if (!widget.redo || step.id == SetupSteps.check) return null;
-    return StepWarning(
-      l10n.setupSafe,
-      action: _returning
-          ? null
-          : ActionChip(
-              key: const ValueKey<String>('setup-straight'),
-              label: Text(l10n.setupStraight),
-              onPressed: () {
-                if (!setup.begun || !_leave()) return;
-                setup.state.haptics.tap();
-                _toSummary();
-              },
-            ),
-    );
-  }
+  /// The note at the top of each screen of setup gone through again.
+  Widget? _lead(AppLocalizations l10n) =>
+      widget.redo ? StepWarning(l10n.setupSafe) : null;
 
   Listenable get _answers =>
       Listenable.merge(<Listenable?>[setup, setup.state.deckDownloads]);
 
   Widget _content(BuildContext context, bool still) {
     final step = _current;
-    final drawnFor = _step;
     final rtl = Directionality.of(context) == TextDirection.rtl;
     return AnimatedSwitcher(
       duration: still ? Duration.zero : Durations.medium2,
@@ -502,16 +576,9 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
               return step.content(
                 context,
                 OnboardingPosition(
-                  page: _page,
-                  // A step on its way out may still be settling a swipe; its
-                  // page is no longer the flow's.
-                  onPage: (page) {
-                    if (_step == drawnFor) setState(() => _page = page);
-                  },
                   setup: setup,
                   jump: _jump,
-                  firstVisit: !_visited.contains(step.id),
-                  lead: _lead(l10n, step),
+                  lead: _lead(l10n),
                 ),
               );
             },
@@ -521,10 +588,20 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     );
   }
 
+  /// "Start Español", naming the first course picked.
+  String _startLabel(AppLocalizations l10n) {
+    final code = setup.draft.learn.firstOrNull;
+    final language = code == null ? null : setup.language(code);
+    if (language == null) return l10n.onboardingNext;
+    return l10n.setupStartNamed(
+      ownTitle(l10n, language, setup.courseStanding(language).practised),
+    );
+  }
+
   Widget _bottomBar(BuildContext context, bool still) {
     final l10n = AppLocalizations.of(context)!;
     final step = _current;
-    final from = (_step, _page);
+    final from = _step;
     return ListenableBuilder(
       listenable: _answers,
       builder: (context, _) {
@@ -547,42 +624,33 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
           label = held;
         } else if (_returning) {
           label = l10n.commonDone;
-        } else if (step.id == SetupSteps.check && !starting) {
-          label = !widget.redo
-              ? l10n.setupStart
-              : setup.changed
+        } else if (starting) {
+          label = l10n.onboardingNext;
+        } else if (widget.redo) {
+          label = step.id == SetupSteps.check && setup.changed
               ? l10n.setupSave
               : l10n.commonDone;
         } else {
-          label = step.action?.call(l10n) ?? l10n.onboardingNext;
+          label = switch (step.id) {
+            SetupSteps.check => l10n.setupStart,
+            SetupSteps.learn => _startLabel(l10n),
+            _ => l10n.onboardingNext,
+          };
         }
-        final Widget slot = switch (step.marker) {
-          final marker? => Padding(
-            padding: const EdgeInsetsDirectional.symmetric(vertical: 16),
-            child: marker(context, _page),
-          ),
-          null => const SizedBox(width: double.infinity, height: 8),
-        };
         return Padding(
-          padding: const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: <Widget>[
-              slot,
-              FilledButton(
-                key: const ValueKey<String>('setup-next'),
-                style: AppButtonStyles.tall(context),
-                onPressed: wait == null && !starting ? () => _next(from) : null,
-                child: AnimatedSwitcher(
-                  duration: still ? Duration.zero : Durations.short3,
-                  child: Text(
-                    label,
-                    key: ValueKey<String>(label),
-                    textAlign: TextAlign.center,
-                  ),
-                ),
+          padding: const EdgeInsetsDirectional.fromSTEB(24, 8, 24, 16),
+          child: FilledButton(
+            key: const ValueKey<String>('setup-next'),
+            style: AppButtonStyles.tall(context),
+            onPressed: wait == null && !starting ? () => _next(from) : null,
+            child: AnimatedSwitcher(
+              duration: still ? Duration.zero : Durations.short3,
+              child: Text(
+                label,
+                key: ValueKey<String>(label),
+                textAlign: TextAlign.center,
               ),
-            ],
+            ),
           ),
         );
       },
@@ -590,11 +658,12 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
   }
 }
 
-/// The five questions, this one and those before it filled.
+/// The questions the first run asks, this one and those before it filled.
 class _Steps extends StatelessWidget {
-  const _Steps({required this.at, required this.label});
+  const _Steps({required this.at, required this.of, required this.label});
 
   final int at;
+  final int of;
   final String label;
 
   @override
@@ -604,7 +673,7 @@ class _Steps extends StatelessWidget {
       label: label,
       child: Row(
         children: <Widget>[
-          for (var i = 0; i < SetupSteps.numbered.length; i++)
+          for (var i = 0; i < of; i++)
             Expanded(
               child: Container(
                 height: 6,

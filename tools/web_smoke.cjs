@@ -6,15 +6,15 @@
  *
  * Serves the build under the base path it was built for, opens it as a new
  * visitor and walks: the first frame and title, the first launch's setup
- * (the app's language, the welcome, the tour, the sound check, which names
- * the browser, not "your phone", what explains lessons, the languages known,
- * Bengali to learn, the summary and the first lessons), the offer to find its
- * level (answered "Start at the beginning"), the question whether its letters
- * show, then the four tabs (Today, Decks, Progress, Settings, which draws no
- * Reminders or Updates row in a browser), and a reload, which opens the app
- * on Today because progress and settings are kept in the browser. The page
- * must raise no uncaught error and log no console error, and the manifest and
- * the service worker must not get in the way.
+ * (the app's language with the welcome under it, Bengali to learn and the
+ * first lessons, with the offer to find its level), the first lesson as far
+ * as its first card (past the question whether its letters show and the
+ * guide to its script), which is closed again, then the four tabs (Today,
+ * Decks, Progress, Settings, which draws no Reminders or Updates row in a
+ * browser), and a reload, which opens the app on Today because progress and
+ * settings are kept in the browser. The page must raise no uncaught error and
+ * log no console error, and the manifest and the service worker must not get
+ * in the way.
  *
  * Needs Playwright (`npm install playwright`, `npx playwright install
  * chromium`) and network access, because the first decks are downloaded
@@ -219,63 +219,48 @@ async function main() {
       await shot('app-language');
     });
 
-    await step('the first-launch pages, with the sound check naming the browser', async () => {
+    await step("setup: the app's language with the welcome, and what to learn", async () => {
+      await waitFor('No account needed', 'the welcome under the languages');
       await press('English', ['radio']);
-      await press('Next', ['button']);
-      await waitFor('Get started', 'the welcome page');
-      await shot('welcome');
-      await press('Get started');
-      for (let i = 0; i < 4; i++) await press('Next');
-      await waitFor('Check your microphone and sound', 'the sound check');
-      if (await has('Your phone will ask')) throw new Error('the sound check says "phone" in a browser');
-      if (!(await has('Your browser will ask'))) throw new Error('the sound check does not say the browser will ask');
-      await shot('sound-check');
-      // Records two seconds from the fake microphone, plays them back, and
-      // says what became of speaking: on, or no recogniser in this browser.
-      await press('Record two seconds');
-      await waitFor('Did you hear', 'the playback question', 30000);
-      await press('Yes, I heard it');
-      await waitFor('Speaking', 'the sound check result', 10000);
-      const text = (await nodes()).map(([, label]) => label).join('\n');
-      if (!/Speaking is on|speech recogniser/.test(text)) {
-        throw new Error('the sound check says nothing about speaking');
-      }
-      if (/this phone|Your phone/.test(text)) throw new Error('the sound check says "phone" in a browser');
-      console.log(`  speaking: ${/Speaking is on/.test(text) ? 'on' : 'no recogniser in this browser'}`);
-      await shot('sound-check-result');
-      await press('Next');
-    });
-
-    await step('setup: what explains lessons, the languages known, what to learn, the summary', async () => {
-      // The question waits for the list of courses from GitHub.
-      await waitFor('Should lessons be explained', 'what explains lessons', 150000);
-      await press('Next', ['button']);
-      await waitFor('What languages do you know?', 'the languages known');
       await press('Next', ['button']);
       await waitFor('What do you want to learn?', 'what to learn');
       // The list arrives with the deck index from GitHub.
       await waitFor('Bengali', 'the list of languages', 150000);
       await press('Bengali', ['button']);
       await shot('learn');
-      await press('Next', ['button']);
-      await waitFor('Check your choices', 'the summary');
-      await shot('summary');
-      await press('Start learning', ['button']);
+      await press('Start বাংলা', ['button']);
     });
 
-    await step('the first lessons come down', async () => {
-      // Downloaded from GitHub before the app opens.
+    await step('the first lessons come down, with the offer to find the level', async () => {
+      // Downloaded from GitHub before the first lesson opens.
       await waitFor('Your first lessons are here', 'the first lessons', 150000);
+      // Bengali has levels to find.
+      await waitFor('I already know some', 'the Find my level link');
       await shot('first-lessons');
       await press('Start বাংলা', ['button']);
     });
 
-    await step('the offer to find the level, answered "Start at the beginning"', async () => {
-      // Bengali has levels to find, so the offer always comes before the app.
-      await waitFor('Start at the beginning', 'the Find my level offer', 150000);
-      if (!(await has('Find my level'))) throw new Error('the offer has no "Find my level"');
-      await shot('find-level-offer');
-      await press('Start at the beginning', ['button']);
+    await step('the first lesson opens, and is closed', async () => {
+      // Before the first card: whether the letters of the new script show,
+      // and the guide to the script. A card has "End session".
+      const end = Date.now() + 150000;
+      while (!(await has('End session'))) {
+        if (await has('Yes, they show')) {
+          console.log('  asked whether the letters show: answered "Yes, they show"');
+          await press('Yes, they show', ['button']);
+          await press('Done', ['button']);
+        } else if (await has('Start the letters')) {
+          await press('Start the letters', ['button']);
+        } else if (Date.now() > end) {
+          const seen = (await nodes()).map(([role, label]) => `${role}:${label.slice(0, 40)}`);
+          throw new Error(`no first card within 150s; saw ${JSON.stringify(seen).slice(0, 600)}`);
+        } else {
+          await page.waitForTimeout(250);
+        }
+      }
+      await shot('first-lesson');
+      // Nothing is answered yet, so it closes at once.
+      await press('End session', ['button']);
     });
 
     await step('Today, Decks, Progress and Settings are reachable', async () => {
@@ -322,7 +307,7 @@ async function main() {
       // the test: if the launch finds a deck update, the learner's answer is
       // "Not now". What is tested is the kept progress, not the live decks.
       await waitForToday('the tab bar after a reload', 60000);
-      if ((await has('Choose the app’s language')) || (await has('Get started'))) {
+      if ((await has('Choose the app’s language')) || (await has('I have a backup file'))) {
         throw new Error('first launch again after a reload');
       }
     });

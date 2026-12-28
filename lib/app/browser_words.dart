@@ -22,20 +22,6 @@ String speakingNoRecogniserText(AppLocalizations l10n) => browserWords
     ? l10n.settingsSpeakingNoRecogniserWeb
     : l10n.settingsSpeakingNoRecogniser;
 
-/// The sound check's introduction.
-String soundCheckBodyText(AppLocalizations l10n) =>
-    browserWords ? l10n.onboardingSoundBodyWeb : l10n.onboardingSoundBody;
-
-/// The sound check: recorded fine but no recogniser.
-String soundCheckNoRecogniserText(AppLocalizations l10n) => browserWords
-    ? l10n.onboardingSoundNoRecogniserWeb
-    : l10n.onboardingSoundNoRecogniser;
-
-/// The sound check: the microphone was refused twice and is not asked again.
-String soundCheckRefusedForGoodText(AppLocalizations l10n) => browserWords
-    ? l10n.onboardingSoundRefusedForGoodWeb
-    : l10n.onboardingSoundRefusedForGood;
-
 /// Speaking: asks before audio goes online to recognise [language].
 String onlineAskText(AppLocalizations l10n, String language) => browserWords
     ? l10n.drillOnlineAskWeb(language)

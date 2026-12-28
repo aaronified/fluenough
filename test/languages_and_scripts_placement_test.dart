@@ -21,6 +21,7 @@ import 'package:fluenough/core/scheduling/fsrs.dart';
 import 'package:fluenough/core/scheduling/placed_review.dart';
 import 'package:fluenough/core/speech/speech_engine.dart';
 import 'package:fluenough/features/drill/choice_tile.dart';
+import 'package:fluenough/features/drill/drill_page.dart';
 import 'package:fluenough/features/drill/rearrange_drill.dart' show WordTile;
 import 'package:fluenough/features/placement/find_level_declaration.dart';
 import 'package:fluenough/features/placement/onboarding_placement.dart';
@@ -78,7 +79,7 @@ Future<AppState> pumpFirstLaunch(
 }
 
 /// Picks [code] on the step of what to learn, in every script it is written
-/// in where that is asked, and goes to the summary and Start.
+/// in where that is asked, and Starts.
 Future<void> startLearning(WidgetTester tester, String code) async {
   final row = find.byKey(ValueKey<String>('add-$code'));
   await scrollListTo(tester, row);
@@ -91,10 +92,8 @@ Future<void> startLearning(WidgetTester tester, String code) async {
     await tester.tap(both);
     await tester.pumpAndSettle();
   }
-  for (var i = 0; i < 2; i++) {
-    await tester.tap(find.byKey(const ValueKey<String>('setup-next')));
-    await tester.pumpAndSettle();
-  }
+  await tester.tap(find.byKey(const ValueKey<String>('setup-next')));
+  await tester.pumpAndSettle();
 }
 
 /// The earlier level check, [PlacementPage], over a blank page, for a learner
@@ -339,9 +338,9 @@ void main() {
 
   group('placement', () {
     testWidgets(
-      'first launch asks what to learn, and Start at the beginning opens the '
-      'app; in the earlier check a script the pills do not say is read is '
-      'new, and the walk places the decks known',
+      'first launch asks what to learn, and Start opens the first lesson with '
+      'no level offer; in the earlier check a script the pills do not say is '
+      'read is new, and the walk places the decks known',
       (tester) async {
         usePhone(tester);
         final state = await pumpFirstLaunch(tester);
@@ -352,12 +351,12 @@ void main() {
         final go = find.byKey(const ValueKey<String>('setup-next'));
         expect(tester.widget<FilledButton>(go).onPressed, isNull);
 
-        // Where to start is asked after Start (#2416): from the beginning,
-        // so placement has nothing to ask.
+        // No screen asks where to start: the first lesson opens over the app.
         await startLearning(tester, 'hi');
-        await tapText(tester, l10n.placementStartAtBeginning);
         expect(find.byType(OnboardingPlacementOffer), findsNothing);
-        expect(find.byType(AppShell), findsOneWidget);
+        expect(find.byType(DrillPage), findsOneWidget);
+        expect(find.byType(AppShell, skipOffstage: false), findsOneWidget);
+        expect(state.settings.placementOffers, isEmpty);
         expect(state.settings.learningLanguages, <String>['hi']);
         expect(state.settings.learningChosen, isTrue);
         expect(state.settings.placedDecks, isEmpty);
@@ -1627,8 +1626,8 @@ void main() {
   group('Find my level', () {
     group('a language the learner speaks', () {
       testWidgets(
-        'a language the learner speaks is offered its level check after '
-        'setup, like any other',
+        'a language the learner speaks starts its first lesson after setup, '
+        'like any other, with no level offer in the way',
         (tester) async {
           for (final code in <String>['hi', 'es']) {
             final state = await pumpFirstLaunch(
@@ -1636,10 +1635,11 @@ void main() {
               spoken: <String>['en', code],
             );
             await startLearning(tester, code);
-            expect(state.settings.placementOffers, <String>[code]);
+            expect(state.settings.placementOffers, isEmpty);
             expect(state.settings.learningLanguages, contains(code));
             expect(state.settings.placedDecks, isEmpty);
-            expect(find.byType(OnboardingPlacementOffer), findsOneWidget);
+            expect(find.byType(OnboardingPlacementOffer), findsNothing);
+            expect(find.byType(DrillPage), findsOneWidget);
           }
         },
       );

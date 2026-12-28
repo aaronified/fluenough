@@ -31,7 +31,7 @@ DrawScreen review(
   }
 };
 
-/// Setup's answers as far as the sound check: the app in English, learning
+/// Setup's answers as far as the summary: the app in English, learning
 /// Hindi.
 SetupDraft answers() => SetupDraft()
   ..app = 'en'
@@ -43,8 +43,7 @@ SetupDraft answers() => SetupDraft()
 
 void main() {
   group('First launch', () {
-    screen('the tour', page(const OnboardingFlow(startAt: 'tour', page: 1)));
-    screen('the sound check', gallery('onboarding-sound'));
+    screen('the speaking offer', gallery('onboarding-speaking'));
     // The gallery's entries read the language list from the asset bundle,
     // which a widget test's clock never finishes (a step shows a spinner
     // until it does, so pumpAndSettle times out): the list is handed in.

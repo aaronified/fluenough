@@ -570,6 +570,7 @@ class AppState extends ChangeNotifier {
     VolumeMonitor? volume,
     List<Profile> profiles = const <Profile>[Profile.defaultProfile],
     String? currentProfileId,
+    bool freshHints = false,
   }) {
     final fixed = now ?? DateTime(2026, 9, 28, 19);
     var made = catalog;
@@ -636,6 +637,14 @@ class AppState extends ChangeNotifier {
       state.settings
         ..spokenLanguages = const <String>['en']
         ..learningChosen = true;
+    }
+    // Past the hints of the first lesson too, unless a test is about them
+    // ([freshHints]) or brings its own offers.
+    final intros = state.settings.intros;
+    if (!freshHints && intros.version == 0 && intros.entries.isEmpty) {
+      state.settings.intros = intros
+          .ended(IntroId.swipe, IntroOutcome.done)
+          .ended(IntroId.sound, IntroOutcome.done);
     }
     return state;
   }
@@ -1947,6 +1956,13 @@ class AppState extends ChangeNotifier {
   /// call more than once; later calls wait on the first.
   Future<void> load() => _loading ??= _load();
 
+  /// Once the decks are read: the first read, and any reading again under
+  /// way, as after a download.
+  Future<void> catalogSettled() async {
+    await load();
+    await _reloading;
+  }
+
   /// Reads the catalog again from its source, for "Try again" after the
   /// catalog failed to load: back to [CatalogStatus.loading], then the same
   /// as [load]. A load already under way is joined rather than repeated.
@@ -2768,6 +2784,14 @@ class AppState extends ChangeNotifier {
   /// on, false if the microphone was refused or the phone has none.
   bool? get speechReady => _speechReady;
 
+  /// Whether this build has a recogniser at all, asked or not: without one
+  /// there is no speaking to offer.
+  bool get hasRecogniser => _speech is! NullSpeechEngine;
+
+  /// Whether this build speaks at all: without an engine there is no voice
+  /// missing from the phone to tell of.
+  bool get hasSpeaker => _tts is! NullTtsEngine;
+
   /// Readies the recogniser and asks which languages it knows. Asks for the
   /// microphone permission if it has not been granted, so call it only when
   /// the learner switches speaking on.
@@ -2827,14 +2851,22 @@ class AppState extends ChangeNotifier {
 
   /// Switches speaking on, asking for the microphone first (ADR-0014), or
   /// off. It stays off unless the recogniser is ready. Returns what came of
-  /// switching it on, or [SpeechSetup.ready] for switching it off.
+  /// switching it on, or [SpeechSetup.ready] for switching it off. Either
+  /// way speaking is not offered again (wiki/Plan-Onboarding.md, section 8).
   Future<SpeechSetup> setSpeaking(bool on) async {
     if (!on) {
-      settings.setSkillEnabled(Skill.speaking, false);
+      settings
+        ..setSkillEnabled(Skill.speaking, false)
+        ..intros = settings.intros.ended(IntroId.speaking, IntroOutcome.done);
       return SpeechSetup.ready;
     }
     final setup = await startSpeech();
-    settings.setSkillEnabled(Skill.speaking, setup == SpeechSetup.ready);
+    settings
+      ..setSkillEnabled(Skill.speaking, setup == SpeechSetup.ready)
+      ..intros = settings.intros.ended(
+        IntroId.speaking,
+        setup == SpeechSetup.ready ? IntroOutcome.done : IntroOutcome.refused,
+      );
     return setup;
   }
 

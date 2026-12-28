@@ -54,7 +54,7 @@ The 149 recurring terms of the interface that must be rendered the same way ever
 | **pronunciation** | How a word is said, shown in IPA. | Cards, dictionary, settings | `settingsIpa`, `teachPronunciationTitle`, `wordsEntrySound` |
 | **IPA** | The International Phonetic Alphabet. Name of an alphabet and of a course. | Cards, keyboard, settings | `ipaKeyboard`, `reviewPartIpa`, `soundsOfWordOfferTitle` |
 | **sound (of speech)** | A speech sound, such as a vowel; what minimal pairs and the IPA course are about. Not the phone's volume. | IPA course, minimal pairs | `pairCompareSounds`, `soundsOfWordLabel`, `ipaExampleSounds` |
-| **sound (audio)** | Audio from the phone, on or off. | Settings, sound check | `settingsSound`, `speakerSoundOff`, `languagesCheckSoundOk` |
+| **sound (audio)** | Audio from the phone, on or off. | Settings, language checks | `settingsSound`, `speakerSoundOff`, `languagesCheckSoundOk` |
 | **minimal pair / phonemic contrast** | Two words or letters that differ by one similar sound. | Drills, settings, reviewing | `skillPair`, `skillPairSettingsTitle`, `reviewPartPairs` |
 | **note** | A short explanation on a card. Also the reviewer's comment field. | Cards, reports | `cardNoteTitle`, `reviewPartNotes`, `contentReportNote` |
 | **example** | A sentence showing the word in use. | Cards, dictionary, reviewing | `drillExample`, `cardExamples`, `reviewPartExample` |
@@ -108,7 +108,7 @@ The 149 recurring terms of the interface that must be rendered the same way ever
 | **due** | Its day has come: the card should be reviewed now. | Badges, Today, reminder | `commonDueBadge`, `todayDueSection`, `reminderNotificationBody` |
 | **pending** | A deck that is next to be taught, with nothing due. | Deck badge | `commonPendingBadge` |
 | **waiting** | Not done yet. Of things, not of people. | Downloads, reviews to send | `downloadsWaiting`, `reviewSentWaiting`, `deckDownloadsWaiting` |
-| **schedule, comes back** | When a card returns. Mostly said as comes back. | How you learn, ratings | `paceComesBack`, `rateButtonSemantics`, `onboardingTourReviewsBody` |
+| **schedule, comes back** | When a card returns. Mostly said as comes back. | How you learn, ratings | `paceComesBack`, `rateButtonSemantics` |
 | **pace** | How fast cards return for this learner. | How you learn | `howYouLearnCardMore`, `paceNotYet`, `howYouLearnWorking` |
 | **adjust to me** | Fit the return of cards to how well this learner remembers. | Settings | `settingsAdjust`, `adjustedTitle`, `settingsAdjustHelp` |
 | **remember / forget** | To have or lose a word from memory. | How you learn, ratings | `adjustedFewer`, `searchStatusForgetting`, `rateAgain` |
@@ -170,7 +170,7 @@ The 149 recurring terms of the interface that must be rendered the same way ever
 | **text-to-speech** | The phone feature behind the voices; use the name Android shows in your language. | Voices page | `voicesIntro`, `voicesInstallSteps` |
 | **speech recogniser** | The phone feature that turns speech into text. | Speaking drills | `drillUnheardNoRecogniser`, `settingsSpeakingNoRecogniser` |
 | **AI listener** | A downloaded model that recognises speech offline. | Voices page | `voicesAiTitle`, `voicesAiInstall` |
-| **microphone** | The phone's microphone. | Sound check, speaking | `onboardingSoundTitle`, `drillUnheardPermission` |
+| **microphone** | The phone's microphone. | Speaking offer, speaking | `speakingOfferBody`, `drillUnheardPermission` |
 | **play** | To sound a word or recording. | Speaker buttons | `drillPlay`, `hintPlay`, `voicesPlay` |
 
 ## Reviewing decks (volunteers check decks)

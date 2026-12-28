@@ -1,11 +1,12 @@
 import '../../app/app_state.dart';
+import '../../app/session.dart';
 import '../../app/settings.dart';
 import '../../core/languages/setup_draft.dart';
 import '../downloads/download_fixtures.dart';
 import '../gallery/fixtures.dart';
 import '../gallery/gallery_entry.dart';
 import 'onboarding_flow.dart';
-import 'tour_step.dart';
+import 'speaking_offer_page.dart';
 
 /// Answers as they stand half way: an English speaker who reads Hindi,
 /// learning Spanish.
@@ -44,30 +45,8 @@ final List<GalleryEntry> onboardingGalleryEntries = <GalleryEntry>[
     id: 'onboarding-app-language',
     section: GallerySection.profiles,
     label: 'Setup: app language', // ui-literal-ok: debug-only gallery
-    note: 'Six tiles, none picked: the button waits', // ui-literal-ok: debug-only gallery
+    note: 'Six tiles, the phone\'s picked, the welcome under them', // ui-literal-ok: debug-only gallery
     builder: (_) => const OnboardingFlow(),
-  ),
-  GalleryEntry(
-    id: 'onboarding-welcome',
-    section: GallerySection.profiles,
-    label: 'First launch: welcome', // ui-literal-ok: debug-only gallery
-    note: 'Mark, name, what it does, Get started', // ui-literal-ok: debug-only gallery
-    builder: (_) => const OnboardingFlow(startAt: 'welcome'),
-  ),
-  for (final (i, slide) in tourSlides.indexed)
-    GalleryEntry(
-      id: 'onboarding-tour-${slide.id}',
-      section: GallerySection.profiles,
-      label: 'First launch: tour, slide ${i + 1}', // ui-literal-ok: debug-only gallery
-      note: 'Swipe or Next; Back; Skip', // ui-literal-ok: debug-only gallery
-      builder: (_) => OnboardingFlow(startAt: 'tour', page: i),
-    ),
-  GalleryEntry(
-    id: 'onboarding-sound',
-    section: GallerySection.profiles,
-    label: 'First launch: microphone and sound check', // ui-literal-ok: debug-only gallery
-    note: 'Record two seconds, play back, did you hear it? (#89)', // ui-literal-ok: debug-only gallery
-    builder: (_) => const OnboardingFlow(startAt: 'sound'),
   ),
   _asked(
     'onboarding-explain',
@@ -100,6 +79,14 @@ final List<GalleryEntry> onboardingGalleryEntries = <GalleryEntry>[
     note: 'No connection: Try again, or change the answers', // ui-literal-ok: debug-only gallery
     builder: (_) => OnboardingFlow(draft: _answers(SetupSteps.download)),
     state: DownloadFixtures.offline,
+  ),
+  GalleryEntry(
+    id: 'onboarding-speaking',
+    section: GallerySection.profiles,
+    label: 'Say the words too?', // ui-literal-ok: debug-only gallery
+    note: 'Before a lesson of the second day, speaking off', // ui-literal-ok: debug-only gallery
+    builder: (_) =>
+        const SpeakingOfferPage(request: DrillRequest.daily(language: 'es')),
   ),
   GalleryEntry(
     id: 'onboarding-redo',

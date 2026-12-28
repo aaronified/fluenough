@@ -1,18 +1,21 @@
-/// Setup's first question: the language the app is in
-/// (wiki/Plan-Language-Selection.md, the mockup `language-selection`).
+/// The first screen: the language the app is in, joined with the welcome
+/// (wiki/Plan-Onboarding.md, section 5; the mockup `onboarding`).
 library;
 
-import 'dart:ui' show PlatformDispatcher;
+import 'dart:async';
 
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
+import '../../app/app_state.dart';
+import '../../app/features.dart';
 import '../../app/setup.dart';
 import '../../core/languages/setup_draft.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import '../../ui/language_name.dart';
 import '../../ui/widgets/whole_words.dart';
+import '../settings/backup_section.dart';
 import 'onboarding_step.dart';
 import 'step_widgets.dart';
 
@@ -21,8 +24,22 @@ final OnboardingStep appLanguageStep = OnboardingStep(
   content: (context, at) => AppLanguageContent(setup: at.setup, lead: at.lead),
 );
 
+/// The phone's language, where the app is written in it: what the first
+/// screen picks before anything is tapped.
+String? phoneAppLanguage() {
+  final phones = WidgetsBinding.instance.platformDispatcher.locales;
+  final phone = phones.isEmpty ? null : phones.first.languageCode;
+  return AppLocalizations.supportedLocales.any(
+        (locale) => locale.languageCode == phone,
+      )
+      ? phone
+      : null;
+}
+
 /// A tile for each language the app is written in, the phone's first. A
-/// phone language the app lacks is shown first, crossed out.
+/// phone language the app lacks is shown first, crossed out. On the first
+/// run the welcome comes under them, and the way back in for one who has a
+/// backup.
 class AppLanguageContent extends StatelessWidget {
   const AppLanguageContent({super.key, required this.setup, this.lead});
 
@@ -33,7 +50,7 @@ class AppLanguageContent extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
-    final phones = PlatformDispatcher.instance.locales;
+    final phones = WidgetsBinding.instance.platformDispatcher.locales;
     final phone = phones.isEmpty ? null : phones.first.languageCode;
     final offered = <String>[
       for (final locale in AppLocalizations.supportedLocales)
@@ -78,7 +95,90 @@ class AppLanguageContent extends StatelessWidget {
             },
           ),
         ),
+        if (!setup.redo) _Welcome(setup: setup),
       ],
+    );
+  }
+}
+
+/// What the app is, small, and "I have a backup file".
+class _Welcome extends StatefulWidget {
+  const _Welcome({required this.setup});
+
+  final SetupAnswers setup;
+
+  @override
+  State<_Welcome> createState() => _WelcomeState();
+}
+
+class _WelcomeState extends State<_Welcome> {
+  bool _restoring = false;
+
+  Future<void> _restore(AppState state) async {
+    if (_restoring) return;
+    _restoring = true;
+    final setup = widget.setup;
+    try {
+      // A backup of a learner who has set up ends setup.
+      if (await BackupSection.restoreFromFile(context, state) &&
+          state.settings.learningChosen) {
+        setup.finish();
+      }
+    } finally {
+      _restoring = false;
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final state = AppScope.of(context);
+    final theme = Theme.of(context);
+    final muted = theme.colorScheme.onSurfaceVariant;
+    return Padding(
+      padding: const EdgeInsetsDirectional.fromSTEB(24, 16, 24, 0),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Icon(Icons.cloud_off_outlined, size: 20, color: muted),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Text(
+                  l10n.onboardingWelcomeNote,
+                  style: theme.textTheme.bodyMedium!.copyWith(color: muted),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 16),
+          Text.rich(
+            TextSpan(
+              children: <InlineSpan>[
+                TextSpan(
+                  text: l10n.appTitle,
+                  style: const TextStyle(fontWeight: FontWeight.w800),
+                ),
+                const TextSpan(text: ' · '),
+                TextSpan(text: l10n.onboardingWelcomeTagline),
+              ],
+            ),
+            textAlign: TextAlign.center,
+            style: theme.textTheme.bodyLarge,
+          ),
+          if (state.features.isAvailable(Feature.localRestore))
+            TextButton(
+              key: const ValueKey<String>('setup-backup'),
+              onPressed: () {
+                state.haptics.tap();
+                unawaited(_restore(state));
+              },
+              child: Text(l10n.setupHaveBackup, textAlign: TextAlign.center),
+            ),
+        ],
+      ),
     );
   }
 }

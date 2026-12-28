@@ -362,7 +362,6 @@ void main() {
 
       await tester.tap(find.text('open'));
       await tester.pumpAndSettle();
-      await tapKey('setup-straight');
       await tapKey('setup-edit-known');
       await tapKey('setup-another');
       await tester.enterText(
