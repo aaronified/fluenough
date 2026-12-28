@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.20.0] - 2026-12-28
+
 ### Added
 
 - **Review decks is easier to find.** If you know both languages of a course, a Review decks row now sits at the top of the Decks tab, and its page has a card for that course with a button that asks you one question.
