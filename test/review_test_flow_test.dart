@@ -373,6 +373,8 @@ void main() {
     testWidgets('a unit\'s Review button offers the test', (tester) async {
       usePhone(tester);
       final state = await _onCourse(_reviewer()..reviewWish = true);
+      // A unit has its Review button for a course ticked to be reviewed.
+      tickReviewCourse(state, _teEn);
       await pumpScreen(tester, const UnitPage(deckId: wordsDeck), state: state);
       final l10n = l10nOf(tester);
       await tester.tap(find.text(l10n.unitReview));
@@ -485,6 +487,7 @@ void main() {
           tester.platformDispatcher.localesTestValue = <Locale>[locale];
 
           final one = await _onCourse(_reviewer()..reviewWish = true);
+          tickReviewCourse(one, _teEn);
           await pumpScreen(
             tester,
             const TodayPage(),
