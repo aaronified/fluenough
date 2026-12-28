@@ -98,6 +98,28 @@ Set<ReviewPair> keyPairsOf(AppState state) {
   };
 }
 
+/// Whether [pair]'s decks are on the phone, or on their way.
+bool courseOnPhone(AppState state, ReviewPair pair) {
+  final downloads = state.deckDownloads;
+  if (downloads == null) return true;
+  if (downloads.isDownloading(pair.target)) return true;
+  final here =
+      downloads.languagesOnPhone.contains(pair.target) ||
+      pairsOnPhone(state).contains(pair);
+  // A course has only what it uses: the one reviewed may be another.
+  return here &&
+      downloads.missingIn(pair.target, <String>[pair.native]).isEmpty;
+}
+
+/// What downloading [pair]'s language for review takes, in bytes.
+int courseDownloadSize(AppState state, ReviewPair pair) =>
+    state.deckDownloads?.bytesToReview(
+      pair.target,
+      pair.native,
+      state.settings.spokenLanguages,
+    ) ??
+    0;
+
 /// Whether Reviews to send has anything to send: a deck reviewed, or a daily
 /// question answered.
 bool hasReviewsToSend(AppState state) =>

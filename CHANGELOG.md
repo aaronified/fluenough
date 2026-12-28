@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Review decks is easier to find.** If you know both languages of a course, a Review decks row now sits at the top of the Decks tab, and its page has a card for that course with a button that asks you one question.
+
+### Changed
+
+- **Reviewing is now called Review decks.** The guide to how reviewing works now opens at your first review of cards, not when you turn reviewing on.
+
 ## [0.19.0] - 2026-12-27
 
 ### Added

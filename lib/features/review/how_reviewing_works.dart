@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
+import '../../app/app_scope.dart';
 import '../../app/links.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
@@ -7,9 +10,9 @@ import '../../ui/widgets/segmented.dart';
 import 'questions_per_day.dart';
 
 /// Opens "How reviewing works" (docs/plans/deck-browser.md, "The reviewer
-/// guide is the onboarding, in the app"): by itself once, the first time
-/// reviewing is turned on, and from Settings at any time, with reviewing on
-/// or off. It always starts at the first step.
+/// guide is the onboarding, in the app"): by itself once, at the first
+/// review of cards ([FirstReviewGuide]), and from Settings at any time, with
+/// reviewing on or off. It always starts at the first step.
 Future<void> showHowReviewingWorks(BuildContext context) =>
     Navigator.of(context).push<void>(
       MaterialPageRoute<void>(
@@ -18,6 +21,35 @@ Future<void> showHowReviewingWorks(BuildContext context) =>
         builder: (_) => const HowReviewingWorks(),
       ),
     );
+
+/// Opens "How reviewing works" over [child] by itself, once: at the first
+/// review of cards with reviewing on.
+class FirstReviewGuide extends StatefulWidget {
+  const FirstReviewGuide({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  State<FirstReviewGuide> createState() => _FirstReviewGuideState();
+}
+
+class _FirstReviewGuideState extends State<FirstReviewGuide> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final state = AppScope.read(context);
+      final settings = state.settings;
+      if (!state.reviewing.on || settings.reviewIntroShown) return;
+      settings.reviewIntroShown = true;
+      unawaited(showHowReviewingWorks(context));
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
+}
 
 /// One step of the walkthrough: a title and its paragraphs.
 @immutable

@@ -169,21 +169,22 @@ class Reviewing {
   /// The rater code, once one has been made.
   RaterCode? get code => RaterCode.tryParse(settings.raterCode ?? '');
 
-  /// Turns reviewing on, making the rater code the first time. True if
-  /// this is the first time, when "How reviewing works" opens by itself.
-  bool turnOn() {
+  /// Turns reviewing on, making the rater code the first time.
+  void turnOn() {
     if (code == null) {
       settings.raterCode = '${RaterCode.generate(_random)}';
       _log.event('Rater code made');
     }
     settings.reviewDecks = true;
-    final first = !settings.reviewIntroShown;
-    settings.reviewIntroShown = true;
-    return first;
+    settings.reviewWish = true;
   }
 
-  /// Turns reviewing off. The code and the reviews are kept.
-  void turnOff() => settings.reviewDecks = false;
+  /// Turns reviewing off and takes back the wish to review. The code and the
+  /// reviews are kept.
+  void turnOff() {
+    settings.reviewDecks = false;
+    settings.reviewWish = false;
+  }
 
   Reviews get reviews => settings.reviews;
 

@@ -343,7 +343,7 @@ void main() {
           final pages = <String, Type>{
             l10n.settingsRowActivities: ActivitiesPage,
             l10n.settingsRowLook: AppearancePage,
-            l10n.settingsRowReviewing: ReviewingPage,
+            l10n.reviewSettingsSwitch: ReviewingPage,
             l10n.settingsRowData: YourDataPage,
             l10n.settingsRowLog: AppLogPage,
             l10n.settingsRowUpdates: UpdatesPage,

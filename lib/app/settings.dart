@@ -9,6 +9,7 @@ import '../core/decks/font_check.dart';
 import '../core/decks/culture_options.dart';
 import '../core/languages/language_levels.dart';
 import '../core/languages/language_skills.dart';
+import '../core/onboarding/intros.dart';
 import '../core/progress/practice_week.dart' show dayKeyOf;
 import '../core/review/deck_review.dart';
 import '../core/review/question_log.dart';
@@ -49,6 +50,9 @@ typedef _CourseUse = ({String use, String? next, Set<String> offered});
 /// change rebuilds only what shows it. Every setter notifies only when the
 /// value actually changes.
 class SettingsNotifier extends ChangeNotifier {
+  /// When the daily reminder comes unless the learner changes it.
+  static const TimeOfDay defaultReminderTime = TimeOfDay(hour: 19, minute: 30);
+
   SettingsNotifier({
     Set<Skill>? enabledSkills,
     this._showRomanisation = true,
@@ -67,7 +71,7 @@ class SettingsNotifier extends ChangeNotifier {
     this._haptics = true,
     this._cardTextScale = 1.0,
     this._reminder = false,
-    this._reminderTime = const TimeOfDay(hour: 19, minute: 30),
+    this._reminderTime = defaultReminderTime,
     this._autoUpdateCheck = false,
     this._autoAdjust = true,
     List<String> spokenLanguages = const <String>[],
@@ -187,6 +191,10 @@ class SettingsNotifier extends ChangeNotifier {
   String? _raterCode;
   String? _reviewerKey;
   bool _reviewIntroShown = false;
+  bool _reviewWish = false;
+  Map<String, ReviewTestRecord> _reviewTests =
+      const <String, ReviewTestRecord>{};
+  Intros _intros = const Intros();
   String? _reviewRun;
   String? _reviewerChecks;
   Reviews _reviews = const Reviews();
@@ -396,10 +404,31 @@ class SettingsNotifier extends ChangeNotifier {
       _set(_reviewerKey, value, (v) => _reviewerKey = v);
 
   /// Whether "How reviewing works" has opened by itself, which it does
-  /// once, the first time reviewing is turned on.
+  /// once, at the first review of cards.
   bool get reviewIntroShown => _reviewIntroShown;
   set reviewIntroShown(bool value) =>
       _set(_reviewIntroShown, value, (v) => _reviewIntroShown = v);
+
+  /// Whether this person wants to review (`review_wish`,
+  /// wiki/Plan-Onboarding.md, section 7): they turned "Review decks" on, or
+  /// a restore left reviewing on with no code. Turning it off takes it back.
+  bool get reviewWish => _reviewWish;
+  set reviewWish(bool value) =>
+      _set(_reviewWish, value, (v) => _reviewWish = v);
+
+  /// The review tests taken, by the language tested (`review_tests`).
+  Map<String, ReviewTestRecord> get reviewTests => _reviewTests;
+  set reviewTests(Map<String, ReviewTestRecord> value) => _set(
+    reviewTestsToStored(_reviewTests),
+    reviewTestsToStored(value),
+    (_) => _reviewTests = Map<String, ReviewTestRecord>.unmodifiable(value),
+  );
+
+  /// What the app has offered and what became of it (`intros`, section 8),
+  /// by permanent id.
+  Intros get intros => _intros;
+  set intros(Intros value) =>
+      _set(_intros.toStored(), value.toStored(), (_) => _intros = value);
 
   /// The review queue's runs, a JSON object of `ReviewRun.toJson` by course
   /// (ADR-0058, W3): the session or pool group the reviewer is in in each, so that a closed review
@@ -2048,6 +2077,9 @@ class SettingsNotifier extends ChangeNotifier {
     'rater_code': _raterCode ?? '',
     'reviewer_key': _reviewerKey ?? '',
     'review_intro_shown': '$_reviewIntroShown',
+    'review_wish': '$_reviewWish',
+    'review_tests': reviewTestsToStored(_reviewTests),
+    'intros': _intros.toStored(),
     'review_run': _reviewRun ?? '',
     'reviewer_checks': _reviewerChecks ?? '',
     'reviews': _reviews.toJson(),
@@ -2574,6 +2606,11 @@ class SettingsNotifier extends ChangeNotifier {
       reviewerKey = v.isEmpty ? null : v;
     }
     if (pick('review_intro_shown', flag) case final v?) reviewIntroShown = v;
+    if (pick('review_wish', flag) case final v?) reviewWish = v;
+    if (pick('review_tests', tryParseReviewTests) case final v?) {
+      reviewTests = v;
+    }
+    if (pick('intros', Intros.tryParse) case final v?) intros = v;
     if (pick('review_run', (t) => t) case final v?) {
       reviewRun = v.isEmpty ? null : v;
     }

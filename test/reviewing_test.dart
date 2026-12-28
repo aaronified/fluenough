@@ -439,16 +439,23 @@ void main() {
         expect(reviewing.on, isFalse);
         expect(reviewing.code, isNull);
 
-        expect(reviewing.turnOn(), isTrue);
+        reviewing.turnOn();
         final code = reviewing.code!;
         expect(RaterCode.tryParse('$code'), code);
         expect(reviewing.on, isTrue);
+        expect(state.settings.reviewWish, isTrue);
+        expect(
+          state.settings.reviewIntroShown,
+          isFalse,
+          reason: 'the guide waits for a first review of cards',
+        );
 
         reviewing.turnOff();
         expect(reviewing.on, isFalse);
+        expect(state.settings.reviewWish, isFalse, reason: 'taken back');
         expect(reviewing.code, code, reason: 'turning off keeps the code');
 
-        expect(reviewing.turnOn(), isFalse);
+        reviewing.turnOn();
         expect(reviewing.code, code);
 
         {

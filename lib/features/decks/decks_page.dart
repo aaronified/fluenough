@@ -14,6 +14,7 @@ import '../../core/models/deck.dart';
 import '../../core/search/query.dart';
 import '../../core/search/search_items.dart' show ResultKind;
 import '../downloads/course_download_note.dart';
+import '../review/review_decks.dart' show ReviewDecksRow;
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/widgets/deck_tile.dart';
@@ -722,6 +723,7 @@ class _DecksPageState extends State<DecksPage> {
         padding: const EdgeInsetsDirectional.fromSTEB(16, 4, 16, 96),
         children: <Widget>[
           _searchBar(l10n, state, null),
+          const ReviewDecksRow(),
           Padding(
             padding: const EdgeInsetsDirectional.symmetric(vertical: 32),
             child: Text(
@@ -926,7 +928,18 @@ class _DecksPageState extends State<DecksPage> {
                                   s.token == null ? '${s.text} ' : s.text,
                                 ),
                               ),
-                          ] else if (view != null) ...<Widget>[
+                          ] else if (!searching) ...<Widget>[
+                            // Not over the results of a culture search, which
+                            // has no [outcome] either.
+                            IgnorePointer(
+                              ignoring: scrim,
+                              child: Opacity(
+                                opacity: dim,
+                                child: const ReviewDecksRow(),
+                              ),
+                            ),
+                          ],
+                          if (outcome == null && view != null) ...<Widget>[
                             IgnorePointer(
                               ignoring: scrim,
                               child: Opacity(

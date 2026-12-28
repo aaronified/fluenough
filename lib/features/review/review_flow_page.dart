@@ -11,6 +11,7 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../decks/path_model.dart' show unitOfDeck, unitTitle;
 import 'flagged_page.dart';
+import 'how_reviewing_works.dart' show FirstReviewGuide;
 import 'review_card_view.dart';
 import 'review_source.dart';
 import 'second_speaker_views.dart';
@@ -386,27 +387,32 @@ class _ReviewFlowPageState extends State<ReviewFlowPage> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final empty = _length == 0 && _stage == _Stage.cards;
-    return Scaffold(
-      appBar: AppBar(
-        leading: IconButton(
-          key: ReviewFlowPage.backKey,
-          tooltip: l10n.commonBack,
-          onPressed: _back,
-          icon: const Icon(Icons.arrow_back),
-        ),
-        title: Text(_title, overflow: TextOverflow.ellipsis),
-        actions: <Widget>[
-          IconButton(
-            key: ReviewFlowPage.closeKey,
-            tooltip: l10n.hintClose,
-            onPressed: _close,
-            icon: const Icon(Icons.close),
+    return FirstReviewGuide(
+      child: Scaffold(
+        appBar: AppBar(
+          leading: IconButton(
+            key: ReviewFlowPage.backKey,
+            tooltip: l10n.commonBack,
+            onPressed: _back,
+            icon: const Icon(Icons.arrow_back),
           ),
-        ],
+          title: Text(_title, overflow: TextOverflow.ellipsis),
+          actions: <Widget>[
+            IconButton(
+              key: ReviewFlowPage.closeKey,
+              tooltip: l10n.hintClose,
+              onPressed: _close,
+              icon: const Icon(Icons.close),
+            ),
+          ],
+        ),
+        body: empty
+            ? EmptyState(
+                icon: Icons.style_outlined,
+                title: l10n.reviewQueueEmpty,
+              )
+            : _body(context),
       ),
-      body: empty
-          ? EmptyState(icon: Icons.style_outlined, title: l10n.reviewQueueEmpty)
-          : _body(context),
     );
   }
 

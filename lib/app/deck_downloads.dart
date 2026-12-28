@@ -1082,6 +1082,9 @@ class DeckDownloads extends ChangeNotifier {
     for (final file in _onPhone.values) file.language,
   };
 
+  /// The deck files downloaded to the phone, as the index listed them.
+  Iterable<IndexFile> get filesOnPhone => _onPhone.values;
+
   /// The bytes [language]'s files take on the phone.
   int sizeOnPhone(String language) => _onPhone.values
       .where((f) => f.language == language)

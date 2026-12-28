@@ -190,7 +190,7 @@ final List<GalleryEntry> settingsGalleryStates = <GalleryEntry>[
   GalleryEntry(
     id: 'settings-reviewing',
     section: GallerySection.progressAndSettings,
-    label: 'Reviewing', // ui-literal-ok: debug-only gallery
+    label: 'Review decks', // ui-literal-ok: debug-only gallery
     note: 'Reviewer mode', // ui-literal-ok: debug-only gallery
     builder: (_) => const ReviewingPage(),
   ),

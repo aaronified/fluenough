@@ -27,7 +27,7 @@ added again.
 | `manifest.json` | What the file is; read first. Required. |
 | `log.jsonl` | The review log, leech actions and fitted parameters, byte for byte the file Export review log writes ([Log-Format](Log-Format)). |
 | `settings.json` | Every setting, as a JSON object of string keys to string values, except the reviewer's. |
-| `reviewer.json` | The reviewer's settings, the same way: `review_decks`, `rater_code` (the access code; owner, 2026-10-11), `review_intro_shown`, `reviews`. |
+| `reviewer.json` | The reviewer's settings, the same way: `review_decks`, `rater_code` (the access code; owner, 2026-10-11), `review_intro_shown`, `review_wish`, `review_tests`, `reviews`. |
 | `downloads.json` | `{"languages": ["bn", "hi"]}`: the languages whose decks were on the phone. |
 | `own-decks.json` | Only when the learner has private language packages, or removed some: `{"packages": [{"id": "fnpd-qaa", "name": "Tiny", "revision": 2, "kind": "new-language", "active": true, "retired": ["fnpd-qaa-0003"], "file": "own-decks/fnpd-qaa.fnzip"}], "tombstones": {"fnpd-qab": ["fnpd-qab-0001"]}}`. `retired` are the card ids an update dropped; `tombstones` are those of packages the learner removed. Both keep a later revision from reusing an id. |
 | `own-decks/<package id>.fnzip` | Each private package as the learner imported it ([Private-Language-Package](Private-Language-Package)). Already compressed, so the backup stores it as it is. |
@@ -87,7 +87,13 @@ anything changes. A file that is not whole is refused as damaged: a part
 the manifest's `parts` lists is missing, or `log.jsonl` holds another number
 of reviews than the manifest's `reviews` says. A manifest without `parts`
 or `reviews` is read as before, each missing part as its default. It replaces the progress and settings the learner has,
-after asking, and keeps a copy of them first. Replacing the append-only
+after asking, and keeps a copy of them first. Three settings are merged
+rather than replaced, so that a backup from before an answer cannot undo it:
+`intros` (what the app has offered: this phone's decisions stand and the days
+of both are kept, then it is filled again from the restored history),
+`review_wish` (true if either has it, or reviewing is left on with no code)
+and `review_tests` (both, this phone's where a language has two)
+([Plan-Onboarding](Plan-Onboarding), section 11). Replacing the append-only
 review log is the one logged exception to AGENTS.md rule 9 (owner,
 2026-10-17: "Logged exception"): in one transaction, the database empties
 `reviews` and `leech_actions`, writes the backup's, and appends to

@@ -1,5 +1,3 @@
-import 'dart:async';
-
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
@@ -16,6 +14,7 @@ import '../../ui/widgets/system_bar.dart';
 import '../downloads/download_text.dart';
 import '../downloads/language_download_row.dart';
 import '../settings/settings_controls.dart';
+import 'review_course_actions.dart';
 import 'review_waiting.dart';
 import 'reviewer_key_sheet.dart' show reviewerTierLabel;
 import '../../app/language_directory_loader.dart';
@@ -221,7 +220,6 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
                       ? state.reviewing.key?.tier
                       : null,
                   ticked: reviewed.contains(pair),
-                  reviewed: reviewed,
                   name: name,
                 ),
             ],
@@ -256,14 +254,13 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
     required PairBlock? block,
     required ReviewerTier? keyTier,
     required bool ticked,
-    required Set<ReviewPair> reviewed,
     required String Function(String) name,
   }) {
     final l10n = AppLocalizations.of(context)!;
     final downloads = state.deckDownloads;
     final spoken = state.settings.spokenLanguages;
     final target = name(pair.target);
-    final onPhone = _onPhone(state, pair);
+    final onPhone = courseOnPhone(state, pair);
     String script(String code) => l10n.reviewPairNoScript(
       l10n.scriptNameOr(_scriptOf(state, code), name(code)),
     );
@@ -280,7 +277,7 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
       null when downloads != null && hasDownloadRow(downloads, pair.target) =>
         languageDownloadLine(l10n, downloads, pair.target, spoken),
       null when !onPhone && downloads != null => l10n.reviewPairNotOnPhone(
-        formatSize(l10n, _downloadSize(state, pair)),
+        formatSize(l10n, courseDownloadSize(state, pair)),
       ),
       null => null,
     };
@@ -295,7 +292,7 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
           value: ticked || stale || keyTier != null,
           title: Text(l10n.reviewPairName(target, name(pair.native))),
           subtitle: line == null ? null : Text(line),
-          onChanged: (on) => _tick(context, state, pair, on ?? false, reviewed),
+          onChanged: (on) => _tick(context, state, pair, on ?? false),
         ),
         if (block == null &&
             downloads != null &&
@@ -306,19 +303,6 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
           ),
       ],
     );
-  }
-
-  /// Whether [pair]'s decks are on the phone, or on their way.
-  static bool _onPhone(AppState state, ReviewPair pair) {
-    final downloads = state.deckDownloads;
-    if (downloads == null) return true;
-    if (downloads.isDownloading(pair.target)) return true;
-    final here =
-        downloads.languagesOnPhone.contains(pair.target) ||
-        pairsOnPhone(state).contains(pair);
-    // A course has only what it uses: the one reviewed may be another.
-    return here &&
-        downloads.missingIn(pair.target, <String>[pair.native]).isEmpty;
   }
 
   /// [code]'s script, as decks name it: from the deck index, else the
@@ -333,72 +317,17 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
     return _knownScripts[code];
   }
 
-  /// What downloading [pair]'s language for review takes, in bytes.
-  static int _downloadSize(AppState state, ReviewPair pair) =>
-      state.deckDownloads?.bytesToReview(
-        pair.target,
-        pair.native,
-        state.settings.spokenLanguages,
-      ) ??
-      0;
-
   Future<void> _tick(
     BuildContext context,
     AppState state,
     ReviewPair pair,
     bool on,
-    Set<ReviewPair> reviewed,
   ) async {
-    final fetch = on && !_onPhone(state, pair);
-    if (fetch) {
-      final l10n = AppLocalizations.of(context)!;
-      final name = l10n.languageNameOf(
-        pair.target,
-        languageNamesOf(state)[pair.target] ?? pair.target,
-      );
-      final yes = await showDialog<bool>(
-        context: context,
-        builder: (context) => AlertDialog(
-          title: Text(l10n.reviewDownloadTitle(name)),
-          content: Text(
-            l10n.reviewDownloadBody(
-              formatSize(l10n, _downloadSize(state, pair)),
-              name,
-            ),
-          ),
-          actions: <Widget>[
-            TextButton(
-              onPressed: () => Navigator.of(context).pop(false),
-              child: Text(l10n.commonCancel),
-            ),
-            TextButton(
-              onPressed: () => Navigator.of(context).pop(true),
-              child: Text(l10n.reviewDownload),
-            ),
-          ],
-        ),
-      );
-      if (yes != true) return;
+    if (on &&
+        !courseOnPhone(state, pair) &&
+        !await confirmReviewDownload(context, state, pair)) {
+      return;
     }
-    // From what was ticked, not only what can be reviewed now: a course
-    // whose language or script was unticked for a while keeps its tick.
-    final chosen =
-        state.settings.reviewPairs ?? <String>{for (final p in reviewed) p.key};
-    state.settings.reviewPairs = <String>{
-      for (final key in chosen)
-        if (key != pair.key) key,
-      if (on) pair.key,
-    };
-    // After the tick, so that the download takes the course ticked. For
-    // review only: never added to the languages learned.
-    if (fetch) {
-      unawaited(state.downloadLanguage(pair.target));
-    } else if (state.deckDownloads case final downloads?
-        when on && downloads.hasJob(pair.target)) {
-      // The one under way was asked before the tick: this one follows it.
-      unawaited(
-        downloads.downloadRest(pair.target, state.settings.spokenLanguages),
-      );
-    }
+    tickReviewCourse(state, pair, on: on);
   }
 }

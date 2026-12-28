@@ -15,6 +15,7 @@ import '../decks/path_parts.dart' show joinParts;
 import 'daily_questions_page.dart';
 import 'flagged_page.dart' show flaggedQueueOf;
 import 'how_reviewing_works.dart';
+import 'review_course_actions.dart' show confirmTurnOnReviewing;
 import 'questions_per_day.dart';
 import 'review_queue_page.dart';
 import 'reviewer_check_page.dart';
@@ -24,21 +25,21 @@ import 'review_waiting.dart';
 import 'review_words.dart' show hasOrdinaryCards;
 import 'review_languages_page.dart';
 
-/// Settings' Reviewing group (docs/plans/deck-browser.md): the "Review
-/// decks" switch, which asks once and then shows the rater code the phone
-/// made, with Copy; the languages the reviewer reviews, and what waits for
-/// review in them; "Reviews to send", the one row for everything waiting to
-/// send and the mails already sent (owner, 2026-11-22); the decks the
-/// reviewer helped build; and "How reviewing works", which opens by itself
-/// the first time reviewing is turned on.
+/// The rows of the Review decks page (docs/plans/deck-browser.md): the
+/// "Review decks" switch, which asks once and then shows the rater code the
+/// phone made, with Copy; the languages the reviewer reviews, and what waits
+/// for review in them; "Reviews to send", the one row for everything waiting
+/// to send and the mails already sent (owner, 2026-11-22); the decks the
+/// reviewer helped build; and "How reviewing works".
 ///
 /// Turning reviewing off keeps the code and the reviews.
 class ReviewSection extends StatelessWidget {
-  const ReviewSection({super.key, this.heading = true});
+  const ReviewSection({super.key, this.eligible = true});
 
-  /// Whether the group has its own heading: not on Settings' Reviewing
-  /// page, whose title names it.
-  final bool heading;
+  /// Whether there is a course this person can review. With none, and no
+  /// reviewer code or review of theirs on the phone, only the rows a new
+  /// reviewer key needs are shown.
+  final bool eligible;
 
   @override
   Widget build(BuildContext context) {
@@ -61,6 +62,8 @@ class ReviewSection extends StatelessWidget {
     final waiting = reviewing.unsent.length;
     final answersWaiting = reviewing.unsentAnswers.length;
     final mailed = reviewing.sentMails.isNotEmpty;
+    final full =
+        eligible || code != null || waiting > 0 || answersWaiting > 0 || mailed;
     final flagged = on ? flaggedQueueOf(state).count : 0;
     final reviewed = on ? reviewPairsOf(state) : const <ReviewPair>{};
     final names = l10n.languageNamesByCode(languageNamesOf(state));
@@ -83,18 +86,21 @@ class ReviewSection extends StatelessWidget {
               l10n.languageNameOf(entry.language.code, entry.language.name),
             ),
     ];
+    if (!full && !reviewing.keysEnabled && !kReviewerCheckEnabled) {
+      return const SizedBox.shrink();
+    }
     final list = GroupedList.settings(
-      header: heading ? l10n.reviewSettingsSection : null,
       children: <Widget>[
-        GroupedTile.toggle(
-          leading: const Icon(Icons.rate_review_outlined),
-          title: l10n.reviewSettingsSwitch,
-          subtitleOn: l10n.reviewSettingsSwitchOn,
-          subtitleOff: l10n.reviewSettingsSwitchOff,
-          value: on,
-          onChanged: (value) =>
-              value ? _turnOn(context, state) : reviewing.turnOff(),
-        ),
+        if (full)
+          GroupedTile.toggle(
+            leading: const Icon(Icons.rate_review_outlined),
+            title: l10n.reviewSettingsSwitch,
+            subtitleOn: l10n.reviewSettingsSwitchOn,
+            subtitleOff: l10n.reviewSettingsSwitchOff,
+            value: on,
+            onChanged: (value) =>
+                value ? _turnOn(context, state) : reviewing.turnOff(),
+          ),
         // Signed reviewer keys (ADR-0058, W7): the row is there only once the
         // owner has shipped a public key, and a new reviewer needs no other
         // step than pasting it.
@@ -220,12 +226,13 @@ class ReviewSection extends StatelessWidget {
             title: l10n.reviewSettingsHelped,
             subtitle: helped.join('\n'),
           ),
-        GroupedTile(
-          leading: const Icon(Icons.info_outline),
-          title: l10n.reviewSettingsHow,
-          trailing: const Icon(Icons.chevron_right),
-          onTap: () => showHowReviewingWorks(context),
-        ),
+        if (full)
+          GroupedTile(
+            leading: const Icon(Icons.info_outline),
+            title: l10n.reviewSettingsHow,
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => showHowReviewingWorks(context),
+          ),
       ],
     );
     // One language at a time, what waits and what is flagged is counted over
@@ -233,44 +240,8 @@ class ReviewSection extends StatelessWidget {
     return on ? ReviewLoader(child: list) : list;
   }
 
-  /// Asks once, then turns reviewing on, and the first time opens "How
-  /// reviewing works" by itself.
+  /// Asks once, then turns reviewing on.
   static Future<void> _turnOn(BuildContext context, AppState state) async {
-    final yes = await showDialog<bool>(
-      context: context,
-      builder: (context) {
-        final l10n = AppLocalizations.of(context)!;
-        final muted = Theme.of(context).textTheme.bodyMedium!
-            .copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant);
-        return AlertDialog(
-          title: Text(l10n.reviewTurnOnTitle),
-          content: SingleChildScrollView(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              spacing: 12,
-              children: <Widget>[
-                Text(l10n.reviewTurnOnBody, style: muted),
-                Text(l10n.reviewTurnOnMany, style: muted),
-                Text(l10n.reviewTurnOnPublic, style: muted),
-              ],
-            ),
-          ),
-          actions: <Widget>[
-            TextButton(
-              onPressed: () => Navigator.of(context).pop(false),
-              child: Text(l10n.commonCancel),
-            ),
-            TextButton(
-              onPressed: () => Navigator.of(context).pop(true),
-              child: Text(l10n.reviewTurnOn),
-            ),
-          ],
-        );
-      },
-    );
-    if (yes != true) return;
-    final first = state.reviewing.turnOn();
-    if (first && context.mounted) await showHowReviewingWorks(context);
+    if (await confirmTurnOnReviewing(context)) state.reviewing.turnOn();
   }
 }
