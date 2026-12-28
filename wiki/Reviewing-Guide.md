@@ -45,7 +45,9 @@ thing anyone can give these decks.
 
 1. Open **Settings > Review decks** and turn on **Review decks**. If you know
    both languages of a course, the **Decks** tab has a **Review decks** row
-   that opens the same page.
+   that opens the same page. The app also asks you once whether you want to
+   review: when you add a language that gives you a course to review, or in a
+   card after a lesson. Saying yes leads to the test below.
 2. Where a course you can review has a test (most do), the app offers one
    short test first, about five minutes, and makes your **reviewer code** on
    your phone, like `FL-XXXX-XXXX-C`, when you finish it, whatever the result.

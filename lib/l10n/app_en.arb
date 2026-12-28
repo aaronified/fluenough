@@ -21449,5 +21449,59 @@
         "example": "Review decks"
       }
     }
+  },
+  "reviewAskTitle": "Help make Fluenough better?",
+  "@reviewAskTitle": {
+    "description": "Title of the question asked when a person first knows both languages of a course, and as a card after a lesson."
+  },
+  "reviewAskBody": "You can review decks where you know both languages. You know {a} and {b}. Do you want to do that?",
+  "@reviewAskBody": {
+    "description": "The question's words: the two languages of one course the person can review.",
+    "placeholders": {
+      "a": {
+        "type": "String",
+        "example": "Telugu"
+      },
+      "b": {
+        "type": "String",
+        "example": "English"
+      }
+    }
+  },
+  "reviewAskNote": "After one short test you get a reviewer code, which is public; your mail address is not. You send your reviews from your own mail, always from the same address.",
+  "@reviewAskNote": {
+    "description": "Small line under the reviewing question, where a review test comes before the reviewer code."
+  },
+  "reviewAskNoteNoTest": "Your reviewer code is public, your mail address is not. You send your reviews from your own mail, always from the same address.",
+  "@reviewAskNoteNoTest": {
+    "description": "Small line under the reviewing question, where no course has a test, so there is none before the reviewer code."
+  },
+  "reviewAskOnTitle": "{review} is on",
+  "@reviewAskOnTitle": {
+    "description": "Said after Yes where there is no test: reviewing is on. review is the setting's name.",
+    "placeholders": {
+      "review": {
+        "type": "String",
+        "example": "Review decks"
+      }
+    }
+  },
+  "reviewAskOnWhere": "You find it in {settings}, and at the top of {decks}.",
+  "@reviewAskOnWhere": {
+    "description": "Where reviewing is found, under reviewAskOnTitle.",
+    "placeholders": {
+      "settings": {
+        "type": "String",
+        "example": "Settings"
+      },
+      "decks": {
+        "type": "String",
+        "example": "Decks"
+      }
+    }
+  },
+  "reminderRemindMe": "Remind me",
+  "@reminderRemindMe": {
+    "description": "Button of the card after a lesson that turns the daily reminder on."
   }
 }

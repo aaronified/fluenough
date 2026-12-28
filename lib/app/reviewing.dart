@@ -8,6 +8,7 @@ import 'package:flutter/services.dart' show AssetBundle, rootBundle;
 import '../core/feedback/report.dart';
 import '../core/models/card.dart';
 import '../core/models/proposal.dart';
+import '../core/onboarding/intros.dart';
 import '../core/review/deck_review.dart';
 import '../core/review/facet_text.dart';
 import '../core/review/facets.dart';
@@ -192,6 +193,12 @@ class Reviewing {
     }
     settings.reviewDecks = false;
     settings.reviewWish = false;
+    // It was on or wished for: the reviewing question is not asked after
+    // this (wiki/Plan-Onboarding.md, section 6).
+    settings.intros = settings.intros.ended(
+      IntroId.reviewAsk,
+      IntroOutcome.done,
+    );
   }
 
   Reviews get reviews => settings.reviews;

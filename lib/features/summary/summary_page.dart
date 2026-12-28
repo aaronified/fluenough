@@ -3,12 +3,16 @@ import 'package:flutter/scheduler.dart';
 import 'package:intl/intl.dart';
 
 import '../../app/app_scope.dart';
+import '../../app/invitations.dart';
 import '../../app/memory_progress.dart';
+import '../../app/review_ask.dart';
 import '../../app/routes.dart';
 import '../../app/session.dart';
 import '../../app/shell_tab.dart';
 import '../../app/unlocks.dart';
 import '../../core/models/deck.dart';
+import '../../core/onboarding/pace.dart';
+import '../../core/review/review_pairs.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/skill_visuals.dart';
@@ -19,6 +23,7 @@ import '../../ui/widgets/mode_pill.dart';
 import '../../ui/widgets/stat_tile.dart';
 import '../achievements/achievement_announcement.dart';
 import '../today/today_numbers.dart';
+import 'summary_invitation.dart';
 
 /// The end of a session: a pill per skill with its right answers, the streak, what is due tomorrow.
 ///
@@ -31,14 +36,53 @@ import '../today/today_numbers.dart';
 /// that language is done for today, and each other language with something
 /// left is offered next, one at a time; starting one switches the language
 /// bar to it (#528).
-class SummaryPage extends StatelessWidget {
+class SummaryPage extends StatefulWidget {
   const SummaryPage({super.key, required this.result});
 
   /// The finished session, from the drill.
   final SessionResult result;
 
   @override
+  State<SummaryPage> createState() => _SummaryPageState();
+}
+
+class _SummaryPageState extends State<SummaryPage> {
+  /// The one invitation this summary shows, decided as it opens, or null
+  /// (wiki/Plan-Onboarding.md, section 8).
+  Introduction? _invitation;
+
+  /// The courses the reviewing question is about, read before the offer that
+  /// shows them is recorded.
+  List<ReviewPair> _courses = const <ReviewPair>[];
+
+  @override
+  void initState() {
+    super.initState();
+    final result = widget.result;
+    if (result.total == 0) return;
+    final state = AppScope.read(context);
+    final finished = state.languages
+        .where((language) => language.code == result.language)
+        .firstOrNull;
+    if (finished == null) return;
+    final invitation = state.summaryInvitation(finished);
+    if (invitation == null) return;
+    _invitation = invitation;
+    if (invitation == Introduction.reviewing) {
+      _courses = state.reviewAskCourses();
+    }
+    // It is on the summary, wherever it stands on it: leaving without an
+    // answer counts as the offer.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) state.invitationShown(invitation);
+    });
+  }
+
+  void _done() => AppNavigator.backToShell(context, tab: ShellTab.today);
+
+  @override
   Widget build(BuildContext context) {
+    final result = widget.result;
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
     final theme = Theme.of(context);
@@ -93,13 +137,19 @@ class SummaryPage extends StatelessWidget {
       child: Scaffold(
         // Always in reach, whatever the badges and buttons above it need
         // (#2488).
+        // With a card to answer, Done is the quieter button.
         bottomNavigationBar: BottomActions(
-          child: FilledButton(
-            style: AppButtonStyles.closing(context),
-            onPressed: () =>
-                AppNavigator.backToShell(context, tab: ShellTab.today),
-            child: Text(l10n.commonDone),
-          ),
+          child: _invitation == null
+              ? FilledButton(
+                  style: AppButtonStyles.closing(context),
+                  onPressed: _done,
+                  child: Text(l10n.commonDone),
+                )
+              : OutlinedButton(
+                  style: AppButtonStyles.closing(context),
+                  onPressed: _done,
+                  child: Text(l10n.commonDone),
+                ),
         ),
         body: SafeArea(
           child: CustomScrollView(
@@ -163,6 +213,14 @@ class SummaryPage extends StatelessWidget {
                         color: scheme.onSurfaceVariant,
                       ),
                     ),
+                    if (_invitation case final invitation?) ...<Widget>[
+                      const SizedBox(height: 24),
+                      SummaryInvitationCard(
+                        invitation: invitation,
+                        courses: _courses,
+                        onClose: () => setState(() => _invitation = null),
+                      ),
+                    ],
                   ],
                 ),
               ),

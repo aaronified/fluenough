@@ -1222,6 +1222,11 @@ class AppState extends ChangeNotifier {
   /// (wiki/Plan-Onboarding.md, section 8). Not kept.
   final ValueNotifier<bool> promptedThisOpen = ValueNotifier<bool>(false);
 
+  /// The day a change of the app's language gave the first course to review:
+  /// the reviewing question's card then waits for a later day
+  /// (wiki/Plan-Onboarding.md, section 6). Not kept.
+  DateTime? reviewAskHeldOn;
+
   // ---------------------------------------------------------------------------
   // Decks
 

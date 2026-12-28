@@ -8,12 +8,16 @@ import '../../app/app_scope.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/interface_locale.dart';
 import '../../app/language_directory_loader.dart';
+import '../../app/language_skills.dart';
+import '../../app/review_courses.dart';
 import '../../app/setup.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/languages/setup_draft.dart';
+import '../../core/onboarding/review_rules.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/snack.dart';
+import '../review/review_ask.dart';
 import 'app_language_step.dart';
 import 'explain_step.dart';
 import 'first_download_screen.dart';
@@ -263,6 +267,10 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
       setState(() => _downloading = true);
       return;
     }
+    // A Save that gives the first course to review asks about it, over the
+    // screen setup was opened from.
+    final reviewable = reviewableCoursesOf(state);
+    final known = state.reviewerLanguages().known;
     if (setup.changed) {
       final undo = setup.saveChanges();
       final said = lookupAppLocalizations(
@@ -281,7 +289,21 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     } else {
       setup.release();
     }
-    Navigator.of(context).pop();
+    final navigator = Navigator.of(context);
+    navigator.pop();
+    if (gaveFirstCourse(reviewable, reviewableCoursesOf(state))) {
+      unawaited(
+        askAboutReviewing(
+          navigator.context,
+          state,
+          justSaved: state
+              .reviewerLanguages()
+              .known
+              .difference(known)
+              .firstOrNull,
+        ),
+      );
+    }
   }
 
   /// "Change my answers" on the download screen.

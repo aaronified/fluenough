@@ -107,24 +107,33 @@ class RemindersPage extends StatelessWidget {
   ) async {
     final setup = await reminders.setOn(on);
     if (setup != ReminderSetup.refused || !context.mounted) return;
-    final l10n = AppLocalizations.of(context)!;
-    final open = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Text(l10n.reminderRefusedTitle),
-        content: Text(l10n.reminderRefusedBody),
-        actions: <Widget>[
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: Text(l10n.commonClose),
-          ),
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: Text(l10n.reminderOpenSettings),
-          ),
-        ],
-      ),
-    );
-    if (open ?? false) await reminders.openNotificationSettings();
+    await showReminderRefused(context, reminders);
   }
+}
+
+/// "Notifications are off": how to allow them, for a reminder the phone
+/// refused, from Reminders or from the summary's card.
+Future<void> showReminderRefused(
+  BuildContext context,
+  ReminderService reminders,
+) async {
+  final l10n = AppLocalizations.of(context)!;
+  final open = await showDialog<bool>(
+    context: context,
+    builder: (context) => AlertDialog(
+      title: Text(l10n.reminderRefusedTitle),
+      content: Text(l10n.reminderRefusedBody),
+      actions: <Widget>[
+        TextButton(
+          onPressed: () => Navigator.of(context).pop(false),
+          child: Text(l10n.commonClose),
+        ),
+        TextButton(
+          onPressed: () => Navigator.of(context).pop(true),
+          child: Text(l10n.reminderOpenSettings),
+        ),
+      ],
+    ),
+  );
+  if (open ?? false) await reminders.openNotificationSettings();
 }

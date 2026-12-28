@@ -3,10 +3,11 @@
 Source of truth: this wiki page.
 
 Status: approved (owner, 2026-12-28: "Seems okay. Build this."), being built
-(issue #2611). Work packages 1 to 6 of section 15 are built: the rules, Review
+(issue #2611). Work packages 1 to 8 of section 15 are built: the rules, Review
 decks findable, the review test and the reviewer code after it, its card on
-Today and the result in the review files. The reviewing question and the rest
-(7 to 11) are next. Written 2026-12-27; rewritten
+Today, the result in the review files, the reviewing question and the daily
+reminder card. The shorter first run and the later offers (9 to 11) are next.
+Written 2026-12-27; rewritten
 2026-12-28 for design C alone, against `main` at 02d6b5670 (release 0.19.0),
 with the two placement tests (section 7) added the same day. Mockup:
 `docs/mockups/onboarding.html`, notes in `onboarding.md`.

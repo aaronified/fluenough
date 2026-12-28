@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Review decks is easier to find.** If you know both languages of a course, a Review decks row now sits at the top of the Decks tab, and its page has a card for that course with a button that asks you one question.
 - **A short test before you review.** Where a course has a test, you now get your reviewer code after taking it, and until then a card on Today and the language's page offer it.
+- **The app asks whether you want to review decks.** It asks once, when you add a language that gives you a course to review, or in a card after a lesson.
+- **The app offers a daily reminder.** From your fourth day of practice, a card after a lesson can turn on one reminder a day.
 
 ### Changed
 

@@ -20,6 +20,46 @@ enum Introduction {
   backup,
 }
 
+/// The offers that are invitations, by the part of their ids before a colon.
+/// A hint, and the test card's days, are none.
+const Set<String> _invitationIds = <String>{
+  'level',
+  'shorter_days',
+  'reading',
+  IntroId.hardCards,
+  IntroId.speaking,
+  IntroId.reviewAsk,
+  IntroId.reminder,
+  IntroId.languages,
+  IntroId.widget,
+  IntroId.backup,
+};
+
+/// The days an invitation was shown: what [invitationAllowed] paces.
+List<DateTime> invitationDays(Intros intros) => <DateTime>[
+  for (final MapEntry(key: id, value: intro) in intros.entries.entries)
+    if (_invitationIds.contains(id.split(':').first)) ...intro.days,
+];
+
+/// The day of practice from which the daily reminder is offered.
+const int kReminderPracticeDay = 4;
+
+/// Whether the daily reminder may be offered on [today]: from the fourth day
+/// of practice, while it is not [on] and its time never changed
+/// ([timeChanged]), and where [mayOffer] allows the offer [asked] stands
+/// for.
+bool reminderOfferDue({
+  required Intro? asked,
+  required DateTime today,
+  required List<DateTime> practised,
+  required bool on,
+  required bool timeChanged,
+}) =>
+    !on &&
+    !timeChanged &&
+    practised.length >= kReminderPracticeDay &&
+    mayOffer(asked, today: today, practised: practised);
+
 /// The days with an answer in [log], oldest first, each at midnight. A level
 /// test's credit is no answer, so a day with nothing else is none.
 List<DateTime> practiceDays(Iterable<ReviewEvent> log) =>
