@@ -26,7 +26,7 @@ added again.
 |---|---|
 | `manifest.json` | What the file is; read first. Required. |
 | `log.jsonl` | The review log, leech actions and fitted parameters, byte for byte the file Export review log writes ([Log-Format](Log-Format)). |
-| `settings.json` | Every setting, as a JSON object of string keys to string values, except the reviewer's. |
+| `settings.json` | Every setting, as a JSON object of string keys to string values, except the reviewer's. A review test left part-way is here, as `review_runs` by language. |
 | `reviewer.json` | The reviewer's settings, the same way: `review_decks`, `rater_code` (the access code; owner, 2026-10-11), `review_intro_shown`, `review_wish`, `review_tests`, `reviews`. |
 | `downloads.json` | `{"languages": ["bn", "hi"]}`: the languages whose decks were on the phone. |
 | `own-decks.json` | Only when the learner has private language packages, or removed some: `{"packages": [{"id": "fnpd-qaa", "name": "Tiny", "revision": 2, "kind": "new-language", "active": true, "retired": ["fnpd-qaa-0003"], "file": "own-decks/fnpd-qaa.fnzip"}], "tombstones": {"fnpd-qab": ["fnpd-qab-0001"]}}`. `retired` are the card ids an update dropped; `tombstones` are those of packages the learner removed. Both keep a later revision from reusing an id. |

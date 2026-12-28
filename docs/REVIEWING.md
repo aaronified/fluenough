@@ -45,9 +45,16 @@ thing anyone can give these decks.
 1. Open **Settings > Review decks** and turn on **Review decks**. If you know
    both languages of a course, the **Decks** tab has a **Review decks** row
    that opens the same page.
-2. The app asks first, then makes your **reviewer code** on your phone, like
-   `FL-XXXX-XXXX-C`. Nothing is sent when you turn reviewing on. You can copy
-   the code from Settings.
+2. Where a course you can review has a test (most do), the app offers one
+   short test first, about five minutes, and makes your **reviewer code** on
+   your phone, like `FL-XXXX-XXXX-C`, when you finish it, whatever the result.
+   Until then nothing can be reviewed or sent. Where none of your courses has a
+   test, the code is made as soon as you say yes. Nothing is sent when you turn
+   reviewing on. You can copy the code from Settings. The test is **Find my
+   level**, run only to record that you took it: nothing is added to your
+   lessons or your progress. The day and what it found go with your reviews.
+   Take it again from the course's card on Review decks, or from the
+   language's page under Languages you know.
 3. At your first review of cards, **How reviewing works** walks you through
    this guide once, one step per screen. Skip it whenever you like, and read
    it again any time from **How reviewing works** in Settings.
@@ -289,7 +296,7 @@ Public:
 - the languages you reviewed (the public issue list shows code and languages);
 - your suggestions in the decks, which are public, with your code.
 
-Private: your **mail address**, and your **reviewer key** if you have one. Neither is ever written to the public issues, and the tier your code has is not public either.
+Private: your **mail address**, your **reviewer key** if you have one, and the result of your review test. None is ever written to the public issues, and the tier your code has is not public either.
 
 ## How changes reach learners
 

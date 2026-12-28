@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - **Review decks is easier to find.** If you know both languages of a course, a Review decks row now sits at the top of the Decks tab, and its page has a card for that course with a button that asks you one question.
+- **A short test before you review.** Where a course has a test, you now get your reviewer code after taking it, and until then a card on Today and the language's page offer it.
 
 ### Changed
 
