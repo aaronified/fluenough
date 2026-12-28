@@ -1,6 +1,6 @@
-/// What to learn (wiki/Plan-Onboarding.md, section 5; the mockup
-/// `onboarding`): the finder, and under each course picked what it is
-/// explained in and the scripts the learner may read already.
+/// What to learn (wiki/Plan-Onboarding.md, section 5): the finder, and under
+/// each course picked what it is explained in and the scripts the learner may
+/// read already.
 library;
 
 import 'dart:async';
