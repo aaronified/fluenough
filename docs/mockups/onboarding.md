@@ -8,7 +8,7 @@ Owner, 2026-12-28: "B is needlessly complicated. A and C looks fine. Refine them
 
 ## Using it
 
-Swipe, or tap a tab, to go between Present, A and C. The list under the tabs picks a step, and the arrows beside it go through them. A and C run in the order a learner meets them: "First run", "Lesson 1", "After lesson 1", then "Day 1", "Day 2" and on, then moments that depend on the learner ("When ..."), then other states of those screens ("State:"). A day is a practice day. The phone's own buttons work too; one that leads to a page this file does not draw says so. It opens on A, at 1x, dark. Under the gear: theme, text 1x or 1.4x, app language (English, Hindi, Bengali), the learner (also knows Telugu, or only the app's language), colours (Forest, or those of the owner's phone) and marking of changes. A dashed outline marks what is new or changed in A and C.
+Swipe, or tap a tab, to go between Present, A and C. The list under the tabs picks a step, and the arrows beside it go through them. A and C run in the order a learner meets them: "First run", "Lesson 1", "After lesson 1", then "Day 1", "Day 2" and on, then moments that depend on the learner ("When ..."), then other states of those screens ("State:"). A day is a practice day. The phone's own buttons work too; one that leads to a page this file does not draw says so. It opens on A, at 1x, dark. Under the gear: theme, text 1x or 1.4x, app language (English, Hindi, Bengali), the learner (also knows Telugu, or only the app's language), colours (Forest, or those of the owner's phone) and marking of changes. A dashed outline marks what is new or changed in A and C. With the app in English, C ends with a second example: someone who started Marathi without the script chip adds Hindi, and is asked the two questions that follow.
 
 The learner who is drawn:
 
@@ -17,6 +17,8 @@ The learner who is drawn:
 | English | Spanish | Telugu, taught from English |
 | Hindi | Bengali | Telugu, taught from Hindi |
 | Bengali | Hindustani | Telugu, taught from Bengali |
+
+Hindustani is written in two scripts, so picking it opens today's "Which script?" sheet, drawn in all three.
 
 A asks what languages the learner knows on the first run. C does not, so there the Telugu speaker adds Telugu from the card on day 7, and reviewing is offered on day 9. With "App language only", every offer to review is gone and the Review decks page says why.
 
@@ -38,12 +40,12 @@ Fresh install, app in the phone's language, one new language explained in it, no
 | Taps to its answer | 17 | 9 | 8 |
 | Invitations and the sound question, first 14 practice days | 0 | 4 | 6 |
 
-Present is from the walk of the app (tour skipped). A and C are counted from the mockup: the phone's buttons, plus one tap to pick the course (drawn already picked) and one to answer. Where the app's language explains no course (Gujarati, Tamil, Telugu), today's explain step adds a screen and two taps.
+Present is from the walk of the app (tour skipped). A and C are counted from the mockup: the phone's buttons, plus one tap to pick the course (drawn already picked) and one to answer. Where the app's language explains no course (Gujarati, Tamil, Telugu), today's explain step adds a screen and two taps. A course with a choice of script (Hindustani here) adds one tap for its sheet, today and in A and C.
 
 ## What is drawn from the app, and what is approximate
 
 - Strings the app has are read from `lib/l10n` (en, hi, bn; ta for the two Tamil states) as they are on `main`. New ones are drafts, listed below.
-- Drawn after screens the app has today: the explain step, the question and line under a course, the "Explain ... in" sheet, the wait for the course list and its failure, the download screen's states, the level offer, "Languages I know", the turn-on dialog, the reason sheet on "No", "Reviews to send", and the speaker buttons under the language tiles and beside two headings. Sizes, dates and progress figures are made up.
+- Drawn after screens the app has today: the explain step, the question and line under a course, the "Explain ... in" sheet, the wait for the course list and its failure, the download screen's states, the level offer, "Languages I know", the script sheet, the line for a phone with no voice, the buttons for moving lessons, the turn-on dialog, the reason sheet on "No", "Reviews to send", and the speaker buttons under the language tiles and beside two headings. Sizes, dates and progress figures are made up.
 - The course list is cut down: the app's rows also show the level and size and carry a report button, and the list has filters. "Languages you know" and "Languages I know" follow 0.19.0; adding a language there is drawn as a chip or a row, and its level knobs are not drawn. "Check your choices" leaves out the skill cards 0.19.0 draws on it.
 - Today, Decks, the summary and the Settings list are cut down to what the plan touches. The logo, icons and situation tiles are stand-ins.
 - The phone's own boxes (microphone, notifications, add widget, file picker, share) and the level test are not drawn; the button says what would open.
@@ -56,14 +58,14 @@ Run with Playwright in Chromium on 2026-12-28 at viewports 390 and 360 wide, wit
 
 | Check | Result |
 |---|---|
-| Renders: every step of all three, x 3 app languages, x 1x and 1.4x, x both learners, x both themes, x both colour sets | 5568 at each width |
+| Renders: every step of all three, x 3 app languages, x 1x and 1.4x, x both learners, x both themes, x both colour sets | 5840 at each width |
 | Anything outside the phone's sides | None |
 | Text or content cut off sideways | None |
 | Body squeezed under 300 px, or a bottom bar below the phone | None |
 | A string left unfilled or missing | None |
 | Buttons under 48 x 48 | None |
-| Every step reached with the arrows, matching the list | Present 26, A 50, C 53 |
-| Paths walked with the phone's own buttons, each step landing where expected | 31 of 31: both first runs to the end of lesson 1; review from the card, the Today band, Decks and Settings; C's languages card; "Not now", "Cancel", "No", "Skip"; restart |
+| Every step reached with the arrows, matching the list | English: Present 26, A 52, C 57. Hindi: 26, 54, 56. Bengali: 27, 55, 57 |
+| Paths walked with the phone's own buttons, each step landing where expected | 35 of 35: both first runs to the end of lesson 1, also with the script sheet; "nothing heard", both ways; review from the card, the Today band, Decks and Settings; C's languages card and the Marathi example; "Not now", "Cancel", "No", "Skip"; restart |
 | Screen 1 at 1x and 1.4x, three languages: six tiles and their speakers in view without scrolling | Yes |
 | The band on Today at 1x and 1.4x, three languages, in view without scrolling | Yes |
 | A swipe moves to the next design | Yes |
@@ -117,11 +119,18 @@ The keys are the mockup's, not the app's. Words in braces are filled in.
 | `noneWhy` | You can review a course when you know both its languages and read both scripts. | कोई कोर्स तभी जाँच सकते हैं जब उसकी दोनों भाषाएँ आती हों और दोनों लिपियाँ पढ़ लेते हों। | একটা কোর্সের দুটো ভাষাই জানলে আর দুটো লিপিই পড়তে পারলে সেটা যাচাই করা যায়। |
 | `from` | from {language} | {language} से | {language} থেকে |
 | `knowSome` | I already know some {language} | मुझे थोड़ी-बहुत {language} आती है | {language} আমি একটু-আধটু জানি |
-| `readScript` | I already read {script} | मुझे {script} पढ़नी आती है | {script} আমি পড়তে পারি |
+| `readScript` | I already read and write {script} | मुझे {script} पढ़नी और लिखनी आती है | {script} আমি পড়তে ও লিখতে পারি |
 | `rowSub` | Help review decks in languages you know | जो भाषाएँ आती हैं, उनके डेक जाँचने में मदद करें | যে ভাষা জানেন, তার ডেক যাচাইয়ে সাহায্য করুন |
 | `langsTitle` | Do you know another language well? | क्या कोई और भाषा अच्छी तरह आती है? | আর কোনও ভাষা ভালো জানেন? |
-| `langsBody` | Lessons can be explained in it, and a script you read is not treated as new. | पाठ उसमें समझाए जा सकते हैं, और जो लिपि आप पढ़ते हैं उसे नया नहीं माना जाएगा। | পাঠ সেই ভাষায় বোঝানো যায়, আর যে লিপি আপনি পড়েন তা নতুন ধরা হবে না। |
-| `only` | Only {language} | सिर्फ़ {language} | শুধু {language} |
+| `langsBody` | Lessons can be explained in it, and you can skip the letters of a script you read. | पाठ उसमें समझाए जा सकते हैं, और जो लिपि आप पढ़ते हैं उसके अक्षर छोड़ सकते हैं। | পাঠ সেই ভাষায় বোঝানো যায়, আর যে লিপি আপনি পড়েন তার অক্ষর বাদ দিতে পারেন। |
+| `noOther` | No other language | और कोई भाषा नहीं | আর কোনও ভাষা নেই |
+| `checkVol` | Check the volume, then try again. | वॉल्यूम देखें, फिर से कोशिश करें। | ভলিউম দেখে আবার চেষ্টা করুন। |
+| `turnOff` | Turn listening off | सुनना बंद करें | শোনা বন্ধ করুন |
+| `turnedOff` | Listening is turned off. You can turn it on in Settings. | सुनना बंद कर दिया गया। इसे सेटिंग में चालू कर सकते हैं। | শোনার প্রশ্ন বন্ধ করা হলো। সেটিংস থেকে চালু করতে পারবেন। |
+| `skipTitle` | Skip the {script} letters in {course}? | {course} में {script} के अक्षर छोड़ दें? | {course} কোর্সে {script} অক্ষরগুলো বাদ দেবেন? |
+| `skipBody` | You read {script}. Words are still read and typed in it. | आप {script} पढ़ते हैं। शब्द फिर भी इसी लिपि में पढ़ने और लिखने होंगे। | আপনি {script} পড়তে পারেন। শব্দগুলো তবু এই লিপিতেই পড়তে আর লিখতে হবে। |
+| `skipYes` | Skip the letters | अक्षर छोड़ें | অক্ষর বাদ দিন |
+| `explTitle` | Explain {course} in {language}? | {course} को {language} में समझाया जाए? | {course} কি {language} ভাষায় বোঝানো হবে? |
 | `widgetTitle` | Put today on your home screen? | आज का काम होम स्क्रीन पर रखें? | আজকের কাজ হোম স্ক্রিনে রাখবেন? |
 | `widgetBody` | A widget shows what is due and opens your lesson. | विजेट बताता है कि क्या बाकी है, और पाठ खोलता है। | উইজেট দেখায় কী বাকি, আর পাঠ খুলে দেয়। |
 | `addIt` | Add it | जोड़ें | যোগ করুন |
