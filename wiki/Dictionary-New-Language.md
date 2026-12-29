@@ -7,9 +7,9 @@ Source of truth: this wiki page. The recipe an orchestrating agent follows to bu
 ## 0. Before you start
 
 * The language has a Wiktionary extract on kaikki.org: `https://kaikki.org/dictionary/<Name>/kaikki.org-dictionary-<Name>.jsonl` (the name is the language's English name, `Bengali`; Hindustani is `Hindi`). Check it answers (`curl -sI`). The file is streamed, never kept: Bengali is 40 MB, Spanish 1.1 GB.
-* The app has an IPA engine for the language: `tools/transcribe.py` must handle its code (`python3 -c "import sys; sys.path.insert(0,'tools'); import transcribe; print(transcribe.transcribe('<a word>', '<code>'))"` prints a reading and an IPA). The language's rules file `decks/<code>/<code>-phonetics.yaml` gives the narrow `[ ]` form. Without an engine there is no IPA: ship without and list it (there is no threshold), or stop and report.
+* The app has an IPA engine for the language: `tools/transcribe.py` must handle its code (`python3 -c "import sys; sys.path.insert(0,'tools'); import transcribe; print(transcribe.transcribe('<a word>', '<code>'))"` prints a reading and an IPA). The language's rules file `decks/<code>/<code>-phonetics.yaml` (in the decks repository) gives the narrow `[ ]` form. Without an engine there is no IPA: ship without and list it (there is no threshold), or stop and report.
 * Tatoeba is optional. Its codes are ISO 639-3 (`ben`, `spa`, `tel`); check `https://downloads.tatoeba.org/exports/per_language/<code>/<code>_sentences.tsv.bz2` answers. `tatoeba.org` and `downloads.tatoeba.org` must be allowed hosts of your environment.
-* Work in a worktree on a branch from the pipeline's branch (or `main`, once the pipeline has merged). Packs go on a branch from `decks-live` (after the languages already there, so `dictionaries/index.json` lists every language).
+* Work in a worktree on a branch from the pipeline's branch (or `main`, once the pipeline has merged). Packs go on a branch from `main` of [aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks) (after the languages already there, so `dictionaries/index.json` lists every language). The tools are not in that repository: lay your worktree's over the decks checkout with `python3 tools/lay_tools.py <decks checkout>` ([Deck tools](Deck-Tools#lay_toolspy)), and again after each change to the config.
 * Disk: stream, and delete the work folder afterwards. A small language needs under 100 MB in all.
 
 ## 1. Write the config: `tools/dictionary_langs/<code>.yaml`
@@ -49,6 +49,8 @@ Download the extract to the scratch folder once and count (`json`, one line per 
 
 ## 3. Run the chain
 
+Run it, and every command below, from the decks checkout with the tools laid over it: the phonetic rules it reads are that repository's, and the `decks/` of a code checkout is an old, frozen copy.
+
 ```sh
 python3 tools/dictionary_run.py <code> --work $SCRATCH/work --out $SCRATCH/out
 ```
@@ -65,7 +67,7 @@ Read the reports, change the **config** only and run again. Things to check each
 
 ## 4. Pack, index, reports
 
-On a branch from `decks-live` (with the languages already published):
+On a branch from `main` of `aaronified/fluenough-decks` (with the languages already published), the tools laid over it:
 
 ```sh
 python3 tools/dictionary_run.py <code> --skip-fetch --work $SCRATCH/work --out dictionaries   # writes dictionaries/<code>/
@@ -75,7 +77,7 @@ python3 tools/dictionary_index.py spotcheck <code> --pack dictionaries/<code> --
 python3 tools/dictionary_validate.py --all dictionaries      # every pack against its config, and the index against the packs
 ```
 
-Never edit `dictionaries/index.json` by hand: when two language branches both changed it, take either side and run `index` again. Commit the pack folder, the index, `BUILD-REPORT.md` and `SPOTCHECK.md`; the pack pull request goes to `decks-live` as a draft until the tools it was built with have merged. Deck-side files are not touched. The language's config goes to `main` in its own pull request (docs and tools are not deck content).
+Never edit `dictionaries/index.json` by hand: when two language branches both changed it, take either side and run `index` again. Commit the pack folder, the index, `BUILD-REPORT.md` and `SPOTCHECK.md`; the pack pull request goes to `main` of `aaronified/fluenough-decks` as a draft until the tools it was built with have merged. Deck-side files are not touched. The language's config goes to `main` of the code repository in its own pull request (docs and tools are not deck content).
 
 ## 5. Run ten lookups and report
 

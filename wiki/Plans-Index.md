@@ -12,7 +12,7 @@ Every live plan in the wiki, one line each. Each plan has its own wiki page. Fin
 - [B1 Plans](Plan-B1-Plans): a B1 plan in every path
 - [Books Films Songs](Plan-Books-Films-Songs): books, films and songs you bring, with questions on them
 - [Culture In Decks](Plan-Culture-In-Decks): culture on the Decks screen, and the culture settings per language (built in PR #1525)
-- [Decks Repo Split](Plan-Decks-Repo-Split): decks-live moves to a separate public repository, with whole-deck NC support (next after release 0.19.0, owner 2026-12-27; #1677)
+- [Decks Repo Split](Plan-Decks-Repo-Split): decks-live moved to a separate public repository, aaronified/fluenough-decks (cut over 2026-12-29; the freeze of decks-live is left; whole-language NC support is a later step; #1677)
 - [Deck Browser](Plan-Deck-Browser): reviewing decks in the app, sent by mail
 - [Decks Branch](Plan-Decks-Branch): decks in a branch of their own, audit and migration plan
 - [Dictionary](Plan-Dictionary): a per-language dictionary as its own tab and download, built by an orchestration-only, code-based pipeline (proposed, mockup PR #1826)

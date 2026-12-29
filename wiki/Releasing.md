@@ -17,16 +17,33 @@ The owner's rules, as written in [CLAUDE.md](https://github.com/aaronified/fluen
   changelog, commits, tags and builds (`tools/prepare_release.py`). There is
   no release pull request.
 
+## Where the released app reads its decks
+
+A release carries no decks. The app downloads them, so which copy a phone reads
+depends on its version
+([ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)):
+
+| Version | Reads |
+|---|---|
+| 0.21.0 and later | `main` of [aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks), where decks are changed |
+| 0.9.0 to 0.20.0 | `decks-live` here, a read-only mirror of it until 2027-03-31 ([The mirror](Plan-Decks-Repo-Split#the-mirror)), then frozen |
+| 0.4.0 to 0.8.6 | `main`'s frozen `decks/` here |
+
+Never rename, delete or make private the decks repository, never rename the code
+repository, never delete `decks-live`, and never change `main`'s `decks/`: a
+released app cannot be told a new address. The freeze (the plan's WP11) is still
+to do: see
+[After the freeze](Plan-Decks-Repo-Split#after-the-freeze-on-a-released-app).
+
 ## Decks that need a newer app
 
 Not every phone updates as soon as a release is out, and decks are fetched
-from `decks-live` whatever the phone runs (an older app reads main's frozen
-copy of `decks/`). When new decks or a new language need
+whatever the phone runs. When new decks or a new language need
 what a release added, list them in `decks/min_app.json` (language code, or a
 deck file's path, to the version, such as `"0.7.1"`) in the same pull request
-that adds them, once that version is released or will be before the decks
-merge. The index then carries `min_app`, and apps from the first one that
-knows it show "Needs app X, Update" instead of downloading (ADR-0052). A phone
+in the decks repository that adds them, once that version is released or will be
+before the decks merge. The index then carries `min_app`, and apps from the
+first one that knows it show "Needs app X, Update" instead of downloading (ADR-0052). A phone
 on a release before that cannot be told anything: keep a new language hidden
 (`HIDDEN` in `tools/deck_index.py`) until most phones have the app that reads
 `min_app`, then unhide it together with its `min_app` entry. Never set

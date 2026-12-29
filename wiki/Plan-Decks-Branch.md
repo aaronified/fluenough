@@ -2,6 +2,17 @@
 
 Source of truth: this wiki page.
 
+> **Note (2026-12-29): the decks moved again.** They are now in their own public
+> repository,
+> [aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks), on
+> `main`, which the app downloads from since release 0.21.0; `decks-live` is a
+> read-only mirror of it until 2027-03-31, then frozen and never deleted
+> ([Plan-Decks-Repo-Split](Plan-Decks-Repo-Split),
+> [ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)). That reverses
+> the rejection of a second repository below (option B), because of the licence
+> question. The rest of this page is kept as written, as the history of the
+> first move.
+
 Status: stages 1 to 3 done, open items below (2026-11-06). Audit written, migration started in stages (2026-11-06). Owner's idea, quoted:
 "Can we instead keep all decks in a separate decks branch and the app will then
 pull the decks from there? The branch can have deck CI. While the app portion

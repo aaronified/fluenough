@@ -25,6 +25,19 @@ five share the same header, with the differences a core and a layer make. Beside
 [themes](#themes), each language's [number rules](#number-rules), and each
 language's [path](#paths).
 
+**Where the files are** (owner, 2026-12-27: "yes, use
+aaronified/fluenough-decks"): decks and dictionaries are in the public
+repository
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks),
+on `main`, and a deck pull request targets it
+([ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)). The `decks/`
+paths on this page are paths in that repository. The tools are in
+[aaronified/fluenough](https://github.com/aaronified/fluenough): lay them over a
+decks checkout with its `tools/lay_tools.py`
+([Deck tools](Deck-Tools#lay_toolspy)), then run every `tools/` command on this
+page from the decks checkout. `--next-id` above all: in a code checkout it reads
+an old, frozen `decks/` and hands out ids already used.
+
 Validate before committing:
 
 ```sh
@@ -538,10 +551,10 @@ and refuses to write a split that, merged back, would not be the old deck.
 5. **The old file is deleted in the same change.** The validator refuses the
    two side by side: they have the same id.
 6. **Nothing goes in `pubspec.yaml`.** The app bundles no deck: it downloads
-   them from `decks-live` ([ADR-0037](ADR-0037-Decks-Download-From-Main)), so a
-   new layer folder needs no asset line. `decks/index.json` is regenerated
-   on decks-live after the merge
-   ([How the app gets decks](#how-the-app-gets-decks-indexjson)).
+   them from the decks repository ([ADR-0037](ADR-0037-Decks-Download-From-Main),
+   [ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)), so a new layer
+   folder needs no asset line. `decks/index.json` is regenerated there after the
+   merge ([How the app gets decks](#how-the-app-gets-decks-indexjson)).
 7. The path does not change: it lists the deck's core id, `te-home`, which
    the single-file deck had too. Once a language has a core, its path needs
    its [B1 plan](#the-b1-plan).
@@ -3099,8 +3112,8 @@ error before moving on. Read the warnings; do not leave them unexplained.
    shares the file and theme ids are permanent.
 3. **Split the existing decks** the plan lists into a core and an English
    layer ([Splitting a deck](#splitting-a-deck)), one deck per commit, each
-   old file deleted in the same commit, and `decks/index.json` written
-   again with each. Nothing is added to `pubspec.yaml`
+   old file deleted in the same commit. Do not commit `decks/index.json`: a
+   workflow writes it after the merge. Nothing is added to `pubspec.yaml`
    ([ADR-0037](ADR-0037-Decks-Download-From-Main)). Give each word its `pos`
    as you go (a pronoun is `pronoun`): rules decks select their rows by it.
 4. **The sounds file and the script guide**, `<lang>-sounds.yaml` and
@@ -3178,21 +3191,29 @@ error before moving on. Read the warnings; do not leave them unexplained.
       reading deck that needs the script is listed in `alphabet`; a unit of
       reading decks that are not gives `words: 0`.
 
-   5. **Flag what you are unsure of.** Before finishing the unit, append a
-      row to `docs/review-queue/<lang>.md` ([the sidecar's
-      README](https://github.com/aaronified/fluenough/blob/main/docs/review-queue/README.md))
-      for each card you are unsure of: gender, part of speech, reading or
-      tone, a doubtful note, a traditional form, naturalness, a missing
-      phrase. It goes in the same commit as the unit. Use the card's real id
-      and never invent one; a question about the unit as a whole uses
-      `unit-level`. The one-line question must be answerable by a bilingual
-      reviewer. **Never put a flag in the deck YAML**: released apps reject
-      unknown card keys. The review bot, once built, asks the listed cards
-      first. (Owner, 2026-11-06, asked "Questions for a bilingual reviewer:
-      will these be in the decks? and asked to the reviewer when they
-      review?", answered "go B": one sidecar list per language, nothing
-      shipped to learners.) This is the per-unit counterpart of the
-      build-deck skill's step 7a.
+   5. **Flag the facet you doubt.** Before finishing the unit, append a row
+      to `docs/review-queue/<lang>.md` in the decks repository ([the sidecar's
+      README](https://github.com/aaronified/fluenough-decks/blob/main/docs/review-queue/README.md))
+      for each facet of a card you are unsure of, in the same commit as the
+      unit, under the header
+      `| card id | unit | facet | concern (optional) | raised by | date |`.
+      The facet is one of `word`, `reading`, `ipa`, `meaning`, `example`,
+      `note`, `unit`, `offence`, `audio`, and the card must have it; one row
+      per card and facet. **Write no question:** the app asks "Is the <facet>
+      on this card correct?" itself. The optional concern is one plain
+      statement of at most 140 characters, with no `?` and no other card id.
+      Use the card's real id and never invent one. A doubt about a unit or the
+      course is not a row: put it in the unit's notes or an issue. **Never put
+      a flag in the deck YAML**: released apps reject unknown card keys. CI
+      runs `tools/check_review_queue.py` on the rows. (Owner, 2026-11-06,
+      asked "Questions for a bilingual reviewer: will these be in the decks?
+      and asked to the reviewer when they review?", answered "go B": one
+      sidecar list per language, nothing shipped to learners. Owner,
+      2026-11-22: "Yes, go with option A and add the checker. Also, the
+      questions should be more about is this facet on this card correct? Yes /
+      options + free text. Do not try to invent questions from the free text
+      fields. That is inviting disaster.") This is the per-unit counterpart of
+      the build-deck skill's step 7a.
 
    When a planned unit's deck is written, the unit's `planned` becomes
    `decks` in the same change, and its `words` is checked against what it
@@ -3227,10 +3248,15 @@ error before moving on. Read the warnings; do not leave them unexplained.
 
 ## How the app gets decks: `index.json`
 
-The app bundles no deck. It downloads each language's files from this
-repository's `decks-live` branch, on `raw.githubusercontent.com`, the first time
-a learner chooses the language, and checks for changes at most once a day
-after that ([ADR-0037](ADR-0037-Decks-Download-From-Main)). What it
+The app bundles no deck. It downloads each language's files from `main` of
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks), on
+`raw.githubusercontent.com`, the first time a learner chooses the language, and
+checks for changes at most once a day after that
+([ADR-0037](ADR-0037-Decks-Download-From-Main),
+[ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)). Releases 0.9.0
+to 0.20.0 read the `decks-live` branch of the code repository instead, a
+read-only mirror of the same files until 2027-03-31, then frozen and never
+deleted ([The mirror](Plan-Decks-Repo-Split#the-mirror)). What the app
 downloads is listed in `decks/index.json`:
 
 - **Every language** in `decks/`, except those in `HIDDEN` in
@@ -3297,9 +3323,10 @@ downloads is listed in `decks/index.json`:
   both `schema: 1`. The answers file is listed here, never under the
   language's `files`.
 
-**You do not write the index.** A workflow (`deck-index.yml`) runs
-`python3 tools/deck_index.py` on decks-live after each merge that touches `decks/`
-and commits the result (owner, 2026-10-23), so a pull request is not failed
+**You do not write the index.** A workflow of the decks repository
+(`deck-index.yml`) runs `python3 tools/deck_index.py` after each merge to its
+`main` that touches `decks/` and commits the result (owner, 2026-10-23), so a
+pull request is not failed
 for a stale index: the validate job and the tools' test that validates the real decks set `FLUENOUGH_SKIP_INDEX_CHECK`. The validator still checks it when run locally. A phone
 checks each file against its hash and refuses one that does not match.
 
@@ -3412,8 +3439,9 @@ the word is agreed, one PR applies it and them, so the card is never
 half-changed. The card's `id` never changes. A proposal whose `with` names
 a proposal that is gone is outdated.
 
-Once `REVIEW_AGREEMENTS_NEEDED` reviewers have accepted a proposal (1 by
-default), the bot writes `text` into the field and removes the proposal and
+Once a reviewer other than the proposer has accepted a proposal (the review
+quorum, `REVIEW_QUORUM` in `tools/review_quorum.py`, less the proposer's own
+review), the bot writes `text` into the field and removes the proposal and
 every other proposal on that field of the card. A proposal whose field no
 longer says `now` is outdated: the validator notes it in an `info` line,
 the app does not show it, and the bot removes it. To overrule a proposal,
@@ -3498,9 +3526,8 @@ skips them (#519, owner, 2026-10-30: "a `verified` field on cards").
   `lib/core/review/review_question.dart` has it); `confusable:` and the
   confusable's `id`; `sound`. Nothing else is recorded: not who agreed
   (that stays in `review-answers/`) and not a count. A point is listed once
-  two reviewers, by default (`REVIEW_AGREEMENTS_NEEDED` plus the first),
-  have answered Yes. A point settled "no" or closed after a disagreement is
-  never listed.
+  two reviewers (`REVIEW_QUORUM` in `tools/review_quorum.py`) have answered
+  Yes. A point settled "no" or closed after a disagreement is never listed.
 - **Where.** On every entry that holds the card itself (a single file's
   card, a core's card, a layer's own card), as one line like `checked_by`'s:
   its own line on a block card, last before the closing brace on a flow
@@ -3954,7 +3981,7 @@ passes them by, as it does `media`, and keeps showing the default guide.
 
 A script deck teaches a language's letters, signs, conjuncts, digits and
 reading before its words; the [script guide](#script-guides) explains how the
-script works. The existing script decks are on `decks-live`, and are the
+script works. The existing script decks are in the decks repository, and are the
 model for new ones: `decks/bn/bn-script-*.yaml` (Bengali),
 `decks/hi/hi-script-*.yaml` (Hindustani in Devanagari),
 `decks/hi/hi-script-perso-arabic-*.yaml` (Hindustani in the Perso-Arabic
@@ -4114,7 +4141,7 @@ is read), or a letter or example of one of its `script_units`; one that is
 neither is an error ("chars lists 'x', which is no card's target ..."). The
 reverse, a one-character card of those decks that `chars` leaves out, is a
 **warning** for now (`TOPIC_CHARS_MISSING_IS_ERROR` in
-`tools/validate_decks.py`), because decks-live's hiragana and katakana topics
+`tools/validate_decks.py`), because the decks repository's hiragana and katakana topics
 list the 46 basic letters but also name the marks, combos and small-kana decks.
 What counts as one character is Unicode's own (a letter with its marks, a
 conjunct joined by a virama), never a script's name. A topic with `chars` and
@@ -4238,8 +4265,8 @@ fact carries its own text in every language it is written in. It has
 
 ## Deck kinds, levels, hidden decks, sources, creators and topics
 
-Culture, proverb, multi-word-verb and professional decks arrive as data on
-`decks-live`; the design and the reasons are in
+Culture, proverb, multi-word-verb and professional decks arrive as data with
+the decks; the design and the reasons are in
 [Plan-Deck-Kinds-And-Topics](Plan-Deck-Kinds-And-Topics). The question types
 stay the fixed set of #107: a genre only narrows which a card may be asked.
 

@@ -4,6 +4,28 @@ Source of truth: this wiki page.
 
 Deck content, one YAML file per deck, organised by language code.
 
+The decks are in their own public repository,
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks), on
+`main` (owner, 2026-12-27: "yes, use aaronified/fluenough-decks";
+[ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)). Deck branches
+start from it and deck pull requests target it. The tree below is that
+repository's `decks/`. `decks-live` in the code repository is a read-only mirror
+of it: never branch from it or open a pull request against it.
+
+The tools are not in the decks repository. They stay in
+[aaronified/fluenough](https://github.com/aaronified/fluenough): clone both side
+by side, and from the root of the decks checkout run
+
+```sh
+python3 ../fluenough/tools/lay_tools.py .
+```
+
+Then run every `tools/` command from the decks checkout. The laid folders
+(`tools/`, `assets/`, `test/`, `lib/`) are ignored there: never commit them.
+Card ids come from `python3 tools/validate_decks.py --next-id <lang>`, run only
+this way: in a code checkout it reads an old, frozen `decks/` and hands out ids
+already used.
+
 ```
 decks/
   bn/  bn-first-words.yaml        a core: the Bengali side of a deck, for every learner
@@ -48,10 +70,11 @@ specification.
 
 **The app downloads these files; it does not bundle them** (#210, ADR-0037).
 `index.json` lists every language with its files, each with its size and
-SHA-256, and the app reads it from `decks-live` on GitHub. `themes.yaml` is
-edited here on decks-live and downloads with the decks (its copy on main is only
-the app's bundled fallback; [Plan-Deck-Owned-Data](Plan-Deck-Owned-Data)). After a merge touching `decks/`, a workflow writes the
-index again on decks-live; do not run `tools/deck_index.py` or commit the index.
+SHA-256, and the app reads it from the decks repository on GitHub. `themes.yaml`
+is edited there and downloads with the decks (its copy in the code repository is
+only the app's bundled fallback; [Plan-Deck-Owned-Data](Plan-Deck-Owned-Data)).
+After a merge touching `decks/`, a workflow there writes the index again; do not
+run `tools/deck_index.py` or commit the index.
 Validating a single deck or one language directory only checks what you
 pointed it at. A language listed in `HIDDEN` in `tools/deck_index.py` is left out of the
 index but still validated; none is hidden now.
@@ -63,7 +86,8 @@ card and removes the line. Learners never see a proposal. Do not write or
 edit one by hand; to overrule one, delete its line or change the field.
 See "Proposals" in the format specification.
 
-Validate before committing — CI runs exactly this:
+Validate before committing, from the decks checkout with the tools laid over it.
+CI runs exactly this:
 
 ```sh
 python3 tools/validate_decks.py decks/
@@ -109,10 +133,12 @@ are fine, and each item taken from outside names its source. The deck's
 [Licensing deck content](Deck-Format#licensing-deck-content).
 
 **Run the tools before you push** (see the checklist under
-[Contributing](Contributing#before-opening-the-pull-request)): `python3 tools/deck_index.py`, then
-`python3 tools/validate_decks.py decks/`. They need PyYAML
-(`pip install pyyaml`). To turn a wordlist into a deck, use
-`tools/import_csv.py` (see `tools/README.md`).
+[Contributing](Contributing#before-opening-the-pull-request)):
+`python3 tools/validate_decks.py decks/`, from a decks checkout with the tools
+laid over it. They need PyYAML (`pip install pyyaml`). To turn a wordlist into a
+deck, use `tools/import_csv.py` (see `tools/README.md`). Open the pull request
+in [aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks),
+against its `main`.
 
 ---
 
@@ -120,6 +146,6 @@ are fine, and each item taken from outside names its source. The deck's
 
 The build steps for agents are in [build-deck](https://github.com/aaronified/fluenough/blob/main/.claude/skills/build-deck/SKILL.md). Deck work goes in larger pull requests: several units per branch, one review per pull request (owner, 2026-10-30).
 
-Before finishing a unit, a builder flags each card it is unsure of in `docs/review-queue/<lang>.md`, in the same commit as the deck (build-deck step 7a; in the wiki, [Deck-Format](Deck-Format#writing-a-b1-course) step 7, item 5). Flags never go in the deck YAML. Owner, 2026-11-06: the questions go to a sidecar list per language that the review bot reads, not into the decks ("go B").
+Before finishing a unit, a builder flags each facet of a card it is unsure of in `docs/review-queue/<lang>.md` (a row names the card and the facet, and asks no question), in the same commit as the deck (build-deck step 7a; in the wiki, [Deck-Format](Deck-Format#writing-a-b1-course) step 7, item 5). Flags never go in the deck YAML. Owner, 2026-11-06: the questions go to a sidecar list per language that the review bot reads, not into the decks ("go B").
 
 See also: [Home](Home)
