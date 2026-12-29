@@ -47,13 +47,13 @@ offline on your phone once a language's decks are downloaded.
 A Bengali learner from English, three and a half weeks in.
 
 <p align="center">
-  <img src="docs/screenshots/hero.png" width="100%" alt="Three phones: the Home screen with the day's lesson and the words due by skill, the Bengali course path, and Progress with the words known and how well each skill is going">
+  <img src="docs/screenshots/hero.png" width="100%" alt="Three phones: the Home screen with the day's lesson and the words due by skill, the Bengali course path, and Progress with the words known, the achievements and the week's streak">
 </p>
 
 A learning session: a new word is shown, then asked in different ways, and
 it counts as learned only when both answers are right.
 
-<p align="center"><img src="docs/screenshots/learning-session.gif" width="210" alt="A learning session on a phone: a Bengali word is shown, then asked in several types of question (choose the meaning, choose the word, put the words in order), and Learned appears when both answers were right"></p>
+<p align="center"><img src="docs/screenshots/learning-session.gif" width="230" alt="A learning session on a phone: new Bengali words are shown, then each is asked by sight and by ear (choose what it means), and Learned appears when both answers were right"></p>
 
 <details>
 <summary>More: scrolling through the screens, and reviewing</summary>
@@ -64,16 +64,16 @@ it counts as learned only when both answers are right.
     <td align="center"><strong>Today</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/deck-path.gif" width="210" alt="The Bengali course path: done units, the unit up next, milestones, and the units still being written, shown as Coming"></td>
-    <td align="center"><img src="docs/screenshots/today.gif" width="210" alt="Today: the day's lesson, the words due by skill, the streak, quick revision and the day's fact"></td>
+    <td align="center"><img src="docs/screenshots/deck-path.gif" width="230" alt="The Bengali course path: the course card, the unit up next, then the units and milestones after it"></td>
+    <td align="center"><img src="docs/screenshots/today.gif" width="230" alt="Today: the day's lesson, the words due by skill, the streak, the situations to come and the day's fact"></td>
   </tr>
   <tr>
     <td align="center"><strong>Progress</strong></td>
     <td align="center"><strong>Reviewing</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/progress.gif" width="210" alt="Progress: reviews, what is remembered, the streak, twelve weeks of reviews, and how well each skill and tag is going"></td>
-    <td align="center"><img src="docs/screenshots/review.gif" width="210" alt="Reviewing the Bengali Family unit: the rater code, cards marked right, and cards still to check"></td>
+    <td align="center"><img src="docs/screenshots/progress.gif" width="230" alt="Progress: the words and rules known, the level, achievements, the week's streak, mastery by skill, the hours and the weakest tags"></td>
+    <td align="center"><img src="docs/screenshots/review.gif" width="230" alt="Reviewing the Bengali Family unit: the rater code, cards marked right or with a suggestion, and cards still to check"></td>
   </tr>
 </table>
 

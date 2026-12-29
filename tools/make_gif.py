@@ -54,7 +54,11 @@ def encode(frames, width: int, colors: int, fps: float) -> bytes:
     for f in sample:
         sheet.paste(f, (0, y))
         y += f.height
-    palette = sheet.quantize(colors=colors - 1, method=Image.Quantize.MEDIANCUT)
+    # The median cut alone merges small patches of colour (a skill's chip turns
+    # grey): one k-means pass moves the entries back onto them.
+    palette = sheet.quantize(
+        colors=colors - 1, method=Image.Quantize.MEDIANCUT, kmeans=1
+    )
     # The first pixel is the flat background: it keeps its exact colour, in an
     # entry of its own, so a GIF stands on the same colour as the stills.
     corner = scaled[0].getpixel((0, 0))
