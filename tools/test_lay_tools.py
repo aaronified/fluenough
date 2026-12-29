@@ -18,6 +18,7 @@ class LayToolsTest(unittest.TestCase):
         self.target = base / "decks"
         self.source.mkdir()
         self.target.mkdir()
+        self.write(self.target, "decks/zz/a.yaml", "a deck")
         for name in lay_tools.FOLDERS:
             self.write(self.source, f"{name}/file.txt", f"code {name}")
         self.write(self.source, "tools/__pycache__/x.pyc", "compiled")
@@ -53,7 +54,8 @@ class LayToolsTest(unittest.TestCase):
 
     def test_decks_are_not_copied(self):
         lay_tools.lay(self.source, self.target)
-        self.assertFalse((self.target / "decks").exists())
+        self.assertFalse((self.target / "decks" / "card.yaml").exists())
+        self.assertEqual(self.read(self.target, "decks/zz/a.yaml"), "a deck")
 
     def test_a_target_that_is_not_a_directory_is_refused(self):
         missing = self.target / "missing"
@@ -66,6 +68,21 @@ class LayToolsTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             lay_tools.lay(self.source, self.source)
         self.assertEqual(self.read(self.source, "tools/file.txt"), "untouched")
+
+    def test_another_code_checkout_is_refused_and_nothing_changes(self):
+        self.write(self.target, "pubspec.yaml", "name: fluenough")
+        self.write(self.target, "tools/file.txt", "uncommitted edit")
+        with self.assertRaises(ValueError):
+            lay_tools.lay(self.source, self.target)
+        self.assertEqual(self.read(self.target, "tools/file.txt"), "uncommitted edit")
+        self.assertFalse((self.target / "lib").exists())
+
+    def test_a_folder_without_decks_is_refused_and_nothing_is_written(self):
+        unrelated = self.target.parent / "unrelated"
+        unrelated.mkdir()
+        with self.assertRaises(ValueError):
+            lay_tools.lay(self.source, unrelated)
+        self.assertEqual(list(unrelated.iterdir()), [])
 
     def test_a_missing_source_folder_is_refused(self):
         for path in (self.source / "lib").iterdir():

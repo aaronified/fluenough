@@ -10,8 +10,10 @@ the folders the `main-tools` action lays today. Files are overwritten; files
 already in the target that the code checkout does not have are left alone.
 __pycache__ folders and .pyc files are not copied.
 
-Refused, with nothing copied, when the target is not a directory, or is the
-code checkout itself. A missing source folder, or any copy error, also fails.
+Refused, with nothing copied, when the target is not a directory, is the code
+checkout itself, has a pubspec.yaml (another code checkout) or has no decks/
+folder (not a decks checkout): the copy would overwrite what is there. A
+missing source folder, or any copy error, also fails.
 
 Exit status: 0 when everything was laid, 1 otherwise (a message on stderr
 says what failed), 2 if the arguments are wrong.
@@ -35,6 +37,12 @@ def lay(source: Path, target: Path) -> None:
         raise ValueError(f"the target is not a directory: {target}")
     if target == source:
         raise ValueError(f"the target is the code checkout itself: {target}")
+    if (target / "pubspec.yaml").exists():
+        raise ValueError(
+            f"the target has a pubspec.yaml, so it is a code checkout: {target}"
+        )
+    if not (target / "decks").is_dir():
+        raise ValueError(f"the target has no decks/ folder: {target}")
     for name in FOLDERS:
         if not (source / name).is_dir():
             raise ValueError(f"the code checkout has no {name}/ folder: {source}")
