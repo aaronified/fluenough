@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Courses have a new home.** Update the app to keep getting new and improved courses.
+
 ## [0.20.0] - 2026-12-28
 
 ### Added

@@ -1,5 +1,5 @@
 // The dictionary screens' tests: a DictionaryService over the tiny packs of
-// test/fixtures/dictionary, served as GitHub's decks-live would.
+// test/fixtures/dictionary, served as the decks repository would be.
 
 import 'dart:io';
 

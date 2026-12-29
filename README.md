@@ -286,9 +286,10 @@ International Phonetic Alphabet, and English Braille (uncontracted UEB, typed
 on the app's own six-dot keyboard). Each is tagged Complete once its path is
 written. See [wiki Roadmap](https://github.com/aaronified/fluenough/wiki/Roadmap).
 
-The app comes with no decks. It downloads a language's decks from this
-repository's `decks-live` branch when you choose it, and you can start once its
-first five are in; after that it works offline. Fixed and new decks arrive
+The app comes with no decks. It downloads a language's decks from
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks)
+when you choose it, and you can start once its first five are in; after that it
+works offline. Fixed and new decks arrive
 without an app update: once a day at most it asks whether to fetch them, and
 Settings > Your languages > Languages lists each language, with an update
 check and Remove in its sheet, and can turn the daily check off

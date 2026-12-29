@@ -16,8 +16,8 @@ import 'support/memory_blob_store.dart';
 
 const String _dir = 'test/fixtures/dictionary';
 
-/// GitHub's `decks-live` as the fixtures hold it. [stale] paths answer wrongly
-/// until asked fresh, as a cache does; [damaged] ones always do.
+/// The decks repository on GitHub, as the fixtures hold it. [stale] paths
+/// answer wrongly until asked fresh, as a cache does; [damaged] ones always do.
 class _Fetcher implements DeckFetcher {
   final List<String> asked = <String>[];
   final Set<String> stale = <String>{};

@@ -39,8 +39,8 @@ class Fetched {
   bool get ok => bytes != null;
 }
 
-/// Where the decks come from: the repository's `main` branch, path by path,
-/// `decks/index.json` first. Narrow enough that tests fake it; only
+/// Where the decks come from: the decks repository's `main` branch, path by
+/// path, `decks/index.json` first. Narrow enough that tests fake it; only
 /// `main.dart` names the one that reaches GitHub.
 abstract interface class DeckFetcher {
   /// Downloads [path], such as `decks/index.json`. Never throws: a failure
@@ -99,13 +99,15 @@ class GitHubDeckFetcher implements DeckFetcher {
          sleep: sleep ?? RetryPolicy.standard.sleep,
        );
 
-  /// The repository's `decks-live` branch, which the app downloads its decks
-  /// from: the latest decks, not those of the app's release (ADR-0037). Before
-  /// 0.8.x the decks came from `main`, whose copy is frozen: an older app keeps
-  /// the decks it had and gets no new ones.
+  /// The `main` branch of the decks repository, aaronified/fluenough-decks,
+  /// which the app downloads its decks and dictionaries from: the latest ones,
+  /// not those of the app's release (ADR-0037). Releases 0.9.0 to 0.20.0 read
+  /// the `decks-live` branch of the app's repository, which mirrors this one
+  /// for a limited time; older ones read the frozen copy on that repository's
+  /// `main`.
   static final Uri defaultBase = Uri.https(
     'raw.githubusercontent.com',
-    '/aaronified/fluenough/decks-live/',
+    '/aaronified/fluenough-decks/main/',
   );
 
   final Uri base;
