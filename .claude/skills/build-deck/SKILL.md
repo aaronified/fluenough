@@ -13,6 +13,23 @@ is the guide and `tools/validate_decks.py` is the test (owner, 2026-10-13,
 writing, and [AGENTS.md](../../../AGENTS.md) and [CLAUDE.md](../../../CLAUDE.md)
 for the rules. Section names below are headings in wiki/Deck-Format.md.
 
+**Where decks are** (owner, 2026-12-27: "yes, use
+aaronified/fluenough-decks"): in the public repository
+`aaronified/fluenough-decks`, on `main`. Deck branches start from it and deck
+pull requests target it. `decks-live` in `aaronified/fluenough` is a read-only
+mirror: never branch from it or open a pull request against it.
+
+The tools are not in the decks repository. From an up-to-date checkout of
+`aaronified/fluenough`, lay them over the decks checkout:
+
+```sh
+python3 tools/lay_tools.py <decks checkout>
+```
+
+Then run every `tools/` command in this skill from the decks checkout; the
+`decks/` and `docs/review-queue/` paths below are there too. The laid folders
+(`tools/`, `assets/`, `test/`, `lib/`) are ignored there: never commit them.
+
 Before you start:
 
 - Card ids are permanent: never renumber, reuse or tidy one (AGENTS.md rule 1).
@@ -73,9 +90,12 @@ Before you start:
    `listening_passages` and `reading_passages` ("Paths", "The B1 plan"). The
    planned size is one number for every native language.
 2. **Get ids.** `python3 tools/validate_decks.py --next-id <lang>` gives the
-   next free card id of the language. Take ids from it and nothing else. A
-   word another deck already teaches is listed by `ref`, not written twice
-   ("A word in more than one deck: `ref`").
+   next free card id of the language. Take ids from it and nothing else. Run
+   it from the decks checkout with the tools laid over it (above): in
+   `aaronified/fluenough` it reads the frozen `decks/` and hands out ids
+   already used, and CI catches a clash with a card that exists, not the reuse
+   of a deleted card's id. A word another deck already teaches is listed by
+   `ref`, not written twice ("A word in more than one deck: `ref`").
 3. **Write the core and the English layer.**
    - Core: `decks/<lang>/<lang>-<name>.yaml`, `part: "core"` ("A core"). Only
      the language learnt: `target`, `reading` (letters *based on* ISO 15919;
@@ -162,9 +182,8 @@ Before you start:
    in the same change, keep `words` at least what the unit now counts, keep
    `grammar` and any `milestone`. Each deck's core id appears on the path
    once. A theme not in `decks/themes.yaml` is added there with the first deck
-   ("Writing a B1 course", step 2); theme ids are permanent. The first layer
-   folder of a language needs its `pubspec.yaml` line, in a commit of its
-   own ("Splitting a deck").
+   ("Writing a B1 course", step 2); theme ids are permanent. A new layer
+   folder needs nothing in `pubspec.yaml` ("Splitting a deck").
 6. **Fill from Wiktionary and Wikipedia** (semi-verified data, each item
    naming its source; `tools/README.md`). Once the cards are written, fill
    their empty fields from the language's kaikki.org extract
@@ -192,9 +211,11 @@ Before you start:
 7. **Check.** CI runs the validator
    (`python3 tools/validate_decks.py decks/`); read its result, and fix every
    error and each warning or explain it. Do not run `tools/deck_index.py` or
-   commit `decks/index.json`: a workflow regenerates it on `decks-live` after the
-   merge (owner, 2026-10-23). A deck branch starts from `decks-live`, and its
-   pull request opens against `decks-live`, not main (owner, 2026-11-06).
+   commit `decks/index.json`: a workflow in the decks repository regenerates it
+   after the merge (owner, 2026-10-23). A deck branch starts from the decks
+   repository's `main`, and its pull request opens against that (owner,
+   2026-12-27: "yes, use aaronified/fluenough-decks"), never against
+   `decks-live`.
    Tools details: `tools/README.md`.
 7a. **Flag the facet you doubt.** Before finishing a unit, append a v2 row to
    `docs/review-queue/<lang>.md` for each facet of a card you are unsure of,
@@ -216,10 +237,10 @@ Before you start:
    "the questions should be more about is this facet on this card correct?
    Yes / options + free text. Do not try to invent questions from the free
    text fields. That is inviting disaster."
-8. **Ship.** Never create tags. For the owner's work, open a pull request
-   (owner, 2026-10-16: "Do use PRs for everything"); a deck-only change
-   needs only "Validate decks" and "Released app reads the decks" green
-   (CLAUDE.md). Contributors open a pull request on a branch
+8. **Ship.** Never create tags. For the owner's work, open a pull request in
+   the decks repository (owner, 2026-10-16: "Do use PRs for everything"); a
+   deck-only change needs only "Validate decks" and "Released app reads the
+   decks" green (CLAUDE.md). Contributors open a pull request on a branch
    `deck/<name>` ([CONTRIBUTING.md](../../../CONTRIBUTING.md), AGENTS.md
    "Branches, commits, pull requests"). Get one independent review (Sonnet)
    before finishing (CLAUDE.md, "Which model does what"); no extra passes.

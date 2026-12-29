@@ -40,10 +40,19 @@ it on macOS or Windows, or generated the iOS folder.
 
 ## Commands
 
+The decks are in
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks);
+the tools are here. Lay the tools over a checkout of the decks, then run them
+from it (the laid folders are never committed there).
+
 ```sh
 # Decks — no Flutter toolchain needed, just Python 3.11+ and PyYAML
-python3 tools/deck_index.py                     # CI does this on decks-live; rarely by hand
+python3 tools/lay_tools.py ../fluenough-decks   # from this repository
+cd ../fluenough-decks
+python3 tools/validate_decks.py --next-id <lang>  # here only: see rule 1
+python3 tools/deck_index.py                     # CI does this there; rarely by hand
 python3 tools/validate_decks.py decks/          # 0 ok, 1 errors, 2 bad args
+cd -                                            # back to this repository
 
 # Code — needs the Flutter SDK (3.47+)
 flutter analyze
@@ -80,8 +89,8 @@ and why Waydroid cannot test audio, is in
 | `lib/core/data/` | drift database, repositories | **high — coordinate** |
 | `lib/features/` | UI, one directory per screen area | low if you stay in yours |
 | `lib/l10n/` | Interface strings, one ARB file per locale | low |
-| `decks/<lang>/` | Content, one YAML file per deck, or a core and its layers (`decks/<lang>/<native>/`); the language's path, `<lang>-path.yaml`, shared by every native language. The app downloads them from `decks-live` (ADR-0037; main's copy is frozen for old apps) | very low |
-| `decks/index.json` | What the app downloads, written by `tools/deck_index.py`; regenerated on `decks-live` after each merge (`deck-index.yml`) | low — never hand-edit |
+| `decks/<lang>/` | Content, one YAML file per deck, or a core and its layers (`decks/<lang>/<native>/`); the language's path, `<lang>-path.yaml`, shared by every native language. They are changed in `aaronified/fluenough-decks`, which the app downloads them from (ADR-0037); releases 0.9.0 to 0.20.0 read its mirror, `decks-live` here, and older ones main's `decks/`, which is frozen | very low |
+| `decks/index.json` | What the app downloads, written by `tools/deck_index.py`; regenerated in the decks repository after each merge (`deck-index.yml` there). The copy here is frozen | low — never hand-edit |
 | `tools/` | Python deck validator and importer | low |
 | `wiki/ADR-*.md` | Architecture decision records (the wiki's flat folder; ADR-0044) | low |
 | `pubspec.yaml` | Dependencies | **high — coordinate** |
@@ -114,7 +123,9 @@ the language a deck is taught from (`es-core-0001` became `es-en-core-0001`).
 #143 renamed every card once more, so that an id names only the language
 learned (`es-en-core-0001` became `es-0001`), and a word repeated across decks
 or courses is one card (ADR-0018). Neither will be repeated. A new card takes
-`python3 tools/validate_decks.py --next-id <language>`.
+`python3 tools/validate_decks.py --next-id <language>`, run from a decks
+checkout with the tools laid over it (*Commands*). Run in this repository it
+reads the frozen `decks/` and hands out ids already used.
 
 ### 2. Quote YAML values that are not obviously prose.
 
@@ -367,6 +378,10 @@ CI jobs green, and every review conversation resolved. Force pushes and branch
 deletion are refused. Work on a branch from the start. (An agent's work for
 the owner goes through a pull request too, except a change to documentation
 only, which the owner has pushed straight to main: see [CLAUDE.md](CLAUDE.md).
+A deck pull request is opened in
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks),
+against its `main` (owner, 2026-12-27: "yes, use aaronified/fluenough-decks"),
+never against `decks-live` here, which is a read-only mirror of it.
 A change to decks only needs "Validate decks" and "Released app reads the
 decks" green. Deck work goes in larger pull requests, several units each: see
 [CLAUDE.md](CLAUDE.md).)

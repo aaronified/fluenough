@@ -16,6 +16,10 @@
 
 ### For deck changes
 
+Course decks are not changed here: open that pull request in
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks),
+against its `main`. `decks-live` here is a read-only mirror of it.
+
 - [ ] I have the right to contribute this content, and `license` says so
 - [ ] No existing card id was renumbered, reused or removed-and-replaced
 - [ ] Romanisations and other bare values are quoted (`"no"`, not `no`)
@@ -24,7 +28,7 @@
 - [ ] Every `language` and `native` block has its ISO 639-3 code (`iso639_3`)
 - [ ] A new language comes with a `<code>-facts.yaml` of 30+ facts, or an issue for one
 
-- [ ] One concern only; rebased on its base branch (`decks-live` for decks, `main` for everything else)
+- [ ] One concern only; rebased on `main`
 - [ ] Agent assistance disclosed with a `Co-Authored-By:` trailer, if any
 
 New here? See [CONTRIBUTING.md](../CONTRIBUTING.md) and [AGENTS.md](../AGENTS.md).

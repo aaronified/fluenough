@@ -28,7 +28,7 @@ ones that matter most; read the section before acting on one.
 - **Three language sessions at a time** (owner, 2026-12-23: "Do 3 languages together"), each a Sonnet architect with its own agents. This replaces the two of 2026-12-06.
 - **Deck work restarted** (owner, 2026-12-06: "Restart the deck works. 2 at a time."; the number is replaced by the line above): each language session is a Sonnet architect with its own agents. This replaces the 2026-12-04 "dictionaries first" order and, for the present, the 2026-12-01 limit of three language sessions ([Content and decks](#content-and-decks), [Owner-Decisions-History](wiki/Owner-Decisions-History.md)).
 - **Dictionaries are built** (owner, 2026-12-06: "Whatever could be built is built. Now archive the dictionary sessions then"): the dictionary sessions are archived; 66 packs are live on `decks-live`; skipped languages and reasons are on [Dictionary-Queue](wiki/Dictionary-Queue.md). Own script only and no review still hold ([Content and decks](#content-and-decks)).
-- **Decks live on `decks-live`** (owner, 2026-11-06): deck PRs target it; its index and review queue are regenerated there; deck-owned data (`decks/themes.yaml` and any file entirely about decks) lives there too and reaches apps with the decks ([Content and decks](#content-and-decks), [Plan-Deck-Owned-Data](wiki/Plan-Deck-Owned-Data.md)).
+- **Decks live in `aaronified/fluenough-decks`** (owner, 2026-12-27: "yes, use aaronified/fluenough-decks"): deck PRs target its `main`; its index and review queue are regenerated there; deck-owned data (`decks/themes.yaml` and any file entirely about decks) lives there too and reaches apps with the decks. Lay the tools over a decks checkout with `tools/lay_tools.py` before running any, `--next-id` included, or card ids are reused. `decks-live` here is a read-only mirror: no deck change goes there ([Content and decks](#content-and-decks), [Plan-Decks-Repo-Split](wiki/Plan-Decks-Repo-Split.md)).
 - **Card ids are permanent**, YAML scalars are quoted, and `lib/core` has no Flutter imports ([AGENTS.md](AGENTS.md)).
 - **Mockups and text size:** build the approved spec exactly, at 1.4x text only; a `direct-code` issue has every decision made ([Mockups, issues and dependencies](#mockups-issues-and-dependencies)).
 - **Never stop anything** unless the owner explicitly asks ([Agents and models](#agents-and-models)).
@@ -96,7 +96,7 @@ never more than one Haiku deck builder (replaced for deck workers on 2026-11-14 
 split (one Haiku and one Sonnet on decks, one Sonnet on the Today chain), which
 is kept in [Owner-Decisions-History](wiki/Owner-Decisions-History.md).
 
-**Deck workers share one branch per language level** (owner, 2026-11-14: "Put more deck workers. 3 is too slow. But all deck workers should commit to the same language level PRs, which will only get one sonnet review each."). The one-builder and three-builder limits above do not cap Haiku deck workers: the architect runs as many as the work needs. All deck workers of one language level commit to ONE shared integration branch for that level (for example `decks/ja-g6-kanji`, `decks/te-b1-wave1`, `decks/es-b1-wave1`), each in its own worktree, merging the shared branch and `decks-live` before every fast-forward push to it. The architect opens ONE pull request for that branch, which gets exactly ONE Sonnet review (a second only if the first found a breaking bug). Workers never open pull requests. Rule 17 in [Deck-Work-Queue](wiki/Deck-Work-Queue.md) has the details. When the reviews will run, drop 2 deck workers for each sonnet review (owner, 2026-11-14: "When the reviews will run, drop 2 deck workers for each sonnet reviews."). While a Sonnet review runs, the architect runs two fewer deck workers for each review running, so the total number of agents stays about the same; no new deck worker starts in the freed slots until that review has finished, and deck workers already running are never stopped.
+**Deck workers share one branch per language level** (owner, 2026-11-14: "Put more deck workers. 3 is too slow. But all deck workers should commit to the same language level PRs, which will only get one sonnet review each."). The one-builder and three-builder limits above do not cap Haiku deck workers: the architect runs as many as the work needs. All deck workers of one language level commit to ONE shared integration branch for that level (for example `decks/ja-g6-kanji`, `decks/te-b1-wave1`, `decks/es-b1-wave1`), each in its own worktree, merging the shared branch and the decks repository's `main` before every fast-forward push to it. The architect opens ONE pull request for that branch, which gets exactly ONE Sonnet review (a second only if the first found a breaking bug). Workers never open pull requests. Rule 17 in [Deck-Work-Queue](wiki/Deck-Work-Queue.md) has the details. When the reviews will run, drop 2 deck workers for each sonnet review (owner, 2026-11-14: "When the reviews will run, drop 2 deck workers for each sonnet reviews."). While a Sonnet review runs, the architect runs two fewer deck workers for each review running, so the total number of agents stays about the same; no new deck worker starts in the freed slots until that review has finished, and deck workers already running are never stopped.
 
 **Opus only when the owner explicitly asks**, reviews included (owner,
 2026-10-22). Nothing defaults to Opus.
@@ -137,9 +137,10 @@ contributor.
 - **Pull requests for everything else** (owner, 2026-10-16: "Do use PRs for
   everything", replacing "Push straight to main" of 2026-10-11). Every other
   change goes through a pull request to main
-  (or, for decks, to `decks-live`). Before it merges, CI's checks pass (`flutter
-  analyze`, the full `flutter test`, the deck validator and the tools'
-  tests) and one review finds nothing blocking (see "Which model does what").
+  (or, for decks, to `main` of `aaronified/fluenough-decks`). Before it
+  merges, CI's checks pass (`flutter analyze`, the full `flutter test`, the
+  deck validator and the tools' tests) and one review finds nothing blocking
+  (see "Which model does what").
 - **Merge our own pull requests once CI passes** (owner, 2026-12-26: "Always
   merge after CI pass, for our PRs. For others' PRs, always review them
   yourself"). A pull request that this project's sessions opened is merged as
@@ -150,7 +151,8 @@ contributor.
 - **Commit and push often** (owner, 2026-10-15: "Keep committing and pushing
   to a branch frequently"). Long work is committed in small steps and pushed
   to a work branch (`wip/<topic>`) as it goes, so nothing is lost if a
-  session ends. Only checked, approved work reaches main or `decks-live`.
+  session ends. Only checked, approved work reaches `main`, here or in
+  `aaronified/fluenough-decks`.
 - **No stray branches** (owner, 2026-10-24). Merged pull requests delete
   their head branch (repo setting). So: never push a branch again after its
   pull request has merged; never push scratch, review or worktree branches;
@@ -295,7 +297,29 @@ adjectives, verbs) are full tables covering every word, as Bengali's are
 
 - **Larger deck pull requests** (owner, 2026-10-30: "Open larger PRs for decks, to minimize ci burden, when you restart work on decks"). CI runners are the bottleneck, so deck work goes in larger pull requests: several units (a course's next 3 to 6 units, theme and sentences decks together) per branch and per pull request, one Sonnet review per pull request, instead of one pull request per unit. Fix review findings on the same branch before opening it where possible.
 - **Deck work waits for the rest** (owner, 2026-10-30: "Don't do deck work till all else is done"). No new deck work starts (no new units, facts or decks, no deck agents) until all the other work is done: the code, app, tooling and documentation issues and pull requests. Deck pull requests already open are still reviewed and merged. When the rest is done, deck work restarts in larger pull requests (see above). (superseded by the 2026-11-13 hold/lift above)
-- **Decks live on `decks-live`** (owner, 2026-11-06). Decks live on the
+- **Decks live in `aaronified/fluenough-decks`** (owner, 2026-12-27: "yes,
+  use aaronified/fluenough-decks";
+  [Plan-Decks-Repo-Split](wiki/Plan-Decks-Repo-Split.md)). Decks, dictionaries,
+  review answers and the review queue (`docs/review-queue/`) are changed on
+  that public repository's `main`. Deck pull requests target it, its own
+  workflows regenerate its indexes and review queue, and deck-owned data
+  (`decks/themes.yaml` and any file entirely about decks) is edited there, with
+  the decks.
+  - **Tools.** They stay in this repository. From a checkout of it, run
+    `python3 tools/lay_tools.py <decks checkout>`, then run the tools from the
+    decks checkout. Do it before `validate_decks.py --next-id`: run in this
+    repository, that reads the frozen `decks/` and hands out card ids already
+    used. The laid folders (`tools/`, `assets/`, `test/`, `lib/`) are never
+    committed there.
+  - **`decks-live` is a read-only mirror** of the new repository, copied by
+    `.github/workflows/decks-mirror.yml` for installed apps that still read it.
+    No deck change goes there: the mirror would stop on it, or overwrite it.
+    The one exception is the plan's freeze pull request.
+  - `main`'s `decks/` here stays frozen.
+  - Where an older paragraph names `decks-live` as where deck work happens, it
+    was written before the move: the work now happens in the new repository.
+- **Replaced on 2026-12-27 by the rule above, kept as the record:**
+  **Decks live on `decks-live`** (owner, 2026-11-06). Decks live on the
   permanent branch `decks-live`, and the apps download decks from it (PR
   #1052 merged). Deck PRs target `decks-live`. `main`'s `decks/` is frozen,
   kept only for old apps. `decks-next` is retired. **Deck-owned data**
@@ -309,11 +333,12 @@ adjectives, verbs) are full tables covering every word, as Bengali's are
   a new theme. This replaces "edited only on main" of 2026-11-06. Deck
   content never needs a release. The audit and the rules are in
   [Plan-Deck-Owned-Data](wiki/Plan-Deck-Owned-Data.md). decks-live is a snapshot copy of the repo with its own history: CI lays main's tools, assets, test and sample deck over it each run (`.github/actions/main-tools`), its own workflows (`ci.yml`, index and review-queue) are not overlaid and are kept up to date by hand, and things main adds that decks-live needs (for example `decks/sections.yaml`) must be copied to decks-live (recorded 2026-11-13).
-- **Deck index** (owner, 2026-10-23). `decks/index.json` is regenerated on
-  `decks-live` by its workflow after each merge (`.github/workflows/deck-index.yml`,
-  PR #719). The review queue (`decks/review-queue.json`) is regenerated there
-  too. Never run `tools/deck_index.py` locally: it runs the full
-  validator. On a conflict in `decks/index.json`, take `decks-live`'s side.
+- **Deck index** (owner, 2026-10-23). `decks/index.json` is regenerated in
+  `aaronified/fluenough-decks` by its workflow after each merge
+  (`.github/workflows/deck-index.yml` there). The review queue
+  (`decks/review-queue.json`) is regenerated there too. Never run
+  `tools/deck_index.py` locally: it runs the full validator. On a conflict in
+  `decks/index.json`, take the decks repository's `main` side.
 
 **Courses taught from Hindi and Bengali** (owner, 2026-12-24: "Next we need content translations. Telugu, kannada, marathi, tamil, and malayalam from Hindi and Bengali. Then all languages from Hindi and Bengali. After the fixes. Put one opus session for each (3 together)."; then the same day: "put one single agent on the content translations. and once the app translations are done, do a release"): three Opus sessions (owner, 2026-12-24, after the one: "Put more agents into it"), each with its own courses, write the Hindi and Bengali layers one course at a time, first those five courses, then every Indic course that is not ancient (owner, 2026-12-24: "Only do the indic languages (not ancient ones)."); no other course. It starts without waiting for the app review's fixes to merge (layers are on `decks-live`). The plan is [Plan-Content-Translation](wiki/Plan-Content-Translation.md). These translation pull requests are merged into `decks-live` without an approving review once their checks pass (owner, 2026-12-24, asked whether to merge them that way: "Yes"); the orchestrating session merges them.
 
