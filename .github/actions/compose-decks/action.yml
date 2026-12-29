@@ -1,0 +1,70 @@
+name: Compose decks
+description: >-
+  Puts the code repository's tools under the calling decks repository's decks.
+  Checks out aaronified/fluenough at tools-ref into the workspace root (its tools/,
+  assets/, test/ and lib/ are the validator and index tool the decks are held to),
+  checks out the calling repository into _decks/, then replaces the root's decks/,
+  dictionaries/, review-answers/ and docs/review-queue/ with the calling repository's.
+  A pull request's own tools are never copied, so it cannot change the tools that
+  judge it. Run it first in a job: the root checkout empties the workspace.
+  Replaces the checkout and main-tools steps of the deck workflows.
+
+inputs:
+  tools-ref:
+    description: Branch, tag or commit of aaronified/fluenough whose tools to use.
+    required: false
+    default: main
+  fetch-depth:
+    description: >-
+      Commits of the code repository to fetch. 0 fetches all history and tags with
+      blobs fetched on demand (the index and release-reader jobs need the v* tags).
+    required: false
+    default: '1'
+  token:
+    description: Token for the calling repository's checkout. Commit jobs pass ADMIN_TOKEN.
+    required: false
+    default: ${{ github.token }}
+  ref:
+    description: >-
+      Ref of the calling repository to check out. Empty checks out the event's ref
+      (the pull request's merge commit in CI).
+    required: false
+    default: ''
+
+runs:
+  using: composite
+  steps:
+    # 1. The code repository at the root. It must come before the decks checkout,
+    # because a checkout to the workspace root empties the workspace.
+    - uses: actions/checkout@v7
+      with:
+        repository: aaronified/fluenough
+        ref: ${{ inputs.tools-ref }}
+        fetch-depth: ${{ inputs.fetch-depth }}
+        filter: ${{ inputs.fetch-depth == '0' && 'blob:none' || '' }}
+
+    # 2. The calling repository beside it, in _decks/.
+    - uses: actions/checkout@v7
+      with:
+        repository: ${{ github.repository }}
+        ref: ${{ inputs.ref }}
+        token: ${{ inputs.token }}
+        path: _decks
+
+    # 3. The decks replace the root's copies of the four folders.
+    - name: Put the calling repository's decks under the code's tools
+      shell: bash
+      run: |
+        set -euo pipefail
+        cd "$GITHUB_WORKSPACE"
+        if [ ! -d _decks/decks ]; then
+          echo "::error::The calling repository has no decks/ folder."
+          exit 1
+        fi
+        for folder in decks dictionaries review-answers docs/review-queue; do
+          rm -rf -- "$folder"
+          if [ -e "_decks/$folder" ]; then
+            mkdir -p -- "$(dirname -- "$folder")"
+            cp -a -- "_decks/$folder" "$folder"
+          fi
+        done
