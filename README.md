@@ -53,7 +53,7 @@ A Bengali learner from English, three and a half weeks in.
 A learning session: a new word is shown, then asked in different ways, and
 it counts as learned only when both answers are right.
 
-<p align="center"><img src="docs/screenshots/learning-session.gif" width="230" alt="A learning session on a phone: new Bengali words are shown, then each is asked by sight and by ear (choose what it means), and Learned appears when both answers were right"></p>
+<p align="center"><img src="docs/screenshots/learning-session.gif" width="230" alt="A learning session on a phone: new Bengali words are shown and one is asked what it means, then new sentences are shown and put in order; one sentence is asked again by ear, and Learned appears when both its answers were right"></p>
 
 <details>
 <summary>More: scrolling through the screens, and reviewing</summary>

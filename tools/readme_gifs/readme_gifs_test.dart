@@ -36,7 +36,8 @@ import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/review/deck_review.dart';
 import 'package:fluenough/core/scheduling/fsrs.dart';
 import 'package:fluenough/core/models/reading.dart' show QuestionCard;
-import 'package:fluenough/core/scheduling/lesson.dart' show Difficulty;
+import 'package:fluenough/core/scheduling/lesson.dart'
+    show Difficulty, lessonMaxNew;
 import 'package:fluenough/core/tts/fixed_tts_engine.dart';
 import 'package:fluenough/core/scheduling/session_queue.dart' show Ask;
 import 'package:fluenough/features/drill/choice_drill.dart';
@@ -360,6 +361,11 @@ Future<GlobalKey> _boot(
     ..viewPadding = bars;
   addTearDown(tester.view.reset);
   final boundary = GlobalKey();
+  // A cached asset's future belongs to the test that first read it, and does
+  // not complete in a later one: the course card of the stills, the second
+  // test here, would be drawn before the language list had loaded, without
+  // the language's own name and the "Explained in" row.
+  rootBundle.clear();
   await tester.pumpWidget(
     RepaintBoundary(
       key: boundary,
@@ -391,10 +397,10 @@ class _Reel {
   }
 }
 
-/// A lesson of new words, played as a learner who knows them: each card
-/// shown, then asked twice in two types, and "Learned" when the second is
-/// right. Stops once "Learned" has shown and at least three kinds of
-/// question have been asked, or after [maxFrames].
+/// Two lessons, played as a learner who knows the answers: one question of
+/// a lesson of new words, then a lesson of new sentences, each card shown and
+/// asked, and the first asked again in another type. Stops once "Learned" has
+/// shown, which takes both its answers right, or after [maxFrames].
 Future<void> _learningSession(
   WidgetTester tester,
   AppState state,
@@ -403,7 +409,9 @@ Future<void> _learningSession(
   final dir = Directory('$_out/learning-session');
   if (dir.existsSync()) dir.deleteSync(recursive: true);
   final reel = _Reel(tester, boundary);
-  const maxFrames = 76;
+  // Room for sentences of several words to be put in order before the
+  // question that shows "Learned".
+  const maxFrames = 100;
   state.settings.markScriptGuideSeen('bn');
   state.shellTab.value = ShellTab.today;
   await _settle(tester);
@@ -441,15 +449,19 @@ Future<void> _learningSession(
     await _settle(tester);
   }
 
-  // The first Bengali deck with several open sentences or phrases left to
-  // teach: its lesson asks them in more ways than single words are.
+  // The first Bengali deck whose next lesson is all sentences and phrases,
+  // the first three of them put in order: a lesson teaches its easy items
+  // first, so a deck with words left would only have them chosen and heard.
   String? lessonDeck;
   for (final entry in state.decks) {
     if (entry.language.code != 'bn') continue;
     final cards = state.untaughtCards('bn', deckId: entry.id);
-    if (cards.isEmpty || cards.first is QuestionCard) continue;
-    final hard = cards.where((c) => Difficulty.of(c) == Difficulty.hard);
-    if (hard.length >= 4 && entry.cards.every((c) => c.rule == null)) {
+    if (cards.length < 3 || cards.first is QuestionCard) continue;
+    if (cards.take(3).every((c) => c.rearranges) &&
+        cards
+            .take(lessonMaxNew)
+            .every((c) => Difficulty.of(c) == Difficulty.hard) &&
+        entry.cards.every((c) => c.rule == null)) {
       lessonDeck = entry.id;
       break;
     }
