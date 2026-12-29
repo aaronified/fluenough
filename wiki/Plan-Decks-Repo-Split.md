@@ -2,7 +2,7 @@
 
 Source of truth: this wiki page.
 
-Status: build-ready, waiting for the owner's approval. Next after release 0.19.0 (owner, 2026-12-27; on 2026-11-21 it was "soon" and unscheduled). Nothing here is built.
+Status: approved (owner, 2026-12-29: "start. ask") and building. Next after release 0.19.0 (owner, 2026-12-27; on 2026-11-21 it was "soon" and unscheduled). No step of the [cut-over runbook](#cut-over-runbook) has been taken: the code that comes before it changes nothing that runs today.
 
 Tracks #1677.
 

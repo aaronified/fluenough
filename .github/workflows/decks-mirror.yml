@@ -1,0 +1,69 @@
+name: Decks mirror
+
+# Copies the decks of aaronified/fluenough-decks to this repository's
+# decks-live branch, which installed apps older than the new address keep
+# reading (wiki/Plan-Decks-Repo-Split.md, "The mirror"). It pulls, so it needs
+# no new secret. What it copies, when it waits and what it refuses are in
+# tools/decks_mirror.py.
+#
+# Inert while MIRROR_UNTIL is empty: a run, on schedule or by hand, then says
+# it has nothing to do and reads no repository. The cut-over's step 8 sets the
+# two values below.
+#
+# Pushing to the protected decks-live needs the secret ADMIN_TOKEN, whose
+# owner may bypass that branch's rules. A failed run opens an issue here,
+# unless one is open already.
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      max_deletions:
+        description: "Most files this run may delete from decks-live (empty: 1500)"
+        required: false
+        default: ""
+
+env:
+  # The last day (UTC) the mirror runs, as a quoted "YYYY-MM-DD". Empty: do
+  # nothing.
+  MIRROR_UNTIL: ""
+  # The full id of the decks-live commit the new repository was started from.
+  # To restart after going back, the later decks-live commit that was carried
+  # into the new repository.
+  MIRROR_SEED: ""
+
+# One at a time; a second waits rather than cancelling the first.
+concurrency:
+  group: decks-mirror
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  mirror:
+    name: Mirror the decks to decks-live
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      # The tool alone. No credential is kept: the push has its own token.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Mirror
+        # Shorter than the job's, so a hung run still reaches the next step.
+        timeout-minutes: 30
+        env:
+          MIRROR_TOKEN: ${{ secrets.ADMIN_TOKEN }}
+          MIRROR_MAX_DELETIONS: ${{ inputs.max_deletions }}
+        run: python3 tools/decks_mirror.py mirror
+      - name: Open an issue for the failed run
+        if: failure() && env.MIRROR_UNTIL != ''
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/decks_mirror.py report-failure
