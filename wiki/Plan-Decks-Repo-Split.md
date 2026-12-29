@@ -267,6 +267,7 @@ All on the code repository. On 2026-12-27 the first four held (the only two revi
 - No `Deck index`, `Dictionary index` or `Review queue` run queued or running: `gh api 'repos/aaronified/fluenough/actions/runs?branch=decks-live&per_page=30' --jq '[.workflow_runs[]|select(.status!="completed")]|length'` is 0.
 - No open review or questions issue: `gh api 'repos/aaronified/fluenough/issues?state=open&labels=from-app,review' --jq length` and the same with `questions` are 0.
 - No review bot pull request closed without merge, the agreement ones (`review-bot/apply/`) above all. The bot looks only in the new repo after the move, so it would open and merge again what the owner closed: `gh api --paginate 'repos/aaronified/fluenough/pulls?state=closed&base=decks-live' --jq '.[]|select((.head.ref|startswith("review-bot/")) and .merged_at==null)|.number'` prints nothing. If it prints one, `find_pr` must also look in the code repo before step 9.
+- No applied or open agreement pull request on `decks-live`: after the move revocation reads them only from the new repository, so it would miss one. `gh api --paginate 'repos/aaronified/fluenough/pulls?state=all&base=decks-live' --jq '.[]|select((.head.ref|startswith("review-bot/apply/")) and (.state=="open" or .merged_at!=null))|.number'` prints nothing.
 - Both disabled workflows show disabled, and no run of them is still going.
 
 ### Going back

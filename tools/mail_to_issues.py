@@ -792,7 +792,8 @@ def make_bot(env: dict[str, str]):
         review_bot.RestGitHub(decks.repository, token,
                               decks.reader(token, env.get("GITHUB_TOKEN", "")),
                               decks.branch),
-        review_bot.agreements_needed(env), branch=decks.branch)
+        review_bot.agreements_needed(env), branch=decks.branch,
+        issues_in=decks.issues_in)
 
 
 def make_closer(env: dict[str, str]):

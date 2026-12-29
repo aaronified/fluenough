@@ -13,6 +13,7 @@ import contextlib
 import email.message
 import io
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -26,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import mail_to_issues  # noqa: E402
 import proposals as pr  # noqa: E402
+import question_answers as qa  # noqa: E402
 import review_bot as rb  # noqa: E402
 import validate_decks as vd  # noqa: E402
 from test_mail_to_issues import ENV, FakeImap  # noqa: E402
@@ -1092,6 +1094,38 @@ class WhereTheDecksAre(unittest.TestCase):
             self.sh(decks, "diff", "--name-only", "main", self.BRANCH).split("\n"),
             ["decks/zz/a.yaml", "review-answers/zz.json"])
         self.assertEqual(self.sh(code, "branch", "--list", "review-bot/*"), "")
+
+
+class IssueNumbersInPrs(Base):
+    """Issues stay in this repository when the decks leave it, where a bare
+    `#519` would name an issue of the decks repository."""
+
+    def issue_numbers(self, settings: dict[str, str]) -> set[str]:
+        """The issue numbers, as written, in the PRs a run with [settings]
+        opens for a changed word, a daily answer and the flag it makes."""
+        bot = mail_to_issues.make_bot({
+            "GITHUB_REPOSITORY": "o/code", "FLUENOUGH_BOT_TOKEN": "app",
+            "RUNNER_TEMP": str(self.tmp), **settings})
+        bot.git, bot.github, bot.lookup = self.git, self.github, self.wiktionary
+        self.put_on_main(self.p(field="target", now="పాలు", text="పెరుగు",
+                                accepted=(BOB,)))
+        bot.sweep()
+        no = {"card": "zz-9202", "point": "meaning", "kind": "meaning",
+              "answer": "no", "reason": "wrong"}
+        bot.questions("m1", ALICE, qa.read_questions(
+            [{"language": "zz", "rater_code": ALICE, "answers": [no]}], ALICE))
+        bot.sweep_flags()
+        self.assertEqual(len(self.github.prs), 3)
+        return {found for p in self.github.prs
+                for found in re.findall(r"[\w./-]*#\d+", p["body"])}
+
+    def test_in_its_own_repository_an_issue_number_is_bare(self) -> None:
+        self.assertEqual(self.issue_numbers({}), {"#468", "#519"})
+
+    def test_elsewhere_an_issue_number_names_this_repository(self) -> None:
+        self.assertEqual(
+            self.issue_numbers({"DECKS_REPOSITORY": "o/decks"}),
+            {"o/code#468", "o/code#519"})
 
 
 if __name__ == "__main__":

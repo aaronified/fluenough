@@ -76,8 +76,10 @@ it has none or cannot be reached, by tools/transcribe.py.
 The decks may be in a repository of their own
 (wiki/Plan-Decks-Repo-Split.md, "Bots"). Then the bot clones it, lays the
 code checkout's tools over its worktrees with `tools/lay_tools.py`, opens
-and merges its PRs there, and reads their checks with the App's token.
-Where this file says `decks-live`, read the decks' branch.
+and merges its PRs there, and reads their checks with the App's token. An
+issue number of this repository in a PR's text is then written with the
+repository's name (`owner/name#468`): bare, it would name an issue of the
+decks' repository. Where this file says `decks-live`, read the decks' branch.
 
 Environment, through `mail_to_issues.py`:
     DECKS_REPOSITORY  `owner/name` of the repository the decks are in; unset,
@@ -440,10 +442,13 @@ def read_review(files: list[dict], code: str) -> Review:
 @dataclass(frozen=True)
 class Decks:
     """The repository and branch the decks are in. [elsewhere] when that is
-    not the workflow's own repository. Issues do not move with the decks."""
+    not the workflow's own repository. Issues do not move with the decks:
+    [issues_in] then names the repository they are in, for the PR texts
+    written in the decks repository."""
     repository: str
     branch: str = DECKS_BRANCH
     elsewhere: bool = False
+    issues_in: str = ""
 
     @property
     def url(self) -> str | None:
@@ -467,7 +472,8 @@ def decks_of(env: dict[str, str]) -> Decks:
     # with its own spelling, so for its own repository that one is kept.
     elsewhere = named.casefold() != own.casefold()
     return Decks(named if elsewhere else own,
-                 env.get("DECKS_BRANCH") or DECKS_BRANCH, elsewhere)
+                 env.get("DECKS_BRANCH") or DECKS_BRANCH, elsewhere,
+                 own if elsewhere else "")
 
 
 # --- Git and GitHub --------------------------------------------------------------
@@ -960,11 +966,13 @@ class Bot:
     def __init__(self, git: Git, github: GitHub, threshold: int,
                  log: Callable[[str], None] = print,
                  lookup: Lookup = wiktionary_ipa,
-                 branch: str = DECKS_BRANCH) -> None:
+                 branch: str = DECKS_BRANCH, issues_in: str = "") -> None:
         self.git, self.github, self.threshold, self.log = git, github, threshold, log
         self.lookup = lookup
         # The decks' branch, as messages name it.
         self.branch = branch
+        # `Decks.issues_in`: empty when the PRs are in the issues' repository.
+        self.issues_in = issues_in
         # Rater codes of revoked keys (ADR-0058, W8), from the private
         # bindings: nothing counts toward an agreement or the quorum through
         # them, and their review mails are not made into PRs, while their
@@ -982,6 +990,11 @@ class Bot:
 
     def is_revoked(self, code: str) -> bool:
         return (code or "").strip().upper() in self.revoked
+
+    def issue(self, number: int) -> str:
+        """Issue [number] of the workflow's repository, as a PR text names
+        it."""
+        return f"{self.issues_in}#{number}"
 
     def agreed(self, p: pr.Proposal) -> bool:
         """Whether [p] has the agreement needed from codes that are not
@@ -1240,7 +1253,7 @@ class Bot:
             if not result.changed:
                 return None
             lines = [f"Answers to the daily questions by **{code}**, from the "
-                     f"mail (#519).", "",
+                     f"mail ({self.issue(519)}).", "",
                      f"- Answers counted: {len(result.recorded)}"]
             if result.settled:
                 lines.append(
@@ -1326,7 +1339,7 @@ class Bot:
                 return None
             lines = [f"A reviewer (**{first}**) answered \"no\" or flagged "
                      f"the data point `{name}` of `{card}` in the daily "
-                     f"questions (#519).", ""]
+                     f"questions ({self.issue(519)}).", ""]
             if reason:
                 lines.append(f"- Reason: {reason}")
             if outcome == "removed":
@@ -1493,7 +1506,7 @@ class Bot:
                             "they are left for the owner."]
         if worked.values or worked.notes:
             lines += ["", "Worked out for the new word, for the owner to check "
-                          "(#468):", ""]
+                          f"({self.issue(468)}):", ""]
             lines += [f"- {k}: `{v}` ({source})"
                       for k, (v, source) in worked.values.items()]
             lines += [f"- {note}" for note in worked.notes]
