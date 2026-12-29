@@ -212,7 +212,7 @@ Future<void> main() async {
       e.key: e.value.sha256,
   };
   final catalog = DeckCatalog(
-    // Deck-owned data (the theme list) downloaded from decks-live comes
+    // Deck-owned data (the theme list) downloaded with the decks comes
     // first; the copy bundled in the app is the fallback (owner,
     // 2026-11-11).
     DeckSources(<DeckSource>[

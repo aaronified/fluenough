@@ -1,6 +1,6 @@
 import 'deck_catalog.dart';
 
-/// The deck-owned files downloaded from `decks-live` (owner, 2026-11-11),
+/// The deck-owned files downloaded with the decks (owner, 2026-11-11),
 /// such as the theme list, as a [DeckSource] listed before the bundled one:
 /// [DeckSources] reads a path from the first source that lists it, so a file
 /// downloaded replaces the app's bundled copy, and one that was never

@@ -69,11 +69,11 @@ class Markers(unittest.TestCase):
 
 class ReadmeMatchesFile(unittest.TestCase):
     def test_the_readme_lists_what_the_file_does(self) -> None:
-        # decks-live has its own README without the markers (main's tools
-        # are laid over it in CI); the check is for main's README only.
+        # A decks checkout has its own README without the markers, when the
+        # tools are laid over it; the check is for the code repository's README.
         readme = rc.README.read_text(encoding="utf-8")
         if not readme_has_markers(readme):
-            self.skipTest("README.md has no citations markers (decks-live)")
+            self.skipTest("README.md has no citations markers (a decks checkout)")
         self.assertEqual(
             rc.build(), rc.README.read_text(encoding="utf-8"),
             "README.md is stale: run python3 tools/readme_citations.py")

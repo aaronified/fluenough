@@ -4,8 +4,9 @@
 
 Run by `tools/mail_to_issues.py`, in the mail workflow, once the
 GitHub App that merges is set up. Three kinds of pull request, each on a
-branch of its own under `review-bot/`, each started afresh from `decks-live`
-(the branch the decks live on since 2026-11-06; main's `decks/` is frozen):
+branch of its own under `review-bot/`, each started afresh from the decks'
+branch (`main` of aaronified/fluenough-decks, which the workflows name; main's
+`decks/` in the code repository is frozen):
 
 - **A review's proposals** (`review-bot/review/<mail>`): each suggestion
   of one review mail becomes a proposal on its card, each acceptance
@@ -35,9 +36,9 @@ dates, so a rerun finds its own PR instead of opening another; a PR the
 owner closed is never opened again. A proposal made again later, after its
 field was changed back, has a new date and so a new branch. A PR whose
 checks fail stays open for the owner. A PR whose branch does not hold all
-of `decks-live` is built again from it and pushed over before it merges, and
-an agreement or outdated PR that a run no longer asks for, because the
-owner changed `decks-live` under it, is closed.
+of the decks' branch is built again from it and pushed over before it
+merges, and an agreement or outdated PR that a run no longer asks for,
+because the owner changed the decks' branch under it, is closed.
 
 On one field, one agreement at a time: while one proposal's agreement PR
 is open, no other proposal on that field is applied. When several reach
@@ -79,7 +80,7 @@ code checkout's tools over its worktrees with `tools/lay_tools.py`, opens
 and merges its PRs there, and reads their checks with the App's token. An
 issue number of this repository in a PR's text is then written with the
 repository's name (`owner/name#468`): bare, it would name an issue of the
-decks' repository. Where this file says `decks-live`, read the decks' branch.
+decks' repository.
 
 Environment, through `mail_to_issues.py`:
     DECKS_REPOSITORY  `owner/name` of the repository the decks are in; unset,
@@ -144,11 +145,12 @@ THRESHOLD = "REVIEW_AGREEMENTS_NEEDED"
 # a fix becomes a proposal (or the acceptance of one), and a reviewer who said
 # right to every facet of a card signs it off in `checked_by`; the rest is only
 # counted, and lost.
-# The branch the decks live on, and so the one the bot reads, branches from,
-# opens its PRs against and compares with (owner, 2026-11-06), unless the
-# DECKS_BRANCH setting names another. Main's own `decks/` is frozen.
+# The branch the bot reads, branches from, opens its PRs against and compares
+# with when the DECKS_BRANCH setting names no other: `decks-live`, where the
+# decks were from 2026-11-06 until they moved. The workflows set the decks
+# repository's `main`. Main's own `decks/` is frozen.
 DECKS_BRANCH = "decks-live"
-# The checks the ruleset of `decks-live` requires: job names of its Deck CI
+# The checks the ruleset of the decks' branch requires: job names of its Deck CI
 # (the same names exist in main's ci.yml). Other check runs on a commit do not
 # gate a merge.
 REQUIRED_CHECKS = ("Validate decks", "Released app reads the decks")
@@ -1035,8 +1037,8 @@ class Bot:
         return self._advance(made, branch, build)
 
     def _build(self, branch: str, build: Build) -> Built | str:
-        """Builds [branch] afresh from decks-live and pushes it over whatever it
-        held. The outcome instead when there is nothing to push."""
+        """Builds [branch] afresh from the decks' branch and pushes it over
+        whatever it held. The outcome instead when there is nothing to push."""
         root = self.git.fresh(branch)
         built = build(root)
         if built is None:
@@ -1069,7 +1071,7 @@ class Bot:
                 self.log(f"::warning::PR #{number}'s checks failed; left open "
                          f"for the owner.")
             return "failed"
-        # Built on an older `decks-live`, it is built again: the owner may have
+        # Built on an older decks' branch, it is built again: the owner may have
         # changed the card or deleted the proposal since, and git would
         # merge the old edit over that cleanly.
         behind = self.github.behind(sha)
@@ -1301,8 +1303,8 @@ class Bot:
         return outcome
 
     def sweep_flags(self) -> dict[str, int]:
-        """On `decks-live`: opens the pull request of each flagged data point and
-        keeps it open until the second answer decides it (#519, owner,
+        """On the decks' branch: opens the pull request of each flagged data
+        point and keeps it open until the second answer decides it (#519, owner,
         2026-10-30: "1st review opens PR. Second review either merges or
         closes it."). Merged once the same "no" has come from
         REVIEW_AGREEMENTS_NEEDED other codes; closed when another code
@@ -1393,7 +1395,7 @@ class Bot:
         return "pending"
 
     def apply(self, lang: str, proposal: pr.Proposal) -> str:
-        """The agreement PR of [proposal], as it is on `decks-live` now."""
+        """The agreement PR of [proposal], as it is on the decks' branch now."""
         pid = proposal.id
 
         def build(root: Path) -> Built | None:
@@ -1550,9 +1552,9 @@ class Bot:
         return found
 
     def sweep(self) -> dict[str, int]:
-        """On `decks-live`: applies each proposal with enough agreement, one per
-        field, and closes the outdated ones. Then closes the agreement and
-        outdated PRs that `decks-live` no longer asks for."""
+        """On the decks' branch: applies each proposal with enough agreement,
+        one per field, and closes the outdated ones. Then closes the agreement
+        and outdated PRs that the decks' branch no longer asks for."""
         counts = {"applied": 0, "waiting": 0, "outdated": 0}
         root = self.git.fresh(f"{PREFIX}read-decks")
         wanted: set[str] = set()

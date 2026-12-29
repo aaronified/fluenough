@@ -23,7 +23,7 @@ Future<void> main(List<String> args) async {
   final out =
       options['out'] ?? 'test/fixtures/placement/adversary/audit_profile.json';
   // Which decks `--root` holds: the printed entry says (`kFrozenDecks` for
-  // main's `decks/`, `kLiveDecks` for a checkout of `decks-live`).
+  // main's `decks/`, `kLiveDecks` for a checkout of the decks repository).
   final source = options['source'] ?? 'frozen';
   final languages = (options['languages'] ?? 'es,hi').split(',');
   final result = <String, Object?>{};

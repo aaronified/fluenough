@@ -4,7 +4,7 @@
 
     python3 tools/dictionary_validate.py es --work /tmp/dict-work     # the entries
     python3 tools/dictionary_validate.py es --pack dictionaries/es    # a built pack
-    python3 tools/dictionary_validate.py --all dictionaries           # CI on decks-live
+    python3 tools/dictionary_validate.py --all dictionaries      # the decks' CI
     python3 tools/dictionary_validate.py --all dictionaries --index skip  # PR runs: packs only
 
 The entry gates read `<work>/<lang>/entries-normalised.jsonl.gz`: schema
@@ -364,7 +364,7 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
 
 def validate_all(root: Path, index: str = "check") -> int:
     """Every pack under [root] against its own config, and the index against
-    the packs (the CI step on decks-live). Exit code like main's. With
+    the packs (the decks' CI step). Exit code like main's. With
     `index="skip"` (pull-request runs: the index is regenerated after a merge)
     every pack is still validated but index.json is not compared."""
     import dictionary_index as di  # noqa: PLC0415

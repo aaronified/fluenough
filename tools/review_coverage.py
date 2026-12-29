@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The reviewer coverage report (ADR-0058, work package W5), for the OWNER.
 
-Reads a checkout of the decks (the decks-live layout: `decks/<language>/...`)
+Reads a checkout of the decks (the layout `decks/<language>/...`)
 and prints, per course, how far the review of its facets has got, as a
 Markdown table:
 
@@ -22,8 +22,8 @@ reviewer count, no tier. It is for the owner and is never shown in the app.
 
 ROOT is the checkout holding `decks/` (default: the current directory).
 Exit status: 0, or 2 for a bad argument. The manual workflow
-`.github/workflows/review-coverage.yml` runs it against decks-live and writes
-the table to the job summary.
+`.github/workflows/review-coverage.yml` runs it against the decks repository
+and writes the table to the job summary.
 """
 
 from __future__ import annotations

@@ -175,7 +175,7 @@ def build_report(work: Path, pack_dir: Path) -> str:
             out.append(f"* {d['count']}: {reason} (e.g. {', '.join(d['examples'][:10])})")
     out += ["", "## Gates", "", f"* Entry gates: {val.get('errors', 'not run')} errors; share with a gloss "
             f"{val.get('share_with_gloss')}.", "* Pack gates and the test searches: run by "
-            "`tools/dictionary_validate.py --all dictionaries` in decks-live CI.", ""]
+            "`tools/dictionary_validate.py --all dictionaries` in the decks' CI.", ""]
     return "\n".join(out)
 
 

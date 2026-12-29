@@ -77,9 +77,10 @@ Future<void> main() async {
       state: AppState(
         catalog: DeckCatalog(
           DeckSources(<DeckSource>[
-            // The shared deck data decks-live has published, over the copies
-            // that came with the app, as `main.dart` reads it: the culture's
-            // creators and recommendations come only from here (#2438).
+            // The shared deck data the decks repository publishes, over the
+            // copies that came with the app, as `main.dart` reads it: the
+            // culture's creators and recommendations come only from here
+            // (#2438).
             SharedDeckSource(() => deckDownloads.sharedTexts),
             AssetDeckSource(),
             downloaded,

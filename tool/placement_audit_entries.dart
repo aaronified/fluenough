@@ -2,8 +2,8 @@
 // for the decks under `decks/` of the working directory, built the way
 // `test/placement_v3_real_bank_test.dart` builds its data (Hindustani with its
 // script check). Used by `.github/workflows/placement-audit-live.yml`, which
-// puts decks-live's `decks/` there; pure Dart, run with the Flutter-bundled
-// dart.
+// puts the decks repository's `decks/` there; pure Dart, run with the
+// Flutter-bundled dart.
 //
 //   dart run tool/placement_audit_entries.dart [--source live] [--languages es,hi]
 import 'dart:io';

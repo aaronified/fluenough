@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""Does decks-live's decks/themes.yaml still list every theme main's does?
+"""Does the decks' decks/themes.yaml still list every theme main's does?
 
-    python3 tools/check_themes_in_sync.py <main themes.yaml> <decks-live themes.yaml>
+    python3 tools/check_themes_in_sync.py <main themes.yaml> <decks themes.yaml>
 
-The theme list is deck-owned data (owner, 2026-11-11): decks-live holds the
-current one, and an app downloads it with the decks. Main's copy is bundled
-in the app as the fallback for an offline first start and for an app too old
-to download it, so it is only ever behind decks-live's. This check keeps that
-safe: every theme id of main's copy must still be in decks-live's (ids are
-permanent, like card ids), so that an app on the bundled copy never meets a
-deck whose theme the fallback lacks the other way round, and so a theme is
-never dropped from under the fallback. New themes on decks-live need no
-change on main. Exit 0 ok, 1 a theme of main's is missing on decks-live,
-2 bad arguments.
+The theme list is deck-owned data (owner, 2026-11-11): the decks repository
+(aaronified/fluenough-decks) holds the current one, and an app downloads it
+with the decks. Main's copy is bundled in the app as the fallback for an
+offline first start and for an app too old to download it, so it is only ever
+behind the decks'. This check keeps that safe: every theme id of main's copy
+must still be in the decks' (ids are permanent, like card ids), so that an app
+on the bundled copy never meets a deck whose theme the fallback lacks the
+other way round, and so a theme is never dropped from under the fallback. New
+themes in the decks need no change on main. Exit 0 ok, 1 a theme of main's is
+missing from the decks', 2 bad arguments.
 """
 
 from __future__ import annotations
@@ -38,7 +38,7 @@ def theme_ids(path: Path) -> list[str]:
 
 
 def missing(main: Path, live: Path) -> list[str]:
-    """Theme ids main's copy lists that decks-live's does not."""
+    """Theme ids main's copy lists that the decks' does not."""
     have = set(theme_ids(live))
     return [i for i in theme_ids(main) if i not in have]
 
@@ -59,7 +59,7 @@ def main(argv: list[str]) -> int:
         return 2
     if not gone:
         return 0
-    print("::error::decks/themes.yaml on decks-live no longer lists "
+    print("::error::The decks' decks/themes.yaml no longer lists "
           f"{', '.join(gone)}, which main's bundled copy has. Theme ids are "
           "permanent: put them back (an app on the bundled copy still uses them).")
     return 1

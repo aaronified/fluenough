@@ -5,11 +5,12 @@
     python3 tools/check_sample_contract.py test/fixtures/sample-decks decks
 
 The sample deck (test/fixtures/sample-decks on main, owner 2026-11-06) is the
-standard both CIs hold to: the app's tests read it, and the decks-live
-branch's CI runs this against its real decks. It fails when the real index
-and the sample's disagree on the index `version` or `schema`, when the real
-index has a top-level key the sample's lacks, or when a deck file's `kind` is
-not one the validator knows. It only notes which kinds the sample lacks.
+standard both CIs hold to: the app's tests read it, and the CI of the decks
+repository (aaronified/fluenough-decks) runs this against its real decks. It
+fails when the real index and the sample's disagree on the index `version` or
+`schema`, when the real index has a top-level key the sample's lacks, or when a
+deck file's `kind` is not one the validator knows. It only notes which kinds
+the sample lacks.
 Exit 0 ok, 1 mismatch, 2 bad arguments.
 """
 

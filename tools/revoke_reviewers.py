@@ -4,8 +4,9 @@
 The owner revokes a reviewer by adding the key id to
 `assets/reviewer/denylist.txt` on main, ids only (owner: "I revoke. And it
 does revoke past work."). This job then takes the work of every rater code
-bound to a revoked key id out of the decks, as pull requests to `decks-live`
-that wait for the owner. It never merges anything.
+bound to a revoked key id out of the decks, as pull requests to the decks'
+branch (`main` of aaronified/fluenough-decks, which the workflow names) that
+wait for the owner. It never merges anything.
 
 **The code and the key id never meet in a public place.** Which rater code a
 key id is bound to lives only in the private store (the Gmail label
@@ -17,7 +18,7 @@ number; the log says counts only. (A public timeline can still tell: a code
 leaving the decks on the day an id joins the denylist. Revoking several keys
 in one commit makes that harder.)
 
-What a run does, every run, from the current `decks-live`:
+What a run does, every run, from the decks' branch as it is now:
 
 1. **One removal PR** (`review-bot/revoke/clean-<n>`): takes each revoked
    code out of every card's `checked_by`, out of every facet's `by` and every
@@ -36,8 +37,8 @@ What a run does, every run, from the current `decks-live`:
    change replaced, so each can be dropped in review. See [Change] for the
    record this reads and what it lacks.
 
-Idempotent: each run rebuilds from `decks-live`; a tree already clean yields
-no PR, an open PR is rebuilt in place and pushed only when its tree would
+Idempotent: each run rebuilds from the decks' branch; a tree already clean
+yields no PR, an open PR is rebuilt in place and pushed only when its tree would
 differ, so a re-run changes nothing. A revert PR the owner closes is a
 decision, remembered through a hidden line in its body: those changes are not
 proposed again.
@@ -306,7 +307,7 @@ class Group:
 @dataclass(frozen=True)
 class Change:
     """One agreement the bot applied to the decks: the merged PR, the commit
-    it made on `decks-live`, the card and field, and who agreed.
+    it made on the decks' branch, the card and field, and who agreed.
 
     The record is the body of the bot's agreement PR (`review_bot.apply`):
     the proposal's id, card and field, its proposer and those who accepted

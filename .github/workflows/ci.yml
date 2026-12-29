@@ -9,10 +9,10 @@ name: CI
 #   bundles the first and the second gates app versions), only "App: analyse",
 #   "App: live downloads" and "Build debug APK" are skipped. The 8 test
 #   shards ALWAYS run (owner, 2026-11-02: "Keep the 8 test shards").
-#   Decks moved to the decks-live branch (owner, 2026-11-06), with their own
-#   CI; main's copy of decks/ is frozen (an app older than the one that reads
-#   decks-live keeps reading it), so the shards still read it, and the
-#   sample deck (test/fixtures/sample-decks) is what the tests are moving to.
+#   Decks are in aaronified/fluenough-decks (owner, 2026-12-27), with their
+#   own CI; main's copy of decks/ here is frozen (apps older than 0.9.0 still
+#   read it), so the shards still read it, and the sample deck
+#   (test/fixtures/sample-decks) is what the tests are moving to.
 #   A change to anything else, the workflow included, or one that cannot be
 #   read, runs everything.
 # * A skipped job satisfies a required check, so the gates ("Validate decks",
@@ -126,13 +126,13 @@ jobs:
           echo "app=$app" >> "$GITHUB_OUTPUT"
           echo "placement=$placement" >> "$GITHUB_OUTPUT"
 
-  # The decks are not here to check any more (owner, 2026-11-06): they live on
-  # the decks-live branch, with a deck CI of its own (.github/workflows/ci.yml
-  # there). What main keeps is the SAMPLE DECK, test/fixtures/sample-decks: the
-  # tests read it, it must pass the validator, and decks-live's CI holds its
-  # real decks to the same format (tools/check_sample_contract.py). The copy of
-  # decks/ on main is frozen: an app older than the one that reads decks-live
-  # keeps reading it.
+  # The decks are not here to check any more (owner, 2026-11-06): they are in
+  # aaronified/fluenough-decks, with a deck CI of its own
+  # (.github/workflows/ci.yml there). What main keeps is the SAMPLE DECK,
+  # test/fixtures/sample-decks: the tests read it, it must pass the validator,
+  # and the decks repository's CI holds its real decks to the same format
+  # (tools/check_sample_contract.py). The copy of decks/ on main is frozen:
+  # apps older than 0.9.0 still read it.
   decks-validate:
     name: "Decks: sample deck and tools"
     runs-on: ubuntu-latest
@@ -150,13 +150,13 @@ jobs:
       # The interface translations keep each message's placeholders and cases.
       - run: python3 tools/check_arb.py
       # The English synonym sets (ADR-0050): format and sorting. Their match
-      # with the real decks is checked on decks-live.
+      # with the real decks is checked in the decks repository's CI.
       - run: python3 tools/validate_synonyms.py assets/synonyms/en.yaml
 
   # The tools have tests of their own, unittest TestCases run by pytest in
   # parallel. The four that read the real decks (the validator over everything,
-  # a path across decks, the card-id tests over es and bn) run on decks-live,
-  # where the decks change.
+  # a path across decks, the card-id tests over es and bn) run in the decks
+  # repository's CI, where the decks change.
   decks-tools-parts:
     name: "Decks: tools' tests (part ${{ matrix.part }}/2)"
     strategy:
@@ -180,16 +180,17 @@ jobs:
           --deselect test_validate_card_ids.py::CardIds::test_next_id_follows_the_highest_in_the_language
           --durations=25
 
-  # The required check "Validate decks" (the name decks-live's ruleset uses
-  # too): cheap, and always reporting on main.
+  # The required check "Validate decks" (the name the decks repository's
+  # ruleset uses too): cheap, and always reporting on main.
   decks:
     name: Validate decks
     runs-on: ubuntu-latest
     needs: [decks-validate, decks-tools-parts]
     if: always()
     steps:
-      # Main's decks/ is frozen (decks live on decks-live): a pull request to
-      # main may change only decks/themes.yaml, decks/sections.yaml and decks/min_app.json there.
+      # Main's decks/ is frozen (decks live in aaronified/fluenough-decks): a
+      # pull request to main may change only decks/themes.yaml,
+      # decks/sections.yaml and decks/min_app.json there.
       - uses: actions/checkout@v7
         if: github.event_name == 'pull_request'
         with:
@@ -203,13 +204,13 @@ jobs:
             exit 1
           fi
 
-  # Phones download decks from decks-live, so a deck change reaches every
-  # installed app at once, but each app reads only its own release's format:
-  # 0.4.3 refused main's decks once they were split (#524). This reads the
+  # Phones download decks from the decks repository, so a deck change reaches
+  # every installed app at once, but each app reads only its own release's
+  # format: 0.4.3 refused main's decks once they were split (#524). This reads the
   # SAMPLE deck with the latest release's own code, as its downloader does;
-  # decks-live's CI does the same for every change to the real decks. A sample
-  # that uses a key the latest release rejects fails here: decks of that format
-  # wait for the release that reads them.
+  # the decks repository's CI does the same for every change to the real decks.
+  # A sample that uses a key the latest release rejects fails here: decks of
+  # that format wait for the release that reads them.
   release-reader:
     name: Released app reads the decks
     runs-on: ubuntu-latest

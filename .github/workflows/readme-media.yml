@@ -1,11 +1,12 @@
 name: README media
 
 # Remakes the README's screenshots in docs/screenshots/ by running the real
-# app in a widget test on a Bengali learner (tools/readme_gifs/), then commits
+# app in a widget test on a Bengali learner (tools/readme_gifs/), puts every
+# picture in a 3D Samsung Galaxy S25 Ultra (the appscreen tool's), then commits
 # them back to the ref it ran on. By hand only: nothing in the app changes
 # when it runs, and the tool needs real fonts a normal test run does not have
 # (owner, 2026-11-16: "Update the screenshots"). The steps are the ones in
-# tools/README.md and wiki/Deck-Tools.md, "readme_fonts.py and make_gif.py".
+# tools/README.md and wiki/Deck-Tools.md, "The README's screenshots".
 
 on:
   workflow_dispatch:
@@ -28,11 +29,15 @@ env:
   NOTO_URL: https://raw.githubusercontent.com/notofonts/notofonts.github.io/main/fonts/NotoSansBengali/hinted/ttf
   # Noto Sans, for the combining marks Bengali readings use (U+0310).
   NOTO_SANS_URL: https://raw.githubusercontent.com/notofonts/notofonts.github.io/main/fonts/NotoSans/hinted/ttf
+  # appscreen (MIT), whose 3D Galaxy S25 Ultra the pictures are framed in,
+  # pinned to one commit (credits: docs/screenshots/CREDITS.md).
+  APPSCREEN_COMMIT: 27c766770ba0c556ff54f2bf9a6cc4deeb157482
 
 jobs:
   media:
     name: Regenerate README media
-    runs-on: ubuntu-latest
+    # Playwright's Chromium does not support ubuntu-latest's newest release.
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
@@ -75,25 +80,40 @@ jobs:
           README_GIFS=1 README_GIFS_FONTS="$PWD/build/readme_fonts" \
             flutter test tools/readme_gifs/readme_gifs_test.dart
 
-      - name: Make the GIFs and the phone-framed stills
-        run: |
-          set -e
-          for g in deck-path today progress review; do
-            python3 tools/make_gif.py build/readme_gifs/$g docs/screenshots/$g.gif
-          done
-          python3 tools/make_gif.py --phone build/readme_gifs/learning-session \
-            docs/screenshots/learning-session.gif
-          for s in home decks progress; do
-            python3 tools/phone_frame.py build/readme_gifs/static/$s.png \
-              docs/screenshots/$s.png
-          done
-
+      # Kept whatever happens next, so that the framing can be tried again
+      # without another capture.
       - name: Keep the raw frames
+        if: always()
         uses: actions/upload-artifact@v7
         with:
           name: readme-media-frames
           path: build/readme_gifs
+          if-no-files-found: ignore
           retention-days: 7
+
+      # As pages.yml's smoke test installs them, with the scripts appscreen's
+      # page takes from a CDN.
+      - name: Install Playwright, Chromium and appscreen's scripts
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" \
+            playwright@1.56.1 three@0.128.0 jszip@3.10.1
+          node "$RUNNER_TEMP/pw/node_modules/playwright/cli.js" install chromium
+          sudo timeout 120 node "$RUNNER_TEMP/pw/node_modules/playwright/cli.js" install-deps chromium || echo "install-deps skipped (apt mirror unreachable); continuing"
+
+      - name: Get appscreen
+        run: |
+          set -e
+          git init -q "$RUNNER_TEMP/appscreen"
+          git -C "$RUNNER_TEMP/appscreen" fetch -q --depth 1 https://github.com/yuzu-hub/appscreen "$APPSCREEN_COMMIT"
+          git -C "$RUNNER_TEMP/appscreen" checkout -q FETCH_HEAD
+
+      - name: Render the phone
+        run: >
+          NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          node tools/s25_shell.cjs "$RUNNER_TEMP/appscreen" "$RUNNER_TEMP/pw/node_modules" build/s25
+
+      - name: Put the pictures in the phone
+        run: python3 tools/s25_frame.py build/s25 build/readme_gifs docs/screenshots
 
       - name: Commit the media
         run: |

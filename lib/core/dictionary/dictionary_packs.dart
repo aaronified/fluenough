@@ -80,8 +80,8 @@ DictionaryPackState packState(
 
 /// Reads the index of dictionaries, downloads and removes packs, and opens
 /// the installed one: the dictionary's counterpart of the deck downloads,
-/// on the same [DeckFetcher] (the packs live on `decks-live` beside the
-/// decks, `dictionaries/`) and with the same checks: every file against the
+/// on the same [DeckFetcher] (the packs are in the decks repository beside
+/// the decks, `dictionaries/`) and with the same checks: every file against the
 /// size and SHA-256 the index lists, one retry past any cache when a file
 /// does not match.
 ///
