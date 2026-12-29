@@ -305,7 +305,7 @@ async function main() {
 
     await step('a reload opens the app on Today: progress and settings are kept', async () => {
       await openApp();
-      // The decks come from GitHub's decks-live branch, which changes under
+      // The decks come from the decks repository on GitHub, which changes under
       // the test: if the launch finds a deck update, the learner's answer is
       // "Not now". What is tested is the kept progress, not the live decks.
       await waitForToday('the tab bar after a reload', 60000);
