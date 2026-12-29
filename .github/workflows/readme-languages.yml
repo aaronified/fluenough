@@ -1,10 +1,10 @@
 name: README languages
 
-# The README's languages list and badge, from the decks-live branch's
-# decks/index.json (owner, 2026-11-06: decks moved to decks-live; main's own
-# decks/ and its index are frozen for apps that still read them, so this never
-# changes them). decks-live's deck-index workflow writes the index there; this
-# one reads it, nightly or when run by hand.
+# The README's languages list and badge, from the decks/index.json of
+# aaronified/fluenough-decks, main (owner, 2026-12-27: the decks moved there;
+# main's own decks/ and its index are frozen for apps that still read them, so
+# this never changes them). That repository's deck-index workflow writes the
+# index; this one reads it, nightly or when run by hand.
 #
 # Pushing to protected main needs a token that may bypass the pull-request
 # rule: the secret ADMIN_TOKEN (as the old deck-index workflow used), else
@@ -22,6 +22,10 @@ concurrency:
 permissions:
   contents: write
 
+env:
+  DECKS_REPOSITORY: "aaronified/fluenough-decks"
+  DECKS_BRANCH: "main"
+
 jobs:
   readme:
     name: README languages list
@@ -31,16 +35,25 @@ jobs:
         with:
           ref: main
           token: ${{ secrets.ADMIN_TOKEN || secrets.GITHUB_TOKEN }}
+      # The index alone: the repository is public, so the workflow's own token
+      # reads it.
+      - uses: actions/checkout@v7
+        with:
+          repository: ${{ env.DECKS_REPOSITORY }}
+          ref: ${{ env.DECKS_BRANCH }}
+          path: decks-repo
+          persist-credentials: false
+          sparse-checkout: decks/index.json
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml
-      - name: Write the list from decks-live's index
+      - name: Write the list from the decks repository's index
         run: |
           set -e
-          git fetch --quiet --no-tags origin decks-live
           # In the working tree only: main's frozen index is never committed.
-          git show origin/decks-live:decks/index.json > decks/index.json
+          cp decks-repo/decks/index.json decks/index.json
           python3 tools/readme_languages.py
           git checkout -- decks/index.json
       - name: Commit and push
@@ -52,7 +65,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git commit -m "README: languages list from decks-live"
+          git commit -m "README: languages list from the decks repository"
           for attempt in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then
               exit 0

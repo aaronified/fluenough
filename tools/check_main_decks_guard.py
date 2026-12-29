@@ -3,9 +3,10 @@
 
     git diff --name-only --no-renames HEAD^1 HEAD | python3 tools/check_main_decks_guard.py
 
-Decks live on the decks-live branch (owner, 2026-11-06). Main's decks/ is
-frozen so an app older than the one that reads decks-live keeps the decks it
-had; nothing validates it any more, so an edit here would break silently.
+Decks live in aaronified/fluenough-decks (owner, 2026-12-27; before that, on
+this repository's decks-live). Main's decks/ is frozen so an app old enough to
+read it keeps the decks it had; nothing validates it any more, so an edit here
+would break silently.
 The only app files under decks/ are ALLOWED (the same two the "Which parts
 changed" job counts as app files): themes.yaml and sections.yaml, bundled in the app, and
 min_app.json. Reads changed paths, one per line, from stdin or a file
@@ -45,7 +46,8 @@ def main(argv: list[str]) -> int:
     bad = forbidden(text.splitlines())
     if not bad:
         return 0
-    print("::error::Main's decks/ is frozen. Open this pull request against `decks-live`.")
+    print("::error::Main's decks/ is frozen. Open this pull request in "
+          "aaronified/fluenough-decks: https://github.com/aaronified/fluenough-decks")
     print("Only decks/themes.yaml and decks/min_app.json may change on main. Offending files:")
     for p in bad[:20]:
         print(f"  {p}")

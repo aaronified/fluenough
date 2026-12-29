@@ -1,12 +1,12 @@
 name: Placement audit
 
 # Prints the admission verdict entries (#1270), to paste into
-# lib/core/placement/admission.dart: for the LIVE decks (decks-live, source:
-# kLiveDecks) or the FROZEN decks (main's decks/, source: kFrozenDecks). The
-# key holds only what the audit reads, so a live entry survives deck merges
-# that add culture, situations or proverbs; rerun it when the live word cards
-# of es or hi change or a generator changes (CI does not detect a stale live
-# entry). Manual only; read-only token. Setup steps are copied from the "App: tests"
+# lib/core/placement/admission.dart: for the LIVE decks (main of
+# aaronified/fluenough-decks, source: kLiveDecks) or the FROZEN decks (main's
+# decks/ here, source: kFrozenDecks). The key holds only what the audit reads,
+# so a live entry survives deck merges that add culture, situations or
+# proverbs; rerun it when the live word cards of es or hi change or a generator
+# changes (CI does not detect a stale live entry). Manual only; read-only token. Setup steps are copied from the "App: tests"
 # job of ci.yml (see tests-only.yml).
 on:
   workflow_dispatch:
@@ -16,7 +16,7 @@ on:
         required: false
         default: "es,hi"
       source:
-        description: "Which decks: frozen (main's decks/) or live (decks-live)"
+        description: "Which decks: frozen (main's decks/) or live (the decks repository)"
         required: false
         type: choice
         options:
@@ -29,6 +29,8 @@ permissions:
 
 env:
   FLUTTER_VERSION: "3.47.6"
+  DECKS_REPOSITORY: "aaronified/fluenough-decks"
+  DECKS_BRANCH: "main"
 
 jobs:
   audit:
@@ -51,8 +53,10 @@ jobs:
       - uses: actions/checkout@v7
         if: inputs.source != 'frozen'
         with:
-          ref: decks-live
+          repository: ${{ env.DECKS_REPOSITORY }}
+          ref: ${{ env.DECKS_BRANCH }}
           path: live
+          persist-credentials: false
 
       - uses: subosito/flutter-action@v2
         with:
@@ -81,7 +85,7 @@ jobs:
           set -eu
           dart run tool/placement_audit_entries.dart --source "$SOURCE" --languages "$LANGS" | tee entries.txt
           if [ "$SOURCE" = live ]; then
-            WHERE="decks-live $(git -C live rev-parse --short HEAD)"
+            WHERE="$DECKS_REPOSITORY $(git -C live rev-parse --short HEAD)"
           else
             WHERE="$GITHUB_REF_NAME $(git rev-parse --short HEAD)"
           fi

@@ -12,9 +12,13 @@ on:
 permissions:
   contents: read
 
+env:
+  DECKS_REPOSITORY: "aaronified/fluenough-decks"
+  DECKS_BRANCH: "main"
+
 jobs:
   coverage:
-    name: Review coverage of decks-live
+    name: Review coverage of the decks
     runs-on: ubuntu-latest
     # Only from main: tools run from this branch's checkout, and a run
     # dispatched from another branch must not run its own copy of them.
@@ -25,12 +29,13 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v7
         with:
-          ref: decks-live
-          path: decks-live
+          repository: ${{ env.DECKS_REPOSITORY }}
+          ref: ${{ env.DECKS_BRANCH }}
+          path: decks-repo
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml==6.0.2
       - name: Write the coverage table to the job summary
-        run: python3 tools/review_coverage.py decks-live --out coverage.md >> "$GITHUB_STEP_SUMMARY"
+        run: python3 tools/review_coverage.py decks-repo --out coverage.md >> "$GITHUB_STEP_SUMMARY"
