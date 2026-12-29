@@ -506,7 +506,8 @@ class LocalGit:
     decks too: the worktrees are its own, with `origin/main`'s tools. With a
     [url] the decks are in another repository: it is cloned into [work] when
     first needed, the worktrees are made from that clone, and
-    tools/lay_tools.py lays the checkout's tools over each."""
+    tools/lay_tools.py lays the checkout's tools over each, in place of any
+    that repository holds."""
 
     NAME = "fluenough-review-bot"
     EMAIL = "fluenough-review-bot@users.noreply.github.com"
@@ -556,6 +557,15 @@ class LocalGit:
         self._git("worktree", "add", "--quiet", "--force", "-B", branch,
                   str(path), f"origin/{self.branch}")
         if self.url:
+            # The job's secrets are in the environment of the tools run here,
+            # so no file of the decks repository may be among them: laying
+            # keeps what the code checkout does not have. Never committed.
+            for name in lay_tools.FOLDERS:
+                held = path / name
+                if held.is_symlink() or held.is_file():
+                    held.unlink()
+                elif held.is_dir():
+                    shutil.rmtree(held)
             lay_tools.lay(self.repo, path)
             return path
         # The validator and index tool are main's, the app's contract; the

@@ -52,9 +52,9 @@ Environment (the same secrets as the feedback mail workflow):
 Without them it does nothing and says so.
 
 `--check` needs only the bot's token and the repository settings: it reaches
-GitHub (finds the decks' repository and lists the agreement PRs) and writes
-nothing. A run with an empty denylist stops before touching any repository, so
-this is how a change of those settings is tried.
+GitHub (finds the decks' repository and branch and lists the agreement PRs) and
+writes nothing. A run with an empty denylist stops before touching any
+repository, so this is how a change of those settings is tried.
 """
 
 from __future__ import annotations
@@ -470,6 +470,12 @@ class RevokeGitHub(rb.RestGitHub):
         if status != 200:
             raise RuntimeError(f"finding {self.repo} failed: {status}")
 
+    def find_branch(self) -> None:
+        status, _ = self._call("GET", f"/branches/{urllib.parse.quote(self.branch)}")
+        if status != 200:
+            raise RuntimeError(
+                f"finding the branch {self.branch} of {self.repo} failed: {status}")
+
     def agreement_items(self) -> Iterator[dict]:
         """The closed PRs labelled as the bot's agreements, as the issues
         listing gives them."""
@@ -740,8 +746,8 @@ class Revocation:
 # --- The command ------------------------------------------------------------------------
 
 def check(env: dict[str, str]) -> int:
-    """`--check`: finds the decks' repository and lists the agreement PRs, as a
-    run would, with the App's token. Writes nothing, reads no private store."""
+    """`--check`: finds the decks' repository and branch and lists the agreement
+    PRs, with the App's token. Writes nothing, reads no private store."""
     token = env.get("FLUENOUGH_BOT_TOKEN", "")
     decks = rb.decks_of(env)
     if not (token and decks.repository):
@@ -753,6 +759,7 @@ def check(env: dict[str, str]) -> int:
                           decks.branch)
     try:
         github.find_repository()
+        github.find_branch()
         agreements = sum(1 for _ in github.agreement_items())
     except RuntimeError as error:
         print(f"::error::The check failed: {error}")
@@ -760,7 +767,7 @@ def check(env: dict[str, str]) -> int:
     except Exception as error:  # noqa: BLE001 - the type only: a message may hold a token
         print(f"::error::The check failed: {type(error).__name__}")
         return 1
-    print(f"Reached {decks.repository} (decks branch set to {decks.branch}): "
+    print(f"Reached {decks.repository}, branch {decks.branch}: "
           f"{agreements} closed agreement PR(s) listed. Nothing was written.")
     return 0
 

@@ -986,7 +986,8 @@ class WhereTheDecksAre(unittest.TestCase):
     def repositories(self) -> tuple[Path, Path, Path]:
         """The code repository (main with the tools, `decks-live` with the
         decks), the workflow's checkout of it, and a decks repository whose
-        main still has an old copy of a tool."""
+        main still has an old copy of a tool and a file among the tools that
+        the code does not have."""
         seed = self.tmp / "seed"
         self.sh(self.tmp, "init", "-q", "-b", "main", str(seed))
         self.commit(seed, {"tools/tool.txt": "the code's tool",
@@ -1002,7 +1003,8 @@ class WhereTheDecksAre(unittest.TestCase):
         other = self.tmp / "other"
         self.sh(self.tmp, "init", "-q", "-b", "main", str(other))
         self.commit(other, {"decks/zz/a.yaml": "in the decks repository",
-                            "tools/tool.txt": "an old copy"})
+                            "tools/tool.txt": "an old copy",
+                            "tools/yaml.py": "a module only the decks have"})
         decks = self.tmp / "decks.git"
         self.sh(self.tmp, "clone", "-q", "--bare", str(other), str(decks))
         return code, checkout, decks
@@ -1085,6 +1087,8 @@ class WhereTheDecksAre(unittest.TestCase):
                          "in the decks repository")
         self.assertEqual((root / "tools/tool.txt").read_text(), "the code's tool")
         self.assertEqual((root / "lib/l.txt").read_text(), "l")
+        # A module there would be imported by the tools, with the job's secrets.
+        self.assertFalse((root / "tools/yaml.py").exists())
         # Only the decks and the answers are committed, never a tool.
         self.write(root, {"decks/zz/a.yaml": "reviewed",
                           "review-answers/zz.json": "{}",

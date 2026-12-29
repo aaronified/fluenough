@@ -866,13 +866,19 @@ class DecksElsewhere(unittest.TestCase):
         self.assertEqual(status, 0)
         self.assertEqual(
             [(method, path.split("?")[0], token) for method, path, token, _ in calls],
-            [("GET", "o/decks", "app"), ("GET", "o/decks/issues", "app")])
+            [("GET", "o/decks", "app"), ("GET", "o/decks/branches/main", "app"),
+             ("GET", "o/decks/issues", "app")])
         self.assertIn("1 closed agreement PR(s)", said)
 
     def test_a_check_that_reaches_nothing_fails_and_a_mistyped_flag_runs_nothing(self) -> None:
-        status, _, said = self.command("--check", lambda method, path: (404, None))
-        self.assertEqual(status, 1)
-        self.assertIn("::error::", said)
+        # No repository, or a repository without the branch (a misspelt one).
+        for missing in ("o/decks", "o/decks/branches/main"):
+            with self.subTest(missing):
+                status, _, said = self.command("--check", lambda method, path: (
+                    (404, None) if path == missing
+                    else (200, [] if "/issues?" in path else {})))
+                self.assertEqual(status, 1)
+                self.assertIn("::error::", said)
         status, calls, _ = self.command("--chek", lambda method, path: (200, {}))
         self.assertEqual((status, calls), (2, []))
 
