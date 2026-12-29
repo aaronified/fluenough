@@ -2,8 +2,9 @@
 """Builds the Morse code course (ADR-0057): its deck files and the tone
 recording of every card.
 
-Run it from the repository root, on the branch that holds the decks
-(`decks-live`), never by hand-editing the generated files:
+Run it from the root of a checkout of the decks (aaronified/fluenough-decks)
+with the tools laid over it (tools/lay_tools.py), never by hand-editing the
+generated files:
 
     python3 tools/make_morse_course.py            # writes decks/qmo/
     python3 tools/make_morse_course.py out/       # writes out/qmo/ instead

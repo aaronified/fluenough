@@ -36,7 +36,7 @@ runs:
   steps:
     # 1. The code repository at the root. It must come before the decks checkout,
     # because a checkout to the workspace root empties the workspace.
-    - uses: actions/checkout@v7
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       with:
         repository: aaronified/fluenough
         ref: ${{ inputs.tools-ref }}
@@ -44,7 +44,7 @@ runs:
         filter: ${{ inputs.fetch-depth == '0' && 'blob:none' || '' }}
 
     # 2. The calling repository beside it, in _decks/.
-    - uses: actions/checkout@v7
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       with:
         repository: ${{ github.repository }}
         ref: ${{ inputs.ref }}

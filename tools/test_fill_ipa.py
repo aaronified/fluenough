@@ -135,8 +135,8 @@ class FillIpaTest(unittest.TestCase):
 
 
 class ChineseRulesTest(unittest.TestCase):
-    """The real rules file lives on decks-live, so this runs only where it is
-    on disk (CI lays main's tools over decks-live)."""
+    """The real rules file lives in the decks repository, so this runs only
+    where it is on disk (the decks' CI puts its decks under these tools)."""
 
     path = ROOT / "decks" / "zh" / "zh-phonetics.yaml"
 

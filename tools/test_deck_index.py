@@ -757,8 +757,8 @@ class ScriptFonts(unittest.TestCase):
         for script in ("han_simplified", "han_traditional", "han", "kana"):
             self.assertIn(script, self.fonts)
 
-    # The fonts added after decks/ froze on main (2026-11-06): they live on
-    # decks-live only (decks/fonts/<script>/, checked by its own CI), so
+    # The fonts added after decks/ froze on main (2026-11-06): they are in the
+    # decks repository only (decks/fonts/<script>/, checked by its own CI), so
     # main's frozen folder does not hold them.
     ON_DECKS_LIVE_ONLY = {"thai", "meitei_mayek", "brahmi", "kaithi", "latin", "cyrillic",
                           "greek", "sitelen_pona", "signwriting"}

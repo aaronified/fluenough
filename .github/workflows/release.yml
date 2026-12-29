@@ -325,7 +325,7 @@ jobs:
       - run: flutter pub get
       - run: dart run build_runner build
       # The tests read the committed decks/index.json of the release commit:
-      # main's copy of decks/ is frozen (the decks live on decks-live), and
+      # main's copy of decks/ is frozen (decks have their own repository), and
       # the tests are moving to the sample deck.
       # Whole test files per shard, listed apart from the command so that a
       # failure of the script stops the step (see ci.yml's "App: tests").
@@ -382,7 +382,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
-      # The sample deck: the decks themselves are checked on decks-live.
+      # The sample deck: the decks themselves are checked in their repository.
       - run: python3 tools/validate_sample_decks.py
 
       - uses: actions/setup-java@v6

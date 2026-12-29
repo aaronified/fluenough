@@ -6,7 +6,7 @@ import 'yaml_tree.dart';
 
 /// The Decks tab's sections, the deck genres, the professions and the search
 /// kinds, as data (`decks/sections.yaml`, wiki/Plan-Deck-Kinds-And-Topics.md,
-/// D8): deck-owned, downloaded from decks-live with the decks, with the copy
+/// D8): deck-owned, downloaded with the decks, with the copy
 /// bundled in the app as the fallback. A new genre, profession or search kind
 /// that reuses a row template is a row in the file and no app release.
 ///

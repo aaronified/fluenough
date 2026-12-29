@@ -6,7 +6,7 @@
 ///
 /// Read tolerantly: a creator, era or field that cannot be read costs itself
 /// and is named in [CreatorsFile.problems]; `tools/validate_decks.py` is what
-/// refuses it on decks-live, so a file it accepted always loads.
+/// refuses it in the decks' CI, so a file it accepted always loads.
 library;
 
 import '../models/creator.dart';

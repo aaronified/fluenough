@@ -12,8 +12,8 @@ the pin; never as part of a deck pull request. See the test's header.
 
 The tests that read it: grading_test, ipa_switch_everywhere_test,
 progress_decks_test and sample_decks_test. A refresh may move numbers they
-assert: update them in the same change. The decks-live branch's CI checks that
-its real decks speak the sample's format (tools/check_sample_contract.py).
+assert: update them in the same change. The CI of the decks repository checks
+that its real decks speak the sample's format (tools/check_sample_contract.py).
 
 Needs only Python 3.11+, like the other deck tools. The fixture is not a
 shipped deck: the validator and deck_index.py read decks/ only.
@@ -28,8 +28,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-# The real decks: the decks-live branch, checked out beside, or this checkout's
-# own decks/ (main's frozen copy) when FLUENOUGH_DECKS_SOURCE is not set.
+# The real decks: the decks/ of a checkout of aaronified/fluenough-decks, named
+# by FLUENOUGH_DECKS_SOURCE, or this checkout's own decks/ (main's frozen copy)
+# when it is not set.
 SOURCE = Path(os.environ.get("FLUENOUGH_DECKS_SOURCE", ROOT / "decks")).resolve()
 TARGET = ROOT / "test" / "fixtures" / "sample-decks" / "decks"
 

@@ -21,9 +21,9 @@ import 'sentence_gate.dart' show isNonLatinCourse;
 //
 // A language holds one verdict per deck source (`AdmissionProfile.source`): the
 // frozen decks bundled under main's `decks/` and the live decks the apps
-// download from `decks-live` (#1270). Each has its own key, so a change of one
-// source's decks leaves the other's verdict intact, and a phone on live decks
-// is not left without one.
+// download from the decks repository (#1270). Each has its own key, so a change
+// of one source's decks leaves the other's verdict intact, and a phone on live
+// decks is not left without one.
 //
 // Pure Dart.
 
@@ -111,10 +111,10 @@ class AdmissionProfile {
   });
 
   /// Which decks the verdict was made on: [kFrozenDecks] (main's `decks/`) or
-  /// [kLiveDecks] (`decks-live`). Only a label for people; [of] picks by
-  /// [deckKey], so a source nobody has audited costs nothing.
+  /// [kLiveDecks] (the decks repository). Only a label for people; [of] picks
+  /// by [deckKey], so a source nobody has audited costs nothing.
   /// An audited-but-stale live entry (same key, changed generator) is not
-  /// detected by CI on decks-live, so the audit must be rerun when live decks
+  /// detected by the decks' CI, so the audit must be rerun when live decks
   /// change.
   final String source;
 
@@ -154,7 +154,7 @@ class AdmissionProfile {
 /// [AdmissionProfile.source] of main's frozen `decks/`.
 const String kFrozenDecks = 'frozen';
 
-/// [AdmissionProfile.source] of the live decks (`decks-live`).
+/// [AdmissionProfile.source] of the live decks (the decks repository).
 const String kLiveDecks = 'live';
 
 /// The verdicts of the languages audited so far, by language code: one entry

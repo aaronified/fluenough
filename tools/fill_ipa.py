@@ -6,7 +6,7 @@ still lacking a broad `ipa` is given one"; Deck-Work-Queue-ZH, section 4).
 Usage:
     python3 tools/fill_ipa.py zh                    # report only
     python3 tools/fill_ipa.py zh --write            # patch the decks
-    python3 tools/fill_ipa.py zh --decks decks-live-checkout/decks --write
+    python3 tools/fill_ipa.py zh --decks ../fluenough-decks/decks --write
     python3 tools/fill_ipa.py zh --report zh-ipa.md
 
 For each card of the language's core vocab decks (`part: core`, kind `vocab`)

@@ -18,7 +18,7 @@ class RepositoryDeckSource implements DeckSource {
 
   /// The root that holds `decks/`: the working directory, where `flutter test`
   /// runs, unless FLUENOUGH_DECKS_ROOT names another (the sample deck,
-  /// `test/fixtures/sample-decks`, or a checkout of the decks-live branch).
+  /// `test/fixtures/sample-decks`, or a checkout of the decks repository).
   final String root;
 
   static final Map<String, Map<String, String>> _read =
