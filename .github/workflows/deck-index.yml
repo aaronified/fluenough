@@ -1,8 +1,12 @@
 name: Deck index
 
-# Regenerates decks/index.json on decks-live
-# after a merge that touched decks/ (owner, 2026-10-23). Pull requests are
-# not failed for a stale index and builders do not run tools/deck_index.py.
+# Regenerates decks/index.json on decks-live (owner, 2026-10-23). Pull
+# requests are not failed for a stale index and builders do not run
+# tools/deck_index.py.
+#
+# Run by hand only: the decks moved to aaronified/fluenough-decks
+# (wiki/Plan-Decks-Repo-Split.md), whose index the mirror copies here. A hand
+# run is for the freeze, and for going back.
 #
 # Pushing to the protected decks-live needs a token that may bypass the rules: it uses
 # the secret ADMIN_TOKEN (a fine-grained token with Contents: write), else
@@ -11,12 +15,6 @@ name: Deck index
 # languages list is on main: its own workflow reads this branch's index.
 
 on:
-  push:
-    branches: [decks-live]
-    paths:
-      - "decks/**"
-      - "!decks/index.json"
-      - "!decks/review-queue.json"
   workflow_dispatch:
 
 # One at a time; a second waits rather than cancelling the first.

@@ -1,3 +1,7 @@
+> **The decks are now at https://github.com/aaronified/fluenough-decks.** Open
+> deck pull requests there. This branch is a read-only mirror of it, kept for
+> installed apps that still read it.
+
 <div align="center">
 
 <picture>
