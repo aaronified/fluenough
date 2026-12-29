@@ -16,13 +16,12 @@ name: Deck CI
 #
 # Required checks of the decks-live ruleset: "Validate decks" and "Released
 # app reads the decks" (same names as on main).
+#
+# The decks moved to aaronified/fluenough-decks (wiki/Plan-Decks-Repo-Split.md):
+# decks-live only mirrors them for installed apps. No push starts a run here,
+# and a pull request that changes the decks fails "Validate decks".
 
 on:
-  push:
-    branches: [decks-live]
-    paths-ignore:
-      - "wiki/**"
-      - "docs/**"
   pull_request:
     branches: [decks-live]
   workflow_dispatch:
@@ -274,13 +273,27 @@ jobs:
       - name: Validate packs
         run: python3 tools/dictionary_validate.py --all dictionaries --index skip
 
-  # The required check "Validate decks": passes only if the jobs above did.
+  # The required check "Validate decks": passes only if the jobs above did,
+  # and the pull request changes no deck.
   decks:
     name: Validate decks
     runs-on: ubuntu-latest
     needs: [decks-validate, decks-tools-tests, decks-index, decks-sample, dictionaries-validate]
     if: always()
     steps:
+      # A deck change made here would be overwritten by the mirror, or stop it
+      # (tools/check_decks_moved.py, which lets the freeze pull request, from
+      # decks-freeze, through by itself). HEAD is the merge commit, whose first
+      # parent is the base.
+      - uses: actions/checkout@v7
+        if: github.event_name == 'pull_request'
+        with:
+          fetch-depth: 2
+      - uses: ./.github/actions/main-tools
+        if: github.event_name == 'pull_request'
+      - name: The decks have moved
+        if: github.event_name == 'pull_request'
+        run: git -c core.quotepath=false diff --name-only --no-renames HEAD^1 HEAD | python3 tools/check_decks_moved.py
       - run: |
           if [ "${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || contains(needs.*.result, 'skipped') }}" = "true" ]; then
             echo "::error::A deck job did not succeed"

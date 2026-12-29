@@ -2,21 +2,18 @@ name: Review queue
 
 # Writes decks/review-queue.json from docs/review-queue/*.md (owner,
 # 2026-11-06, "go B"): the one file the app reads the deck builders' questions
-# from. Runs after a merge that touched a queue file or a deck, so a card two
-# reviewers signed off is reported as settled. Nothing is removed from a queue
-# file here: a person does that. The report is in the run's summary.
+# from. A card two reviewers signed off is reported as settled. Nothing is
+# removed from a queue file here: a person does that. The report is in the
+# run's summary.
+#
+# Run by hand only: the decks moved to aaronified/fluenough-decks
+# (wiki/Plan-Decks-Repo-Split.md), whose feed the mirror copies here. A hand
+# run is for going back.
 #
 # Pushing to the protected decks-live needs the token that deck-index.yml uses: the
 # secret ADMIN_TOKEN, else GITHUB_TOKEN.
 
 on:
-  push:
-    branches: [decks-live]
-    paths:
-      - "docs/review-queue/**"
-      - "decks/**"
-      - "!decks/index.json"
-      - "!decks/review-queue.json"
   workflow_dispatch:
 
 concurrency:

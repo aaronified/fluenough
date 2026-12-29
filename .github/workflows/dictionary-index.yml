@@ -1,21 +1,18 @@
 name: Dictionary index
 
-# Regenerates dictionaries/index.json on decks-live after a merge that touched
-# dictionaries/ (a sibling of deck-index.yml). Pull requests are not failed for
-# a stale index (their CI passes --index skip) and builders do not hand-edit it.
+# Regenerates dictionaries/index.json on decks-live (a sibling of
+# deck-index.yml). Pull requests are not failed for a stale index (their CI
+# passes --index skip) and builders do not hand-edit it.
+#
+# Run by hand only: the decks moved to aaronified/fluenough-decks
+# (wiki/Plan-Decks-Repo-Split.md), whose index the mirror copies here. A hand
+# run is for going back.
 #
 # Pushing to the protected decks-live needs a token that may bypass the rules:
 # it uses the secret ADMIN_TOKEN (Contents: write), else GITHUB_TOKEN, which
-# cannot bypass the pull-request rule. The commit changes only
-# dictionaries/index.json, which the paths filter below excludes, so it does
-# not start this workflow again.
+# cannot bypass the pull-request rule.
 
 on:
-  push:
-    branches: [decks-live]
-    paths:
-      - "dictionaries/**"
-      - "!dictionaries/index.json"
   workflow_dispatch:
 
 # One at a time; a second waits rather than cancelling the first.
