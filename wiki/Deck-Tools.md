@@ -931,60 +931,76 @@ python3 tools/check_release_version.py v0.3.4 pubspec.yaml
 Exit status is 0 when they match, 1 when they differ or `pubspec.yaml` has no
 `version:` line, and 2 if the arguments are wrong or the file cannot be read.
 
-## `readme_fonts.py`, `make_gif.py` and `phone_frame.py`
+## The README's screenshots
 
-Remake the README's screenshots in `docs/screenshots/` (owner, 2026-11-16):
+`readme_fonts.py`, `s25_shell.cjs`, `s25_frame.py` and `make_gif.py` remake
+the pictures in `docs/screenshots/` (owner, 2026-11-16), each screen in a
+Samsung Galaxy S25 Ultra:
 
 - `home.png`, `decks.png` and `progress.png`: Home (the Today tab), Decks and
-  Progress as stills, drawn at 360 x 780 dips and three pixels to the dip,
-  each put inside a phone silhouette by `phone_frame.py` (a light silver
-  bezel with a darker rim, a camera dot and side buttons, transparent outside,
-  so it suits the light and the dark README), under 400 KB. The screen gets
-  an Android status bar above the app (the camera dot sits in it) and the
-  gesture handle below it. The status bar is a PNG crop if
-  `docs/screenshots/frame/status-bar-light.png` (or `-dark.png`, by the
-  screen's theme) exists, else one drawn by the tool;
-- `learning-session.gif`: a real lesson driven through the drill screens,
-  about ten seconds: the word shown, then questions of different types
-  (choose the meaning, choose the word, put in order, type it), and
-  "Learned" once the learn rule is met, phone-framed (`make_gif.py --phone`),
-  under 1.5 MB;
-- `deck-path.gif`, `today.gif`, `progress.gif` and `review.gif`: the slow
-  scrolls through four screens, now at 7 frames a second (they were 11:
-  owner, 2026-11-16, "a bit slower").
+  Progress as stills;
+- `hero.png`: those three phones side by side;
+- `learning-session.gif`: a real lesson driven through the drill screens:
+  the word shown, then questions of different types, and "Learned" once the
+  learn rule is met;
+- `deck-path.gif`, `today.gif`, `progress.gif` and `review.gif`: slow scrolls
+  through four screens, at 7 frames a second (they were 11: owner,
+  2026-11-16, "a bit slower"). The course path is too long to scroll whole, so
+  `deck-path.gif` shows the stretch around the unit up next.
 
 A tool run when the screens change (owner, 2026-10-20), not deck tools, and
 not run by the tests: the capture lives in `tools/readme_gifs/`, outside
-`test/`, so `flutter test` never reaches it. `readme_fonts.py` needs fontTools,
-`make_gif.py` and `phone_frame.py` Pillow (`pip install fonttools pillow`),
-with the Flutter SDK on `PATH`.
+`test/`, so `flutter test` never reaches it.
 
-A widget test draws text in boxes and turns font fallback off, so
-`readme_fonts.py` first merges the SDK's Roboto with static Noto Sans Bengali
-files (`NotoSansBengali-Regular.ttf`, `-SemiBold.ttf` and so on, from
-[notofonts](https://github.com/notofonts/notofonts.github.io/tree/main/fonts/NotoSansBengali/hinted/ttf),
-OFL-1.1), and with the IPA letters and combining marks (U+0250-036F, U+1E00-1EFF) of static Noto Sans
-(`--marks`: Roboto lacks some a reading uses, such as the candrabindu
-U+0310, which a test would draw as a box). Then `tools/readme_gifs/readme_gifs_test.dart`, skipped unless `README_GIFS=1`, writes
-each screen's frames, the three stills and the learning session's frames as
-PNGs under `build/readme_gifs/`, `make_gif.py` turns each directory of frames
-into a looping GIF at 7 frames a second, one palette, under 1.5 MB (it
-narrows the GIF, then cuts colours, until it fits), and `phone_frame.py`
-frames a still.
+The steps:
+
+1. A widget test draws text in boxes and turns font fallback off, so
+   `readme_fonts.py` first merges the SDK's Roboto with static Noto Sans
+   Bengali files (`NotoSansBengali-Regular.ttf`, `-SemiBold.ttf` and so on,
+   from
+   [notofonts](https://github.com/notofonts/notofonts.github.io/tree/main/fonts/NotoSansBengali/hinted/ttf),
+   OFL-1.1), and with the IPA letters and combining marks (U+0250-036F,
+   U+1E00-1EFF) of static Noto Sans (`--marks`: Roboto lacks some a reading
+   uses, such as the candrabindu U+0310, which a test would draw as a box).
+2. `tools/readme_gifs/readme_gifs_test.dart`, skipped unless `README_GIFS=1`,
+   writes each screen's frames, the three stills and the learning session's
+   frames as PNGs under `build/readme_gifs/`. Every screen is 360 x 780 dips,
+   the shape of the S25 Ultra's (19.5:9), with 32 dips left at the top for the
+   status bar and 24 at the bottom for the gesture handle.
+3. `s25_shell.cjs` renders the phone, front on, from the 3D model that comes
+   with [appscreen](https://github.com/yuzu-hub/appscreen) (MIT; the model is
+   by mistJS, CC BY 4.0: `docs/screenshots/CREDITS.md`). appscreen is a web
+   page: the script serves a checkout of it on 127.0.0.1, drives it in headless
+   Chromium with Playwright, and answers the scripts it takes from a CDN
+   (three.js 0.128.0, jszip 3.10.1) from `node_modules`. It renders the phone
+   twice, with a black screen and with a white one, so that the next step
+   knows where the screen is.
+4. `s25_frame.py` puts every frame and still in that phone, on the app's dark
+   background (`#0F1511`), drawing Android's status bar (the time, a
+   notification dot, wifi, signal and battery) and gesture handle over the
+   room left for them. It writes the stills and `hero.png`, and hands each
+   directory of framed frames to `make_gif.py`, which makes a looping GIF with
+   one palette, under 1.5 MB. A GIF over that is made narrower (to 360 px),
+   then with fewer colours, then with every second or fourth frame, and last
+   narrower still, never under 320 px, so that the words stay readable.
+
+`readme_fonts.py` needs fontTools, `s25_frame.py` and `make_gif.py` Pillow
+(`pip install fonttools pillow`), with the Flutter SDK on `PATH`, and
+`s25_shell.cjs` Node with Playwright.
 
 ```sh
 python3 tools/readme_fonts.py path/to/noto-bengali build/readme_fonts \
   --marks path/to/noto-sans
 README_GIFS=1 README_GIFS_FONTS=build/readme_fonts \
   flutter test tools/readme_gifs/readme_gifs_test.dart
-for g in deck-path today progress review; do
-  python3 tools/make_gif.py build/readme_gifs/$g docs/screenshots/$g.gif
-done
-python3 tools/make_gif.py --phone build/readme_gifs/learning-session \
-  docs/screenshots/learning-session.gif
-for s in home decks progress; do
-  python3 tools/phone_frame.py build/readme_gifs/static/$s.png docs/screenshots/$s.png
-done
+npm install --no-save --prefix build/node \
+  playwright@1.56.1 three@0.128.0 jszip@3.10.1
+npx --prefix build/node playwright install chromium
+git clone https://github.com/yuzu-hub/appscreen build/appscreen
+git -C build/appscreen checkout 27c766770ba0c556ff54f2bf9a6cc4deeb157482
+NODE_PATH=build/node/node_modules node tools/s25_shell.cjs \
+  build/appscreen build/node/node_modules build/s25
+python3 tools/s25_frame.py build/s25 build/readme_gifs docs/screenshots
 ```
 
 The frames go to `build/readme_gifs/` (`README_GIFS_OUT` changes that). The
@@ -999,12 +1015,13 @@ only (`workflow_dispatch`), with one input, `ref`, the branch to remake the
 media on (default: the branch it is run on). It checks out, sets up Flutter at
 the version CI uses, downloads Noto Sans Bengali from the official Noto
 repository and merges it with the SDK's Roboto (`readme_fonts.py`), runs the
-capture test with `README_GIFS=1`, runs `make_gif.py` and `phone_frame.py`
-as above, keeps the raw frames as a run artifact for seven days, and commits
-the changed files of `docs/screenshots/` to the same ref with the message
-`Regenerate README media` (nothing is committed when no image changed). It
-needs `contents: write`; a push made with the workflow's own token does not
-start CI, so run the checks by pushing another commit when the branch needs
-them.
+capture test with `README_GIFS=1`, keeps the raw frames as a run artifact for
+seven days (whatever happens later), installs Playwright and Chromium, takes
+appscreen at the pinned commit (`APPSCREEN_COMMIT`), runs `s25_shell.cjs` and
+`s25_frame.py` as above, and commits the changed files of `docs/screenshots/`
+to the same ref with the message `Regenerate README media` (nothing is
+committed when no image changed). It needs `contents: write`; a push made with
+the workflow's own token does not start CI, so run the checks by pushing
+another commit when the branch needs them.
 
 See also: [Deck-Building-Guide](Deck-Building-Guide) · [Home](Home)

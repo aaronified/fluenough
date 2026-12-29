@@ -46,18 +46,9 @@ offline on your phone once a language's decks are downloaded.
 
 A Bengali learner from English, three and a half weeks in.
 
-<table align="center">
-  <tr>
-    <td align="center"><strong>Home</strong></td>
-    <td align="center"><strong>Decks</strong></td>
-    <td align="center"><strong>Progress</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/screenshots/home.png" width="210" alt="The Home screen on a phone: the day's lesson, the words due by skill, the streak and the day's fact"></td>
-    <td align="center"><img src="docs/screenshots/decks.png" width="210" alt="The Decks screen on a phone: the Bengali course path, with the Culture button on the top card"></td>
-    <td align="center"><img src="docs/screenshots/progress.png" width="210" alt="The Progress screen on a phone: reviews, what is remembered, the streak and how well each skill is going"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/screenshots/hero.png" width="100%" alt="Three phones: the Home screen with the day's lesson and the words due by skill, the Bengali course path, and Progress with the words known and how well each skill is going">
+</p>
 
 A learning session: a new word is shown, then asked in different ways, and
 it counts as learned only when both answers are right.
@@ -87,6 +78,10 @@ it counts as learned only when both answers are right.
 </table>
 
 </details>
+
+The phone in these pictures is the Samsung Galaxy S25 Ultra 3D model by
+mistJS (CC BY 4.0), rendered with appscreen:
+[picture credits](docs/screenshots/CREDITS.md).
 
 ## Features
 

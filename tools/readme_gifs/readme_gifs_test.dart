@@ -1,12 +1,14 @@
 // Captures the README's screenshots, on a Bengali learner a few weeks in:
 //
-// - a slow scroll through four screens of the real app, as frames that
-//   tools/make_gif.py turns into docs/screenshots/*.gif;
-// - Home, Decks and Progress as one still each, at a 360 x 780 phone and
-//   three pixels to the dip, which tools/phone_frame.py puts in a phone;
+// - a slow scroll through four screens of the real app, as frames;
+// - Home, Decks and Progress as one still each, at three pixels to the dip;
 // - a learning session, a real lesson driven through the drill screens
 //   (the word shown, then questions of different types, until the learn rule
-//   says "Learned"), as frames for `make_gif.py --phone`.
+//   says "Learned"), as frames.
+//
+// Every screen is a Galaxy S25 Ultra's, 360 x 780 dips, laid out with room
+// for the status bar and the gesture handle, which tools/s25_frame.py draws
+// as it puts each picture in the phone and makes docs/screenshots/.
 //
 // A tool run by hand, not a test: it lives outside test/, so CI's
 // `flutter test` never reaches it, and is skipped unless README_GIFS=1. It needs real fonts
@@ -51,6 +53,13 @@ import 'package:fluenough/features/drill/choice_tile.dart';
 import 'package:fluenough/core/grading/self_grade.dart';
 
 final Map<String, String> _env = Platform.environment;
+
+/// The phone every picture is captured on, a Galaxy S25 Ultra's screen
+/// (19.5:9) in dips, and the room its bars take. tools/s25_frame.py draws the
+/// bars over that room.
+const Size _phone = Size(360, 780);
+const double _statusBar = 32;
+const double _gestureBar = 24;
 
 /// Where the frames go: one directory per screen.
 final String _out = _env['README_GIFS_OUT'] ?? 'build/readme_gifs';
@@ -255,12 +264,13 @@ Future<void> _write(
   });
 }
 
-/// Captures a slow scroll from the top of the main scroll view to
-/// [distance] down it (or its end), holding at both ends.
+/// Captures a slow scroll of the main scroll view from [from] to [distance]
+/// further down it (or its end), holding at both ends.
 Future<void> _scrollCapture(
   WidgetTester tester,
   GlobalKey boundary,
   String name, {
+  double from = 0,
   double? distance,
   int steps = 44,
   int holdTop = 8,
@@ -278,8 +288,9 @@ Future<void> _scrollCapture(
     await tester.pump();
   }
   // Measured there: a pinned header can make the page shorter scrolled.
-  final end = math.min(distance ?? double.infinity, extent);
-  position.jumpTo(0);
+  final start = math.min(from, extent);
+  final end = math.min(start + (distance ?? double.infinity), extent);
+  position.jumpTo(start);
   await tester.pump();
   var index = 0;
   for (var i = 0; i < holdTop; i++) {
@@ -289,7 +300,7 @@ Future<void> _scrollCapture(
     // Eased in and out, so that the scroll starts and stops gently.
     final t = i / steps;
     final eased = t * t * (3 - 2 * t);
-    position.jumpTo(end * eased);
+    position.jumpTo(start + (end - start) * eased);
     await tester.pump(const Duration(milliseconds: 90));
     await _frame(tester, boundary, name, index++);
   }
@@ -298,7 +309,7 @@ Future<void> _scrollCapture(
   }
   // ignore: avoid_print
   print(
-    '$name: $index frames, scrolled ${end.round()} of '
+    '$name: $index frames, scrolled ${start.round()} to ${end.round()} of '
     '${position.maxScrollExtent.round()}',
   );
 }
@@ -325,21 +336,28 @@ DrillSession? _session(WidgetTester tester) {
   return null;
 }
 
-/// Brings a phone of [size] dips at [dpr] pixels to the dip up on [state]'s
-/// app, and returns the boundary to capture.
+/// Brings [state]'s app up on the phone at [dpr] pixels to the dip, and
+/// returns the boundary to capture.
 Future<GlobalKey> _boot(
   WidgetTester tester,
   AppState state, {
-  required Size size,
   required double dpr,
 }) async {
   WidgetsApp.debugAllowBannerOverride = false;
   addTearDown(() => WidgetsApp.debugAllowBannerOverride = true);
+  // Tests draw a shadow as a hard black outline unless told otherwise.
+  // Each test puts it back before it ends, which the framework checks.
   debugDisableShadows = false;
   addTearDown(() => debugDisableShadows = true);
+  final bars = FakeViewPadding(
+    top: _statusBar * dpr,
+    bottom: _gestureBar * dpr,
+  );
   tester.view
-    ..physicalSize = size * dpr
-    ..devicePixelRatio = dpr;
+    ..physicalSize = _phone * dpr
+    ..devicePixelRatio = dpr
+    ..padding = bars
+    ..viewPadding = bars;
   addTearDown(tester.view.reset);
   final boundary = GlobalKey();
   await tester.pumpWidget(
@@ -352,13 +370,9 @@ Future<GlobalKey> _boot(
   return boundary;
 }
 
-/// Captures one still, `<out>/static/<name>.png`, at 360 x 780 dips and 3
-/// pixels to the dip.
-Future<void> _still(
-  WidgetTester tester,
-  GlobalKey boundary,
-  String name,
-) => _write(tester, boundary, '$_out/static/$name.png', 3);
+/// Captures one still, `<out>/static/<name>.png`, at 3 pixels to the dip.
+Future<void> _still(WidgetTester tester, GlobalKey boundary, String name) =>
+    _write(tester, boundary, '$_out/static/$name.png', 3);
 
 /// The frames of the learning session, in order, held as long as a reader
 /// needs: a frame every 100 ms of the app's own time.
@@ -559,31 +573,24 @@ void main() {
     tester,
   ) async {
     await tester.runAsync(_loadFonts);
-    WidgetsApp.debugAllowBannerOverride = false;
-    addTearDown(() => WidgetsApp.debugAllowBannerOverride = true);
-    // Tests draw a shadow as a hard black outline unless told otherwise.
-    // Put back before the test ends, which checks that it was.
-    debugDisableShadows = false;
-    tester.view
-      ..physicalSize = const Size(390 * 2, 844 * 2)
-      ..devicePixelRatio = 2;
-    addTearDown(tester.view.reset);
-
     final state = (await tester.runAsync(_bengaliLearner))!;
-    final boundary = GlobalKey();
-    await tester.pumpWidget(
-      RepaintBoundary(
-        key: boundary,
-        child: FluenoughApp(state: state),
-      ),
-    );
-    await _settle(tester);
+    final boundary = await _boot(tester, state, dpr: 2);
 
     state.shellTab.value = ShellTab.decks;
     await _settle(tester);
-    // The whole path, done units to the B1 milestone's planned ones: long,
-    // so more steps.
-    await _scrollCapture(tester, boundary, 'deck-path', steps: 84);
+    // The path opens on the unit up next. It is far too long to scroll in a
+    // GIF, so only the stretch around that unit is shown.
+    final upNext = _mainScroll(tester).pixels;
+    // ignore: avoid_print
+    print('deck-path: up next at ${upNext.round()}');
+    await _scrollCapture(
+      tester,
+      boundary,
+      'deck-path',
+      from: math.max(0, upNext - 900),
+      distance: 1900,
+      steps: 60,
+    );
 
     state.shellTab.value = ShellTab.today;
     await _settle(tester);
@@ -595,6 +602,8 @@ void main() {
 
     // Reviewer mode, a few cards of the unit already checked.
     state.settings.raterCode = _raterCode;
+    // Past the guide shown the first time a unit is reviewed.
+    state.settings.reviewIntroShown = true;
     state.reviewing.turnOn();
     final family = state.deckById(_reviewDeck)!;
     for (final card in family.cards.take(5)) {
@@ -615,19 +624,14 @@ void main() {
         .pushNamed(AppRoutes.review, arguments: _reviewDeck);
     await _settle(tester);
     // The checked cards, the suggestion and more besides, not all 30.
-    await _scrollCapture(tester, boundary, 'review', distance: 2600, steps: 48);
+    await _scrollCapture(tester, boundary, 'review', distance: 1600, steps: 40);
     debugDisableShadows = true;
   }, skip: skip);
 
   testWidgets('README stills: Home, Decks, Progress', (tester) async {
     await tester.runAsync(_loadFonts);
     final state = (await tester.runAsync(_bengaliLearner))!;
-    final boundary = await _boot(
-      tester,
-      state,
-      size: const Size(360, 780),
-      dpr: 3,
-    );
+    final boundary = await _boot(tester, state, dpr: 3);
     state.shellTab.value = ShellTab.today;
     await _settle(tester);
     await _still(tester, boundary, 'home');
@@ -647,12 +651,7 @@ void main() {
   testWidgets('README learning session', (tester) async {
     await tester.runAsync(_loadFonts);
     final state = (await tester.runAsync(_bengaliLearner))!;
-    final boundary = await _boot(
-      tester,
-      state,
-      size: const Size(360, 780),
-      dpr: 2,
-    );
+    final boundary = await _boot(tester, state, dpr: 2);
     await _learningSession(tester, state, boundary);
     debugDisableShadows = true;
   }, skip: skip);
