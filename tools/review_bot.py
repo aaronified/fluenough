@@ -73,7 +73,16 @@ a field none changes is worked out, the reading by tools/transcribe.py
 (not for a Latin-script language), the IPA from en.wiktionary.org or, if
 it has none or cannot be reached, by tools/transcribe.py.
 
+The decks may be in a repository of their own
+(wiki/Plan-Decks-Repo-Split.md, "Bots"). Then the bot clones it, lays the
+code checkout's tools over its worktrees with `tools/lay_tools.py`, opens
+and merges its PRs there, and reads their checks with the App's token.
+Where this file says `decks-live`, read the decks' branch.
+
 Environment, through `mail_to_issues.py`:
+    DECKS_REPOSITORY  `owner/name` of the repository the decks are in; unset,
+        the workflow's own (GITHUB_REPOSITORY).
+    DECKS_BRANCH  the branch of it they are on; unset, `decks-live`.
     FLUENOUGH_BOT_TOKEN  the App's installation token, made by the
         workflow from FLUENOUGH_BOT_APP_ID and FLUENOUGH_BOT_PRIVATE_KEY.
         Without it the bot does nothing and says so.
@@ -106,6 +115,7 @@ from typing import Callable, Protocol
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import lay_tools  # noqa: E402
 import proposals as pr  # noqa: E402
 import review_facets as rf  # noqa: E402
 import review_quorum as rq  # noqa: E402
@@ -133,8 +143,8 @@ THRESHOLD = "REVIEW_AGREEMENTS_NEEDED"
 # right to every facet of a card signs it off in `checked_by`; the rest is only
 # counted, and lost.
 # The branch the decks live on, and so the one the bot reads, branches from,
-# opens its PRs against and compares with (owner, 2026-11-06). Main's own
-# `decks/` is frozen.
+# opens its PRs against and compares with (owner, 2026-11-06), unless the
+# DECKS_BRANCH setting names another. Main's own `decks/` is frozen.
 DECKS_BRANCH = "decks-live"
 # The checks the ruleset of `decks-live` requires: job names of its Deck CI
 # (the same names exist in main's ci.yml). Other check runs on a commit do not
@@ -425,6 +435,41 @@ def read_review(files: list[dict], code: str) -> Review:
     return out
 
 
+# --- Where the decks are ---------------------------------------------------------
+
+@dataclass(frozen=True)
+class Decks:
+    """The repository and branch the decks are in. [elsewhere] when that is
+    not the workflow's own repository. Issues do not move with the decks."""
+    repository: str
+    branch: str = DECKS_BRANCH
+    elsewhere: bool = False
+
+    @property
+    def url(self) -> str | None:
+        """What [LocalGit] clones; None when the workflow's checkout has the
+        decks."""
+        return f"https://github.com/{self.repository}.git" if self.elsewhere else None
+
+    def reader(self, app: str, workflow: str) -> str:
+        """The token that reads the decks repository: the workflow's own, or
+        elsewhere the App's, since the workflow's may not be let read another
+        repository."""
+        return app if self.elsewhere else workflow
+
+
+def decks_of(env: dict[str, str]) -> Decks:
+    """The DECKS_REPOSITORY and DECKS_BRANCH of [env]. Each, unset or empty,
+    is the default: the workflow's own repository, and `decks-live`."""
+    own = env.get("GITHUB_REPOSITORY", "")
+    named = env.get("DECKS_REPOSITORY") or own
+    # GitHub's names are the same in any case, but its answers are matched
+    # with its own spelling, so for its own repository that one is kept.
+    elsewhere = named.casefold() != own.casefold()
+    return Decks(named if elsewhere else own,
+                 env.get("DECKS_BRANCH") or DECKS_BRANCH, elsewhere)
+
+
 # --- Git and GitHub --------------------------------------------------------------
 
 class Git(Protocol):
@@ -447,18 +492,40 @@ class GitHub(Protocol):
 
 
 class LocalGit:
-    """Branches in worktrees of the workflow's checkout, under [work], each
-    from `origin/decks-live` with main's tools and assets laid over it (as
-    Deck CI does), pushed with the App's token."""
+    """Branches in worktrees under [work], each from `origin/<branch>` with
+    the code's tools and assets laid over it (as Deck CI does), pushed with
+    the App's token. Only `decks/` and `review-answers/` are ever committed.
+
+    [repo] is the workflow's checkout of the code. With no [url] it has the
+    decks too: the worktrees are its own, with `origin/main`'s tools. With a
+    [url] the decks are in another repository: it is cloned into [work] when
+    first needed, the worktrees are made from that clone, and
+    tools/lay_tools.py lays the checkout's tools over each."""
 
     NAME = "fluenough-review-bot"
     EMAIL = "fluenough-review-bot@users.noreply.github.com"
 
-    def __init__(self, repo: Path, token: str, work: Path) -> None:
+    def __init__(self, repo: Path, token: str, work: Path,
+                 branch: str = DECKS_BRANCH, url: str | None = None) -> None:
         self.repo, self.work = repo, work
+        self.branch, self.url = branch, url
+        self._clone: Path | None = None
         basic = base64.b64encode(f"x-access-token:{token}".encode()).decode()
         self._auth = ["-c", f"http.https://github.com/.extraheader="
                             f"AUTHORIZATION: basic {basic}"]
+
+    def home(self) -> Path:
+        """The repository the worktrees are made from."""
+        if self.url is None:
+            return self.repo
+        if self._clone is None:
+            path = self.work / "decks-repo"
+            shutil.rmtree(path, ignore_errors=True)
+            self.work.mkdir(parents=True, exist_ok=True)
+            self._git("clone", "--quiet", "--no-checkout", self.url, str(path),
+                      cwd=self.work, auth=True)
+            self._clone = path
+        return self._clone
 
     def _git(self, *args: str, cwd: Path | None = None, auth: bool = False,
              check: bool = True) -> subprocess.CompletedProcess:
@@ -466,20 +533,25 @@ class LocalGit:
         the command holds the token, and the job's log is public."""
         result = subprocess.run(
             ["git", *(self._auth if auth else []), *args],
-            cwd=cwd or self.repo, capture_output=True, text=True, check=False)
+            cwd=cwd or self.home(), capture_output=True, text=True, check=False)
         if check and result.returncode != 0:
             raise RuntimeError(f"git {args[0]} failed ({result.returncode})")
         return result
 
     def fresh(self, branch: str) -> Path:
-        self._git("fetch", "--quiet", "origin", DECKS_BRANCH, "main", auth=True)
+        # In the code's own repository, main too: its tools are laid over.
+        main = [] if self.url else ["main"]
+        self._git("fetch", "--quiet", "origin", self.branch, *main, auth=True)
         path = self.work / hashlib.sha256(branch.encode()).hexdigest()[:12]
         if path.exists():
             self._git("worktree", "remove", "--force", str(path), check=False)
             shutil.rmtree(path, ignore_errors=True)
         self._git("worktree", "prune")
         self._git("worktree", "add", "--quiet", "--force", "-B", branch,
-                  str(path), f"origin/{DECKS_BRANCH}")
+                  str(path), f"origin/{self.branch}")
+        if self.url:
+            lay_tools.lay(self.repo, path)
+            return path
         # The validator and index tool are main's, the app's contract; the
         # branch holds decks only. In the working tree, never staged: a
         # commit holds only the decks (see push).
@@ -517,11 +589,15 @@ class LocalGit:
 
 
 class RestGitHub:
-    """The REST API: PRs and merges with the App's token ([token]), check
-    runs with the workflow's ([reader])."""
+    """The REST API of the decks' repository ([repo]): PRs onto [branch] and
+    merges with the App's token ([token]), check runs with [reader], which is
+    the workflow's own, or the App's again when the decks are elsewhere
+    (`Decks.reader`)."""
 
-    def __init__(self, repo: str, token: str, reader: str) -> None:
+    def __init__(self, repo: str, token: str, reader: str,
+                 branch: str = DECKS_BRANCH) -> None:
         self.repo, self.token, self.reader = repo, token, reader
+        self.branch = branch
         self.owner = repo.split("/")[0]
 
     def _call(self, method: str, path: str, body: dict | None = None,
@@ -572,7 +648,7 @@ class RestGitHub:
 
     def open_pr(self, branch: str, title: str, body: str, labels: list[str]) -> dict:
         status, made = self._call("POST", "/pulls", {
-            "title": title, "head": branch, "base": DECKS_BRANCH, "body": body,
+            "title": title, "head": branch, "base": self.branch, "body": body,
             "maintainer_can_modify": True})
         if status != 201 or not isinstance(made, dict):
             raise RuntimeError(f"opening the PR for {branch} failed: {status}")
@@ -596,8 +672,9 @@ class RestGitHub:
         return required_state(found.get("check_runs") or [])
 
     def behind(self, sha: str) -> bool | None:
-        """Whether `decks-live` has commits [sha] does not; None when unknown."""
-        status, found = self._call("GET", f"/compare/{DECKS_BRANCH}...{sha}")
+        """Whether the decks' branch has commits [sha] does not; None when
+        unknown."""
+        status, found = self._call("GET", f"/compare/{self.branch}...{sha}")
         if status != 200 or not isinstance(found, dict) \
                 or not isinstance(found.get("behind_by"), int):
             return None
@@ -882,9 +959,12 @@ class _NotWhole(Exception):
 class Bot:
     def __init__(self, git: Git, github: GitHub, threshold: int,
                  log: Callable[[str], None] = print,
-                 lookup: Lookup = wiktionary_ipa) -> None:
+                 lookup: Lookup = wiktionary_ipa,
+                 branch: str = DECKS_BRANCH) -> None:
         self.git, self.github, self.threshold, self.log = git, github, threshold, log
         self.lookup = lookup
+        # The decks' branch, as messages name it.
+        self.branch = branch
         # Rater codes of revoked keys (ADR-0058, W8), from the private
         # bindings: nothing counts toward an agreement or the quorum through
         # them, and their review mails are not made into PRs, while their
@@ -978,10 +1058,11 @@ class Bot:
             return "merged"
         if result == "behind":
             if isinstance(self._build(branch, build), str):
-                self.github.close(number, "Nothing is left to change: `decks-live` "
-                                          "already has it, or it is outdated.")
+                self.github.close(number, "Nothing is left to change: "
+                                          f"`{self.branch}` already has it, or "
+                                          "it is outdated.")
                 return "closed"
-            self.log(f"Rebuilt PR #{number} from decks-live.")
+            self.log(f"Rebuilt PR #{number} from {self.branch}.")
         return "pending"
 
     # The three kinds of PR.
@@ -1496,8 +1577,9 @@ class Bot:
         for kind in ("apply", "outdated"):
             for left in self.github.open_prs(f"{PREFIX}{kind}/"):
                 if left["head"]["ref"] not in wanted:
-                    self.github.close(left["number"], "No longer needed: `decks-live` "
-                                      "has changed since this was opened.")
-                    self.log(f"Closed PR #{left['number']}: decks-live no longer "
+                    self.github.close(left["number"], "No longer needed: "
+                                      f"`{self.branch}` has changed since this "
+                                      "was opened.")
+                    self.log(f"Closed PR #{left['number']}: {self.branch} no longer "
                              f"asks for it.")
         return counts

@@ -14,10 +14,13 @@ import email.message
 import io
 import json
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -922,6 +925,151 @@ class Mails(Base):
                     getattr(fresh, case.__name__)()
                 finally:
                     fresh.doCleanups()
+
+
+class FakeApi:
+    """`urllib.request.urlopen` for GitHub's REST API. [answer] gives the
+    status and JSON for a method and a path under /repos/; each request is
+    kept as (method, path, token, body)."""
+
+    def __init__(self, answer) -> None:
+        self.answer = answer
+        self.calls: list[tuple[str, str, str, dict | None]] = []
+
+    def __call__(self, request, timeout: float | None = None):
+        method = request.get_method()
+        path = request.full_url.removeprefix("https://api.github.com/repos/")
+        token = request.get_header("Authorization").removeprefix("Bearer ")
+        self.calls.append((method, path, token,
+                           json.loads(request.data) if request.data else None))
+        status, payload = self.answer(method, path)
+        if status >= 400:
+            raise urllib.error.HTTPError(request.full_url, status, "", None,
+                                         io.BytesIO(b"{}"))
+        reply = io.BytesIO(json.dumps(payload).encode("utf-8"))
+        reply.status = status
+        return reply
+
+
+class WhereTheDecksAre(unittest.TestCase):
+    """DECKS_REPOSITORY and DECKS_BRANCH (wiki/Plan-Decks-Repo-Split.md,
+    "Bots"): unset, the bot works on its own repository's `decks-live`; set,
+    in the decks repository. Real git on temporary folders, no network."""
+
+    BRANCH = "review-bot/review/m"
+
+    def setUp(self) -> None:
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+        self.work = self.tmp / "work"
+        self.work.mkdir()
+
+    def sh(self, cwd: Path, *args: str) -> str:
+        return subprocess.run(
+            ["git", "-c", "user.name=t", "-c", "user.email=t@t",
+             "-c", "commit.gpgsign=false", *args],
+            cwd=cwd, capture_output=True, text=True, check=True).stdout.strip()
+
+    @staticmethod
+    def write(root: Path, files: dict[str, str]) -> None:
+        for name, content in files.items():
+            (root / name).parent.mkdir(parents=True, exist_ok=True)
+            (root / name).write_text(content, encoding="utf-8")
+
+    def commit(self, root: Path, files: dict[str, str]) -> None:
+        self.write(root, files)
+        self.sh(root, "add", "--all")
+        self.sh(root, "commit", "-q", "-m", "files")
+
+    def repositories(self) -> tuple[Path, Path, Path]:
+        """The code repository (main with the tools, `decks-live` with the
+        decks), the workflow's checkout of it, and a decks repository whose
+        main still has an old copy of a tool."""
+        seed = self.tmp / "seed"
+        self.sh(self.tmp, "init", "-q", "-b", "main", str(seed))
+        self.commit(seed, {"tools/tool.txt": "the code's tool",
+                           "assets/a.txt": "a", "lib/l.txt": "l",
+                           "test/fixtures/sample-decks/s.txt": "s"})
+        self.sh(seed, "checkout", "-q", "--orphan", "decks-live")
+        self.sh(seed, "rm", "-q", "-r", "-f", ".")
+        self.commit(seed, {"decks/zz/a.yaml": "on decks-live"})
+        code = self.tmp / "code.git"
+        self.sh(self.tmp, "clone", "-q", "--bare", str(seed), str(code))
+        checkout = self.tmp / "checkout"
+        self.sh(self.tmp, "clone", "-q", "-b", "main", str(code), str(checkout))
+        other = self.tmp / "other"
+        self.sh(self.tmp, "init", "-q", "-b", "main", str(other))
+        self.commit(other, {"decks/zz/a.yaml": "in the decks repository",
+                            "tools/tool.txt": "an old copy"})
+        decks = self.tmp / "decks.git"
+        self.sh(self.tmp, "clone", "-q", "--bare", str(other), str(decks))
+        return code, checkout, decks
+
+    def api_calls(self, settings: dict[str, str]) -> list[tuple]:
+        """What opening a PR, and reading its checks and whether it is
+        behind, asks of GitHub."""
+        decks = rb.decks_of({"GITHUB_REPOSITORY": "o/code", **settings})
+        github = rb.RestGitHub(decks.repository, "app",
+                               decks.reader("app", "workflow"), decks.branch)
+
+        def answer(method: str, path: str) -> tuple[int, object]:
+            if method == "POST":
+                return 201, {"number": 5}
+            return 200, {"check_runs": [], "behind_by": 0}
+        api = FakeApi(answer)
+        with mock.patch("urllib.request.urlopen", api):
+            github.open_pr(self.BRANCH, "t", "b", [])
+            github.checks("abc")
+            github.behind("abc")
+        opened, _labelled, checks, compared = api.calls
+        return [(opened[1], opened[3]["base"]), (checks[1].split("/commits/")[0], checks[2]),
+                (compared[1], compared[2])]
+
+    def test_unset_the_bot_works_on_its_own_decks_live(self) -> None:
+        for settings in ({}, {"DECKS_REPOSITORY": "", "DECKS_BRANCH": ""},
+                         {"DECKS_REPOSITORY": "O/Code"}):
+            with self.subTest(settings):
+                self.assertEqual(self.api_calls(settings), [
+                    ("o/code/pulls", "decks-live"), ("o/code", "workflow"),
+                    ("o/code/compare/decks-live...abc", "app")])
+                self.assertIsNone(rb.decks_of(
+                    {"GITHUB_REPOSITORY": "o/code", **settings}).url)
+
+        code, checkout, _ = self.repositories()
+        git = rb.LocalGit(checkout, "token", self.work)
+        root = git.fresh(self.BRANCH)
+        self.assertEqual((root / "decks/zz/a.yaml").read_text(), "on decks-live")
+        self.assertEqual((root / "tools/tool.txt").read_text(), "the code's tool")
+        self.write(root, {"decks/zz/a.yaml": "reviewed"})
+        self.assertTrue(git.push(root, self.BRANCH, "review"))
+        self.assertEqual(self.sh(code, "diff", "--name-only", "decks-live",
+                                 self.BRANCH), "decks/zz/a.yaml")
+
+    def test_set_it_works_in_the_decks_repository_with_the_codes_tools(self) -> None:
+        settings = {"DECKS_REPOSITORY": "o/decks", "DECKS_BRANCH": "main"}
+        # The checks too are read with the App's token there.
+        self.assertEqual(self.api_calls(settings), [
+            ("o/decks/pulls", "main"), ("o/decks", "app"),
+            ("o/decks/compare/main...abc", "app")])
+        self.assertEqual(rb.decks_of(settings).url,
+                         "https://github.com/o/decks.git")
+
+        code, checkout, decks = self.repositories()
+        git = rb.LocalGit(checkout, "token", self.work, "main", str(decks))
+        root = git.fresh(self.BRANCH)
+        self.assertEqual((root / "decks/zz/a.yaml").read_text(),
+                         "in the decks repository")
+        self.assertEqual((root / "tools/tool.txt").read_text(), "the code's tool")
+        self.assertEqual((root / "lib/l.txt").read_text(), "l")
+        # Only the decks and the answers are committed, never a tool.
+        self.write(root, {"decks/zz/a.yaml": "reviewed",
+                          "review-answers/zz.json": "{}",
+                          "tools/tool.txt": "written by a run"})
+        self.assertTrue(git.push(root, self.BRANCH, "review"))
+        self.assertEqual(
+            self.sh(decks, "diff", "--name-only", "main", self.BRANCH).split("\n"),
+            ["decks/zz/a.yaml", "review-answers/zz.json"])
+        self.assertEqual(self.sh(code, "branch", "--list", "review-bot/*"), "")
 
 
 if __name__ == "__main__":
