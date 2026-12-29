@@ -229,7 +229,7 @@ From step 7, `decks-live` takes no deck change: its Deck CI fails a pull request
 
 Two settings, read by the tools, both defaulting to today's behaviour: `DECKS_REPOSITORY` (default: the workflow's own repository) and `DECKS_BRANCH` (default `decks-live`). Issues always go to `GITHUB_REPOSITORY`. When the two repositories differ, `LocalGit` in `tools/review_bot.py` clones the decks repo into its work folder, makes its worktrees from that clone, and lays the tools over each from the code checkout with the WP1 script; only `decks/` and `review-answers/` are ever committed. The cut-over sets the two values in the workflow files. Undoing it is not a lone revert while the mirror runs ([Going back](#going-back)).
 
-When the two repositories differ, check runs are read with the App's token. `revoke_reviewers.py` gets a `--check` flag that reaches GitHub (finds the repository, lists the agreement pull requests, writes nothing), because with an empty denylist it exits before touching any repository.
+When the two repositories differ, check runs are read with the App's token. `revoke_reviewers.py` gets a `--check` flag that reaches GitHub (finds the repository and the branch, lists the agreement pull requests, writes nothing), because with an empty denylist it exits before touching any repository.
 
 ### The app
 
@@ -267,6 +267,7 @@ All on the code repository. On 2026-12-27 the first four held (the only two revi
 - No `Deck index`, `Dictionary index` or `Review queue` run queued or running: `gh api 'repos/aaronified/fluenough/actions/runs?branch=decks-live&per_page=30' --jq '[.workflow_runs[]|select(.status!="completed")]|length'` is 0.
 - No open review or questions issue: `gh api 'repos/aaronified/fluenough/issues?state=open&labels=from-app,review' --jq length` and the same with `questions` are 0.
 - No review bot pull request closed without merge, the agreement ones (`review-bot/apply/`) above all. The bot looks only in the new repo after the move, so it would open and merge again what the owner closed: `gh api --paginate 'repos/aaronified/fluenough/pulls?state=closed&base=decks-live' --jq '.[]|select((.head.ref|startswith("review-bot/")) and .merged_at==null)|.number'` prints nothing. If it prints one, `find_pr` must also look in the code repo before step 9.
+- No applied or open agreement pull request on `decks-live`: after the move revocation reads them only from the new repository, so it would miss one. `gh api --paginate 'repos/aaronified/fluenough/pulls?state=all&base=decks-live' --jq '.[]|select((.head.ref|startswith("review-bot/apply/")) and (.state=="open" or .merged_at!=null))|.number'` prints nothing. If it prints any, `applied_prs` must also read the code repository (accepting base `decks-live` there) before step 9.
 - Both disabled workflows show disabled, and no run of them is still going.
 
 ### Going back

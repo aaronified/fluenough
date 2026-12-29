@@ -114,6 +114,9 @@ Environment:
     FEEDBACK_GMAIL_ADDRESS, FEEDBACK_GMAIL_APP_PASSWORD  the inbox. Without
         them it does nothing and says so: the inbox is not set up yet.
     GITHUB_TOKEN, GITHUB_REPOSITORY  where issues go.
+    DECKS_REPOSITORY, DECKS_BRANCH  where the decks are, and so where the
+        bot's PRs are written and read; see tools/review_bot.py. Unset,
+        `decks-live` of GITHUB_REPOSITORY. Issues never move with them.
     FLUENOUGH_BOT_TOKEN, REVIEW_AGREEMENTS_NEEDED  the review bot's; see
         tools/review_bot.py. Without the token there is no bot, and the
         log says so.
@@ -780,23 +783,31 @@ def make_bot(env: dict[str, str]):
     from pathlib import Path
 
     import review_bot
-    repo = env.get("GITHUB_REPOSITORY", "")
+    decks = review_bot.decks_of(env)
     root = Path(__file__).resolve().parent.parent
     work = Path(env.get("RUNNER_TEMP") or tempfile.gettempdir()) / "review-bot"
     work.mkdir(parents=True, exist_ok=True)
     return review_bot.Bot(
-        review_bot.LocalGit(root, token, work),
-        review_bot.RestGitHub(repo, token, env.get("GITHUB_TOKEN", "")),
-        review_bot.agreements_needed(env))
+        review_bot.LocalGit(root, token, work, decks.branch, decks.url),
+        review_bot.RestGitHub(decks.repository, token,
+                              decks.reader(token, env.get("GITHUB_TOKEN", "")),
+                              decks.branch),
+        review_bot.agreements_needed(env), branch=decks.branch,
+        issues_in=decks.issues_in)
 
 
 def make_closer(env: dict[str, str]):
     """What closes the issues of finished review mails, with the workflow's
-    own token, or None without one."""
+    own token, or None without one. Their PRs are read from the decks'
+    repository, with the App's token when that is another one."""
     token, repo = env.get("GITHUB_TOKEN", ""), env.get("GITHUB_REPOSITORY", "")
     if not token or not repo:
         return None
-    return close_review_issues.RestIssues(repo, token)
+    import review_bot
+    decks = review_bot.decks_of(env)
+    return close_review_issues.RestIssues(
+        repo, token, decks.repository,
+        decks.reader(env.get("FLUENOUGH_BOT_TOKEN", ""), token))
 
 
 def key_held(gate: "reviewer_binding.KeyGate | None", files: list[dict],
