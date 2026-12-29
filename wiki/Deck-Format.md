@@ -3191,21 +3191,29 @@ error before moving on. Read the warnings; do not leave them unexplained.
       reading deck that needs the script is listed in `alphabet`; a unit of
       reading decks that are not gives `words: 0`.
 
-   5. **Flag what you are unsure of.** Before finishing the unit, append a
-      row to `docs/review-queue/<lang>.md` ([the sidecar's
+   5. **Flag the facet you doubt.** Before finishing the unit, append a row
+      to `docs/review-queue/<lang>.md` in the decks repository ([the sidecar's
       README](https://github.com/aaronified/fluenough-decks/blob/main/docs/review-queue/README.md))
-      for each card you are unsure of: gender, part of speech, reading or
-      tone, a doubtful note, a traditional form, naturalness, a missing
-      phrase. It goes in the same commit as the unit. Use the card's real id
-      and never invent one; a question about the unit as a whole uses
-      `unit-level`. The one-line question must be answerable by a bilingual
-      reviewer. **Never put a flag in the deck YAML**: released apps reject
-      unknown card keys. The review bot, once built, asks the listed cards
-      first. (Owner, 2026-11-06, asked "Questions for a bilingual reviewer:
-      will these be in the decks? and asked to the reviewer when they
-      review?", answered "go B": one sidecar list per language, nothing
-      shipped to learners.) This is the per-unit counterpart of the
-      build-deck skill's step 7a.
+      for each facet of a card you are unsure of, in the same commit as the
+      unit, under the header
+      `| card id | unit | facet | concern (optional) | raised by | date |`.
+      The facet is one of `word`, `reading`, `ipa`, `meaning`, `example`,
+      `note`, `unit`, `offence`, `audio`, and the card must have it; one row
+      per card and facet. **Write no question:** the app asks "Is the <facet>
+      on this card correct?" itself. The optional concern is one plain
+      statement of at most 140 characters, with no `?` and no other card id.
+      Use the card's real id and never invent one. A doubt about a unit or the
+      course is not a row: put it in the unit's notes or an issue. **Never put
+      a flag in the deck YAML**: released apps reject unknown card keys. CI
+      runs `tools/check_review_queue.py` on the rows. (Owner, 2026-11-06,
+      asked "Questions for a bilingual reviewer: will these be in the decks?
+      and asked to the reviewer when they review?", answered "go B": one
+      sidecar list per language, nothing shipped to learners. Owner,
+      2026-11-22: "Yes, go with option A and add the checker. Also, the
+      questions should be more about is this facet on this card correct? Yes /
+      options + free text. Do not try to invent questions from the free text
+      fields. That is inviting disaster.") This is the per-unit counterpart of
+      the build-deck skill's step 7a.
 
    When a planned unit's deck is written, the unit's `planned` becomes
    `decks` in the same change, and its `words` is checked against what it
@@ -3247,9 +3255,9 @@ checks for changes at most once a day after that
 ([ADR-0037](ADR-0037-Decks-Download-From-Main),
 [ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)). Releases 0.9.0
 to 0.20.0 read the `decks-live` branch of the code repository instead, a
-read-only copy of the same files that is kept until 2027-03-31
-([The mirror](Plan-Decks-Repo-Split#the-mirror)). What the app downloads is
-listed in `decks/index.json`:
+read-only mirror of the same files until 2027-03-31, then frozen and never
+deleted ([The mirror](Plan-Decks-Repo-Split#the-mirror)). What the app
+downloads is listed in `decks/index.json`:
 
 - **Every language** in `decks/`, except those in `HIDDEN` in
   `tools/deck_index.py` (none now): its name, own name, icon and
@@ -3431,8 +3439,9 @@ the word is agreed, one PR applies it and them, so the card is never
 half-changed. The card's `id` never changes. A proposal whose `with` names
 a proposal that is gone is outdated.
 
-Once `REVIEW_AGREEMENTS_NEEDED` reviewers have accepted a proposal (1 by
-default), the bot writes `text` into the field and removes the proposal and
+Once a reviewer other than the proposer has accepted a proposal (the review
+quorum, `REVIEW_QUORUM` in `tools/review_quorum.py`, less the proposer's own
+review), the bot writes `text` into the field and removes the proposal and
 every other proposal on that field of the card. A proposal whose field no
 longer says `now` is outdated: the validator notes it in an `info` line,
 the app does not show it, and the bot removes it. To overrule a proposal,
@@ -3517,9 +3526,8 @@ skips them (#519, owner, 2026-10-30: "a `verified` field on cards").
   `lib/core/review/review_question.dart` has it); `confusable:` and the
   confusable's `id`; `sound`. Nothing else is recorded: not who agreed
   (that stays in `review-answers/`) and not a count. A point is listed once
-  two reviewers, by default (`REVIEW_AGREEMENTS_NEEDED` plus the first),
-  have answered Yes. A point settled "no" or closed after a disagreement is
-  never listed.
+  two reviewers (`REVIEW_QUORUM` in `tools/review_quorum.py`) have answered
+  Yes. A point settled "no" or closed after a disagreement is never listed.
 - **Where.** On every entry that holds the card itself (a single file's
   card, a core's card, a layer's own card), as one line like `checked_by`'s:
   its own line on a block card, last before the closing brace on a flow

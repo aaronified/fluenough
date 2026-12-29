@@ -76,7 +76,7 @@ wait for the two required checks there, which the bot waits for too:
 on a commit do not hold a bot PR back. If neither has started on a bot PR an hour
 after it was last pushed, the log says so each run. The workflow itself stays in
 `aaronified/fluenough`, which holds the tools; the bot clones the decks
-repository and lays them over its worktrees, as Deck CI does with them.
+repository and lays them over its worktrees.
 
 The decks repository has three rulesets on its default branch: `main` (no
 deletion or force push, a pull request with one approval), `main-checks` (the two
@@ -114,19 +114,13 @@ App's page and replace the secret.
 
 ## 5. The number of agreements
 
-Same page, **Variables** tab > **New repository variable**:
-
-| Name | Value |
-|---|---|
-| `REVIEW_AGREEMENTS_NEEDED` | `1` |
-
-It is how many reviewers other than the proposer must accept a change,
-each with a different rater code, before it goes to learners. Change it at
-any time, to `2` once there are more reviewers; the next run uses it. Left
-unset, or set to anything but a whole number of at least 1, it counts as
-1. A secret of the same name works too, if you would rather, but a secret
-cannot be read back and GitHub hides its value everywhere in the logs; a
-variable wins over it.
+Nothing to set. The number is the constant `REVIEW_QUORUM` (2) in
+`tools/review_quorum.py`, the same as `kReviewQuorum` in the app
+([ADR-0058](ADR-0058-Reviewer-UX)): a change goes to learners once one
+reviewer other than the proposer accepts it, each with their own rater code.
+Changing it is a code change in both files. The repository variable or secret
+`REVIEW_AGREEMENTS_NEEDED` of ADR-0038 is ignored; if it was set, it can be
+deleted.
 
 ## 6. Old review mails
 

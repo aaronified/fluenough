@@ -186,10 +186,11 @@ rater code check is in `rater_codes.py`, shared with the validator.
 The review bot (ADR-0038, #441), run by `mail_to_issues.py`. A filed review
 mail whose sender passed the check becomes one pull request that adds its
 suggestions as `proposed` lines on their cards and records its acceptances;
-a proposal accepted by `REVIEW_AGREEMENTS_NEEDED` other rater codes (a
-repository variable, 1 when unset) gets a pull request that writes it into
-the field and closes the other proposals on that field; proposals whose
-field has changed are closed as outdated. The review mail's PR also adds
+a proposal accepted by one other rater code (the quorum, `REVIEW_QUORUM` in
+`tools/review_quorum.py`, less the proposer's own review; the repository
+variable `REVIEW_AGREEMENTS_NEEDED` is ignored) gets a pull request that
+writes it into the field and closes the other proposals on that field;
+proposals whose field has changed are closed as outdated. The review mail's PR also adds
 the reviewer's code to the `checked_by` of each card marked "Looks right",
 never twice, and tags a deck file `reviewed` once all its cards are
 checked (#449). Each PR is merged as soon as its
