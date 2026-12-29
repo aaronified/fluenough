@@ -30,8 +30,10 @@ issue was. A legacy mail that had nothing to propose stays open: nothing
 records it.
 
 Environment: GITHUB_TOKEN (the workflow's own: `issues: write` closes issues,
-`pull-requests: read` reads the PRs) and GITHUB_REPOSITORY. Counts only in the
-log: no title, no code, no mail address.
+`pull-requests: read` reads the PRs) and GITHUB_REPOSITORY. When the decks are
+in another repository (DECKS_REPOSITORY, tools/review_bot.py), the issues stay
+here and the PRs are read there, with the review bot's token. Counts only in
+the log: no title, no code, no mail address.
 """
 
 from __future__ import annotations
@@ -77,20 +79,28 @@ class Issues(Protocol):
 
 
 class RestIssues:
-    """The REST API, with the workflow's own token."""
+    """The REST API: the issues of [repo] with the workflow's own [token], and
+    the pull requests of [decks], by default [repo], read with [decks_token],
+    by default [token]."""
 
-    def __init__(self, repo: str, token: str) -> None:
+    def __init__(self, repo: str, token: str, decks: str = "",
+                 decks_token: str = "") -> None:
         self.repo, self.token = repo, token
-        self.owner = repo.split("/")[0]
+        self.decks = decks or repo
+        self.decks_token = decks_token or token
+        self.owner = self.decks.split("/")[0]
 
-    def _call(self, method: str, path: str,
-              body: dict | None = None) -> tuple[int, object]:
+    def _call(self, method: str, path: str, body: dict | None = None,
+              prs: bool = False) -> tuple[int, object]:
+        """[prs] asks the decks' repository, whose pull requests they are."""
+        repo, token = ((self.decks, self.decks_token) if prs
+                       else (self.repo, self.token))
         request = urllib.request.Request(
-            f"https://api.github.com/repos/{self.repo}{path}",
+            f"https://api.github.com/repos/{repo}{path}",
             data=json.dumps(body).encode("utf-8") if body is not None else None,
             method=method,
             headers={
-                "Authorization": f"Bearer {self.token}",
+                "Authorization": f"Bearer {token}",
                 "Accept": "application/vnd.github+json",
                 "Content-Type": "application/json",
                 "X-GitHub-Api-Version": "2022-11-28",
@@ -106,10 +116,11 @@ class RestIssues:
             except ValueError:
                 return error.code, None
 
-    def _pages(self, path: str) -> list[dict]:
+    def _pages(self, path: str, prs: bool = False) -> list[dict]:
         out: list[dict] = []
         for page in range(1, 11):
-            status, found = self._call("GET", f"{path}&per_page=100&page={page}")
+            status, found = self._call("GET", f"{path}&per_page=100&page={page}",
+                                       prs=prs)
             if status != 200 or not isinstance(found, list):
                 raise RuntimeError(f"listing {path.split('?')[0]} failed: {status}")
             out += [i for i in found if isinstance(i, dict)]
@@ -123,14 +134,15 @@ class RestIssues:
 
     def find_pr(self, branch: str) -> dict | None:
         status, found = self._call(
-            "GET", f"/pulls?head={self.owner}:{branch}&state=all&per_page=10")
+            "GET", f"/pulls?head={self.owner}:{branch}&state=all&per_page=10",
+            prs=True)
         if status != 200 or not isinstance(found, list):
             raise RuntimeError(f"looking for the PR of {branch} failed: {status}")
         return found[0] if found else None
 
     def bot_prs(self) -> list[dict]:
         """Every PR of the review bot's review and answer branches, any state."""
-        return [p for p in self._pages("/pulls?state=all")
+        return [p for p in self._pages("/pulls?state=all", prs=True)
                 if str((p.get("head") or {}).get("ref", "")).startswith(
                     tuple(BRANCHES.values()))]
 

@@ -10,6 +10,7 @@ import io
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -169,6 +170,44 @@ class Closing(unittest.TestCase):
         self.assertEqual(cri.key_in(issue(1)["body"]), KEY)
         self.assertIsNone(cri.key_in(issue(1, None)["body"]))
         self.assertIsNone(cri.key_in(None))
+
+
+class DecksElsewhere(unittest.TestCase):
+    """With the decks in another repository (wiki/Plan-Decks-Repo-Split.md),
+    the mail's issue is closed here and its PRs are read there, with the
+    bot's token."""
+
+    def close_through_the_api(self, settings: dict[str, str]) -> set[tuple]:
+        env = {"GITHUB_REPOSITORY": "o/code", "GITHUB_TOKEN": "workflow",
+               "FLUENOUGH_BOT_TOKEN": "app", **settings}
+
+        def answer(method: str, path: str) -> tuple[int, object]:
+            if "labels=from-app,review" in path:
+                return 200, [issue(1)]
+            if f":review-bot/review/{KEY}&" in path:
+                return 200, [pr(f"review-bot/review/{KEY}")]
+            return 200, []
+        api = trb.FakeApi(answer)
+        with mock.patch("urllib.request.urlopen", api):
+            counts = cri.close_settled(mail_to_issues.make_closer(env), {},
+                                       [].append)
+        self.assertEqual(counts["closed"], 1)
+        self.assertIn(("PATCH", "o/code/issues/1", "workflow"),
+                      [call[:3] for call in api.calls])
+        # What each read asked of whom: repository and list, the owner of the
+        # branch looked for, and the token.
+        return {(path.split("?")[0], path.partition("head=")[2].partition(":")[0],
+                 token)
+                for method, path, token, _ in api.calls if method == "GET"}
+
+    def test_the_issues_stay_here_and_the_prs_are_read_where_the_decks_are(self) -> None:
+        self.assertEqual(self.close_through_the_api({}), {
+            ("o/code/issues", "", "workflow"),
+            ("o/code/pulls", "o", "workflow")})
+        self.assertEqual(
+            self.close_through_the_api({"DECKS_REPOSITORY": "d/decks"}), {
+                ("o/code/issues", "", "workflow"),
+                ("d/decks/pulls", "d", "app")})
 
 
 class Backfill(unittest.TestCase):

@@ -1025,6 +1025,28 @@ class WhereTheDecksAre(unittest.TestCase):
         return [(opened[1], opened[3]["base"]), (checks[1].split("/commits/")[0], checks[2]),
                 (compared[1], compared[2])]
 
+    def test_the_mail_run_gives_the_bot_the_settings(self) -> None:
+        env = {"GITHUB_REPOSITORY": "o/code", "GITHUB_TOKEN": "workflow",
+               "FLUENOUGH_BOT_TOKEN": "app", "RUNNER_TEMP": str(self.tmp)}
+        cases = (
+            ({}, None, "decks-live", "code", "workflow"),
+            ({"DECKS_REPOSITORY": "o/decks", "DECKS_BRANCH": "main"},
+             "https://github.com/o/decks.git", "main", "decks", "app"),
+        )
+        for settings, cloned, branch, repository, reader in cases:
+            with self.subTest(settings):
+                bot = mail_to_issues.make_bot({**env, **settings})
+                self.assertEqual((bot.git.url, bot.git.branch, bot.branch),
+                                 (cloned, branch, branch))
+                api = FakeApi(lambda method, path: (200, {}))
+                with mock.patch("urllib.request.urlopen", api):
+                    bot.github.checks("abc")
+                    bot.github.behind("abc")
+                self.assertEqual([path.split("/")[1] for _, path, _, _ in api.calls],
+                                 [repository, repository])
+                self.assertEqual(api.calls[0][2], reader)
+                self.assertIn(f"/compare/{branch}...abc", api.calls[1][1])
+
     def test_unset_the_bot_works_on_its_own_decks_live(self) -> None:
         for settings in ({}, {"DECKS_REPOSITORY": "", "DECKS_BRANCH": ""},
                          {"DECKS_REPOSITORY": "O/Code"}):

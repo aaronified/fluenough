@@ -12,14 +12,17 @@ in a temporary directory, and PRs in memory. The private binding store is the
 
 from __future__ import annotations
 
+import contextlib
 import difflib
 import hashlib
+import io
 import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -30,7 +33,7 @@ import reviewer_binding as rbind  # noqa: E402
 import reviewer_keys as rk  # noqa: E402
 import revoke_reviewers as rv  # noqa: E402
 from test_proposals import ALICE, BOB  # noqa: E402
-from test_review_bot import Base as BotBase, FakeGitHub as BotGitHub  # noqa: E402
+from test_review_bot import Base as BotBase, FakeApi, FakeGitHub as BotGitHub  # noqa: E402
 import review_bot  # noqa: E402
 
 CAROL = "FL-1111-1111-1"
@@ -661,6 +664,28 @@ class RealCommits(unittest.TestCase):
     def everything(self, github: "FakeGitHub") -> str:
         return "\n".join(f"{p['title']}\n{p['body']}" for p in github.prs)
 
+    def test_with_the_decks_elsewhere_the_revert_is_made_there(self) -> None:
+        winner = proposal(by=BOB, accepted=(ALICE,))
+        rival = proposal(text="milk (cow's)", by=CAROL)
+        _, sha = self.build(winner, rival)
+        # `origin.git` is the decks' repository here, and the code checkout a
+        # folder with no git of its own: nothing can be read from it.
+        code = self.tmp / "code"
+        for name in ("tools", "assets", "test", "lib"):
+            (code / name).mkdir(parents=True)
+        work = self.tmp / "work"
+        work.mkdir()
+        git = JobGit(code, "token", work, "decks-live", str(self.bare))
+        github = FakeGitHub()
+        change = rv.Change(7, sha, "zz-9201", "native",
+                           (rv.Group(winner.by, tuple(winner.accepted)),))
+        rv.Revocation(git, github, FakeLedger([change]), branch_key=b"k").run(
+            frozenset({ALICE}))
+        branch = next(p["head"]["ref"] for p in github.prs
+                      if "/revert-" in p["head"]["ref"])
+        self.assertIn('native: "milk"', self.sh(
+            "show", f"{branch}:decks/zz/zz-real.yaml", cwd=self.bare))
+
     def test_after_the_revert_the_sweep_does_not_apply_it_again(self) -> None:
         winner = proposal(by=BOB, accepted=(ALICE,))
         rival = proposal(text="milk (cow's)", by=CAROL)
@@ -814,6 +839,58 @@ class Reverts(Base):
         self.job().run(frozenset({ALICE}))
         listed = {n for p in self.reverts() for n in rv.reverted_numbers(p["body"])}
         self.assertEqual(listed, {15})
+
+
+class DecksElsewhere(unittest.TestCase):
+    """The decks in another repository (wiki/Plan-Decks-Repo-Split.md).
+    `--check` is how the settings are tried: a run with an empty denylist
+    stops before it touches any repository."""
+
+    ENV = {"GITHUB_REPOSITORY": "o/code", "FLUENOUGH_BOT_TOKEN": "app",
+           "DECKS_REPOSITORY": "o/decks", "DECKS_BRANCH": "main"}
+
+    def command(self, flag: str, answer) -> tuple[int, list, str]:
+        def connect(host: str):
+            raise AssertionError("the private store is not read")
+        api = FakeApi(answer)
+        out = io.StringIO()
+        with mock.patch("urllib.request.urlopen", api), \
+                contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+            status = rv.main(self.ENV, connect, (flag,))
+        return status, api.calls, out.getvalue()
+
+    def test_check_reaches_the_decks_repository_and_writes_nothing(self) -> None:
+        listed = [{"number": 7, "pull_request": {}, "body": ""}]
+        status, calls, said = self.command("--check", lambda method, path: (
+            200, listed if "/issues?" in path else {}))
+        self.assertEqual(status, 0)
+        self.assertEqual(
+            [(method, path.split("?")[0], token) for method, path, token, _ in calls],
+            [("GET", "o/decks", "app"), ("GET", "o/decks/issues", "app")])
+        self.assertIn("1 closed agreement PR(s)", said)
+
+    def test_a_check_that_reaches_nothing_fails_and_a_mistyped_flag_runs_nothing(self) -> None:
+        status, _, said = self.command("--check", lambda method, path: (404, None))
+        self.assertEqual(status, 1)
+        self.assertIn("::error::", said)
+        status, calls, _ = self.command("--chek", lambda method, path: (200, {}))
+        self.assertEqual((status, calls), (2, []))
+
+    def test_only_agreements_merged_onto_the_decks_branch_are_read(self) -> None:
+        def answer(method: str, path: str) -> tuple[int, object]:
+            if "/issues?" in path:
+                return 200, [{"number": n, "pull_request": {}, "body": ALICE}
+                             for n in (7, 8)]
+            number = int(path.rsplit("/", 1)[1])
+            return 200, {"merged_at": "2026-11-21T12:00:00Z",
+                         "user": {"type": "Bot"},
+                         "head": {"ref": "review-bot/apply/p"},
+                         "base": {"ref": {7: "main", 8: "decks-live"}[number]},
+                         "merge_commit_sha": f"sha{number}"}
+        github = rv.RevokeGitHub("o/decks", "app", "app", "main")
+        with mock.patch("urllib.request.urlopen", FakeApi(answer)):
+            found = github.applied_prs(frozenset({ALICE}))
+        self.assertEqual([p["number"] for p in found], [7])
 
 
 class ReadingTheRecord(unittest.TestCase):

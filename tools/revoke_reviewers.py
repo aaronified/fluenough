@@ -46,7 +46,15 @@ Environment (the same secrets as the feedback mail workflow):
     FEEDBACK_GMAIL_ADDRESS, FEEDBACK_GMAIL_APP_PASSWORD  the private store
     FLUENOUGH_BOT_TOKEN  the bot App's installation token
     GITHUB_TOKEN, GITHUB_REPOSITORY
+    DECKS_REPOSITORY, DECKS_BRANCH  where the decks are, as for the review bot
+        (tools/review_bot.py); unset, `decks-live` of GITHUB_REPOSITORY. The
+        pull requests are written and read there.
 Without them it does nothing and says so.
+
+`--check` needs only the bot's token and the repository settings: it reaches
+GitHub (finds the decks' repository and lists the agreement PRs) and writes
+nothing. A run with an empty denylist stops before touching any repository, so
+this is how a change of those settings is tried.
 """
 
 from __future__ import annotations
@@ -62,7 +70,7 @@ import tempfile
 import urllib.parse
 from dataclasses import dataclass, field, replace
 from pathlib import Path
-from typing import Callable, Protocol
+from typing import Callable, Iterator, Protocol
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -403,8 +411,9 @@ class LocalRevokeGit(rb.LocalGit):
         """Pushes the worktree's commits as [branch], over what it held, but
         only when its tree differs from the branch as it is: a rerun that
         would push the same tree pushes nothing (and so starts no CI).
-        "empty" when there is no commit on `decks-live`, "unchanged", "pushed"."""
-        ahead = self._git("rev-list", "--count", f"origin/{rb.DECKS_BRANCH}..HEAD",
+        "empty" when there is no commit on the decks' branch, "unchanged",
+        "pushed"."""
+        ahead = self._git("rev-list", "--count", f"origin/{self.branch}..HEAD",
                           cwd=root).stdout.strip()
         if ahead in ("", "0"):
             return "empty"
@@ -423,10 +432,11 @@ class LocalRevokeGit(rb.LocalGit):
 
     def patch_of(self, sha: str) -> bytes | None:
         """The change commit [sha] made to the deck files (YAML only, never
-        the index) against its first parent, when [sha] is on `decks-live`."""
-        base = ["git", "-C", str(self.repo)]
+        the index) against its first parent, when [sha] is on the decks'
+        branch."""
+        base = ["git", "-C", str(self.home())]
         on = subprocess.run([*base, "merge-base", "--is-ancestor", sha,
-                             f"origin/{rb.DECKS_BRANCH}"], capture_output=True)
+                             f"origin/{self.branch}"], capture_output=True)
         if on.returncode != 0:
             return None
         names = subprocess.run(
@@ -455,36 +465,45 @@ class RevokeGitHub(rb.RestGitHub):
     def update_pr(self, number: int, title: str, body: str) -> None:
         self._call("PATCH", f"/pulls/{number}", {"title": title, "body": body})
 
-    def applied_prs(self, codes: frozenset[str]) -> list[dict]:
-        """The merged agreement PRs, onto `decks-live`, whose body names one of
-        [codes]: `{number, body, sha}`."""
-        wanted = [c.lower() for c in codes]
+    def find_repository(self) -> None:
+        status, _ = self._call("GET", "")
+        if status != 200:
+            raise RuntimeError(f"finding {self.repo} failed: {status}")
+
+    def agreement_items(self) -> Iterator[dict]:
+        """The closed PRs labelled as the bot's agreements, as the issues
+        listing gives them."""
         labels = urllib.parse.quote(f"{rb.LABEL},{rb.KIND_LABELS['apply']}")
-        out: list[dict] = []
         for page in range(1, 60):
             status, found = self._call(
                 "GET", f"/issues?labels={labels}&state=closed&per_page=100&page={page}")
             if status != 200 or not isinstance(found, list):
                 raise RuntimeError(f"listing the agreement PRs failed: {status}")
-            for item in found:
-                if not isinstance(item, dict) or "pull_request" not in item:
-                    continue
-                body = item.get("body") or ""
-                if not any(w in body.lower() for w in wanted):
-                    continue
-                status, detail = self._call("GET", f"/pulls/{item['number']}")
-                # Only the bot's own agreement PRs, onto decks-live: anyone can
-                # open a PR and label it, and its body is only text.
-                if status == 200 and isinstance(detail, dict) \
-                        and detail.get("merged_at") \
-                        and (detail.get("user") or {}).get("type") == "Bot" \
-                        and str((detail.get("head") or {}).get("ref", "")
-                                ).startswith(rb.PREFIX + "apply/") \
-                        and (detail.get("base") or {}).get("ref") == rb.DECKS_BRANCH:
-                    out.append({"number": item["number"], "body": body,
-                                "sha": detail.get("merge_commit_sha") or ""})
+            yield from (item for item in found
+                        if isinstance(item, dict) and "pull_request" in item)
             if len(found) < 100:
                 break
+
+    def applied_prs(self, codes: frozenset[str]) -> list[dict]:
+        """The merged agreement PRs, onto the decks' branch, whose body names
+        one of [codes]: `{number, body, sha}`."""
+        wanted = [c.lower() for c in codes]
+        out: list[dict] = []
+        for item in self.agreement_items():
+            body = item.get("body") or ""
+            if not any(w in body.lower() for w in wanted):
+                continue
+            status, detail = self._call("GET", f"/pulls/{item['number']}")
+            # Only the bot's own agreement PRs, onto the decks' branch: anyone
+            # can open a PR and label it, and its body is only text.
+            if status == 200 and isinstance(detail, dict) \
+                    and detail.get("merged_at") \
+                    and (detail.get("user") or {}).get("type") == "Bot" \
+                    and str((detail.get("head") or {}).get("ref", "")
+                            ).startswith(rb.PREFIX + "apply/") \
+                    and (detail.get("base") or {}).get("ref") == self.branch:
+                out.append({"number": item["number"], "body": body,
+                            "sha": detail.get("merge_commit_sha") or ""})
         return out
 
 
@@ -503,8 +522,11 @@ class GithubLedger:
 class Revocation:
     def __init__(self, git: RevokeGit, github, ledger: Ledger,
                  log: Callable[[str], None] = print,
-                 branch_key: bytes = b"") -> None:
+                 branch_key: bytes = b"",
+                 branch: str = rb.DECKS_BRANCH) -> None:
         self.git, self.github, self.ledger, self.log = git, github, ledger, log
+        # The decks' branch, as messages name it.
+        self.branch = branch
         # Names the revert branches with a keyed hash of the code: not a hash
         # anyone can compute from the public codes. The bot App's private key
         # in the workflow (never printed); a test passes its own.
@@ -590,7 +612,7 @@ class Revocation:
                       "recommendations, topics), `review-answers/` and `verified` "
                       "points.", "",
                   "Not merged by the bot: the owner reviews and merges it. "
-                  "A rerun rebuilds this from `decks-live`.", "", rb.FOOTER]
+                  f"A rerun rebuilds this from `{self.branch}`.", "", rb.FOOTER]
         return rb.Built(title="Remove the work of revoked reviewer keys",
                         body="\n".join(lines),
                         labels=[rb.LABEL, LABELS["clean"]],
@@ -689,7 +711,7 @@ class Revocation:
         if built is None:
             if found is not None:
                 self.github.close(found["number"], "Nothing is left to change: "
-                                  "`decks-live` is already clean.")
+                                  f"`{self.branch}` is already clean.")
                 self.log(f"Closed PR #{found['number']}: nothing left to change.")
                 return "closed"
             return "nothing"
@@ -710,16 +732,49 @@ class Revocation:
         if found.get("title") != built.title or found.get("body") != built.body:
             self.github.update_pr(found["number"], built.title, built.body)
         if pushed == "pushed":
-            self.log(f"Rebuilt PR #{found['number']} from decks-live.")
+            self.log(f"Rebuilt PR #{found['number']} from {self.branch}.")
             return "updated"
         return "pending"
 
 
 # --- The command ------------------------------------------------------------------------
 
+def check(env: dict[str, str]) -> int:
+    """`--check`: finds the decks' repository and lists the agreement PRs, as a
+    run would, with the App's token. Writes nothing, reads no private store."""
+    token = env.get("FLUENOUGH_BOT_TOKEN", "")
+    decks = rb.decks_of(env)
+    if not (token and decks.repository):
+        print("::error::The check needs the review bot's token "
+              "(FLUENOUGH_BOT_TOKEN) and a repository (GITHUB_REPOSITORY).")
+        return 1
+    github = RevokeGitHub(decks.repository, token,
+                          decks.reader(token, env.get("GITHUB_TOKEN", "")),
+                          decks.branch)
+    try:
+        github.find_repository()
+        agreements = sum(1 for _ in github.agreement_items())
+    except RuntimeError as error:
+        print(f"::error::The check failed: {error}")
+        return 1
+    except Exception as error:  # noqa: BLE001 - the type only: a message may hold a token
+        print(f"::error::The check failed: {type(error).__name__}")
+        return 1
+    print(f"Reached {decks.repository} (decks branch set to {decks.branch}): "
+          f"{agreements} closed agreement PR(s) listed. Nothing was written.")
+    return 0
+
+
 def main(env: dict[str, str] | None = None,
-         connect: Callable[[str], imaplib.IMAP4] = imaplib.IMAP4_SSL) -> int:
+         connect: Callable[[str], imaplib.IMAP4] = imaplib.IMAP4_SSL,
+         argv: tuple[str, ...] = ()) -> int:
     env = dict(os.environ if env is None else env)
+    if list(argv) == ["--check"]:
+        return check(env)
+    if argv:
+        # Never a real run for a mistyped flag.
+        print("usage: revoke_reviewers.py [--check]", file=sys.stderr)
+        return 2
     keyring = rk.load_keyring()
     if not keyring.denylist:
         print("The denylist is empty: nothing to revoke.")
@@ -751,17 +806,20 @@ def main(env: dict[str, str] | None = None,
           f"rater code.")
     # What the quorum reads of the others, for the cards cleaned: the live keys only.
     rq.set_tiers(reviewer_binding.KeyGate(keyring, bindings).tiers())
-    repo = env.get("GITHUB_REPOSITORY", "")
+    decks = rb.decks_of(env)
     root = Path(__file__).resolve().parent.parent
     work = Path(env.get("RUNNER_TEMP") or tempfile.gettempdir()) / "revoke"
     work.mkdir(parents=True, exist_ok=True)
-    github = RevokeGitHub(repo, token, env.get("GITHUB_TOKEN", ""))
+    github = RevokeGitHub(decks.repository, token,
+                          decks.reader(token, env.get("GITHUB_TOKEN", "")),
+                          decks.branch)
     branch_key = env.get("FLUENOUGH_BOT_PRIVATE_KEY", "").encode("utf-8")
     if not branch_key:
         print("::error::FLUENOUGH_BOT_PRIVATE_KEY is not passed to the job.")
         return 1
-    job = Revocation(LocalRevokeGit(root, token, work), github, GithubLedger(github),
-                     branch_key=branch_key)
+    job = Revocation(LocalRevokeGit(root, token, work, decks.branch, decks.url),
+                     github, GithubLedger(github), branch_key=branch_key,
+                     branch=decks.branch)
     try:
         counts = job.run(codes)
     except Exception as error:  # noqa: BLE001 - the type only: a message may hold a token
@@ -777,4 +835,4 @@ def main(env: dict[str, str] | None = None,
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(argv=sys.argv[1:]))
