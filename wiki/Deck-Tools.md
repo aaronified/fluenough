@@ -6,6 +6,47 @@ Source of truth: this wiki page.
 Python, not Dart, so that deck contributors need no Flutter toolchain.
 Requires Python 3.11+ and PyYAML (`pip install pyyaml`).
 
+The tools are in this repository, `aaronified/fluenough`. The decks they work on
+are in [aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks),
+on `main` ([ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)), so a
+`decks/` path on this page is a path there. Lay the tools over a checkout of the
+decks and run them from it.
+
+## `lay_tools.py`
+
+Copies `tools/`, `assets/`, `test/` and `lib/` from a code checkout over a decks
+checkout, where git ignores them. Run it from the code checkout (up to date),
+or from the decks checkout with the two side by side:
+
+```sh
+python3 tools/lay_tools.py ../fluenough-decks      # from the code checkout
+python3 ../fluenough/tools/lay_tools.py .          # from the decks checkout
+```
+
+It refuses a target that is not a directory, is the code checkout itself, has a
+`pubspec.yaml` (another code checkout) or has no `decks/` folder. Lay the tools
+again after pulling the code repository, and never commit or edit the laid
+folders. Standard library only.
+
+Take card ids (`validate_decks.py --next-id`) only after laying the tools. In a
+code checkout it reads that repository's `decks/`, an old and frozen copy, and
+hands out ids already used. CI catches a clash with a card that exists, not the
+reuse of a deleted card's permanent id.
+
+In the decks repository's CI, the composite action
+`.github/actions/compose-decks` does the same job the other way round: it checks
+out the code repository and puts the decks into it.
+
+## `decks_mirror.py` and `check_decks_moved.py`
+
+`decks_mirror.py`, run hourly by `.github/workflows/decks-mirror.yml`, copies
+the decks repository's decks, dictionaries, review answers and review queue onto
+this repository's `decks-live` branch, which releases 0.9.0 to 0.20.0 still read,
+until 2027-03-31. `check_decks_moved.py` fails a pull request to `decks-live`
+that changes them, since they have moved; only the freeze pull request, from a
+branch named `decks-freeze`, is let through. Both are described in
+[Plan-Decks-Repo-Split](Plan-Decks-Repo-Split#the-mirror).
+
 ## `validate_decks.py`
 
 Checks decks against schema 1. CI runs this on every pull request.
@@ -56,9 +97,9 @@ none twice.
 ## `deck_index.py`
 
 Writes `decks/index.json`, the list the app downloads decks from (#210,
-ADR-0037). The `deck-index.yml` workflow runs it on decks-live after each merge
-that touches `decks/` and commits the result (owner, 2026-10-23); builders
-do not run it (it runs the full validator, up to an hour).
+ADR-0037). The decks repository's `deck-index.yml` workflow runs it after each
+merge to `main` that touches `decks/` and commits the result (owner,
+2026-10-23); builders do not run it (it runs the full validator, up to an hour).
 
 ```sh
 python3 tools/deck_index.py            # write it
@@ -155,7 +196,11 @@ checked (#449). Each PR is merged as soon as its
 checks pass. The mail gets the Gmail label `fluenough-proposed` once its PR
 is merged or closed.
 
-Every branch, `review-bot/…`, starts afresh from `decks-live`, finds the card by
+The decks are in another repository: the workflows set `DECKS_REPOSITORY` to
+`aaronified/fluenough-decks` and `DECKS_BRANCH` to `main`, so the bot clones it,
+lays the tools over its worktrees and opens and merges its pull requests there,
+while the issues stay here. Every branch, `review-bot/…`, starts afresh from the
+decks repository's `main`, finds the card by
 id across the language, writes only if the field still says what the
 proposer saw, rewrites the index and validates the language before it is
 pushed. Branches are named after their mail or proposals, so a rerun finds
@@ -438,7 +483,8 @@ work of the culture decks, from Wikimedia Commons
 loop of fetch requests; whatever is fetched ships with its entry, whatever is not
 stays as it is (the app's placeholder). It reuses the shared client
 (`wikimedia_client.py`) and the validator's own rules; it runs on a checkout that
-has `decks/creators/` and `decks/recommendations/` (`decks-live`).
+has `decks/creators/` and `decks/recommendations/` (a decks checkout with the
+tools laid over it).
 
 ```sh
 python3 tools/fetch_culture_media.py --survey                       # read-only: coverage, bytes, licences, skips
@@ -716,8 +762,8 @@ reading, are not found; and a paradigm map is not re-derived, so it can end
 half-fixed (`cempalu` next to `ceṁpalō`). Issue #1295 stays open for a pass
 over the paradigm maps. Nasals are rewritten only where the target has an
 anusvara (never for a nasal consonant), and a stored `ṇḍ` becomes the dental
-`nd` only where the target has ంద. Run it on a `decks-live` checkout, not on
-main's frozen `decks/`.
+`nd` only where the target has ంద. Run it on a checkout of the decks
+repository, not on the code repository's frozen `decks/`.
 
 ## `import_phonetic.py` and `derive_phonetic.py`
 
@@ -797,7 +843,7 @@ language, with no network.
 
 The patcher reads the quoting and indent from the card's own `ipa` line, not
 from its id line: a plain `- id:` over quoted `"ipa":` keys (some Telugu core
-files on `decks-live`), all-plain, all-quoted and JSON-style cards each get
+files), all-plain, all-quoted and JSON-style cards each get
 `phonetic` and `phonetic_source` in the style of that `ipa` line, directly
 after it. A card the patcher still cannot write is never silent: it is
 counted in the report's `could not write (layout)` row (in a dry run too, so

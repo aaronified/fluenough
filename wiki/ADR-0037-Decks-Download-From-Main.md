@@ -5,6 +5,12 @@
 > kept only for apps released before that change, and `decks-next` is retired.
 > The index and the review queue are regenerated on `decks-live`. The rest
 > of this record (the index, the hashes, the daily check) still holds.
+>
+> **The address changed again (2026-12-29).** Since release 0.21.0 decks
+> download from `main` of
+> [aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks),
+> and `decks-live` is a read-only mirror of it
+> ([ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)).
 
 Source of truth: this wiki page.
 

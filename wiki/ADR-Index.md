@@ -67,5 +67,6 @@ Every architecture decision record in the wiki. Each one has its own page.
 - [ADR-0062](ADR-0062-Per-Language-Catalog-Loaded-On-Demand): The catalog is one unit per language, loaded on demand off the UI isolate: startup loads only the selected language (accepted; lazy is the default)
 - [ADR-0063](ADR-0063-Never-Asked-Skills-Are-Not-Backlog): Only pairs really due are a backlog: the unasked skills of taught words are paced through the new share, and a script not read yet is taught even while catching up (accepted)
 - [ADR-0064](ADR-0064-Explaining-Language-And-Borrowed-Decks): One rule picks the language that explains a course, and a unit not made in it is taught from another, marked (accepted)
+- [ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository): Decks download from their own repository, aaronified/fluenough-decks, and `decks-live` mirrors it for older apps (accepted; replaces the address of ADR-0037)
 
 See also: [Contributing](Contributing) · [ADR-Index](ADR-Index) · [Home](Home)

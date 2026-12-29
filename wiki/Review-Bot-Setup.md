@@ -6,7 +6,12 @@ Source of truth: this wiki page.
 For the owner. The review bot ([ADR-0038](ADR-0038-Review-Proposals),
 #441) turns review mails into proposals in the decks and merges a change
 to learners once enough other reviewers accept it. It runs inside the
-mail workflow, `.github/workflows/feedback-mail.yml`, and does
+mail workflow, `.github/workflows/feedback-mail.yml` of `aaronified/fluenough`,
+and works on the decks in
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks),
+`main` ([ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)): that
+workflow sets `DECKS_REPOSITORY` and `DECKS_BRANCH` to them, and its issues stay
+in `aaronified/fluenough`. It does
 nothing until the steps below are done: until then reviews are filed as
 issues, as now, and the workflow's log says the bot is not set up.
 
@@ -21,7 +26,8 @@ read the run's log. `Inbox OK: N mail(s), M Fluenough mail(s) not filed yet`
 says what the search found, and a `::warning::` line names a mail that sits
 in All Mail or Spam instead of the inbox.
 
-You need: admin on `aaronified/fluenough`, and about ten minutes.
+You need: admin on `aaronified/fluenough` (for the secrets) and on
+`aaronified/fluenough-decks` (for the App and its rules), and about ten minutes.
 
 ## 0. First, release an app that reads proposals
 
@@ -40,6 +46,10 @@ have it.
 5. **Repository permissions**, and nothing else:
    - **Contents:** Read and write
    - **Pull requests:** Read and write
+   - **Checks:** Read-only. The bot reads the checks of its pull requests in
+     the decks repository with the App's token; the workflow's own token may
+     not be let read another repository, and a refused read shows only as
+     "pending", for ever.
    - Metadata stays Read-only, as GitHub sets it.
 6. **Where can this GitHub App be installed?** Only on this account.
 7. **Create GitHub App.**
@@ -50,25 +60,31 @@ have it.
 ## 2. Install it on the repository
 
 1. On the App's page, **Install App** > **Install** beside your account.
-2. Choose **Only select repositories**, pick `aaronified/fluenough`, and
-   **Install**.
+2. Choose **Only select repositories**, pick `aaronified/fluenough-decks`, and
+   **Install**. The workflows ask for a token for that repository alone. If a
+   permission is added after the App was installed, accept it on the
+   installation (GitHub asks by email and on the installations page).
 
 ## 3. Let it past the approval rule, and only that
 
-Since 2026-11-06 the bot works on the `decks-live` branch, where the decks
-live: it branches from it and opens its PRs against it, so every rule below
-is set on `decks-live`, not `main` (main's `decks/` is frozen). The App may
-merge without an approving review. It must still wait for the two required
-checks of `decks-live`, which the bot waits for too: `Validate decks` and
-`Released app reads the decks` (#524), by name. Other checks on a commit do
-not hold a bot PR back. If neither has started on a bot PR an hour after it
-was last pushed, the log says so each run. The workflow itself stays on
-`main`, which holds the tools; the bot lays them over its `decks-live`
-worktrees as Deck CI does.
+The decks are in `aaronified/fluenough-decks`: the bot branches from its `main`
+and opens its PRs against it, so every rule below is set on that branch, not in
+`aaronified/fluenough` (whose `decks/` is frozen and whose `decks-live` is a
+read-only mirror). The App may merge without an approving review. It must still
+wait for the two required checks there, which the bot waits for too:
+`Validate decks` and `Released app reads the decks` (#524), by name. Other checks
+on a commit do not hold a bot PR back. If neither has started on a bot PR an hour
+after it was last pushed, the log says so each run. The workflow itself stays in
+`aaronified/fluenough`, which holds the tools; the bot clones the decks
+repository and lays them over its worktrees, as Deck CI does with them.
+
+The decks repository has three rulesets on its default branch: `main` (no
+deletion or force push, a pull request with one approval), `main-checks` (the two
+checks) and `main-no-delete`. The App is in the bypass list of `main` only.
 
 **With a classic branch protection rule** (Settings > Branches):
 
-1. **Edit** the rule for `decks-live`.
+1. **Edit** the rule for `main` of `aaronified/fluenough-decks`.
 2. Under **Require a pull request before merging**, tick **Allow
    specified actors to bypass required pull requests**, and add
    `fluenough-review-bot`.
@@ -85,8 +101,8 @@ of the ruleset that requires a pull request and its approval only, set to
 
 ## 4. The two secrets
 
-Settings > **Secrets and variables** > **Actions** > **Secrets** >
-**New repository secret**, twice:
+In `aaronified/fluenough`, where the workflows run: Settings > **Secrets and
+variables** > **Actions** > **Secrets** > **New repository secret**, twice:
 
 | Name | Value |
 |---|---|
@@ -137,7 +153,8 @@ this order:
   set`. If it is still there, a secret name is misspelled or the secret was
   made under Environments or Dependabot instead of **Actions**.
 - The step **Make the review bot's token** is green. A red step says the
-  App ID or the key is wrong, or the App is not installed on the repository.
+  App ID or the key is wrong, or the App is not installed on
+  `aaronified/fluenough-decks`.
 - `Review bot: 1 other reviewer(s) must accept a proposal.`
 - `Inbox OK: N mail(s), M Fluenough mail(s) not filed yet.` and
   `Filed M report(s); …`
@@ -149,8 +166,9 @@ this order:
 The issue of a review or questions mail is closed by the workflow itself, as
 completed, with the comment "Closed by the review pipeline: all of this
 mail's pull requests are merged or closed." (owner, 2026-11-26). Nothing to
-set up: it uses the workflow's own token, which already has `issues: write`
-and `pull-requests: read`. The issue's last line is a hidden comment naming
+set up: the issue is closed with the workflow's own token, which has
+`issues: write`, and the pull requests are read in the decks repository with the
+App's token. The issue's last line is a hidden comment naming
 the mail's key (`<!-- fluenough-mail: KEY -->`), the same key as the bot's
 branches `review-bot/review/KEY` and `review-bot/questions/KEY`. It closes
 when each of the mail's PRs is merged or closed (or there was nothing to
@@ -162,7 +180,10 @@ bot PR of that code is done and the newest was opened after the issue. See
 `tools/close_review_issues.py`.
 
 The bot's PRs are labelled `review-bot`, with `proposals`, `agreement` or
-`proposal outdated`, and target `decks-live`.
+`proposal outdated`, and are opened in `aaronified/fluenough-decks` against its
+`main`. A run of Deck CI there cannot start a workflow in the code repository, so
+it is the workflow's schedule (every 15 minutes), or a run by hand, that merges a
+PR once its checks pass.
 
 ## Signed reviewer keys (ADR-0058, W7)
 
@@ -202,8 +223,11 @@ through them, their review mails make no PR (an open one is closed), and with
 the key store unreadable the bot applies nothing. A keyless mail from a code
 whose key was revoked is held for you, so a revoked reviewer cannot come back
 as Provisional under the same code. For the rater codes
-bound to revoked key ids it opens **pull requests to `decks-live`, never
-merged by the bot**:
+bound to revoked key ids it opens **pull requests to `main` of
+`aaronified/fluenough-decks`, never merged by the bot**. With an empty denylist a
+run stops before it touches any repository, so to try the settings tick **check**
+when you run it by hand: it finds the decks repository and its branch with the
+App's token and writes nothing.
 
 - one **removal** PR (`review-bot/revoke/clean-<n>`): their code leaves every
   `checked_by`, every facet's `by` and `flags`, the `accepted` list of every
@@ -217,7 +241,8 @@ merged by the bot**:
   the PR keeps all of them and they are not proposed again.
 
 You merge them like any bot PR (Deck CI must pass). A rerun rebuilds an open PR
-from `decks-live` and changes nothing when it is already clean. The PRs, the
+from the decks repository's `main` and changes nothing when it is already
+clean. The PRs, the
 branch names, the commits and the log never hold a key id, and no PR names a
 reviewer; the log says counts only. A code leaving the decks on the day an id
 joins the denylist can still be seen from outside, so revoke several keys in one
@@ -250,9 +275,9 @@ mark "held for the owner"; the owner reads the mail.
 ## Overriding it, and turning it off
 
 - **Any later commit wins:** revert a bot PR, edit the card, or delete a
-  proposal's line from the deck. A bot PR is built again from `decks-live`
-  before it merges whenever `decks-live` has moved, and an open agreement PR
-  whose proposal you deleted is closed. A bot PR you close is never
+  proposal's line from the deck. A bot PR is built again from the decks
+  repository's `main` before it merges whenever that branch has moved, and an
+  open agreement PR whose proposal you deleted is closed. A bot PR you close is never
   opened again.
 - **What a review left for you:** suggestions on an example or a
   picture, on a field the bot cannot write, or outdated, are counted in

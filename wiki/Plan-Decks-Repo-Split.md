@@ -2,7 +2,7 @@
 
 Source of truth: this wiki page.
 
-Status: approved (owner, 2026-12-29: "start. ask") and building. Next after release 0.19.0 (owner, 2026-12-27; on 2026-11-21 it was "soon" and unscheduled). No step of the [cut-over runbook](#cut-over-runbook) has been taken: the code that comes before it changes nothing that runs today.
+Status: cut over on 2026-12-29 (approved by the owner that day: "start. ask"), release 0.21.0: decks, dictionaries, the bots and the app use `aaronified/fluenough-decks`, and `decks-live` is mirrored until 2027-03-31. Left: the freeze after that date (WP11, [After the freeze](#after-the-freeze-on-a-released-app)) and the deck branches still in the code repository (WP10, [Open pull requests and branches](#open-pull-requests-and-branches)). The rest of this page is as it was planned.
 
 Tracks #1677.
 

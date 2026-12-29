@@ -7,6 +7,13 @@ Thank you for considering it. Fluenough is a language-agnostic drilling app —
 the whole premise is that a language is *data*, not code, so the most valuable
 contributions are often content rather than software.
 
+The decks and dictionaries are in their own public repository,
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks),
+on `main`; the app, the tools, the issues and this wiki are in
+[aaronified/fluenough](https://github.com/aaronified/fluenough)
+([ADR-0065](ADR-0065-Decks-Download-From-Their-Own-Repository)). A deck pull
+request is opened in the first, a code pull request in the second.
+
 ## Which document do I need?
 
 | You want to | Read |
@@ -54,12 +61,13 @@ Roughly in order of how much they help right now.
 ### 1. Decks
 
 The most useful thing you can contribute, and it needs **no Flutter toolchain
-at all** — just a text editor and Python.
+at all** — just a text editor and Python. Deck changes are made in
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks).
 
 The app offers the courses listed in `decks/index.json` (Assamese, Bengali,
 Gujarati, Hindustani, Kannada, Marathi, Spanish, Telugu, Japanese, Korean,
 Mandarin Chinese, and the IPA and English Braille courses), downloaded from
-this repository when a learner chooses one. It needs many more, in many more
+the decks repository when a learner chooses one. It needs many more, in many more
 languages, and the people best placed to write a good Hungarian deck are not
 necessarily Flutter developers. That asymmetry is the whole reason the deck
 format is plain text validated by a standalone Python script.
@@ -166,27 +174,46 @@ in this codebase was decided, and the reasoning is written down.
 
 ### Before opening the pull request
 
+For a code change, in this repository:
+
 ```sh
-python3 tools/deck_index.py              # if decks changed
-python3 tools/validate_decks.py decks/   # if decks changed
 python3 tools/check_ui_strings.py lib/   # if you added a widget
 dart format lib test
 flutter analyze
 flutter test
 ```
 
+For a deck change, in a checkout of the decks repository with the tools laid
+over it. The decks repository holds no tools: with the two checkouts side by
+side, from the root of the decks checkout,
+
+```sh
+python3 ../fluenough/tools/lay_tools.py .
+python3 tools/validate_decks.py --next-id <lang>   # for each new card
+python3 tools/validate_decks.py decks/
+```
+
+Take card ids only from a decks checkout with the tools laid over it. A code
+checkout holds an old, frozen copy of `decks/` and hands out ids already used.
+Never commit the laid folders (`tools/`, `assets/`, `test/`, `lib/`; the decks
+repository ignores them), and do not run `tools/deck_index.py` or commit
+`decks/index.json`: a workflow there writes it after the merge.
+
 ---
 
 ## Pull requests
 
 `main` is protected: every change from a contributor needs a pull request,
-one approving review, and green CI. Branch before you start. A change to
-decks only needs the "Validate decks" and "Released app reads the decks"
-jobs green: the second reads your decks with the latest release's code, since
-phones download decks from `decks-live` (#524). (Work done for the owner
-uses pull requests too, except documentation only, which goes straight to
-main; see [Agentic-Coding](Agentic-Coding). Contributors never create
-or push tags.)
+one approving review, and green CI. Branch before you start. A deck change is
+a pull request to `main` of
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks),
+and needs its "Validate decks" and "Released app reads the decks" checks green:
+the second reads your decks with the latest release's code, since phones
+download decks from there (#524). `decks-live` in this repository is a
+read-only mirror of the decks repository: open no pull request against it.
+(Work done for the owner uses pull requests too, except documentation only,
+which goes straight to main; see [Agentic-Coding](Agentic-Coding).
+Contributors never create or push tags.)
 
 **One concern per pull request.** A change that adds a feature, refactors
 something and fixes formatting cannot be reviewed properly and conflicts with
@@ -251,6 +278,7 @@ useful contribution in itself.
 ## Templates
 
 - [Pull request template](https://github.com/aaronified/fluenough/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
+- [Pull request template for decks](https://github.com/aaronified/fluenough-decks/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
 - [Bug report template](https://github.com/aaronified/fluenough/blob/main/.github/ISSUE_TEMPLATE/bug_report.md)
 
 See also: [Home](Home)
