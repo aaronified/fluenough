@@ -271,7 +271,7 @@ every unit up to that level's milestone is written. How the levels relate to
 CEFR and to national tests is in
 [Proficiency levels](https://github.com/aaronified/fluenough/blob/main/wiki/Proficiency-Levels.md).
 
-**Where the words come from.** Words in the courses built from 2026-11 onward come from Wiktionary (CC BY-SA), and example sentences from Tatoeba (CC BY), never from invented content. Every card's note names its source. These cards are sourced, not checked by a native speaker; the cards a reader still needs to check are listed in `docs/review-queue/`. Every language is at least at A1 except where Wiktionary has too little to go further: those courses are thin and say so in their notes, and a few (for example Ashokan Prakrit, whose Wiktionary entries are Māhārāṣṭrī and Śaurasenī Prakrit, not Ashokan) stay at their first words and phrasebook. Invented languages whose vocabulary is commercially owned (Klingon, Quenya, High Valyrian) are not included. The Level reached column in the table below shows how far each course goes.
+**Where the words come from.** Words in the courses built from 2026-11 onward come from Wiktionary (CC BY-SA), and example sentences from Tatoeba (CC BY), never from invented content. Every card's note names its source. These cards are sourced, not checked by a native speaker; the cards a reader still needs to check are listed in [`docs/review-queue/`](https://github.com/aaronified/fluenough-decks/tree/main/docs/review-queue) in the decks repository. Every language is at least at A1 except where Wiktionary has too little to go further: those courses are thin and say so in their notes, and a few (for example Ashokan Prakrit, whose Wiktionary entries are Māhārāṣṭrī and Śaurasenī Prakrit, not Ashokan) stay at their first words and phrasebook. Invented languages whose vocabulary is commercially owned (Klingon, Quenya, High Valyrian) are not included. The Level reached column in the table below shows how far each course goes.
 
 **Why the courses stop at B1.** The aim is "a strong base, then real use": a
 course gives you the base, and past B1 you move on to native media, books and
@@ -286,9 +286,10 @@ International Phonetic Alphabet, and English Braille (uncontracted UEB, typed
 on the app's own six-dot keyboard). Each is tagged Complete once its path is
 written. See [wiki Roadmap](https://github.com/aaronified/fluenough/wiki/Roadmap).
 
-The app comes with no decks. It downloads a language's decks from this
-repository's `decks-live` branch when you choose it, and you can start once its
-first five are in; after that it works offline. Fixed and new decks arrive
+The app comes with no decks. It downloads a language's decks from
+[aaronified/fluenough-decks](https://github.com/aaronified/fluenough-decks)
+when you choose it, and you can start once its first five are in; after that it
+works offline. Fixed and new decks arrive
 without an app update: once a day at most it asks whether to fetch them, and
 Settings > Your languages > Languages lists each language, with an update
 check and Remove in its sheet, and can turn the daily check off

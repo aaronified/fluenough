@@ -974,11 +974,11 @@ void main() {
         final fetcher = GitHubDeckFetcher(userAgent: 'fluenough/test');
         expect(
           fetcher.uriFor(path).toString(),
-          'https://raw.githubusercontent.com/aaronified/fluenough/'
-          'decks-live/$path',
+          'https://raw.githubusercontent.com/aaronified/fluenough-decks/'
+          'main/$path',
         );
         final fresh = fetcher.uriFor(path, fresh: true);
-        expect(fresh.path, '/aaronified/fluenough/decks-live/$path');
+        expect(fresh.path, '/aaronified/fluenough-decks/main/$path');
         expect(fresh.queryParameters.keys, <String>['cb']);
       });
 
@@ -1129,7 +1129,7 @@ void main() {
       return (fetched, client);
     }
 
-    test('downloads a file from decks-live, and says why when it fails: '
+    test('downloads a file from fluenough-decks, and says why when it fails: '
         'GitHub limits it, the file is gone, or there is no network', () async {
       final (fetched, client) = await fetch(
         () async => (200, utf8.encode('kind: path\n')),
@@ -1137,7 +1137,7 @@ void main() {
       expect(utf8.decode(fetched.bytes!), 'kind: path\n');
       expect(
         client.asked.toString(),
-        'https://raw.githubusercontent.com/aaronified/fluenough/decks-live/'
+        'https://raw.githubusercontent.com/aaronified/fluenough-decks/main/'
         'decks/hi/hi-path.yaml',
       );
       expect(client.sent[HttpHeaders.userAgentHeader], 'fluenough/test');

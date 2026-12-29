@@ -7,8 +7,9 @@ name: Decks mirror
 # tools/decks_mirror.py.
 #
 # Inert while MIRROR_UNTIL is empty: a run, on schedule or by hand, then says
-# it has nothing to do and reads no repository. The cut-over's step 8 sets the
-# two values below.
+# it has nothing to do and reads no repository. The cut-over's step 8 set the
+# two values below; its step 11 moves MIRROR_UNTIL to the release day plus
+# three months.
 #
 # Pushing to the protected decks-live needs the secret ADMIN_TOKEN, whose
 # owner may bypass that branch's rules. A failed run opens an issue here,
@@ -27,11 +28,11 @@ on:
 env:
   # The last day (UTC) the mirror runs, as a quoted "YYYY-MM-DD". Empty: do
   # nothing.
-  MIRROR_UNTIL: ""
+  MIRROR_UNTIL: "2027-03-31"
   # The full id of the decks-live commit the new repository was started from.
   # To restart after going back, the later decks-live commit that was carried
   # into the new repository.
-  MIRROR_SEED: ""
+  MIRROR_SEED: "4c6a7ff328c8a3ce777041a8497a702bbe639400"
 
 # One at a time; a second waits rather than cancelling the first.
 concurrency:

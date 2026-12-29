@@ -23,26 +23,25 @@ name: Feedback mail to issues
 # GitHub may still delay scheduled runs, by hours when it is busy; to file
 # a mail at once, run this workflow by hand from the Actions tab.
 #
-# The decks live on the decks-live branch (owner, 2026-11-06); main's decks/
-# is frozen. The bot reads decks-live, branches from it and opens its PRs
-# against it, where Deck CI ("Validate decks" and "Released app reads the
-# decks" gate the merge). This workflow stays on main, which holds the tools:
-# the bot lays them over its decks-live worktrees. A push to decks-live cannot
-# start a workflow file that lives on main, so besides the schedule it runs
-# when Deck CI finishes on one of the bot's branches, to merge its PR at
-# once, and on decks-live, to apply what was agreed after a deck merge.
+# The decks are in aaronified/fluenough-decks, on main (owner, 2026-12-27;
+# wiki/Plan-Decks-Repo-Split.md); main's decks/ here is frozen. The bot clones
+# that repository, branches from its main and opens its PRs against it, where
+# Deck CI ("Validate decks" and "Released app reads the decks") gates the
+# merge. This workflow stays here, with the tools: the bot lays them over its
+# worktrees of the decks. Issues stay in this repository. A run of Deck CI
+# there cannot start a workflow here, so the schedule, or a run by hand, is
+# what merges a PR once its checks pass and applies what was agreed after a
+# deck merge.
 
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
-  workflow_run:
-    workflows: [Deck CI]
-    types: [completed]
 
 # After the proposals each run also closes the issue of every review mail whose
-# PRs are all merged or closed (tools/close_review_issues.py, ADR-0038); that
-# needs only the issues: write and pull-requests: read below.
+# PRs are all merged or closed (tools/close_review_issues.py, ADR-0038). This
+# workflow's own token needs only issues: write for that: the PRs and their
+# check runs are in the decks repository and are read with the App's token.
 
 # One run at a time: two would file the same mail twice.
 concurrency:
@@ -52,26 +51,20 @@ concurrency:
 permissions:
   contents: read
   issues: write
-  # To read the bot's PRs' check runs with this workflow's own token.
-  checks: read
-  pull-requests: read
 
 jobs:
   file:
     name: File report mails as issues
     runs-on: ubuntu-latest
-    # After Deck CI, only for the bot's own branches and for decks-live.
-    if: >-
-      github.event_name != 'workflow_run' ||
-      startsWith(github.event.workflow_run.head_branch, 'review-bot/') ||
-      github.event.workflow_run.head_branch == 'decks-live'
     env:
       HAS_BOT_APP: ${{ secrets.FLUENOUGH_BOT_APP_ID != '' && secrets.FLUENOUGH_BOT_PRIVATE_KEY != '' }}
+      DECKS_REPOSITORY: "aaronified/fluenough-decks"
+      DECKS_BRANCH: "main"
     steps:
       - uses: actions/checkout@v7
         with:
-          # Main: its tools run the bot. The bot fetches decks-live and
-          # pushes with the App's token, never with this workflow's.
+          # Main: its tools run the bot. The bot clones the decks repository
+          # and pushes with the App's token, never with this workflow's.
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
@@ -86,6 +79,9 @@ jobs:
         with:
           app-id: ${{ secrets.FLUENOUGH_BOT_APP_ID }}
           private-key: ${{ secrets.FLUENOUGH_BOT_PRIVATE_KEY }}
+          # For the decks repository, not the one this runs in.
+          owner: aaronified
+          repositories: fluenough-decks
       - name: Say the review bot is not set up
         if: env.HAS_BOT_APP != 'true'
         run: >-
