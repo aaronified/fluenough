@@ -224,7 +224,12 @@ class DrillHeader extends StatelessWidget {
             // What the page puts in the header, such as the sounds of the
             // card's word (ADR-0041).
             ?DrillHeaderScope.of(context),
-            if (report != null) ContentReportButton(target: report!),
+            if (report != null)
+              ContentReportButton(target: report!)
+            else
+              // With no icon after it, the counter keeps clear of the edge
+              // as the icons do.
+              const SizedBox(width: 12),
           ],
         ),
       ),

@@ -145,10 +145,17 @@ class _SymbolRow extends StatelessWidget {
                   children: <Widget>[
                     // Practise first, so it starts on the text column in
                     // every row, with or without a speaker.
-                    OutlinedButton(
-                      style: AppButtonStyles.compact(context),
-                      onPressed: () => openSoundPractice(context, symbol),
-                      child: Text(l10n.ipaSymbolPractise),
+                    // Flexible: a long label at large text wraps inside
+                    // the button and leaves the speaker its room.
+                    Flexible(
+                      child: OutlinedButton(
+                        style: AppButtonStyles.compact(context),
+                        onPressed: () => openSoundPractice(context, symbol),
+                        child: Text(
+                          l10n.ipaSymbolPractise,
+                          textAlign: TextAlign.center,
+                        ),
+                      ),
                     ),
                     if (heard != null)
                       SpeakerIcon(

@@ -81,7 +81,7 @@ final List<GalleryEntry> drillGalleryEntries = <GalleryEntry>[
     note:
         'See the meaning, choose the word', // ui-literal-ok: debug-only gallery
     builder: (_) => DrillPage(
-      request: DrillRequest.deck('hi-en-first-words', skill: Skill.production),
+      request: DrillRequest.deck('hi-en-phrasebook', skill: Skill.production),
       preset: const DrillPreset(target: 'नमस्कार', ask: Ask.chooseWord),
     ),
   ),
@@ -91,7 +91,7 @@ final List<GalleryEntry> drillGalleryEntries = <GalleryEntry>[
     label: 'Production, rearrange', // ui-literal-ok: debug-only gallery
     note: 'Put the words in order', // ui-literal-ok: debug-only gallery
     builder: (_) => DrillPage(
-      request: DrillRequest.deck('hi-en-first-words', skill: Skill.production),
+      request: DrillRequest.deck('hi-en-phrasebook', skill: Skill.production),
       preset: const DrillPreset(target: 'आप कैसे हैं?', ask: Ask.rearrange),
     ),
   ),
@@ -101,7 +101,7 @@ final List<GalleryEntry> drillGalleryEntries = <GalleryEntry>[
     label: 'Listening, multiple choice', // ui-literal-ok: debug-only gallery
     note: 'Hear it, choose the word', // ui-literal-ok: debug-only gallery
     builder: (_) => DrillPage(
-      request: DrillRequest.deck('hi-en-first-words', skill: Skill.listening),
+      request: DrillRequest.deck('hi-en-phrasebook', skill: Skill.listening),
       preset: const DrillPreset(target: 'नमस्कार', ask: Ask.hearAndChoose),
     ),
   ),
@@ -152,7 +152,7 @@ final List<GalleryEntry> drillGalleryEntries = <GalleryEntry>[
     label: 'Production, transliteration', // ui-literal-ok: debug-only gallery
     note: 'Latin letters instead (#47)', // ui-literal-ok: debug-only gallery
     builder: (_) => DrillPage(
-      request: DrillRequest.deck('hi-en-first-words', skill: Skill.production),
+      request: DrillRequest.deck('hi-en-phrasebook', skill: Skill.production),
       preset: const DrillPreset(
         target: 'नमस्कार',
         typed: 'namaskar',

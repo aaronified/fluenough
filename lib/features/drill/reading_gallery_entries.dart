@@ -23,7 +23,10 @@ final List<GalleryEntry> readingGalleryEntries = <GalleryEntry>[
     section: GallerySection.drills,
     label: 'Reading, the passage', // ui-literal-ok: debug-only gallery
     note: 'Sentences to hear, the source under them (#98)', // ui-literal-ok: debug-only gallery
-    builder: (_) => DrillPage(request: _read),
+    builder: (_) => DrillPage(
+      request: _read,
+      preset: const DrillPreset(target: _shop),
+    ),
     state: readingState,
   ),
   GalleryEntry(
@@ -31,8 +34,10 @@ final List<GalleryEntry> readingGalleryEntries = <GalleryEntry>[
     section: GallerySection.drills,
     label: 'Reading, a question', // ui-literal-ok: debug-only gallery
     note: 'Large choices, the passage under them', // ui-literal-ok: debug-only gallery
-    builder: (_) =>
-        DrillPage(request: _read, preset: const DrillPreset(questions: true)),
+    builder: (_) => DrillPage(
+      request: _read,
+      preset: const DrillPreset(target: _shop, questions: true),
+    ),
     state: readingState,
   ),
   GalleryEntry(
@@ -40,8 +45,10 @@ final List<GalleryEntry> readingGalleryEntries = <GalleryEntry>[
     section: GallerySection.drills,
     label: 'Reading, answered right', // ui-literal-ok: debug-only gallery
     note: 'Correct, and the answer', // ui-literal-ok: debug-only gallery
-    builder: (_) =>
-        DrillPage(request: _read, preset: const DrillPreset(choice: 0)),
+    builder: (_) => DrillPage(
+      request: _read,
+      preset: const DrillPreset(target: _shop, choice: 0),
+    ),
     state: readingState,
   ),
   GalleryEntry(
@@ -49,8 +56,10 @@ final List<GalleryEntry> readingGalleryEntries = <GalleryEntry>[
     section: GallerySection.drills,
     label: 'Reading, answered wrong', // ui-literal-ok: debug-only gallery
     note: 'Not quite, and the right answer marked', // ui-literal-ok: debug-only gallery
-    builder: (_) =>
-        DrillPage(request: _read, preset: const DrillPreset(choice: 2)),
+    builder: (_) => DrillPage(
+      request: _read,
+      preset: const DrillPreset(target: _shop, choice: 2),
+    ),
     state: readingState,
   ),
   GalleryEntry(
@@ -77,7 +86,10 @@ final List<GalleryEntry> readingGalleryEntries = <GalleryEntry>[
     section: GallerySection.drills,
     label: 'Reading, heard', // ui-literal-ok: debug-only gallery
     note: 'Read aloud, the text hidden', // ui-literal-ok: debug-only gallery
-    builder: (_) => DrillPage(request: _heard),
+    builder: (_) => DrillPage(
+      request: _heard,
+      preset: const DrillPreset(target: _shop),
+    ),
     state: readingState,
   ),
   GalleryEntry(
@@ -85,8 +97,10 @@ final List<GalleryEntry> readingGalleryEntries = <GalleryEntry>[
     section: GallerySection.drills,
     label: 'Reading, heard and answered', // ui-literal-ok: debug-only gallery
     note: 'The text shows once answered', // ui-literal-ok: debug-only gallery
-    builder: (_) =>
-        DrillPage(request: _heard, preset: const DrillPreset(choice: 1)),
+    builder: (_) => DrillPage(
+      request: _heard,
+      preset: const DrillPreset(target: _shop, choice: 1),
+    ),
     state: readingState,
   ),
   GalleryEntry(
@@ -117,6 +131,10 @@ final DrillRequest _heard = DrillRequest.deck(
   readingFixtureDeckId,
   skill: Skill.listening,
 );
+
+/// The fixture's first passage, by its first sentence. A passage not learnt
+/// yet is not in a practice queue, so each preview names its passage.
+const String _shop = 'নমস্কার। কত দাম?';
 
 /// The fixture's second passage, by its first sentence.
 const String _home = 'সে কাজ ক’রে বাড়ি যায়।';

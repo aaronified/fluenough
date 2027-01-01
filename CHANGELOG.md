@@ -16,6 +16,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Pronunciations stay in one piece.** A word's pronunciation is no longer split across two lines at its stress mark.
 - **The culture timeline lines up with other pages.** Its text no longer starts at the very edge of the screen.
 - **Search tabs keep your tap.** A result tab tapped straight after typing is no longer sent back to the first tab.
+- **Answer buttons match in height.** In a typed drill, the two buttons under the answer are the same height when one label needs two lines.
+- **The Pronunciation popup fits large text.** A long Practise label no longer runs past the popup's edge.
+- **The card counter keeps clear of the screen's edge.** In a minimal pairs drill, the "1/2" at the top no longer touches the edge.
 
 ## [0.21.0] - 2026-12-29
 

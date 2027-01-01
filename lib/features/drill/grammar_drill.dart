@@ -585,44 +585,50 @@ class _GrammarDrillState extends State<GrammarDrill> {
     final Widget foot;
     if (answer == null) {
       final empty = _controller.text.trim().isEmpty;
-      foot = Row(
-        children: <Widget>[
-          Expanded(
-            child: OutlinedButton(
-              onPressed: live(moves.dontKnow),
-              style: outlined,
-              child: Text(l10n.drillDontKnow, textAlign: TextAlign.center),
+      foot = IntrinsicHeight(
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Expanded(
+              child: OutlinedButton(
+                onPressed: live(moves.dontKnow),
+                style: outlined,
+                child: Text(l10n.drillDontKnow, textAlign: TextAlign.center),
+              ),
             ),
-          ),
-          const SizedBox(width: 8),
-          Expanded(
-            child: FilledButton(
-              onPressed: empty ? null : live(moves.check),
-              style: filled,
-              child: Text(l10n.drillCheck, textAlign: TextAlign.center),
+            const SizedBox(width: 8),
+            Expanded(
+              child: FilledButton(
+                onPressed: empty ? null : live(moves.check),
+                style: filled,
+                child: Text(l10n.drillCheck, textAlign: TextAlign.center),
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       );
     } else if (answer.graded?.outcome == AnswerOutcome.closeTypo) {
-      foot = Row(
-        children: <Widget>[
-          Expanded(
-            child: OutlinedButton(
-              onPressed: live(moves.countWrong),
-              style: outlined,
-              child: Text(l10n.drillCountWrong, textAlign: TextAlign.center),
+      foot = IntrinsicHeight(
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Expanded(
+              child: OutlinedButton(
+                onPressed: live(moves.countWrong),
+                style: outlined,
+                child: Text(l10n.drillCountWrong, textAlign: TextAlign.center),
+              ),
             ),
-          ),
-          const SizedBox(width: 8),
-          Expanded(
-            child: FilledButton(
-              onPressed: live(moves.knewIt),
-              style: filled,
-              child: Text(l10n.drillKnewIt, textAlign: TextAlign.center),
+            const SizedBox(width: 8),
+            Expanded(
+              child: FilledButton(
+                onPressed: live(moves.knewIt),
+                style: filled,
+                child: Text(l10n.drillKnewIt, textAlign: TextAlign.center),
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       );
     } else {
       // Nothing is left to grade: going on is the swipe and the chevron.
