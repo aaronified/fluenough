@@ -72,7 +72,9 @@ filters:
   # Their other senses as names are not words to learn.
   # Nor are the names of other alphabets' letters ("be" for the Cyrillic be).
   drop_gloss_patterns: ["^An? (female|male|unisex) given name", "^A surname", "^A (female|male) surname",
-                        "(Cyrillic|Georgian|Armenian) (script )?(letter|alphabet)"]
+                        "(Cyrillic|Georgian|Armenian) (script )?(letter|alphabet)",
+                        # Short forms in brand names: `Am` would come before `be` for "am".
+                        "used in commercial names"]
   pos:
     noun: "noun"
     verb: "verb"
@@ -116,6 +118,9 @@ filters:
   etymology_max_chars: 400
   # The frequency list has no capitals, so `IT` comes in with `it`.
   drop_all_caps_homographs: true
+  # Common abbreviations that stay though a rarer word is spelled the same in
+  # lower case (`ai` the sloth, `id` of psychoanalysis, `aka` the vine).
+  keep_all_caps: ["AI", "ID", "AKA", "POV", "SOS"]
 examples:
   # The English block list applies already (monolingual); "Tatoeba" as for the
   # other packs.
@@ -138,6 +143,10 @@ examples:
     skip_pos: ["intj", "part", "det", "phrase", "contr"]
     # "rules" is not "Rules", and "It" at a sentence's start is not "It".
     exact_case: true
+    # A noun and a verb with as many senses (colleague, Saturday): the sentence
+    # goes to the noun. The verb has more forms, and would take them all. Not
+    # when both reach max_senses (go, make): the counts say nothing then.
+    tie_pos: ["noun", "verb"]
 # No IPA engine for English yet (tools/transcribe.py has none) and source IPA is
 # never copied: the pack ships without pronunciation.
 engines: {}
@@ -156,6 +165,10 @@ collation:
 search:
   strip_marks: true
   lowercase: true
+  # An apostrophe, a hyphen or a full stop between letters is part of the word
+  # when sentences are linked ("don't" is not `don`, "e-mail" is not `e`, "U.S."
+  # is not `u`). The block lists still read every part.
+  word_joiners: ["'", "\u2019", "\u2032", "-", "\u2010", "\u2011", "."]
   gloss_senses: 3
   gloss_min_len: 3
   gloss_max_entries_per_word: 60

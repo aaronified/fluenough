@@ -3647,6 +3647,59 @@ class MonolingualTest(unittest.TestCase):
         self.assertNotIn("translation", notice)
         self.assertNotIn("Pronunciation", notice)
 
+    def linked(self, records, sentences):
+        entries, _ = dc.convert(self.cfg, records)
+        dx.link(self.cfg, entries, [{"id": n, "t": s, "by": "ann"} for n, s in enumerate(sentences, 1)])
+        return {e["id"]: [x["id"] for x in e.get("ex", [])] for e in entries}
+
+    def test_a_piece_of_a_word_cut_at_an_apostrophe_or_a_hyphen_is_not_linked(self):
+        records = [english_record("don", "noun", ["A university teacher."]),
+                   english_record("haven", "noun", ["A safe harbour."]),
+                   english_record("o", "noun", ["A round shape."]),
+                   english_record("al", "noun", ["The Indian mulberry."]),
+                   english_record("e", "noun", ["A letter."]),
+                   english_record("u", "noun", ["A Burmese title."]),
+                   english_record("e-mail", "noun", ["A message sent by computer."])]
+        got = self.linked(records, ["I don't know.", "We haven\u2019t met before.", "It is ten o'clock.",
+                                    "He joined al-Qaida.", "Send me an e-mail.", "She lives in the U.S. now."])
+        self.assertEqual(got, {"don#noun": [], "haven#noun": [], "o#noun": [], "al#noun": [],
+                               "e#noun": [], "u#noun": [], "e-mail#noun": [5]})
+
+    def test_a_typographic_apostrophe_finds_the_same_word(self):
+        got = self.linked([english_record("o'clock", "adv", ["By the clock."])],
+                          ["It is ten o\u2019clock."])
+        self.assertEqual(got, {"o'clock#adv": [1]})
+
+    def test_the_block_lists_still_read_each_part_of_a_word(self):
+        blocker = dl.Blocker(self.cfg)
+        for text in ("It was the ass's ear.", "He is a dumb-ass."):
+            self.assertIsNotNone(blocker.reason(text, "t"), text)
+
+    def test_of_a_noun_and_a_verb_with_as_many_senses_the_noun_gets_the_sentence(self):
+        records = [english_record("colleague", "verb", ["To unite."],
+                                  forms=[("colleagues", ["third-person"]), ("colleagued", ["past"])]),
+                   english_record("colleague", "noun", ["A person one works with."],
+                                  forms=[("colleagues", ["plural"])])]
+        got = self.linked(records, ["This is my colleague."])
+        self.assertEqual(got, {"colleague#noun": [1], "colleague#verb": []})
+        # Both cut at the cap: the counts say nothing, and the forms decide.
+        self.cfg = copy.deepcopy(self.cfg)
+        self.cfg["filters"]["max_senses"] = 1
+        got = self.linked(records, ["This is my colleague."])
+        self.assertEqual(got, {"colleague#noun": [], "colleague#verb": [1]})
+
+    def test_an_all_capitals_word_spelled_like_a_form_of_another_is_dropped(self):
+        records = [english_record("be", "verb", ["To exist."],
+                                  forms=[("am", ["first-person", "present"])]),
+                   english_record("AM", "noun", ["A member of an order."]),
+                   english_record("ai", "noun", ["A sloth."]),
+                   english_record("AI", "noun", ["Artificial intelligence."]),
+                   english_record("television", "noun", ["A receiver of pictures."],
+                                  forms=[("tv", ["abbreviation"])]),
+                   english_record("TV", "noun", ["Television."])]
+        entries, _ = dc.convert(self.cfg, records)
+        self.assertEqual(sorted(e["h"] for e in entries), ["AI", "TV", "ai", "be", "television"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -157,6 +157,9 @@ def check_config(cfg: object, where: object = "config") -> None:
                  "examples.tatoeba.exact_accent must be true or false")
             need(isinstance(tbx.get("exact_case", False), bool),
                  "examples.tatoeba.exact_case must be true or false")
+            need(isinstance(tbx.get("tie_pos", []), list)
+                 and all(isinstance(x, str) and x for x in tbx.get("tie_pos", [])),
+                 "examples.tatoeba.tie_pos must be a list of part-of-speech codes")
             need(isinstance(tbx.get("require_gloss_match", False), bool),
                  "examples.tatoeba.require_gloss_match must be true or false")
     flt = cfg.get("filters")
@@ -270,6 +273,9 @@ def _check_filter_options(flt: dict, where: object, need) -> None:
     need(isinstance(flt.get("target_hyphen", False), bool), "filters.target_hyphen must be true or false")
     need(isinstance(flt.get("drop_all_caps_homographs", False), bool),
          "filters.drop_all_caps_homographs must be true or false")
+    need(isinstance(flt.get("keep_all_caps", []), list)
+         and all(isinstance(x, str) and x for x in flt.get("keep_all_caps", [])),
+         "filters.keep_all_caps must be a list of headwords")
     need(isinstance(flt.get("keep_names", []), list)
          and all(isinstance(x, str) and x for x in flt.get("keep_names", [])),
          "filters.keep_names must be a list of proper nouns")
@@ -601,6 +607,10 @@ class Blocker:
         self.max_digits = ex.get("max_digits", 4)
         self.zwnj = keeps_zwnj(cfg)
         self.word_opts = word_options(cfg)
+        if monolingual(cfg):
+            # Here the joiners are for linking only: every part of a word is
+            # held to the lists, so `ass's` is still `ass`.
+            self.word_opts.pop("joiners", None)
 
     def reason(self, text: str, side: str = "t") -> str | None:
         if EMAIL.search(text) or self.link.search(text):

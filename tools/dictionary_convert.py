@@ -1201,12 +1201,22 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         added += 1
     # `filters.drop_all_caps_homographs`: a word list without capitals lets
     # `IT` in with `it`; an all-capitals entry goes when its lower-case spelling
-    # is an entry too (`TV`, whose `tv` is none, stays).
+    # is an entry too, or an inflected form of one (`AM`, `am` of `be`). `TV`,
+    # whose `tv` is neither, stays, as does a word of `filters.keep_all_caps`
+    # (`AI`, whose `ai` is a sloth).
     if flt.get("drop_all_caps_homographs"):
+        keep_caps = set(flt.get("keep_all_caps", []))
         lower = {w for w, _ in entries if w == w.lower()}
+        # Another spelling or an abbreviation is not an inflected form.
+        inflected: dict[str, set[str]] = defaultdict(set)
+        for (w, _), e in entries.items():
+            for f, tags in e["fm"]:
+                if not {"alternative", "abbreviation"} & set(tags):
+                    inflected[f].add(w)
         for key in [k for k in entries
-                    if len(k[0]) > 1 and k[0] == k[0].upper() != k[0].lower() and k[0].lower() in lower]:
-            skips.add("entry dropped: all capitals, and the word itself is an entry "
+                    if len(k[0]) > 1 and k[0] == k[0].upper() != k[0].lower() and k[0] not in keep_caps
+                    and (k[0].lower() in lower or inflected.get(k[0].lower(), set()) - {k[0]})]:
+            skips.add("entry dropped: all capitals, and the word itself is an entry or a form "
                       "(filters.drop_all_caps_homographs)", key[0])
             del entries[key]
     # A pack of the common words only (`sources.frequency`) can link to few of

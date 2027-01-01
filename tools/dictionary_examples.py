@@ -64,6 +64,13 @@ in lower case is never linked to a capitalised headword (`rules` is a form of
 linked to a capitalised headword when the word also has a lower-case one
 (`It`, `May`). Off by default.
 
+`search.word_joiners` keeps a character between letters inside a word (`don't`,
+`e-mail`), so a piece of a word is never linked to another headword; the
+typographic apostrophe and hyphens are read as the plain ones.
+`examples.tatoeba.tie_pos` (English: noun, then verb) decides between homographs
+with as many senses (fewer than `filters.max_senses`) by part of speech instead
+of by number of forms. Both off by default.
+
 Nothing is written or translated here. Stdlib and PyYAML only.
 """
 
@@ -83,6 +90,8 @@ from dictionary_convert import DEDUPE_MARKS_DEFAULT  # noqa: E402
 
 RARE_BELOW = 3
 HYPHENS = ("-", "\u2010", "\u2011")
+# Typographic twins of a joiner: one spelling for the lookup.
+TWINS = (("\u2019", "'"), ("\u2032", "'"), ("\u2010", "-"), ("\u2011", "-"))
 
 
 def _spelling(text: str) -> str:
@@ -120,6 +129,8 @@ class Linker:
     def __init__(self, cfg: dict, entries: list[dict]) -> None:
         self.cfg = cfg
         self.word_opts = dl.word_options(cfg)
+        joiners = self.word_opts.get("joiners", "")
+        self.twins = [(a, b) for a, b in TWINS if a in joiners and b in joiners]
         info_only = (cfg.get("filters") or {}).get("forms_info_only_tags") or []
         tb = cfg["examples"]["tatoeba"]
         self.max_ngram = tb["max_ngram"]
@@ -134,6 +145,10 @@ class Linker:
         self.pos = [e["p"] for e in entries]
         self.upper = [e["h"][:1].isupper() for e in entries]
         self.size = [(len(e["s"]), len(e.get("fm", []))) for e in entries]
+        # `tie_pos` (optional): parts of speech in order of preference. Of two
+        # listed ones with as many senses, the earlier wins whatever their forms.
+        self.tie_pos = list(tb.get("tie_pos", []))
+        self.sense_cap = cfg["filters"]["max_senses"]
         # A sensitive entry is in the tables (so it still makes a form
         # ambiguous) but is never given a sentence.
         self.sensitive = {i for i, e in enumerate(entries) if e.get("sx")}
@@ -163,7 +178,10 @@ class Linker:
     def tokens(self, text: str) -> tuple[list[str], list[bool]]:
         """The words of a sentence and which of them are written with a capital.
         Normally the runs of letters; with `segmenter: longest-match` each run is
-        cut into the longest known headwords and forms, left to right."""
+        cut into the longest known headwords and forms, left to right. A
+        character of `search.word_joiners` between letters is part of the word:
+        `don't` is not `don` and `t`."""
+        text = self._one_spelling(text)
         if not self.segmenter:
             ws = words(text, **self.word_opts)
             orig = dl.words(text, lower=False, **self.word_opts)
@@ -206,8 +224,14 @@ class Linker:
             if len(got) == 1:
                 self.form[bare] = sorted(got)
 
+    def _one_spelling(self, text: str) -> str:
+        """[text] with the typographic twin of a joiner written as the joiner."""
+        for a, b in self.twins:
+            text = text.replace(a, b)
+        return text
+
     def _add(self, exact: dict, folded: dict, text: str, i: int) -> None:
-        ws = words(text, **self.word_opts)
+        ws = words(self._one_spelling(text), **self.word_opts)
         if not ws or len(ws) > self.max_ngram:
             return
         key = " ".join(ws)
@@ -227,10 +251,15 @@ class Linker:
     def _primary(self, found: list[int]) -> list[int]:
         """Of homographs (one string, several parts of speech) the one with the
         most senses, then forms, then the earliest part of speech: a sentence
-        does not say which, and the commonest reading is the likeliest."""
+        does not say which, and the commonest reading is the likeliest. With
+        `tie_pos`, forms do not decide between two listed parts of speech,
+        unless both were cut at `max_senses` (go: neither is the smaller)."""
         if len(found) < 2:
             return found
         best = max(found, key=lambda i: (self.size[i], -i))
+        if self.pos[best] in self.tie_pos and self.size[best][0] < self.sense_cap:
+            tied = [i for i in found if self.size[i][0] == self.size[best][0] and self.pos[i] in self.tie_pos]
+            best = min(tied, key=lambda i: (self.tie_pos.index(self.pos[i]), -self.size[i][1], i))
         return [best]
 
     def _pick(self, heads: dict, forms: dict, key: str, single: bool,

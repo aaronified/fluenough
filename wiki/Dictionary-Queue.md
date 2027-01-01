@@ -163,11 +163,11 @@ Owner: "Add an english dictionary as well." and "The dictionary will have englis
 
 | Measure | Value |
 |---|---|
-| Entries | 36,361 (76,280 form rows, 71,197 search keys) |
-| Download | 9,409,098 bytes in 43 files |
+| Entries | 36,356 (76,297 form rows, 71,205 search keys) |
+| Download | 9,432,554 bytes in 43 files |
 | Words | Records of the 40,000 most common words of wordfreq 3.1.1's `large_en` list (CC BY-SA 4.0); inflected forms fold into their base word |
 | Meanings | English Wiktionary through kaikki.org, dump of 2026-10-30 (3.4 GB) |
-| Sentences | Tatoeba, dump of 2026-12-26, by self-declared native speakers only; 21,940 entries have some; 26,188 (72%) have a sentence or a usage example |
+| Sentences | Tatoeba, dump of 2026-12-26, by self-declared native speakers only; 22,029 entries have some; 26,155 (72%) have a sentence or a usage example |
 | Pronunciation | none: the app has no English engine, and Wiktionary's is not read |
 
 **Left out:** proper nouns (the month names are kept), multi-word entries, senses tagged archaic, obsolete, rare, offensive, derogatory, pejorative, vulgar, slur, nonstandard, poetic or dialectal, the sexuality topic, names of other alphabets' letters, and a few slur and obscenity headwords whole.
@@ -176,5 +176,7 @@ Owner: "Add an english dictionary as well." and "The dictionary will have englis
 
 **Lookups** (`python3 tools/dictionary_pack.py dictionaries/en <query>`, first result or two): water → water (noun, verb); went → go; children → child; mice → mice (verb), mouse; better → better (noun, verb; good and well follow); January → January; colour → colour, color; teeth → teeth, tooth; happiest → happy; knives → knife; tv → television.
 
-**Known noise, from the sources:** a few dialect senses tagged only with a place ("tak: to take, Durham"); rare uses listed first ("teeth" as a noun before "tooth"; "Rules", the football code, before "rule"); proper-name frequency lets in some capitalised nouns. No phrasal verbs.
+**Known noise, from the sources:** a few dialect senses tagged only with a place ("tak: to take, Durham"); rare uses listed first ("teeth" as a noun before "tooth"; "Rules", the football code, before "rule"; "ai", the sloth, before "AI"); proper-name frequency lets in some capitalised nouns. No phrasal verbs.
+
+**Known noise, from linking:** a few sentences still reach a word through part of a number or a short form ("1990s" to the numeral "s", "'til" to "til"), and a capital after a full stop is read as a name ("I'm cold. May I..." to the month May). A noun and a verb that both reach the 12-sense cap give their sentences to the verb ("bank").
 
