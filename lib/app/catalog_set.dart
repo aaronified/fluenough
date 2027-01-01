@@ -105,6 +105,7 @@ class LanguageSnapshots {
     required this.app,
     this.seed,
     this.knownShas,
+    this.knownSizes,
   });
 
   /// The store of language [code]'s snapshot.
@@ -123,6 +124,10 @@ class LanguageSnapshots {
   /// The SHA-256 of each file the phone already knows by path, such as the
   /// downloads' manifest.
   final Future<Map<String, String>> Function()? knownShas;
+
+  /// The size in bytes of each of those files, from the same place: a file
+  /// whose text a language job does not read must still have it.
+  final Future<Map<String, int>> Function()? knownSizes;
 }
 
 enum _From { source, added, private }
@@ -617,11 +622,22 @@ class CatalogSet {
     }
     final known = await _known();
     final snapshots = this.snapshots;
+    var sizes = const <String, int>{};
+    final knownSizes = snapshots?.knownSizes;
+    if (knownSizes != null) {
+      try {
+        sizes = await knownSizes();
+      } on Object {
+        // Without them a file left unread is only checked to be there.
+        sizes = const <String, int>{};
+      }
+    }
     return LanguageJob(
       code: code,
       files: texts,
       disk: disk.isEmpty ? null : DiskDeckFiles(disk),
       shas: <String, String>{for (final path in paths) path: ?known[path]},
+      sizes: <String, int>{for (final path in paths) path: ?sizes[path]},
       snapshot: snapshots?.readerFor(code),
       seed: snapshots?.seed,
       app: app,

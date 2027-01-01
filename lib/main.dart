@@ -211,6 +211,12 @@ Future<void> main() async {
     for (final e in (await downloaded.manifest()).entries)
       e.key: e.value.sha256,
   };
+  // Their sizes, from the same manifest: a language job leaves a deck file
+  // unread when its snapshot has the file's tree, and checks that the file
+  // is still there, this long.
+  Future<Map<String, int>> knownSizes() async => <String, int>{
+    for (final e in (await downloaded.manifest()).entries) e.key: e.value.size,
+  };
   final catalog = DeckCatalog(
     // Deck-owned data (the theme list) downloaded with the decks comes
     // first; the copy bundled in the app is the fallback (owner,
@@ -245,6 +251,7 @@ Future<void> main() async {
       legacy: File('${files.path}/catalog-snapshot.json'),
       app: AppInfo.version,
       knownShas: knownShas,
+      knownSizes: knownSizes,
     ),
     summaries: SummaryBook(
       FileSnapshotStore(File('${files.path}/language-summaries.json')),

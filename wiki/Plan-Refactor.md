@@ -6,7 +6,7 @@ Owner's order (2027-01-01): "refactor the code. One agent max at a time." and "T
 
 This page was written on 2027-01-01 from `main` at `d1d1268e0` and the 0.21.0 release APK. It measured and planned; it changed no app code. Every number below says how it was taken and what it cannot tell.
 
-**Status (2027-01-01).** Batches 1 and 2 are built, in one pull request. In the harness of 2.3 the first drawing of Today went from 6.5 s of long main-thread tasks to 2.8 s, and Today is worked out once instead of three times; the numbers are in 2.5. The release APK leaves out x86_64 (owner decision, section 5): a release build is 128.9 MB instead of 205.7 MB. The other batches are not started.
+**Status (2027-01-01).** Batches 1 and 2 are built, in one pull request. In the harness of 2.3 the first drawing of Today went from 6.5 s of long main-thread tasks to 2.8 s, and Today is worked out once instead of three times; the numbers are in 2.5. The release APK leaves out x86_64 (owner decision, section 5): a release build is 128.9 MB instead of 205.7 MB. Batches 3 and 4 are built: a warm load of a language reads its snapshot and no deck file, and uses the snapshot's trees without copying them. In the measurement of 2.6 a warm load of Spanish went from about 0.47 s to about 0.37 s and of Japanese from about 1.6 s to about 1.27 s, with 10 to 20% less memory at its peak. One corner is handled differently from before, and is told in batch 4. The other batches are not started.
 
 ## Summary
 
@@ -187,6 +187,47 @@ The screens did not change: Today (three scroll pages), the five tabs and the fi
 
 Limits: as in 2.3 (a desktop browser, five languages loaded at once, seeded history). The fixture's profile has earned badges and a fact that were never recorded, so it writes all three records at the first start; a phone's ordinary start writes fewer. The phone's own numbers are the two new log lines (batch 2).
 
+### 2.6 After batches 3 and 4 (2027-01-01)
+
+Measured as 2.2 was: a scratch Dart program over `lib/core` only, compiled with `dart compile exe`, on the same files (the decks repository's Spanish, Telugu and Japanese with their English layers; the file counts and bytes are those of 2.2), on the same machine. It differs from 2.2's program in one way: it reads the snapshot with the app's own reader (`CatalogSnapshot.tryDecode`), so "decode the snapshot" is one figure where 2.2 had two (decode the JSON, copy the trees). "Before" is `main` as it was before this batch, measured again in the same session; each figure is the range of runs three to seven of one process.
+
+| Stage | Spanish (479 files) | Telugu (417 files) | Japanese (720 files) |
+|---|---:|---:|---:|
+| Decode the snapshot, before | 144 to 161 ms | 140 to 160 ms | 343 to 465 ms |
+| Decode the snapshot, after batch 3 | 84 to 107 ms | 84 to 87 ms | 233 to 265 ms |
+| Deck parsers over the kept trees, before | 175 to 203 ms | 122 to 151 ms | 390 to 423 ms |
+| Deck parsers over the kept trees, after batch 3 | 173 to 199 ms | 134 to 148 ms | 390 to 426 ms |
+| Write the snapshot's text again (only when a file changed), before | 100 to 118 ms | 97 to 133 ms | 330 to 409 ms |
+| Write the snapshot's text again, after batch 3 | 45 to 64 ms | 49 to 51 ms | 136 to 156 ms |
+
+So the copy is gone (about 60 ms for Spanish and Telugu, about 180 ms for Japanese), the parsers read the decoded JSON at the speed they read the copy, and a snapshot that has to be written again is made in under half the time, because a tree that was kept is no longer copied on its way out either.
+
+Batch 4 takes the read stage away. The same program, same runs:
+
+| Stage | Spanish (479 files) | Telugu (417 files) | Japanese (720 files) |
+|---|---:|---:|---:|
+| Read the files and decode UTF-8 (before batch 4) | 15 to 21 ms | 28 to 42 ms | 74 to 111 ms |
+| Ask the disk whether each file is there, and its size (after batch 4) | 2.8 to 3.1 ms | 2.5 to 2.7 ms | 4.3 to 4.8 ms |
+
+**The whole language job, end to end.** Section 6 said this could not be timed, because the job imports Flutter. It was timed here with a scratch stand-in for the four Flutter libraries its files import (a few empty classes: nothing of Flutter runs in the job), compiled with `dart compile exe`. The program runs the app's own `runLanguageJob` over a language's files where they are on disk (every file of the language, all its explaining languages included, and the shared files, so more files than the table above), with the real SHA-256 and size of each as the downloads' manifest would hold them. Each figure is one warm load in a process of its own, which reads the snapshot's file, runs the job and works out the language's summary; three runs each.
+
+| One warm load | Spanish (482 files) | Telugu (760 files) | Japanese (723 files) |
+|---|---:|---:|---:|
+| Before | 459 to 489 ms | 1,032 to 1,056 ms | 1,550 to 1,627 ms |
+| After batch 3 | 375 to 395 ms | 892 to 926 ms | 1,280 to 1,367 ms |
+| After batches 3 and 4 | 363 to 380 ms | 833 to 871 ms | 1,252 to 1,282 ms |
+| Deck files read, before and after batch 3 | 482 | 760 | 723 |
+| Deck files read, after batch 4 | 1 | 1 | 2 |
+| Peak memory of the process, before | 111 to 113 MB | 152 to 153 MB | 238 to 250 MB |
+| Peak memory, after batch 3 | 94 to 95 MB | 154 to 155 MB | 245 to 247 MB |
+| Peak memory, after batches 3 and 4 | 87 MB | 136 to 137 MB | 216 to 217 MB |
+
+The one or two files still read are the language's files that do not parse (a phonetics file of Spanish, for one): a broken file is never kept in a snapshot, so it is read every time, as before.
+
+So a warm load is 18 to 22% shorter than it was, and nearly all of that is batch 3. Batch 4's part is small here because the files were in the operating system's cache, where reading 16 MB takes a tenth of a second; what it saves on a phone, where the files come from flash, is not measured. Its clearer gain here is memory: the text of every file is no longer held while the language is parsed.
+
+Limits: a desktop processor with the files in the operating system's cache; no phone. The stage tables time the deck parsers only, as 2.2 did. Peak memory is the whole process, the Dart runtime included, in a process that does one load and ends; the worker on a phone shares its process with the app.
+
 ## 3. Code health
 
 Measured with scratch scripts over `lib/` (825 Dart files; 234,154 lines outside `lib/l10n`).
@@ -260,6 +301,12 @@ To save CI runs and reviews, the batches go in four pull requests: 1 and 2 (Toda
 - **Expected gain.** 75 ms of about 350 ms for Spanish and 155 to 196 ms of about 950 ms for Japanese on the desktop (about 20% of the warm load), and less memory in the worker.
 - **Risk.** Low to medium. The parsers must see the same values and types as before.
 - **How behaviour is shown unchanged.** `yaml_tree_test`, `catalog_snapshot_test`, `catalog_isolate_test`, `language_unit_test`. Add a test that parses every file of the sample deck pack from YAML and from a snapshot round trip and compares the resulting catalogs.
+- **Done (2027-01-01).**
+  - *What was built.* A snapshot's trees are used as `jsonDecode` gives them back. `CatalogSnapshot.tryDecode` no longer copies them, the nodes the parsers read (`lib/core/data/yaml_tree.dart`) read the decoded JSON where it is, and a map kept as `~pairs` is made into a map when a parser first reaches it. `SnapshotFile.tree` now holds a tree as JSON holds it, so a snapshot that is written again does not copy the kept trees a second time. The snapshot's layout and its `format` number are unchanged: a snapshot already on a phone is read as it is, and an older app reads one this app wrote.
+  - *One thing moved, and how it is kept safe.* The copy used to check every `~pairs` map while the snapshot was decoded, and a snapshot with a bad one was no snapshot at all. That check now happens when the map is reached. A bad one throws, and the scope the parsers run in remembers it (`YamlTreeScope.damaged`) whatever the parser makes of the error; the files are then all read from their YAML, as for any failed read of kept trees, and the snapshot is written again even though it lists the same files, so that the bad one does not stay. Nothing but a damaged snapshot file has such a map.
+  - *How it was checked here* (tests run only in CI). A scratch program read all 27,343 YAML files of the decks repository and the sample deck: for each, the nodes over the decoded JSON answered every question (keys, their types and order, `containsKey` on the map and on its `nodes`, each value and its type) as the nodes over the old copy did and as the YAML's own nodes do, and the deck parsers gave the same deck or the same error from all three; 31 of the files have a map with keys that are not text. A second scratch program ran the app's own language job on Toki Pona, Spanish, Telugu, Japanese and Hindustani: the catalog parsed from YAML, the one from a cold load and the one from a warm load given text that is not YAML were compared field by field by reflection (up to 177 million characters of description for one language) and were the same, as were the summaries.
+  - *Tests.* `test/yaml_tree_test.dart` now keeps its tree through JSON, as the app does, and checks number, boolean and null keys, a key spelt `~pairs`, that nothing is copied, and that pairs that are not pairs are told as damage at the root and deeper. `test/snapshot_same_catalog_test.dart`: every file of the sample deck gives the same catalog, and each of its languages the same unit and summary, from YAML and from a snapshot round trip; each kept tree reads as its YAML does; a snapshot decoded and written again is the same text.
+  - *Measured* in 2.6: decoding the snapshot takes about 40% less time.
 
 ### Batch 4. Do not read a deck file's text when the snapshot already has its tree
 
@@ -268,6 +315,14 @@ To save CI runs and reviews, the batches go in four pull requests: 1 and 2 (Toda
 - **Expected gain.** The read stage of 2.2 (23 to 102 ms on a desktop with cached files, more on a phone's flash) and the memory of holding every file's text (16 MB of UTF-8 for Japanese).
 - **Risk.** Medium. It changes how the parse functions are handed their input, and the fallback (a broken snapshot entry means read the YAML) must stay.
 - **How behaviour is shown unchanged.** `catalog_snapshot_test`, `language_unit_test`, `language_unit_retry_test`, `lazy_catalog_test`, `catalog_isolate_test`. Add tests: a changed file is re-read; a removed file leaves the snapshot; a damaged snapshot falls back to YAML; the catalog from a warm load equals the one from a cold load.
+- **Done (2027-01-01), with one difference from before that the reviewer should weigh.**
+  - *The plan's reasoning, checked against the code.* It holds. A deck file's text was used for one thing only, in every parser: as the key `loadYamlTree` found the kept tree by (each of the 16 places that hand a file's text to the YAML reader was read, and the catalog's own loop over the files; none looks at the text itself). And which tree is used was never decided by the text: a tree is used when the SHA-256 the snapshot holds for the path is the one the phone holds, which for a downloaded file is the downloads' manifest's, not a hash of the text on disk. So leaving the text unread changes nothing the parsers see.
+  - *What was built.* The language job (`runLanguageJob`) reads the snapshot first. `parseWithSnapshot` then leaves a file of the job's disk unread when three things hold: the phone holds a SHA-256 for it, the snapshot has the file's tree under that SHA-256, and the file is still on the disk with the size the manifest holds (one `stat`, no read; `DeckFiles.holds`). Every other file is read as before. The parsers are handed, for a file whose tree is kept, a short text that stands for its path (`keptTreeText`, which begins with a character no YAML file may hold), and `YamlTreeScope` holds the tree under it: so a kept tree is found by path, and the parse functions' signatures did not change. This is done for every file with a kept tree, read or not, so the tests (which have their files in memory) run the same code a phone does. If the kept trees do not parse (a file that used one is broken, a tree is damaged, the parse throws), the files left unread are read then and everything is parsed from YAML, as before. The sizes come from the downloads' manifest beside the hashes (`LanguageSnapshots.knownSizes`, `LanguageJob.sizes`). The snapshot's layout is unchanged.
+  - *What is read as before.* A file with no hash in the manifest (a deck the learner added, a private package, the shared theme list and sections) is read and hashed on every load. A file a download changed has a new hash and is read. A file the snapshot lacks is read. A file that is gone, or is a folder, is tried, fails, is left out and told in the log. A file whose size is not the manifest's is read. A snapshot that is missing, damaged or of another format means every file is read. The load of every language at once (`runCatalogJob`: the roll-back mode, the tests, the web build) reads every file, as it did; it was left alone because nothing measured asks for it.
+  - *The one difference.* A deck file that is on the disk with exactly the length the phone knows, and that cannot be read: its bytes changed without the app writing them and are no longer UTF-8 text, or opening it fails (an I/O or permission error). Before, reading it failed, so its deck was left out and a line went to the app log. Now it is not read (the disk is only asked for its size), so its deck is still shown, from the tree kept when the file was last read under the same hash, and no line is logged. Nothing cheaper than reading a file can tell this case, so it cannot be kept and the read also saved. It was judged acceptable because what is shown is what the manifest's hash vouches for, because the same damage that leaves the file readable text was never noticed before either (the kept tree was used then too), and because a file cut short or grown is still caught by its size. **If the reviewer wants this case as it was, batch 4's commit is reverted on its own; batch 3 does not depend on it.**
+  - *How it was checked here* (tests run only in CI). A scratch program ran the app's own job over Spanish (482 files) and Toki Pona (277 files) copied to a work folder, through 26 states of the files and the snapshot, once with the code before and once with the code after, and compared for each state a digest of the whole catalog (every field, by reflection), the summary, the counts, the unreadable files, and the text of the snapshot written. The states: cold; warm; a downloaded change; a change behind the app's back of the same length, and longer; a listed file gone; a file cut short in the middle of a character; a folder in a file's place; a file with no known hash, unchanged and changed; a snapshot cut short, not JSON, of another format, and with a damaged tree; a file given both as text and on disk; a hash that is not the snapshot's; a file no longer listed, and listed again; a core gone, so that its layers' kept trees break; no sizes known. In 25 of them the two gave the same result to the byte, while the files read fell from all of them to the few the snapshot could not vouch for (482 to 1 for a warm load of Spanish). The 26th is the difference above.
+  - *Tests.* `test/snapshot_unread_files_test.dart`, with a disk that tells every read made of it: a warm load reads no file and is the cold load's catalog and summary; a changed file is read again, alone; a file whose hash is not the snapshot's is read; the hash the phone holds decides (a file changed behind the app's back is not read when its size is the same, is read when it is not, and its kept tree is used either way, as before); a listed file that cannot be opened is left out and told; a removed file leaves the catalog and the snapshot; a file with no known hash is read and hashed every time; a damaged snapshot, and a damaged tree in one, fall back to the YAML of every file and the snapshot is written again; a kept tree that no longer parses has every file read; a file that is gone by the time of the fallback is left out; the disk's text wins over a text given; `DiskDeckFiles` on a real folder; the sizes reach the job. `test/snapshot_same_catalog_test.dart` (batch 3) holds the sample deck to the same catalog both ways.
+  - *Measured* in 2.6.
 
 ### Batch 5. Start the reminder plugin after the first frame
 
@@ -347,6 +402,7 @@ Not proposed, for the record: the six interface languages cost 2.76 MB per kind 
 - `flutter build apk --analyze-size`: no Android SDK could be downloaded (the network rules refuse `dl.google.com`).
 - The Dart code's breakdown for armeabi-v7a and x86_64, and the two compiler options for them.
 - A cut-down ONNX Runtime's size.
-- The whole language job (`runLanguageJob`) end to end: it imports Flutter, so only its `lib/core` stages were timed.
+- The whole language job (`runLanguageJob`) end to end was not timed when this page was written: it imports Flutter, so only its `lib/core` stages were. It was timed for batches 3 and 4, on a desktop (2.6).
+- What batch 4 saves on a phone, where deck files are read from flash and not from a cache.
 - Each screen beyond the five tabs and one unit page.
 - Tests were not run (they run only in CI).

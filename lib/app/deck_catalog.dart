@@ -842,8 +842,11 @@ class SnapshotParse {
     this.snapshot,
     this.hashed,
     this.reused,
-    this.shas,
-  );
+    this.shas, {
+    this.files = 0,
+    this.filesRead = 0,
+    this.bytesRead = 0,
+  });
 
   final Catalog catalog;
 
@@ -859,13 +862,35 @@ class SnapshotParse {
 
   /// The SHA-256 of every file, as the phone knew it or as it was hashed.
   final Map<String, String> shas;
+
+  /// How many files were parsed, from a kept tree or from their YAML.
+  final int files;
+
+  /// How many files were read from the disk it was given, and the length of
+  /// their text.
+  final int filesRead;
+  final int bytesRead;
 }
 
 /// Parses [files] with [parse], reading the YAML of only those the
 /// [snapshot] cannot vouch for, and says what the next snapshot is. A file
 /// whose SHA-256 [knownShas] lacks is hashed. With [forceWrite] a snapshot is
 /// returned even when the stored one lists the same files, as when it was
-/// only a seed taken from another file. Pure: no storage, no Flutter.
+/// only a seed taken from another file. Pure but for the reads [disk] makes:
+/// no storage, no Flutter.
+///
+/// [disk] holds files whose text is not read yet (Plan-Refactor, batch 4).
+/// One of them is not read at all when the snapshot has its tree under the
+/// SHA-256 that [knownShas] holds for it and the file is still there, with
+/// the size [knownSizes] holds for it if it holds one: its parsers are given
+/// the kept tree, found by the file's path, which is all they would have
+/// read its text for. Every other one is read, and hashed if its SHA-256 is
+/// not known, as before: a file with no known SHA-256 (a deck the learner
+/// added, a private package), one whose SHA-256 is not the snapshot's (a
+/// changed file), one the snapshot lacks, and one whose size is not the
+/// known one. If the kept trees cannot be parsed, every file is read, and
+/// all are parsed from their YAML. A file that cannot be read is left out
+/// and its path is added to [unreadable].
 SnapshotParse parseWithSnapshot({
   required Map<String, String> files,
   required Map<String, String> knownShas,
@@ -873,73 +898,148 @@ SnapshotParse parseWithSnapshot({
   required String app,
   required Catalog Function(Map<String, String> files) parse,
   bool forceWrite = false,
+  DeckFiles? disk,
+  Map<String, int> knownSizes = const <String, int>{},
+  List<String>? unreadable,
 }) {
+  final failed = unreadable ?? <String>[];
+  final stored = CatalogSnapshot.tryDecode(snapshot);
+  // The text at hand, by path: what was given, then what the disk holds,
+  // which replaces a given text of the same path when it can be read.
+  final texts = <String, String>{...files};
+  // The files of the disk that are not read: the snapshot vouches for each.
+  final unread = <String>{};
+  var filesRead = 0;
+  var bytesRead = 0;
+  void take(Map<String, String> read) {
+    filesRead += read.length;
+    for (final text in read.values) {
+      bytesRead += text.length;
+    }
+    texts.addAll(read);
+  }
+
+  final order = <String>[...files.keys];
+  if (disk != null) {
+    final wanted = <String>[];
+    for (final path in <String>{...disk.paths}) {
+      if (!files.containsKey(path)) order.add(path);
+      final known = knownShas[path];
+      if (stored != null &&
+          known != null &&
+          stored.files[path]?.sha == known &&
+          disk.holds(path, size: knownSizes[path])) {
+        unread.add(path);
+      } else {
+        wanted.add(path);
+      }
+    }
+    take(disk.readPaths(wanted, failed));
+  }
+  // The files there are, in the order they were given: those with a text,
+  // and those left unread.
+  List<String> present() => <String>[
+    for (final path in order)
+      if (unread.contains(path) || texts.containsKey(path)) path,
+  ];
+  var paths = present();
   var hashed = 0;
   final shas = <String, String>{};
-  for (final e in files.entries) {
-    final known = knownShas[e.key];
+  for (final path in paths) {
+    final known = knownShas[path];
     if (known != null) {
-      shas[e.key] = known;
+      shas[path] = known;
       continue;
     }
     hashed++;
-    shas[e.key] = sha256Hex(utf8.encode(e.value));
+    shas[path] = sha256Hex(utf8.encode(texts[path]!));
   }
-  final stored = CatalogSnapshot.tryDecode(snapshot);
   final reusable = stored?.reusable(shas) ?? const <String, Object?>{};
+  // A file whose tree is kept is parsed from the tree, found by its path:
+  // its text, read or not, is not looked at.
   final kept = <String, Object?>{
-    for (final path in reusable.keys) ...<String, Object?>{
-      withoutBom(files[path]!): reusable[path],
-      files[path]!: reusable[path],
-    },
+    for (final path in reusable.keys) keptTreeText(path): reusable[path],
   };
   var scope = YamlTreeScope(kept);
   var used = reusable;
   Catalog? fromKept;
+  // Whether a kept tree was found not to be one: the stored snapshot is
+  // then written again, though it lists the same files.
+  var damaged = false;
   if (kept.isNotEmpty) {
     try {
-      final parsed = scope.run(() => parse(files));
-      if (!parsed.broken.any((b) => reusable.containsKey(b.path))) {
+      final parsed = scope.run(
+        () => parse(<String, String>{
+          for (final path in paths)
+            path: reusable.containsKey(path)
+                ? keptTreeText(path)
+                : texts[path]!,
+        }),
+      );
+      if (!scope.damaged &&
+          !parsed.broken.any((b) => reusable.containsKey(b.path))) {
         fromKept = parsed;
       }
     } on Object {
       fromKept = null;
     }
+    damaged = scope.damaged;
   }
   final Catalog catalog;
   if (fromKept != null) {
     catalog = fromKept;
   } else {
+    // The YAML is the truth: the files left unread are read now, and one
+    // that cannot be read is left out, as it would have been.
+    if (disk != null && unread.isNotEmpty) {
+      take(disk.readPaths(unread.toList(), failed));
+      unread.clear();
+      paths = present();
+      shas.removeWhere((path, _) => !texts.containsKey(path));
+    }
     scope = YamlTreeScope(const <String, Object?>{});
     used = const <String, Object?>{};
-    catalog = scope.run(() => parse(files));
+    catalog = scope.run(
+      () =>
+          parse(<String, String>{for (final path in paths) path: texts[path]!}),
+    );
   }
+  SnapshotParse found(String? snapshot) => SnapshotParse(
+    catalog,
+    snapshot,
+    hashed,
+    used.length,
+    shas,
+    files: paths.length,
+    filesRead: filesRead,
+    bytesRead: bytesRead,
+  );
   try {
     final brokenPaths = <String>{for (final b in catalog.broken) b.path};
     final next = <String, SnapshotFile>{};
-    for (final path in files.keys) {
+    for (final path in paths) {
       if (brokenPaths.contains(path)) continue;
       final sha = shas[path];
       if (sha == null) continue;
-      final text = files[path]!;
-      final node = scope.parsed[withoutBom(text)] ?? scope.parsed[text];
       final Object? tree;
       if (used.containsKey(path)) {
         tree = used[path];
-      } else if (node != null) {
-        tree = plainTree(node);
       } else {
-        continue;
+        final text = texts[path];
+        if (text == null) continue;
+        final node = scope.parsed[withoutBom(text)] ?? scope.parsed[text];
+        if (node == null) continue;
+        tree = treeToJson(plainTree(node));
       }
       next[path] = SnapshotFile(sha: sha, tree: tree);
     }
     final snap = CatalogSnapshot(app: app, files: next);
-    if (!forceWrite && stored != null && stored.sameFilesAs(snap)) {
-      return SnapshotParse(catalog, null, hashed, used.length, shas);
+    if (!forceWrite && !damaged && stored != null && stored.sameFilesAs(snap)) {
+      return found(null);
     }
-    return SnapshotParse(catalog, snap.encode(), hashed, used.length, shas);
+    return found(snap.encode());
   } on Object {
-    return SnapshotParse(catalog, null, hashed, used.length, shas);
+    return found(null);
   }
 }
 

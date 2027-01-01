@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Today opens faster.** When the app starts, Today works out what is waiting once instead of several times, so your reviews show sooner.
 - **A smaller download.** The app is now about 129 MB to download instead of 206 MB, and takes that much less room on the phone.
+- **Your language loads sooner.** When the app opens, it reads what it kept of your language's decks last time instead of opening every deck file again.
 
 ### Fixed
 

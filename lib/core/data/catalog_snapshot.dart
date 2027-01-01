@@ -6,8 +6,9 @@ import 'yaml_tree.dart';
 ///
 /// Reading every downloaded deck's YAML is most of a cold start. A snapshot
 /// keeps, for each deck file, the tree its YAML parses to (see
-/// [plainTree]) with the file's SHA-256, so that the next launch reads one
-/// JSON file instead. It holds the trees, not the parsed catalog, so the
+/// [plainTree]), as JSON holds it ([treeToJson]), with the file's SHA-256, so
+/// that the next launch reads one JSON file instead. What `jsonDecode` gives
+/// back is used as it is: the trees are not copied. It holds the trees, not the parsed catalog, so the
 /// parsers still run on every launch and a change to them can never leave a
 /// stale catalog behind.
 ///
@@ -54,7 +55,7 @@ class CatalogSnapshot {
         }
         files[entry.key as String] = SnapshotFile(
           sha: file['sha'] as String,
-          tree: treeFromJson(file['tree']),
+          tree: file['tree'],
         );
       }
       final writer = json['app'];
@@ -70,10 +71,7 @@ class CatalogSnapshot {
     'app': app,
     'files': <String, Object?>{
       for (final e in files.entries)
-        e.key: <String, Object?>{
-          'sha': e.value.sha,
-          'tree': treeToJson(e.value.tree),
-        },
+        e.key: <String, Object?>{'sha': e.value.sha, 'tree': e.value.tree},
     },
   });
 
@@ -102,6 +100,8 @@ class SnapshotFile {
   /// The SHA-256 of the file's text it was read from, as 64 hex digits.
   final String sha;
 
-  /// The file's YAML as plain Dart ([plainTree]).
+  /// The file's YAML as JSON holds it: [treeToJson] of its [plainTree], or
+  /// what `jsonDecode` read back of that. A [YamlTreeScope] reads it as it
+  /// is.
   final Object? tree;
 }

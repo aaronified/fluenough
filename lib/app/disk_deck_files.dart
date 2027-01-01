@@ -14,16 +14,35 @@ class DiskDeckFiles implements DeckFiles {
   Iterable<String> get paths => locations.keys;
 
   @override
-  Map<String, String> readAll(List<String> failed) {
+  Map<String, String> readAll(List<String> failed) =>
+      readPaths(locations.keys, failed);
+
+  @override
+  Map<String, String> readPaths(Iterable<String> paths, List<String> failed) {
     final texts = <String, String>{};
-    for (final e in locations.entries) {
+    for (final path in paths) {
+      final at = locations[path];
+      if (at == null) continue;
       try {
-        texts[e.key] = File(e.value).readAsStringSync();
+        texts[path] = File(at).readAsStringSync();
       } on Object {
-        failed.add(e.key);
+        failed.add(path);
       }
     }
     return texts;
+  }
+
+  @override
+  bool holds(String path, {int? size}) {
+    final at = locations[path];
+    if (at == null) return false;
+    try {
+      final stat = File(at).statSync();
+      return stat.type == FileSystemEntityType.file &&
+          (size == null || stat.size == size);
+    } on Object {
+      return false;
+    }
   }
 }
 

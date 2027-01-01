@@ -40,6 +40,19 @@ times faster. The owner's answer, 2026-10-30: "Yes, compact JSON snapshot".
   store and parses as before. `lib/core` has no Flutter import.
 - **Off the UI isolate.** Reading the snapshot's JSON runs in the same
   isolate as the parse (`runJobInIsolate`).
+- **Kept trees are not copied, and a file they stand for is not read**
+  (2027-01-01, [Plan-Refactor](Plan-Refactor), batches 3 and 4). The trees
+  are used as `jsonDecode` gives them back. When one language is read at a
+  time (ADR-0062), the job reads the snapshot first and leaves a deck file
+  unread when the snapshot has its tree under the SHA-256 the downloads'
+  manifest holds for it and the file is still there with the manifest's
+  size: its parsers are given the kept tree, found by the file's path. A
+  file with no SHA-256 in the manifest (a deck the learner added, a private
+  package), a file whose SHA-256 or size is not the one known, and a file
+  the snapshot lacks are read, and hashed where they were before. If the
+  kept trees cannot be parsed, or one is damaged, every file is read and
+  parsed from YAML, as above. The load of every language at once reads
+  every file, as it did.
 
 ## Consequences
 

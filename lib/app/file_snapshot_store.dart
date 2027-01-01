@@ -53,6 +53,7 @@ LanguageSnapshots fileLanguageSnapshots({
   required File legacy,
   required String app,
   Future<Map<String, String>> Function()? knownShas,
+  Future<Map<String, int>> Function()? knownSizes,
 }) {
   String name(String code) {
     if (!isUnitCode(code)) throw ArgumentError.value(code, 'code', 'bad code');
@@ -65,5 +66,6 @@ LanguageSnapshots fileLanguageSnapshots({
     app: app,
     seed: DiskSnapshotReader(legacy.path),
     knownShas: knownShas,
+    knownSizes: knownSizes,
   );
 }
