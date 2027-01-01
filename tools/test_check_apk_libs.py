@@ -35,6 +35,26 @@ class CheckTest(unittest.TestCase):
         self.assertIn("lib/armeabi-v7a/", errors[0])
         self.assertEqual(len(cal.check([])), 2)
 
+    def test_a_kind_holding_only_plugin_libraries_is_an_error_naming_each_missing_file(
+        self,
+    ) -> None:
+        # What a build without android-arm packs: the plugins' libraries
+        # fill the folder, Flutter's engine and the app's code are absent.
+        names = [n for n in ARM if "armeabi-v7a" not in n] + [
+            "lib/arm64-v8a/libonnxruntime.so",
+            "lib/armeabi-v7a/libonnxruntime.so",
+        ]
+        errors = cal.check(names)
+        self.assertEqual(len(errors), 2)
+        self.assertTrue(any("lib/armeabi-v7a/libflutter.so" in e for e in errors))
+        self.assertTrue(any("lib/armeabi-v7a/libapp.so" in e for e in errors))
+        self.assertFalse(any("arm64-v8a/lib" in e for e in errors))
+
+    def test_one_missing_required_file_is_one_error(self) -> None:
+        errors = cal.check([n for n in ARM if n != "lib/arm64-v8a/libapp.so"])
+        self.assertEqual(len(errors), 1)
+        self.assertIn("lib/arm64-v8a/libapp.so", errors[0])
+
 
 class MainTest(unittest.TestCase):
     def run_on(self, names: list[str]) -> tuple[int, str]:
@@ -60,6 +80,18 @@ class MainTest(unittest.TestCase):
         status, out = self.run_on(ARM + ["lib/x86_64/libapp.so"])
         self.assertEqual(status, 1)
         self.assertIn("::error::lib/x86_64/libapp.so", out)
+
+    def test_an_apk_whose_32_bit_folder_has_only_a_plugin_library_fails_the_release(
+        self,
+    ) -> None:
+        status, out = self.run_on(
+            [n for n in ARM if "armeabi-v7a" not in n]
+            + ["lib/armeabi-v7a/libonnxruntime.so"]
+        )
+        self.assertEqual(status, 1)
+        self.assertIn("::error::The APK has no lib/armeabi-v7a/libflutter.so", out)
+        self.assertIn("::error::The APK has no lib/armeabi-v7a/libapp.so", out)
+        self.assertNotIn("libraries are for", out)
 
     def test_a_file_that_is_not_an_apk_is_a_usage_error(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
