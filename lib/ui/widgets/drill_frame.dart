@@ -469,13 +469,12 @@ class _DrillFrameState extends State<DrillFrame> {
     // Tabs that come and go stand there too on a card with no foot, over the
     // room left under its content.
     final low = tabs || !hasFoot;
+    // The room under the content: the chevrons' strip, or the page's gap.
+    final under = going != null && !tabs && !hasFoot
+        ? TeachSwipe.tabStrip
+        : 16.0;
     final scroll = SingleChildScrollView(
-      padding: EdgeInsetsDirectional.fromSTEB(
-        16,
-        4,
-        16,
-        going != null && !tabs && !hasFoot ? TeachSwipe.tabStrip : 16,
-      ),
+      padding: EdgeInsetsDirectional.fromSTEB(16, 4, 16, under),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
@@ -524,7 +523,11 @@ class _DrillFrameState extends State<DrillFrame> {
       Expanded(
         // A question whose answers start under the screen says so.
         child: TeachSlide(
-          child: _MoreBelow(sign: !widget.fade && !compact, child: scroll),
+          child: _MoreBelow(
+            sign: !widget.fade && !compact,
+            padding: under,
+            child: scroll,
+          ),
         ),
       ),
       if (hasFoot)
@@ -586,9 +589,12 @@ class _DrillFrameState extends State<DrillFrame> {
 /// A soft fade at the foot of [child] while there is more to scroll below,
 /// the teach card's cue that it goes on (#691).
 class _MoreBelow extends StatefulWidget {
-  const _MoreBelow({required this.child, this.sign = false});
+  const _MoreBelow({required this.child, this.sign = false, this.padding = 16});
 
   final Widget child;
+
+  /// The empty room under the body's content, which is not more to see.
+  final double padding;
 
   /// Whether an arrow says there is more, besides the fade.
   final bool sign;
@@ -602,7 +608,7 @@ class _MoreBelowState extends State<_MoreBelow> {
 
   bool _update(ScrollMetrics metrics) {
     // The body's own bottom padding is not more to see.
-    final more = metrics.extentAfter > 16;
+    final more = metrics.extentAfter > widget.padding;
     if (more != _more && mounted) setState(() => _more = more);
     return false;
   }

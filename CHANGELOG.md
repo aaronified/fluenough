@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Answer buttons match in height.** In a typed drill, the two buttons under the answer are the same height when one label needs two lines.
 - **The Pronunciation popup fits large text.** A long Practise label no longer runs past the popup's edge.
 - **The card counter keeps clear of the screen's edge.** In a minimal pairs drill, the "1/2" at the top no longer touches the edge.
+- **The "more below" arrow tells the truth.** Under a question, the arrow no longer shows when every answer is already on the screen.
 
 ## [0.21.0] - 2026-12-29
 
