@@ -104,6 +104,7 @@ import 'startup_marks.dart';
 import 'pacing.dart';
 import '../features/stats/progress_numbers.dart';
 import 'profile.dart';
+import 'queue_counts.dart';
 import 'home_widget_gateway.dart';
 import 'home_widget_service.dart';
 import 'home_widget_words.dart';
@@ -1023,7 +1024,11 @@ class AppState extends ChangeNotifier {
 
   int _todayNumbersLogged = 0;
 
-  (Object, Object?)? _todayMemo;
+  (_TodayStamp, Object?)? _todayMemo;
+
+  /// What Today's numbers were last worked out for, kept or not: what
+  /// [queueCounts] tells a fresh working-out from.
+  _TodayStamp? _todayWorkedFor;
 
   /// [compute]'s value for Today's numbers, worked out once for what they
   /// read: progress, settings, the decks, the voices, the pace and the
@@ -1043,9 +1048,27 @@ class AppState extends ChangeNotifier {
     );
     final kept = _todayMemo;
     if (kept != null && kept.$1 == stamp) return kept.$2 as T;
+    queueCounts.countToday(_todayChangedIn(_todayWorkedFor, stamp));
+    _todayWorkedFor = stamp;
     final value = compute();
     _todayMemo = _lazyPending.isEmpty ? (stamp, value) : null;
     return value;
+  }
+
+  /// What differs between two of Today's stamps, for [queueCounts]. With
+  /// nothing changed the last numbers were not kept, a value of theirs
+  /// still waiting for its idle slot.
+  static String _todayChangedIn(_TodayStamp? from, _TodayStamp to) {
+    if (from == null) return 'first';
+    final parts = <String>[
+      if (from.$1 != to.$1) _changedIn(from.$1, to.$1),
+      if (from.$2 != to.$2) 'on view',
+      if (from.$3 != to.$3) 'voices',
+      if (from.$4 != to.$4) 'pace',
+      if (from.$5 != to.$5) 'language',
+      if (from.$6 != to.$6) 'status',
+    ];
+    return parts.isEmpty ? 'idle value pending' : parts.join('+');
   }
 
   /// The day the screens were last told of.
@@ -1988,7 +2011,7 @@ class AppState extends ChangeNotifier {
     deckCatalog.invalidate();
     _status = CatalogStatus.loading;
     _loadError = null;
-    notifyListeners();
+    _notifyStructural('reload');
     return _loading = _load();
   }
 
@@ -2099,7 +2122,7 @@ class AppState extends ChangeNotifier {
       _logKindProblems();
       // A course whose decks have just arrived is given what explains it.
       settleCourses();
-      notifyListeners();
+      _notifyStructural('decks reloaded');
       await refreshVoices(tags: _voiceScopeAfterLaunch());
     }, extra: <String, Object?>{'cause': cause});
   }
@@ -2299,7 +2322,7 @@ class AppState extends ChangeNotifier {
     deckCatalog.replaceLoaded(patched);
     _wholeCatalog = patched;
     _logKindProblems();
-    notifyListeners();
+    _notifyStructural('shared files patched');
   }
 
   /// At launch, once the catalog is read: finishes downloads cut short,
@@ -2630,7 +2653,7 @@ class AppState extends ChangeNotifier {
         // screen, and once for all the others at the end, not once for each.
         if (code == shown) {
           _mapSkills();
-          notifyListeners();
+          _notifyStructural('cache made again');
           pending = false;
         }
       }
@@ -2638,7 +2661,7 @@ class AppState extends ChangeNotifier {
         await _untilQuiet();
         if (_disposed) return;
         _mapSkills();
-        notifyListeners();
+        _notifyStructural('caches made again');
       }
     } on Object catch (e, stack) {
       log.warning(describeError('Checking the decks cache failed', e, stack));
@@ -2719,7 +2742,7 @@ class AppState extends ChangeNotifier {
         log.error(describeError('Skill map release failed', e, s));
       }
     }
-    notifyListeners();
+    _notifyStructural('catalog loaded');
     // Never asks: only a permission granted before lets the phone be
     // checked at launch (ADR-0014). Not awaited: the check can take
     // seconds, and until it answers speaking waits, not the app. Started
@@ -3357,7 +3380,7 @@ class AppState extends ChangeNotifier {
   void selectProfile(String id) {
     if (id == _currentProfileId || profileById(id) == null) return;
     _currentProfileId = id;
-    notifyListeners();
+    _notifyStructural('profile');
   }
 
   /// Sets the languages the current profile learns (#117): its own, if it
@@ -3372,7 +3395,7 @@ class AppState extends ChangeNotifier {
       return;
     }
     _profiles[at] = profile.copyWith(languages: codes.toSet());
-    notifyListeners();
+    _notifyStructural('profile');
     settleCourses();
   }
 
@@ -3400,7 +3423,7 @@ class AppState extends ChangeNotifier {
       nativeLanguage: nativeLanguage,
     );
     _profiles.add(profile);
-    notifyListeners();
+    _notifyStructural('profile');
     return profile;
   }
 
@@ -3672,12 +3695,16 @@ class AppState extends ChangeNotifier {
     final stamp = _stampOf(scope);
     final cache = _sessions.putIfAbsent(scope, _SessionCache.new);
     if (cache.stamp != stamp) {
+      if (cache.queues.isNotEmpty) {
+        queueCounts.countDropped(_changedIn(cache.stamp, stamp));
+      }
       cache.queues.clear();
       cache.stamp = stamp;
     }
     final kept = cache.queues[key];
     if (kept != null) return kept;
     sessionBuilds[scope] = (sessionBuilds[scope] ?? 0) + 1;
+    queueCounts.sessions++;
     // Building a skill's tile may ask for the day's queue, so the map is not
     // held open meanwhile.
     final queue = _buildSession(request, ignorePauses: ignorePauses);
@@ -3747,6 +3774,10 @@ class AppState extends ChangeNotifier {
   @visibleForTesting
   final Map<String, int> sessionBuilds = <String, int>{};
 
+  /// How often the queues and Today's numbers were worked out and what is
+  /// kept of them was dropped, with why, for the start's marks.
+  final QueueCounts queueCounts = QueueCounts();
+
   void _progressChanged() {
     homeWidget.changed();
     _anyProgressVersion++;
@@ -3765,7 +3796,9 @@ class AppState extends ChangeNotifier {
   }
 
   void _settingsChanged() {
-    _settingsVersion++;
+    // One of the app's own records (a fact shown, a badge earned, the update
+    // check) is read by no queue: what is kept stays.
+    if (!settings.notifyingOwnRecord) _settingsVersion++;
     // A language newly wanted is a download to finish, not an update.
     deckDownloads?.wantsChanged(settings.spokenLanguages);
   }
@@ -3774,6 +3807,7 @@ class AppState extends ChangeNotifier {
   /// lessons and reviews, so what was kept for a queue is dropped (T25).
   void _marksChanged() {
     _structureVersion++;
+    queueCounts.countStructural('work marked');
     _forgetPending();
   }
 
@@ -3786,6 +3820,9 @@ class AppState extends ChangeNotifier {
     final stamp = _stampOf(code);
     final kept = _keptValues.putIfAbsent(code, _Kept.new);
     if (kept.stamp != stamp) {
+      if (kept.values.isNotEmpty) {
+        queueCounts.countDropped(_changedIn(kept.stamp, stamp));
+      }
       kept.values.clear();
       kept.stamp = stamp;
     }
@@ -3798,7 +3835,24 @@ class AppState extends ChangeNotifier {
   }
 
   void _structureChanged() {
-    if (!_lazyNotifying && !_keepStructure) _structureVersion++;
+    if (_lazyNotifying || _keepStructure) return;
+    _structureVersion++;
+    queueCounts.countStructural(_structureCause ?? 'other');
+  }
+
+  /// Why the notification being sent is a structural change, for
+  /// [queueCounts]; null outside [_notifyStructural].
+  String? _structureCause;
+
+  /// Notifies of a structural change (decks, voices, profile), which drops
+  /// what is kept for every queue, and says why in [queueCounts].
+  void _notifyStructural(String cause) {
+    _structureCause = cause;
+    try {
+      notifyListeners();
+    } finally {
+      _structureCause = null;
+    }
   }
 
   /// Set while a notification is sent about a change that leaves every
@@ -3853,7 +3907,7 @@ class AppState extends ChangeNotifier {
     if (same) {
       _notifyKeepingStructure();
     } else {
-      notifyListeners();
+      _notifyStructural('voices');
     }
     return now;
   }
@@ -3861,14 +3915,28 @@ class AppState extends ChangeNotifier {
   /// What a value kept for language [scope] ('*' for all) was worked out
   /// from. Approximation: the clock counts in 30 second steps, so a card
   /// that falls due shows up to 30 seconds late in a kept value.
-  Object _stampOf(String scope) => (
-    scope == '*' ? _anyProgressVersion : progress.versionOf(scope),
-    _otherProgressVersion,
-    _settingsVersion,
-    _structureVersion,
-    now().millisecondsSinceEpoch ~/ 30000,
-    _unitStamp(scope),
+  _Stamp _stampOf(String scope) => (
+    answers: scope == '*' ? _anyProgressVersion : progress.versionOf(scope),
+    progress: _otherProgressVersion,
+    settings: _settingsVersion,
+    structure: _structureVersion,
+    clock: now().millisecondsSinceEpoch ~/ 30000,
+    unit: _unitStamp(scope),
   );
+
+  /// What differs between two stamps, for [queueCounts].
+  static String _changedIn(_Stamp? from, _Stamp to) {
+    if (from == null) return 'first';
+    final parts = <String>[
+      if (from.answers != to.answers) 'answer',
+      if (from.progress != to.progress) 'progress',
+      if (from.settings != to.settings) 'settings',
+      if (from.structure != to.structure) 'structure',
+      if (from.clock != to.clock) 'clock',
+      if (from.unit != to.unit) 'unit',
+    ];
+    return parts.isEmpty ? 'nothing' : parts.join('+');
+  }
 
   /// What the loaded units were read as, for a value kept about [scope]
   /// ('*' for all): reading another language's unit leaves a language's kept
@@ -6643,7 +6711,7 @@ class _AnswerTimes {
 /// One language's, or every language's, queues built for [AppState]
 /// requests, with what they were built from.
 class _SessionCache {
-  Object? stamp;
+  _Stamp? stamp;
   final Map<Object, SessionQueue> queues = <Object, SessionQueue>{};
 }
 
@@ -6700,8 +6768,21 @@ class _NewWords {
   final Map<String, int> todaysScript = <String, int>{};
 }
 
+/// What Today's numbers were worked out from ([AppState.memoToday]).
+typedef _TodayStamp = (_Stamp, Object, int, Object?, String?, CatalogStatus);
+
+/// What a kept value was worked out from ([AppState._stampOf]).
+typedef _Stamp = ({
+  int answers,
+  int progress,
+  int settings,
+  int structure,
+  int clock,
+  int unit,
+});
+
 /// Values kept for one language, with what they were worked out from.
 class _Kept {
-  Object? stamp;
+  _Stamp? stamp;
   final Map<Object, Object?> values = <Object, Object?>{};
 }

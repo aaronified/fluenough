@@ -3,6 +3,7 @@
 // slowest spans; instrumentation never throws.
 
 import 'package:fluenough/app/app_log.dart';
+import 'package:fluenough/app/queue_counts.dart';
 import 'package:fluenough/app/startup_marks.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -92,5 +93,56 @@ void main() {
   test('counts are logged as key and value pairs', () {
     marks.count('loaded', <String, Object?>{'decks': 2, 'cards': 5});
     expect(lines().single, contains('loaded: decks=2, cards=5'));
+  });
+
+  group('the queue counts (wiki Plan-Refactor, batch 2)', () {
+    test('with nothing counted say so', () {
+      expect(QueueCounts().toCounts(), <String, Object?>{
+        'sessions': 0,
+        'today': 0,
+        'today why': 'none',
+        'kept dropped': 0,
+        'dropped why': 'none',
+        'structural': 'none',
+      });
+    });
+
+    test('count each thing by why, in the order first met', () {
+      final counts = QueueCounts()
+        ..sessions = 14
+        ..countToday('first')
+        ..countToday('settings')
+        ..countToday('settings')
+        ..countDropped('settings')
+        ..countDropped('structure+unit')
+        ..countDropped('settings')
+        ..countStructural('catalog loaded')
+        ..countStructural('voices');
+      expect(counts.toCounts(), <String, Object?>{
+        'sessions': 14,
+        'today': 3,
+        'today why': 'first x1; settings x2',
+        'kept dropped': 3,
+        'dropped why': 'settings x2; structure+unit x1',
+        'structural': 'catalog loaded x1; voices x1',
+      });
+    });
+
+    test('are one line of the app log', () {
+      final counts = QueueCounts()
+        ..sessions = 2
+        ..countToday('first');
+      marks.count('queues, first ready frame', counts.toCounts());
+      expect(
+        lines().single,
+        matches(
+          RegExp(
+            r'^Startup: queues, first ready frame: sessions=2, today=1, '
+            r'today why=first x1, kept dropped=0, dropped why=none, '
+            r'structural=none at \d+ ms$',
+          ),
+        ),
+      );
+    });
   });
 }

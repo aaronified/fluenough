@@ -342,7 +342,16 @@ Future<void> main() async {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       marks
         ..mark('first ready frame')
+        // How many queues the first screen cost and how often Today's
+        // numbers were worked out for it, then the same ten seconds in:
+        // what the start's notifications made it work out again.
+        ..count('queues, first ready frame', state.queueCounts.toCounts())
         ..summary();
+      Timer(
+        const Duration(seconds: 10),
+        () =>
+            marks.count('queues, ten seconds on', state.queueCounts.toCounts()),
+      );
       unawaited(deckDownloads.loadFontsInBackground());
     });
   }

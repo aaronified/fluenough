@@ -630,15 +630,18 @@ class Catalog {
   }
 
   /// The deck with [id], one a learner added from a search included.
-  DeckEntry? byId(String id) {
-    for (final entry in decks) {
-      if (entry.id == id) return entry;
-    }
-    for (final entry in hidden) {
-      if (entry.id == id) return entry;
-    }
-    return null;
-  }
+  DeckEntry? byId(String id) => _byId[id];
+
+  /// Every deck by its id, made the first time one is asked for: [decks]
+  /// first, then [hidden], and of two with one id the first, as a walk of
+  /// the two lists finds them. Both lists are fixed once the catalog is
+  /// made, so the map is never stale. A queue asks once per card, and the
+  /// walk was the largest single cost of Today's first drawing
+  /// (wiki Plan-Refactor, batch 1).
+  late final Map<String, DeckEntry> _byId = <String, DeckEntry>{
+    for (final entry in hidden.reversed) entry.id: entry,
+    for (final entry in decks.reversed) entry.id: entry,
+  };
 
   /// What in the decks' kind fields could not be read and was left out, one
   /// line each with its deck, for the log (hidden decks too).
