@@ -52,6 +52,14 @@ Owner, 2026-12-04, verbatim (relayed by the orchestrator session): "And since th
 - Sourced does not mean unfiltered: the block lists, `require_gloss_match`, once-preference and the safety tag sets stay.
 - Related deck fields exactly backed by a pack entry may be marked verified with source `wiktionary` or `tatoeba`: its design page `Plan-Dictionary-Verified-Decks` does not exist yet (the link was broken, removed 2026-12-06); no tool is built until the owner says.
 
+### Owner order: an English dictionary, and other meaning languages later (2027-01-01)
+
+Owner: "Add an english dictionary as well." then "The dictionary will have english meanings for now." and "Later, we will populate other languages as well, but not translations. Only whatever exists officially on Wiktionary (e.g. english words in hindi/bengali or whatever). Or we will have separate open sources for x to y dictionaries." and "Add these as issues. We will close as PRs merge (which will happen much later)."
+
+- English dictionary with English meanings: #2625.
+- Meanings in other languages only where Wiktionary itself has them, with no translating of our own: #2626 (after #2625).
+- Open sources for dictionaries from one language to another: #2627. Its research is reviewed by the owner before it goes in.
+
 ## Design summary
 
 - **A fifth bottom tab, Words** (`ShellTab` gains a `words` value; a book icon), between Decks and Progress: Today, Decks, Words, Progress, Settings. The language is the app's own language bar, unchanged: the wheel with its centre pill, turning at detents with a tick, and its tap menu of every language; `LanguageBarScreen` gains `words`. It switches the learning language for all tabs, and each language keeps its own search and pill on this tab. The bar says nothing about dictionaries: a language's dictionary state (not downloaded, downloading, coming soon, still growing, update ready) is on the tab's own first-run states and in Settings, Dictionaries. At 1.4x on 360 dp a cell is 72 dp and the longest label, "Progress", is 67 px, so every label fits at the normal size with at least 8 px between neighbours; checked in Chromium in the mockup. The page inside the tab is titled Dictionary.
