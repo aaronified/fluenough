@@ -1,0 +1,313 @@
+# Plan: refactor for a leaner and faster app
+
+Source of truth: this wiki page.
+
+Owner's order (2027-01-01): "refactor the code. One agent max at a time." and "The refactor must make the app leaner and faster as well." The refactor must not change what the app does.
+
+This page was written on 2027-01-01 from `main` at `d1d1268e0` and the 0.21.0 release APK. It measured and planned; it changed no app code. Every number below says how it was taken and what it cannot tell.
+
+## Summary
+
+- **Size.** The APK is 205.7 MB, and 202.8 MB of it (98.6%) is native libraries for three kinds of processor. Nearly half of the file (99.5 MB) is the speech runtime (ONNX Runtime) for the on-device listener, which only Telugu uses today. The app's own code is 20.6 MB per processor kind; decks, dictionaries and speech models are not in the APK at all.
+- **A refactor of the Dart code cannot make the APK much smaller.** Unused code is already left out by the compiler. Every large saving is a choice about what is released and for which phones, so they are listed under "Owner decisions", each with its measured gain. Together they could bring the download from 206 MB to about 34 MB.
+- **Speed.** The start has already been worked on a great deal (isolates, one language at a time, snapshots). What is left is on the UI thread: the first drawing of Today spends most of its time building practice queues, and inside that, looking up a deck by its id by walking the whole deck list once per card. That one lookup was 30% of the busy time in the measurement here. It is the first batch.
+- **Code health.** 234,000 lines of Dart in 825 files. Very little is duplicated (0.4%). The problem is a handful of very large files: `lib/app/app_state.dart` has 6,707 lines and four more have over 2,500.
+
+## 1. Size
+
+### 1.1 What was measured, and how
+
+- The APK attached to release v0.21.0 (`app-release.apk`, 205,728,919 bytes) was downloaded and read as a zip file with a Python script; nothing in it was run. "Download" below is the bytes an entry takes in the APK. "Unpacked" is its size once decompressed.
+- **An Android SDK could not be set up here**: the session's network rules refuse `dl.google.com`, where the SDK comes from. So `flutter build apk --analyze-size` was not run. In its place the Dart code was compiled for arm64 with `flutter assemble ... android_aot_bundle_release_android-arm64` and Flutter's code-size option, which needs no Android SDK. Once stripped, the result is 20,644,744 bytes, exactly the size of `lib/arm64-v8a/libapp.so` in the release, so the breakdown in 1.4 is of the same code the release ships.
+- Limits: the per-package breakdown is for arm64 only. No phone was used, so "installed size" is worked out from how the APK is packed, not read from a phone.
+
+### 1.2 The APK by part
+
+| Part | Download (bytes) | Share | Why it is there |
+|---|---:|---:|---|
+| Native libraries, x86_64 | 76,767,016 | 37.3% | `flutter build apk --release` builds one "universal" APK for three kinds of processor (`.github/workflows/release.yml`). x86_64 is emulators and a few Chromebooks. |
+| Native libraries, arm64-v8a | 68,557,496 | 33.3% | Almost every phone sold in the last several years. |
+| Native libraries, armeabi-v7a | 57,461,572 | 27.9% | Older and low-cost 32-bit phones. |
+| Java/Kotlin code (dex) | 1,008,181 | 0.5% | The plugins' Android side and ONNX Runtime's Java classes; already shrunk by R8. Unpacked 2,179,300. |
+| Android resources | 512,631 | 0.2% | Icons, the home-screen widget's layouts, plugin resources. |
+| Pictures (`assets/pictures/`, 86 PNG) | 393,477 | 0.2% | The emoji pictures cards name; looked up by name from deck data. |
+| Fonts | 299,228 | 0.1% | Roboto in three weights (272,500), the braille font (6,532), Material icons after tree-shaking (20,196). |
+| Licence notices | 121,249 | 0.1% | Flutter's NOTICES file. |
+| CHANGELOG.md | 65,267 | 0.0% | Bundled whole for the "What's new" sheet. Unpacked 195,601. |
+| Other files (Kotlin metadata, OkHttp's suffix list, commons-codec tables, signatures, data YAML) | about 221,000 | 0.1% | Come with the libraries. |
+| The zip's own directory and alignment | 321,424 | 0.2% | Part of any APK. |
+| **Total** | **205,728,919** | | |
+
+There are no decks, dictionaries or speech models in the APK: all are downloaded after install (`pubspec.yaml`, "The decks are not bundled").
+
+### 1.3 The native libraries by library
+
+| Library | arm64-v8a | armeabi-v7a | x86_64 | All three | Share of APK | Why |
+|---|---:|---:|---:|---:|---:|---|
+| `libonnxruntime.so` (+ its JNI part) | 34,300,736 | 24,242,932 | 40,916,520 | 99,460,188 | 48.3% | ONNX Runtime, the full `onnxruntime-android` 1.31.1 library, added by `tools/brand_android.py` for the on-device listener (#1004). Telugu only for now. |
+| `libapp.so` | 20,644,744 | 22,807,112 | 20,972,424 | 64,424,280 | 31.3% | All the Dart code, compiled: the app, Flutter's framework, the packages. |
+| `libflutter.so` | 11,747,864 | 8,615,900 | 13,051,424 | 33,415,188 | 16.2% | The Flutter engine. Fixed cost of a Flutter app. |
+| `libsqlite3.so` | 1,732,360 | 1,713,736 | 1,709,544 | 5,155,640 | 2.5% | SQLite with FTS5, brought by `drift` and `sqlite3` for the database and the Decks search. |
+| `libdartjni.so` | 131,792 | 81,892 | 117,104 | 330,788 | 0.2% | Brought by `path_provider_android` through `package:jni`. |
+
+### 1.4 The Dart code (`libapp.so`, arm64, 20.6 MB)
+
+| What | Bytes | Share |
+|---|---:|---:|
+| The app's own code (`package:fluenough`) | 10,234,326 | 49.7% |
+| of which the interface strings in six languages (`lib/l10n`, 3,821 strings each) | 2,758,673 | 13.4% |
+| of which `lib/app` | 1,402,533 | 6.8% |
+| of which `lib/core/data` (the deck parsers, the database) | 713,958 | 3.5% |
+| of which `lib/features/review` | 528,347 | 2.6% |
+| of which `lib/core/placement` | 449,185 | 2.2% |
+| Flutter's framework (`package:flutter`) | 4,284,021 | 20.8% |
+| Not attributed to a package (shared data, stubs) | 3,007,000 | 14.6% |
+| Dart's own libraries | 1,700,000 | 8.3% |
+| `flutter_localizations` | 391,599 | 1.9% |
+| `drift` + `sqlite3` | 222,899 | 1.1% |
+| `intl`, `yaml`, and every other package | about 756,000 | 3.7% |
+
+Largest single files of the app in the compiled code: each interface language is 0.45 to 0.51 MB (English 0.38 MB); `app_state.dart` 256 KB; `deck_parser.dart` 191 KB; `review_sheets.dart` 157 KB; `settings.dart` 137 KB.
+
+The debug gallery and the fixture files are already left out of a release by the compiler (606 bytes remain).
+
+### 1.5 Download size and installed size
+
+- **Download: 205.7 MB.** The native libraries are stored in the APK without compression (this is the Android build tools' default, so that a phone can run them straight from the APK). GitHub serves the file as it is.
+- **Installed: about 206 MB for the app itself**, on every phone, because the APK is kept whole and the libraries are run from inside it. A phone uses only one of the three processor folders; the other two (115 to 148 MB) sit unused on the phone. On top of that come what Android compiles from the dex (a few MB, not measured) and the learner's data: the decks they download (all languages on the decks repository are about 86 MB) and dictionaries (Finnish alone is 31.8 MB).
+- If the libraries were compressed inside the APK they would take 83.7 MB instead of 202.8 MB (measured by compressing each one with deflate level 9): arm64 27.5 MB, armeabi-v7a 26.4 MB, x86_64 29.8 MB.
+
+### 1.6 Two compiler options, measured
+
+The arm64 Dart code was compiled three ways and stripped:
+
+| Build | `libapp.so` arm64 | Change |
+|---|---:|---:|
+| As released | 20,644,744 | |
+| With `--split-debug-info` | 17,564,552 | minus 3.08 MB (14.9%) |
+| With `--split-debug-info --obfuscate` | 17,367,944 | minus 3.28 MB (15.9%) |
+
+Limit: measured for arm64 only; the other two are assumed to shrink by about the same share (about 9 MB over the universal APK).
+
+## 2. Speed
+
+### 2.1 What happens before the first frame
+
+Read in `lib/main.dart`. Before `runApp` the app awaits, in this order: the app's files folder, opening the app log, opening the profile database (`openProfileStorage`), the cache folder, and the start of the reminder plugin (`PluginReminderScheduler.start`). Everything else is constructed without waiting. The catalog, the review log's replay, the fonts, the update check and the junk clean-up all run after the first frame, and the deck work runs on worker isolates.
+
+The app already times its own start (`StartupMarks`, written to the app log: `db opened`, `reminder plugin`, `catalog ready`, `first ready frame`, `TodayNumbers.of`, `tab build <name>`). **There is no Android phone here, so none of these were read.** The owner's app log from a cold start holds the real numbers, and batch 2 uses them.
+
+### 2.2 Loading a language's decks
+
+What a start does for the shown language, on a worker isolate (`runLanguageJob` in `lib/app/language_unit_job.dart`, `parseWithSnapshot` in `lib/app/deck_catalog.dart`): it reads every deck file of the language as text, reads the language's snapshot (the files' YAML trees kept as JSON), decodes it, copies each tree into new maps (`treeFromJson`), and runs the parsers over the trees. The file texts are read even when the snapshot already holds every tree, because the trees are looked up by the file's whole text.
+
+Measured with a scratch Dart program that uses only `lib/core` (`loadYamlTree`, `plainTree`, `treeToJson`, `treeFromJson`, `DeckParser`), compiled with `dart compile exe`, on the decks repository's files as of 2026-12-25 (a language's own files plus its English layer), second and third runs:
+
+| Stage | Spanish (479 files, 4.3 MB) | Telugu (417 files, 6.1 MB) | Japanese (720 files, 16.4 MB) |
+|---|---:|---:|---:|
+| Read the files and decode UTF-8 | 23 to 31 ms | 26 to 43 ms | 88 to 102 ms |
+| SHA-256 of every file (only for files the phone has no hash for) | 55 to 65 ms | 84 to 90 ms | about 230 ms |
+| YAML to trees (first start after a download or a changed file) | about 590 ms | 550 to 574 ms | 1,680 to 1,742 ms |
+| Snapshot: decode the JSON | 73 to 87 ms | 63 to 69 ms | 266 to 285 ms |
+| Snapshot: copy the trees (`treeFromJson`) | about 75 ms | 63 to 87 ms | 155 to 196 ms |
+| Deck parsers over the kept trees | 159 to 167 ms | 108 to 126 ms | 367 to 427 ms |
+| Snapshot size | 3.9 MB | 5.4 MB | 12.7 MB |
+
+So a normal (warm) start costs about 0.35 s for Spanish and 0.9 to 1.0 s for Japanese on this machine, of which about a third (reading the texts and copying the trees) does nothing the parsers need.
+
+Limits: a desktop x86 processor with the files already in the operating system's cache; a mid-range phone is perhaps three to five times slower and reads from flash. The parser line leaves out the non-deck files (path, facts, situations and so on: 126 of Telugu's files, 289 of Japanese's), merging cores with layers, and building the summary, so the real job is longer than the table's sum. The ratios between stages are the useful part.
+
+### 2.3 The UI thread: first Today and the first visit to each tab
+
+Method: the whole app shell, drawn by a scratch entry point on the gallery's fixture state (`AppState.test`, seeded history, five languages of the decks repository loaded whole), built with `flutter build web --release`, in headless Chromium at 360x780. Main-thread tasks over 50 ms were collected with the browser's long-task observer, and the app's own `VisibleListenableBuilder.onSlowBuild` reported tab builds of 100 ms or more.
+
+| Step | Main-thread tasks over 50 ms | Tab builds of 100 ms or more |
+|---|---|---|
+| Show the shell (Today) for the first time | 151, 2610, 2648, 779, 122, 737 ms (7.0 s in all) | Today three times: 870, 513, 702 ms |
+| Decks, first visit | 393, 159, 64 ms | Decks once: 195 ms |
+| Words, first visit | 63 ms | none |
+| Progress, first visit | 70, 70, 52, 51 ms | none |
+| Settings, first visit | 138, 52 ms | none |
+| Any tab, second visit | none over 65 ms | none |
+| Open the first unit from Decks | 111, 129, 95, 62 ms | none |
+
+Where the first Today's time goes: a CPU profile of the same step in a `--profile` web build (names kept), 9.2 s busy:
+
+| Function | Time | Note |
+|---|---:|---|
+| `SessionQueue.build` (through `AppState.buildSession`) | 4.68 s, with what it calls | Today's queue, one queue per language for the language bar's dots, the script queue. |
+| `Catalog.byId` | 2.75 s, its own time | A loop over every deck, then every hidden deck, comparing ids (`lib/app/deck_catalog.dart:633`). Called once per card through `deckOf`, `siblingsOf`, `placedReviewOf` and `isTyped`. |
+| `LanguageWork.languageHasWork` | 2.76 s, with what it calls | The language bar's dot; builds a session per language. |
+| `TodayNumbers.of` | 2.51 s, with what it calls | Today's numbers. |
+| `placedReviewOf` | 1.78 s, with what it calls | Mostly `byId`. |
+| `Card.modesIn` with `siblingsOf` | 1.33 s, with what it calls | Mostly `byId`. |
+| `ProgressHours.of` / `courseHours` | 1.16 s, with what it calls | |
+| `untaughtCards` | 0.45 s, with what it calls | |
+
+(The "with what it calls" figures overlap: `byId` is inside most of them.)
+
+Two things stand out:
+
+1. **Finding a deck by id is a walk of the whole list, done for every card.** It is 30% of the busy time here.
+2. **Today was worked out three times in a row.** Today's memo (`memoToday`) and the per-language kept values are dropped whenever `AppState` notifies for a reason not marked as "changes no queue" (`_structureChanged` raises `_structureVersion` on every such notification), and `memoToday` keeps nothing while another language's value is still waiting for an idle slot. During a start there are several such notifications.
+
+Limits, which matter: this is JavaScript in a desktop browser, not compiled ARM code on a phone; the fixture has five languages loaded at once, where the app loads one, so the deck list walked by `byId` is several times longer than on a phone; the history is seeded, not a real log. The absolute times do not carry over. The ranking does, and it agrees with what the code's own comments record from device logs: Today's numbers took 300 to 450 ms on a phone (0.13.1), and the Decks tab 2.5 to 4 s before its memo (0.13.2).
+
+The Decks tab in the same profile was 2.1 s busy, nearly all of it drawing (browser work), with no app function over 120 ms.
+
+### 2.4 Other things read in the code
+
+- **Lists.** 72 `ListView(children: ...)` and 73 `SingleChildScrollView` against 10 lazy builders. A `ListView` with children still builds its rows lazily, so most are fine. Today is one `SingleChildScrollView`: everything below the fold (streak, situations, culture) is built and laid out for the first frame. Not measured apart from the whole.
+- **Synchronous file reads** are in five files (`disk_deck_files.dart`, `downloaded_decks.dart`, `repository_decks.dart`, `file_snapshot_store.dart`, `card_media.dart`); the deck ones run on the worker isolates. No finding.
+- **One notifier for the whole app.** 137 files subscribe to `AppState` with `AppScope.of(context)` (198 places). Hidden tabs already sleep (`VisibleListenableBuilder`). The cost is less the rebuilds than the dropped memos in point 2 above.
+- The audit of 2026-12 already lists smaller costs (backups unpacked whole to list them, the review log copied to an isolate after each answer, the download tallies walking every file; [Audit-App-Cross-Cutting](Audit-App-Cross-Cutting)). They are bug-audit items and are not repeated as batches here.
+
+## 3. Code health
+
+Measured with scratch scripts over `lib/` (825 Dart files; 234,154 lines outside `lib/l10n`).
+
+**Files too large to work in** (lines):
+
+| File | Lines |
+|---|---:|
+| `lib/app/app_state.dart` | 6,707 |
+| `lib/core/data/deck_parser.dart` | 3,526 |
+| `lib/features/review/review_sheets.dart` | 3,500 |
+| `lib/app/settings.dart` | 3,017 |
+| `lib/app/deck_downloads.dart` | 2,638 |
+| `lib/features/drill/drill_session.dart` | 2,377 |
+| `lib/app/deck_catalog.dart` | 2,304 |
+| `lib/core/placement/item_generators.dart` | 2,075 |
+
+Another 18 files have 1,000 to 1,700 lines. `tools/brand_android.py` (over 1,600 lines) holds the app's Kotlin as Python strings.
+
+**Duplicated code.** 608 of 136,973 code lines (0.4%) sit in a block of 14 or more lines that appears twice. The pairs: `choice_drill.dart` and `picture_choice_drill.dart` (34 lines), `review_page.dart` and `offensive_review_page.dart` (28), `choice_tile.dart` and `picture_tile.dart` (21), `braille_keyboard.dart` and `ipa_keyboard.dart` (17), `card_fields.dart` and `card_notes.dart` (16), `sections.dart` and `sentence_bank.dart` (16). Duplication is not this code's problem.
+
+**Dead code and unused files.**
+
+- Four files in `lib/` are reached from neither entry point (`main.dart`, `main_web.dart`): `lib/features/profiles/spoken_languages_picker.dart` (158 lines, used by nothing, tests included), and three used only by tests or tools: `lib/core/data/placement_course.dart` (267), `lib/core/placement/profile_fitting.dart` (190), `lib/core/scheduling/wrong_one.dart` (107).
+- About 35 public functions are named once in `lib/` and nowhere in `test/` (a rough text scan; a dozen more hits were framework overrides). Another 61 are used by tests only. Each needs the analyzer's confirmation before it goes.
+- 106 of the 3,821 interface strings are used by no code (`commonKeep`, `decksSearchHint`, `settingsSoundOn`, the old `known*` and `spoken*` sets, and others), in all six languages.
+- `light.png` and `dark.png` at the repository's root (220 KB each) are tracked and named by nothing.
+- The whole-catalog loading path is still in the code beside the per-language one (`CatalogMode.whole`, `kLazyCatalogDefault`, the hidden `catalogMode` setting). [Plan-Lazy-Language-Loading](Plan-Lazy-Language-Loading) calls its removal P-D. See "Owner decisions".
+
+None of this is in the APK: the compiler already leaves unused code out. Removing it makes the source leaner, not the download.
+
+**Unused dependencies and assets.** None found. Every package in `pubspec.yaml` is imported by the app, and every bundled asset is read (the pictures by a name built from deck data). `pubspec.lock` is not committed, so a release resolves its packages afresh (already recorded as APP-CROSS-003).
+
+`lib/core` imports Flutter in five files, all in the folders AGENTS.md rule 3 exempts (`tts`, `speech`, `haptics/system_haptic_engine.dart`). No finding.
+
+## 4. The batches
+
+Each batch is one pull request that one agent can finish. One agent works at a time (owner, 2027-01-01). Each keeps the app's behaviour; CI's `flutter analyze` and the full `flutter test` must be green, with one review, as for any code change. A batch adds a CHANGELOG line only where a learner can feel it (the speed batches), following the changelog skill. Card ids, deck files, `decks/`, the index and the download protocol are not touched by any batch.
+
+Order: best gain for least risk first.
+
+To save CI runs and reviews, the batches go in four pull requests: 1 and 2 (Today), 3 and 4 (loading), 6 and 9 (unused and repeated code), 7 and 8 (the large files). Batches 5 and 10 wait for the app log from a phone.
+
+### Batch 1. Find a deck by its id through an index
+
+- **Goal.** Remove the largest single cost measured on the UI thread.
+- **Changes.** `Catalog.byId` in `lib/app/deck_catalog.dart` answers from a map from id to entry, built once per `Catalog` the first time it is asked (decks first, then hidden decks, the first entry of an id winning, exactly as the loop answers today). Nothing else changes.
+- **Expected gain.** `byId` was 2.75 s of 9.2 s (30%) of the first Today in the web profile of 2.3. On a phone the list is one language's decks, so the share will be smaller; the log marks of batch 2 will say.
+- **Risk.** Low. A `Catalog` is not changed after it is built; the one thing to keep is which entry wins when an id appears twice.
+- **How behaviour is shown unchanged.** The existing suite reads decks through `byId` everywhere (`session_cache_test`, `lesson_and_review_today_test`, `lazy_catalog_test`, `catalog_set_test`, `deck_format_catalog_test`). Add one test: for a catalog with hidden decks and a repeated id, the indexed answer equals the old loop's for every id and for an unknown id.
+
+### Batch 2. Work Today out once at the start, and log how often it is worked out
+
+- **Goal.** Stop Today's numbers, the language bar's dots and their session queues from being rebuilt by notifications that change no queue.
+- **Changes.** First add counts to the start marks the app already writes to its log: how many session queues were built, and how many times `memoToday` and the per-language kept values were dropped, before the first ready frame and in the first ten seconds, each with the reason. Then, guided by those counts, mark the start-time notifications that change no queue (fonts loaded, voices checked, the download index read, the tab logged) as such (`_keepStructure`), and let `memoToday` keep its value when the only thing pending is another language's idle-slot value.
+- **Expected gain.** In the harness Today was built three times (870, 513 and 702 ms); the aim is once. The phone's own numbers come from the new log lines.
+- **Risk.** Medium. A value kept too long would show a stale count. Every case kept must be one where no queue can differ.
+- **How behaviour is shown unchanged.** `session_cache_test`, `today_tiles_test`, `today_summary_test`, `today_backlog_test`, `language_bar_dot_test`, `shell_language_bar_test`, `startup_marks_test`, `startup_stalls_test`. Add a test in the style of `courseMemoComputed`: after each kind of notification now kept, the session built again equals the kept one; and after an answer, a settings change and a deck change the value is rebuilt.
+
+### Batch 3. Use the snapshot's trees without copying them
+
+- **Goal.** A shorter warm load of a language.
+- **Changes.** In `lib/core/data/yaml_tree.dart`, the nodes made from a kept tree read the decoded JSON directly; only a map stored as `~pairs` (number keys) is converted. `treeFromJson`'s full copy goes.
+- **Expected gain.** 75 ms of about 350 ms for Spanish and 155 to 196 ms of about 950 ms for Japanese on the desktop (about 20% of the warm load), and less memory in the worker.
+- **Risk.** Low to medium. The parsers must see the same values and types as before.
+- **How behaviour is shown unchanged.** `yaml_tree_test`, `catalog_snapshot_test`, `catalog_isolate_test`, `language_unit_test`. Add a test that parses every file of the sample deck pack from YAML and from a snapshot round trip and compares the resulting catalogs.
+
+### Batch 4. Do not read a deck file's text when the snapshot already has its tree
+
+- **Goal.** A warm start reads one snapshot file for the language, not the snapshot and every deck file.
+- **Changes.** The language job asks the snapshot first, by path and by the hash the phone's manifest already holds, and reads from disk only the files whose tree is missing or whose hash differs. `YamlTreeScope` finds kept trees by path instead of by the file's whole text. A file the learner added, a private package and anything with no known hash are read and hashed as today.
+- **Expected gain.** The read stage of 2.2 (23 to 102 ms on a desktop with cached files, more on a phone's flash) and the memory of holding every file's text (16 MB of UTF-8 for Japanese).
+- **Risk.** Medium. It changes how the parse functions are handed their input, and the fallback (a broken snapshot entry means read the YAML) must stay.
+- **How behaviour is shown unchanged.** `catalog_snapshot_test`, `language_unit_test`, `language_unit_retry_test`, `lazy_catalog_test`, `catalog_isolate_test`. Add tests: a changed file is re-read; a removed file leaves the snapshot; a damaged snapshot falls back to YAML; the catalog from a warm load equals the one from a cold load.
+
+### Batch 5. Start the reminder plugin after the first frame
+
+- **Goal.** One less wait before `runApp`.
+- **Changes.** `main()` hands `AppState` a scheduler that starts the plugin on first use or just after the first frame, whichever comes first, instead of awaiting `PluginReminderScheduler.start` before `runApp`. A failed start still leaves the reminder's switch off.
+- **Expected gain.** Not measured here. The app log's `reminder plugin` mark on the owner's phone is the number. Skip this batch if it is under 50 ms.
+- **Risk.** Low to medium: a reminder tapped to open the app, and rescheduling at launch, must still work.
+- **How behaviour is shown unchanged.** `reminder_schedule_test`, `reminder_service_test`, `startup_marks_test`. Add a test that a call made before the plugin has started is carried out once it has.
+
+### Batch 6. Remove what nothing uses
+
+- **Goal.** Leaner source.
+- **Changes.** Delete `spoken_languages_picker.dart`; delete the public functions the analyzer confirms unused (the scan's 35 candidates); remove the 106 unused strings from all six `.arb` files; remove `light.png` and `dark.png` from the root. The three files only tests and tools use stay where they are.
+- **Expected gain.** About 160 lines of Dart plus the confirmed functions, about 640 string entries, 440 KB of tracked files. No change to the APK.
+- **Risk.** Low. A string or function that is reached by a name built at run time would be missed by the scan, so each deletion must compile and pass.
+- **How behaviour is shown unchanged.** `flutter analyze` and the full suite; the `.arb` files still hold the same keys as each other.
+
+### Batch 7. Split `app_state.dart` without changing a line of logic
+
+- **Goal.** No file of 6,707 lines.
+- **Changes.** Move cohesive groups of members (the memo caches, session building, Today, downloads and the catalog, reviewing) into files of their own as parts of the same library, so that private members stay private and no call changes. No renames, no new classes.
+- **Expected gain.** Files of under about 1,500 lines. No speed or size change.
+- **Risk.** Low: code moves only.
+- **How behaviour is shown unchanged.** The compiled code is the same apart from file names; `flutter analyze` and the full suite. The review checks the diff is moves only.
+
+### Batch 8. Split the other very large files the same way
+
+- **Goal.** As batch 7, for `deck_parser.dart`, `review_sheets.dart`, `settings.dart`, `deck_downloads.dart`, `drill_session.dart` and `deck_catalog.dart`.
+- **Changes.** Moves only, one commit per file. `lib/core` keeps its no-Flutter rule.
+- **Expected gain.** No file over about 1,500 lines among them.
+- **Risk.** Low.
+- **How behaviour is shown unchanged.** As batch 7.
+
+### Batch 9. One copy of the repeated drill and review widgets
+
+- **Goal.** Remove the six duplicated blocks of section 3.
+- **Changes.** The shared part of each pair becomes one widget or function used by both.
+- **Expected gain.** About 130 lines. Small.
+- **Risk.** Low to medium: the two screens of a pair must draw exactly as before.
+- **How behaviour is shown unchanged.** The drill and review widget tests and the layout tests at 1.4x text; the screen-capture harness's before and after pictures of the choice drills, the picture drills, both review pages and both keyboards.
+
+### Batch 10 (only if batch 2's log lines still show a slow first Today). Build Today's lower sections when they scroll into view
+
+- **Goal.** A lighter first frame of Today.
+- **Changes.** Today's sections become the children of a lazy list in place of one `SingleChildScrollView`, with the same order, spacing and scroll position.
+- **Expected gain.** Not measured apart from the whole; decide from the phone's `tab build today` mark after batches 1 and 2.
+- **Risk.** Medium: scrolling to a section and restoring the scroll position must behave the same.
+- **How behaviour is shown unchanged.** `today_tiles_test`, `today_script_tiles_test`, `today_summary_test`, the layout tests, and before and after pictures of Today at every scroll page.
+
+## 5. Owner decisions
+
+These would change which phones can install the app, what is in the release, or how it is built, so they are not batches. Gains are measured on the 0.21.0 APK.
+
+| Question | Measured gain | Main downside |
+|---|---|---|
+| Leave x86_64 out of the release APK? | 76.8 MB (37% of the APK). | Emulators and x86 Chromebooks could no longer install it. |
+| Ship the speech runtime (ONNX Runtime) outside the APK, downloaded with a language's listener pack, or build a cut-down runtime with only the operations the model uses? | Downloading it: 34.3 MB for arm64, 99.5 MB of the universal APK (48%). A cut-down build: not measured. | Downloading: the app would fetch and load native code (checked by SHA-256 as the pack's files are), and the release must publish the library files. Cutting down: ONNX Runtime must be built from source in the release workflow for each kind of processor. |
+| Release one APK per kind of processor (or arm64 only) instead of one universal APK? | An arm64 APK would be about 71 MB and an armeabi-v7a one about 60 MB, against 206 MB. | The in-app updater and the release page must pick the right file; today "a single file leaves nobody guessing" (the release workflow's words). arm64 only would shut out 32-bit phones. |
+| Compress the native libraries inside the APK? | Download 205.7 MB to about 86.6 MB (58% less). For the universal APK the phone's use also falls, to about 155 MB (the APK plus one unpacked set of libraries). | Android then unpacks the libraries at install, which is slower, and for a one-processor APK the phone's use would go up, not down (about 99 MB against 71 MB). Worth less if the APK is split. |
+| Build with `--split-debug-info`, and with `--obfuscate`? | 3.08 MB per kind of processor (14.9% of the Dart code), 3.28 MB with obfuscation; about 9 MB of the universal APK. | Errors in the app log show addresses instead of names unless the release's symbol file is kept and used to read them. Obfuscation also changes any type name the app prints. |
+| Remove the old whole-catalog loading path (P-D of Plan-Lazy-Language-Loading)? | Less code in the busiest files (`deck_catalog.dart`, `catalog_set.dart`, `app_state.dart`); size gain not measured. | The hidden roll-back switch (`catalogMode`) goes; after that a roll-back is a revert and a new release. |
+
+Taken together (arm64 only, the speech runtime downloaded, split debug info), the APK would be about 34 MB: 68.6 MB of arm64 libraries, minus 34.3 MB, minus 3.1 MB, plus 2.9 MB of everything else.
+
+Not proposed, for the record: the six interface languages cost 2.76 MB per kind of processor, and the only way to shrink that is to ship fewer of them.
+
+## 6. What was not measured
+
+- Anything on a phone: cold-start time, the marks in the app log, frame times, memory. There is no Android device or emulator here.
+- `flutter build apk --analyze-size`: no Android SDK could be downloaded (the network rules refuse `dl.google.com`).
+- The Dart code's breakdown for armeabi-v7a and x86_64, and the two compiler options for them.
+- A cut-down ONNX Runtime's size.
+- The whole language job (`runLanguageJob`) end to end: it imports Flutter, so only its `lib/core` stages were timed.
+- Each screen beyond the five tabs and one unit page.
+- Tests were not run (they run only in CI).
