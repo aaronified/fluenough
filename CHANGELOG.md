@@ -26,6 +26,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **A paused activity is readable with large text.** In Activities and memory, Resume moves under "Paused until" instead of squeezing it into a narrow column.
 - **Hours by language fits long words.** In Tamil and Telugu with large text, the hours spent and left no longer run past the popup's edge.
 - **Badge names stay in one piece.** On Achievements, a long word under a badge is drawn a little smaller instead of being broken in the middle.
+- **Text buttons under a paragraph keep their first letters.** A button whose label ran to two lines, such as "Open download page" in Tamil with large text, had the start of each line shaved off.
+- **The app log's filters show their whole label.** A long one is drawn a little smaller instead of fading out at its end.
 
 ## [0.21.0] - 2026-12-29
 

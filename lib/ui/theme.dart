@@ -496,9 +496,18 @@ abstract final class AppCards {
 abstract final class AppButtonStyles {
   /// A text button that sits under a column of text: its label starts where
   /// the text above it starts, not 12 px in (the button's own padding).
+  ///
+  /// Its shape is the chip's corner, not the stadium: a themed button clips
+  /// to its shape, and with no padding on the label's side the round end of
+  /// a two-line button cut into the first letters.
   static ButtonStyle inline(BuildContext context) => TextButton.styleFrom(
     padding: const EdgeInsetsDirectional.only(end: 12),
     alignment: AlignmentDirectional.centerStart,
+    shape: _edgeShape,
+  );
+
+  static const OutlinedBorder _edgeShape = RoundedRectangleBorder(
+    borderRadius: BorderRadius.all(Radius.circular(AppRadii.chip)),
   );
 
   /// A text button at the end of a heading's line: its label ends where the
@@ -506,6 +515,7 @@ abstract final class AppButtonStyles {
   static ButtonStyle trailing(BuildContext context) => TextButton.styleFrom(
     padding: const EdgeInsetsDirectional.only(start: 12),
     alignment: AlignmentDirectional.centerEnd,
+    shape: _edgeShape,
   );
 
   /// 64 px, 18 px bold: the main action of a screen. A label that wraps at
