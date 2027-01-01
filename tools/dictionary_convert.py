@@ -782,6 +782,7 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 for r in flt.get("gloss_form_of") or []]
     gloss_sub = [(re.compile(r["pattern"]), r.get("repl", "")) for r in flt.get("gloss_sub") or []]
     dedupe = bool((cfg.get("examples") or {}).get("dedupe_by_translation"))
+    mono = dl.monolingual(cfg)
     # translations of the examples kept so far in this record: the kept example
     # and the lists it is in (`dedupe_by_translation` prefers the copy that
     # contains the headword)
@@ -843,6 +844,13 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 skips.add("sense dropped: its gloss matches filters.drop_gloss_patterns", f"{word}: {glosses[0][:60]}")
                 continue
             gloss = ": ".join(glosses[-2:]) if len(glosses) > 1 else glosses[0]
+            if mono and len(glosses) > 1:
+                # English Wiktionary nests deeply and its group headings end in
+                # `:` or `.`: one colon between the two, and the sub-sense alone
+                # when both would be cut off.
+                gloss = f"{glosses[-2].rstrip(' .:;,')}: {glosses[-1]}"
+                if len(gloss) > 300:
+                    gloss = glosses[-1]
             tidy = strip_gloss_residue(gloss)
             if tidy != gloss:
                 skips.add("gloss cleaned: template remnants, <...> notes or stray < > removed", f"{word}: {gloss[:60]}")
@@ -885,6 +893,18 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
             for e in s.get("examples") or []:
                 text = (e.get("text") or "").strip()
                 tr = (e.get("translation") or e.get("english") or "").strip()
+                if mono:
+                    # No translation to hold it to: only the usage examples
+                    # Wiktionary's editors wrote, never a quotation (untyped
+                    # ones are quotations too).
+                    if (e.get("type") != "example" or not text or "\n" in text
+                            or len(text) > flt["example_max_chars"]):
+                        continue
+                    if blocker is not None and blocker.reason(text, "t"):
+                        skips.add("example dropped: a blocked word, link or number", word)
+                        continue
+                    exs.append({"t": text, "s": "w"})
+                    continue
                 if e.get("type") not in (None, "example") or not text or not tr:
                     continue
                 cut = False
@@ -945,6 +965,8 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
     hform = flt.get("headword_form")
     tf = TargetFold(cfg) if flt.get("target_fold") else None
     strips = [re.compile(p) for p in flt.get("form_strip", [])]
+    # Headwords left out whole (`filters.drop_words`), whatever their senses say.
+    dropped = {w.casefold() for w in flt.get("drop_words", [])}
     entries: dict[tuple[str, str], dict] = {}
     redirects: list[tuple[str, str, str, str, list[str]]] = []   # (form, pos, base, kind, tags)
     soft: list[tuple[str, str, list[str]]] = []                  # (page, pos, targets)
@@ -969,6 +991,9 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
                 for a, b in zip(title, word):
                     if a != b:
                         align[(a, b)] += 1
+        if word.casefold() in dropped:
+            skips.add("record dropped: on filters.drop_words", word)
+            continue
         if hw_drop and any(p.search(word) for p in hw_drop):
             skips.add("record dropped: headword matches filters.headword_drop", word)
             continue
@@ -1174,6 +1199,19 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         row_tags = tags if kind == "form" else sorted(set(tags) | {"alternative"})
         e["fm"].append([form, row_tags])
         added += 1
+    # `filters.drop_all_caps_homographs`: a word list without capitals lets
+    # `IT` in with `it`; an all-capitals entry goes when its lower-case spelling
+    # is an entry too (`TV`, whose `tv` is none, stays).
+    if flt.get("drop_all_caps_homographs"):
+        lower = {w for w, _ in entries if w == w.lower()}
+        for key in [k for k in entries
+                    if len(k[0]) > 1 and k[0] == k[0].upper() != k[0].lower() and k[0].lower() in lower]:
+            skips.add("entry dropped: all capitals, and the word itself is an entry "
+                      "(filters.drop_all_caps_homographs)", key[0])
+            del entries[key]
+    # A pack of the common words only (`sources.frequency`) can link to few of
+    # a word's derived terms: those it can are taken first, before the cap.
+    linkable = {w for w, _ in entries} if "frequency" in cfg["sources"] else None
     out: list[dict] = []
     n_hf_entries = n_hf = n_hf_marks = 0
     dd = flt.get("forms_dedupe_marks")
@@ -1185,6 +1223,10 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         if (sens_n.get(key, 0) and sens_n[key] >= share * seen_n[key]) or blocker.reason(e["h"], "t"):
             e["sx"] = True
         e["s"] = e["s"][:flt["max_senses"]]
+        # A proper noun kept by `filters.keep_names` keeps its first meaning
+        # only: the rest are places and people of the same name.
+        if e["p"] == "noun" and e["h"] in (flt.get("keep_names") or []):
+            e["s"] = e["s"][:1]
         if not e["s"]:
             skips.add("entry dropped: no sense left", e["h"])
             continue
@@ -1210,7 +1252,10 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             e["ety"] = ety[:flt["etymology_max_chars"] * 2]
         rel = {}
         for key, name in (("_rel", "rel"), ("_der", "der"), ("_ant", "ant")):
-            vals = e.pop(key)[:flt["max_related"]]
+            vals = e.pop(key)
+            if linkable is not None:
+                vals = [w for w in vals if w in linkable]
+            vals = vals[:flt["max_related"]]
             if vals:
                 rel[name] = vals
         if rel:

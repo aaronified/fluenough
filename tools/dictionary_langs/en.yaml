@@ -1,0 +1,161 @@
+# The English dictionary's config (wiki/Plan-Dictionary.md, "English";
+# Dictionary-Pack-Format.md). English headwords with English meanings, for
+# learners of English (the app in Hindi or Bengali). Quote every scalar (YAML
+# reads an unquoted `no:` as false). Tool data only: the app does not read it;
+# it reads the pack the tools build from it.
+schema: 1
+language: "en"
+name: "English"
+# The meanings are in the language itself: nothing is translated, an example
+# has no `tr`, and the English block list (dictionary_block_en.yaml) applies to
+# the sentences too.
+monolingual: true
+scripts: ["LATIN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # 0.14.0 reads an example without a translation (it shows the sentence alone).
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "English"
+    url: "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl"
+    lang_code: "en"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#English"
+  # Which words go in: the most common ones of wordfreq's large English list
+  # (its data files are CC BY-SA 4.0, the pack's own licence). Only the ranking
+  # is used; no frequency figure is in the pack.
+  frequency:
+    kind: "wordfreq"
+    name: "wordfreq"
+    url: "https://files.pythonhosted.org/packages/24/61/62835c475d69872d30689f284497853fe33fe1d6dd18f57346d13305861d/wordfreq-3.1.1-py3-none-any.whl"
+    sha256: "4b1c6ecffc6198be3396d5cf871c4423ca71c907c231348d352dd54d62b97473"
+    member: "wordfreq/data/large_en.msgpack.gz"
+    # How many of the most common words (inflected forms count one each, and
+    # fold into their base word's entry).
+    words: 40000
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://github.com/rspeer/wordfreq"
+    # The release's date on PyPI.
+    dump: "2023-11-21"
+    # The credit wordfreq's NOTICE asks for (its data's own sources).
+    credit: >-
+      wordfreq is by Robyn Speer. Its data draws on Google Books Ngrams
+      (http://books.google.com/ngrams), the Leeds Internet Corpus
+      (http://corpus.leeds.ac.uk/list.html), Wikipedia, ParaCrawl
+      (https://paracrawl.eu), OPUS OpenSubtitles 2018
+      (http://www.opensubtitles.org/) and the SUBTLEX word lists created by
+      Marc Brysbaert and colleagues, which are freely available data.
+  # Example sentences. Only those whose author says on Tatoeba that they are a
+  # native speaker of English: a learner copies what they read.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    native_speakers_url: "https://downloads.tatoeba.org/exports/user_languages.tar.bz2"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # No "name": proper nouns are left out, as in the other packs, except the
+  # months, which English Wiktionary files only as names and a learner needs.
+  keep_names: ["January", "February", "March", "April", "May", "June", "July",
+               "August", "September", "October", "November", "December"]
+  # Their other senses as names are not words to learn.
+  # Nor are the names of other alphabets' letters ("be" for the Cyrillic be).
+  drop_gloss_patterns: ["^An? (female|male|unisex) given name", "^A surname", "^A (female|male) surname",
+                        "(Cyrillic|Georgian|Armenian) (script )?(letter|alphabet)"]
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+  # "poetic" and dialect-only senses are not for a learner either ("may" as
+  # "to be able to go", "gan" for "go").
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "poetic", "dialectal", "Northumbria"]
+  # Nonstandard, dialect and joke spellings ("goed", "teh") are not forms to
+  # learn.
+  drop_form_tags: ["obsolete", "archaic", "rare", "nonstandard", "dialectal", "humorous",
+                   "pronunciation-spelling", "eye-dialect", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  # Slurs and bare obscenities, left out whole: with only the offensive sense
+  # dropped, what is left would show the word to a learner as harmless.
+  drop_words: ["nigger", "nigga", "faggot", "fag", "coon", "tranny", "retarded", "negro",
+               "motherfucking", "wank"]
+  max_senses: 12
+  drop_sense_topics: ["sexuality"]
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 40
+  max_related: 12
+  etymology_max_chars: 400
+  # The frequency list has no capitals, so `IT` comes in with `it`.
+  drop_all_caps_homographs: true
+examples:
+  # The English block list applies already (monolingual); "Tatoeba" as for the
+  # other packs.
+  max_digits: 4
+  block_words: ["tatoeba"]
+  block_patterns: ["^tatoeba"]
+  link_tlds: ["uk", "us", "au", "in"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    # Single words only: the pack has no multi-word headword, and a two-word
+    # spelling among the forms ("turn around" of turnaround) would take the
+    # phrasal verb's sentences.
+    max_ngram: 1
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # "rules" is not "Rules", and "It" at a sentence's start is not "It".
+    exact_case: true
+# No IPA engine for English yet (tools/transcribe.py has none) and source IPA is
+# never copied: the pack ships without pronunciation.
+engines: {}
+checks:
+  - {query: "house", id: "house#noun", via: "h"}
+  - {query: "House", id: "house#noun", via: "h"}
+  - {query: "went", id: "go#verb", via: "f"}
+  - {query: "children", id: "child#noun", via: "f"}
+  - {query: "mice", id: "mouse#noun", via: "f"}
+  - {query: "better", id: "good#adj", via: "f"}
+  - {query: "january", id: "January#noun", via: "h"}
+  - {query: "abode", id: "house#noun", via: "g"}
+collation:
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

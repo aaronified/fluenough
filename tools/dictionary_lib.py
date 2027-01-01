@@ -38,7 +38,14 @@ SOURCE_CODES = {
     "t": "tatoeba",        # Tatoeba sentences (stage 2)
     "d": "wikidata",       # Wikidata lexemes (stage 2)
     "e": "engine",         # the app's own IPA and reading engines
+    "f": "frequency",      # the word list that chose the headwords (`sources.frequency`)
 }
+
+
+def monolingual(cfg: dict) -> bool:
+    """Whether the meanings are in the language itself (`monolingual: true`,
+    the English pack): nothing is translated, so examples have no `tr`."""
+    return bool(cfg.get("monolingual"))
 
 
 class ConfigError(Exception):
@@ -107,14 +114,29 @@ def check_config(cfg: object, where: object = "config") -> None:
     wk = srcs["wiktionary"]
     for key in ("dump", "url", "lang_code", "page_url", "licence_url"):
         need(isinstance(wk.get(key), str) and wk[key], f"sources.wiktionary.{key} is required")
+    need(isinstance(cfg.get("monolingual", False), bool), "monolingual must be true or false")
     tb = srcs.get("tatoeba")
     if tb is not None:
-        for key in ("lang", "translation", "base_url", "licence_url", "page_url"):
+        keys = ["lang", "base_url", "licence_url", "page_url"]
+        if not monolingual(cfg):
+            keys.append("translation")
+        for key in keys:
             need(isinstance(tb.get(key), str) and tb[key], f"sources.tatoeba.{key} is required")
+        nsu = tb.get("native_speakers_url")
+        need(nsu is None or (monolingual(cfg) and isinstance(nsu, str) and nsu),
+             "sources.tatoeba.native_speakers_url is text, for a monolingual config")
         exs = (cfg.get("examples") or {}).get("tatoeba")
         need(isinstance(exs, dict), "sources.tatoeba needs an examples.tatoeba block")
         for key in ("max_per_entry", "max_chars", "min_words", "ideal_words", "max_words", "max_ngram"):
             need(isinstance(exs.get(key), int) and exs[key] > 0, f"examples.tatoeba.{key} must be a number")
+        need(not (monolingual(cfg) and exs.get("require_gloss_match")),
+             "examples.tatoeba.require_gloss_match needs translations, which a monolingual config has none of")
+    fq = srcs.get("frequency")
+    if fq is not None:
+        need(fq.get("kind") == "wordfreq", "sources.frequency.kind must be wordfreq")
+        for key in ("name", "url", "sha256", "member", "licence_url", "page_url", "dump", "credit"):
+            need(isinstance(fq.get(key), str) and fq[key], f"sources.frequency.{key} is required text")
+        need(isinstance(fq.get("words"), int) and fq["words"] > 0, "sources.frequency.words must be a number")
     ex = cfg.get("examples")
     if ex is not None:
         need(isinstance(ex, dict), "examples must be a mapping")
@@ -133,6 +155,8 @@ def check_config(cfg: object, where: object = "config") -> None:
             need(isinstance(tbx.get("skip_pos", []), list), "examples.tatoeba.skip_pos must be a list")
             need(isinstance(tbx.get("exact_accent", False), bool),
                  "examples.tatoeba.exact_accent must be true or false")
+            need(isinstance(tbx.get("exact_case", False), bool),
+                 "examples.tatoeba.exact_case must be true or false")
             need(isinstance(tbx.get("require_gloss_match", False), bool),
                  "examples.tatoeba.require_gloss_match must be true or false")
     flt = cfg.get("filters")
@@ -244,6 +268,14 @@ def _check_filter_options(flt: dict, where: object, need) -> None:
                  and isinstance(item.get("single_char", False), bool),
                  f"filters.form_drop_rows[{i}] must be {{tags: [<tag>, ...], exact_tags: <bool>, single_char: <bool>}}")
     need(isinstance(flt.get("target_hyphen", False), bool), "filters.target_hyphen must be true or false")
+    need(isinstance(flt.get("drop_all_caps_homographs", False), bool),
+         "filters.drop_all_caps_homographs must be true or false")
+    need(isinstance(flt.get("keep_names", []), list)
+         and all(isinstance(x, str) and x for x in flt.get("keep_names", [])),
+         "filters.keep_names must be a list of proper nouns")
+    need(isinstance(flt.get("drop_words", []), list)
+         and all(isinstance(x, str) and x for x in flt.get("drop_words", [])),
+         "filters.drop_words must be a list of headwords")
     fdm = flt.get("forms_dedupe_marks", False)
     need(isinstance(fdm, bool) or (isinstance(fdm, list) and fdm and all(
         isinstance(x, str) and len(x) == 1 and unicodedata.combining(x) for x in fdm)),
@@ -560,6 +592,11 @@ class Blocker:
         # phrase whose words are all ordinary: "quitarse la vida").
         self.phrases = {"t": [re.compile(p) for p in ex.get("block_phrases", [])],
                         "tr": [re.compile(p) for p in en.get("phrases", [])]}
+        if monolingual(cfg):
+            # The language is English: its own text is held to the English lists too.
+            self.words["t"] |= {fold(w, cfg) for w in en["words"]}
+            self.patterns["t"] += self.patterns["tr"]
+            self.phrases["t"] += self.phrases["tr"]
         self.link = link_regex(ex.get("link_tlds", []))
         self.max_digits = ex.get("max_digits", 4)
         self.zwnj = keeps_zwnj(cfg)

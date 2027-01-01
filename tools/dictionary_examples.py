@@ -54,6 +54,16 @@ of the pack, left to right (a character no entry holds is a token of its own,
 a run of Latin letters one token); every rule above then applies to those
 tokens unchanged. Off by default.
 
+A monolingual language (`monolingual: true`, English) has sentences without
+translations (`{id, t, by}`): each sentence alone is checked, there is no gloss
+match, and an example keeps its id and author.
+
+`examples.tatoeba.exact_case` (English) holds capitals to both sides: a word
+in lower case is never linked to a capitalised headword (`rules` is a form of
+`rule`, not `Rules`, the football code), and a sentence's first word is not
+linked to a capitalised headword when the word also has a lower-case one
+(`It`, `May`). Off by default.
+
 Nothing is written or translated here. Stdlib and PyYAML only.
 """
 
@@ -131,9 +141,16 @@ class Linker:
         self.form: dict[str, list[int]] = {}
         self.head_f: dict[str, list[int]] = {}
         self.form_f: dict[str, list[int]] = {}
+        # `exact_case`: capitalised headwords have tables of their own.
+        self.exact_case = bool(tb.get("exact_case"))
+        self.cap_head: dict[str, list[int]] = {}
+        self.cap_head_f: dict[str, list[int]] = {}
         for i, e in enumerate(entries):
             for text in [e["h"]] + list(e.get("hf", [])):
-                self._add(self.head, self.head_f, text, i)
+                if self.exact_case and text[:1].isupper():
+                    self._add(self.cap_head, self.cap_head_f, text, i)
+                else:
+                    self._add(self.head, self.head_f, text, i)
             for f, ftags in e.get("fm", []):
                 if info_only and dl.dropped_tags(ftags, info_only):
                     continue        # a classifier is shown, not a word a sentence is linked by
@@ -271,7 +288,12 @@ class Linker:
                 if single and a in covered:
                     continue
                 key = " ".join(ws[a:a + size])
-                got = self._pick(self.head, self.form, key, single)
+                heads = self.head
+                if self.exact_case and single and caps and caps[a]:
+                    if a == 0 and key in self.head:
+                        continue        # only the sentence's start, as far as one can tell
+                    heads = self.cap_head
+                got = self._pick(heads, self.form, key, single)
                 how = 0
                 if got and not single and self.exact_accent and text is not None:
                     got = self._hyphen_ok(key, got, text)
@@ -284,6 +306,8 @@ class Linker:
                     how = 1
                 if got and single and caps and caps[a]:
                     got = [i for i in got if self.upper[i]]
+                elif got and self.exact_case:
+                    got = [i for i in got if not self.upper[i]]
                 if not got:
                     continue
                 if not single:
@@ -302,8 +326,9 @@ def link(cfg: dict, entries: list[dict], pairs) -> dict:
     pairs = list(pairs)
     blocked: Counter[str] = Counter()
     safe = []
+    mono = dl.monolingual(cfg)
     for p in pairs:
-        why = blocker.reason(p["t"], "t") or blocker.reason(p["tr"], "tr")
+        why = blocker.reason(p["t"], "t") or (None if mono else blocker.reason(p["tr"], "tr"))
         if why:
             blocked[why] += 1
         else:
@@ -359,13 +384,13 @@ def link(cfg: dict, entries: list[dict], pairs) -> dict:
     for i, lst in best.items():
         entries[i]["ex"] = []
         for _, _, p in lst:
-            e = {"t": p["t"], "tr": p["tr"], "s": "t", "id": p["id"]}
+            e = {"t": p["t"], "tr": p.get("tr"), "s": "t", "id": p["id"]}
             if "by" in p:
                 e["by"] = p["by"]
-            e["tid"] = p["tid"]
+            e["tid"] = p.get("tid")
             if "tby" in p:
                 e["tby"] = p["tby"]
-            entries[i]["ex"].append(e)
+            entries[i]["ex"].append({k: v for k, v in e.items() if v is not None})
         n_with += 1
     per = Counter(len(v) for v in best.values())
     sense_ex = sum(1 for e in entries if any("ex" in s for s in e["s"]))

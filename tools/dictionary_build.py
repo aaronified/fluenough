@@ -203,6 +203,19 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                      # The reading is Wiktionary's when the config takes it from the
                      # head template (`engines.reading_source`), else the engine's.
                      "rd": "w" if cfg["engines"].get("reading_source") else "e"}
+    # A language with no engine configured and no engine field has nothing of
+    # the engines to credit (the app says "pronunciations generated" for `e`).
+    engine_pron = bool(coverage["ipa"] or coverage["ph"]
+                       or (coverage["rd"] and field_sources["rd"] == "e"))
+    if not engine_pron and not cfg["engines"].get("ipa"):
+        del table["e"]
+        field_sources = {k: v for k, v in field_sources.items() if v != "e"}
+    fq = cfg["sources"].get("frequency")
+    if fq:
+        table["f"] = {"name": fq["name"], "via": "its ranking of words chose the headwords",
+                      "licence": fq["licence"], "licence_url": fq["licence_url"],
+                      "url": fq["url"], "page_url": fq["page_url"], "dump": fq["dump"],
+                      "adapted": False, "credit": fq["credit"]}
     if "tatoeba" in cfg["sources"] and tsrc:
         tb = cfg["sources"]["tatoeba"]
         table["t"] = {"name": "Tatoeba", "via": "tatoeba.org exports (per language)",
@@ -250,8 +263,6 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
     }
     (out / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    engine_pron = bool(coverage["ipa"] or coverage["ph"]
-                       or (coverage["rd"] and field_sources["rd"] == "e"))
     (out / "NOTICE.md").write_text(notice(cfg, manifest, engine_pron), encoding="utf-8")
     (out / "LICENSE.txt").write_text(licence_text(cfg), encoding="utf-8")
     total = sum(p.stat().st_size for p in out.iterdir() if p.is_file())
@@ -280,7 +291,16 @@ def notice(cfg: dict, m: dict, engine_pron: bool = True) -> str:
     w = m["sources"]["w"]
     t = m["sources"].get("t")
     tatoeba = ""
-    if t:
+    if t and dl.monolingual(cfg):
+        natives = (" by contributors who say they are native speakers"
+                   if cfg["sources"]["tatoeba"].get("native_speakers_url") else "")
+        tatoeba = (f"* **Tatoeba** (https://tatoeba.org/), example sentences{natives}, "
+                   f"licensed {t['licence']} ({t['licence_url']}), from its per-language exports of "
+                   f"{t['dump']} ({t['url']}). Each example keeps the id of the sentence and the name "
+                   f"of the contributor who wrote it (`id`, `by`); the sentence's page is "
+                   f"`{t['page_url']}` with its id for `{{id}}`. The sentences are unchanged; they are "
+                   f"chosen and linked to entries by the tools.\n")
+    elif t:
         tatoeba = (f"* **Tatoeba** (https://tatoeba.org/), example sentences and their English translations, "
                    f"licensed {t['licence']} ({t['licence_url']}), from its per-language exports of "
                    f"{t['dump']} ({t['url']}). Each example keeps the id of the sentence and of its "
@@ -323,6 +343,12 @@ def notice(cfg: dict, m: dict, engine_pron: bool = True) -> str:
                   f"transliteration from a lexeme; its page is `{d['page_url']}` with the entry's `sr` "
                   f"(the lexeme id) for `{{id}}`. They carry no forms or examples from the source (Tatoeba sentences may be linked). "
                   f"Nothing was typed or composed.\n")
+    f = m["sources"].get("f")
+    if f:
+        xtext += (f"* **{f['name']}** ({f['page_url']}), licensed {f['licence']} ({f['licence_url']}). "
+                  f"Which words are in this pack was decided by its ranking of words by frequency "
+                  f"(release of {f['dump']}, {f['url']}); no frequency figure is in the pack. "
+                  f"{f['credit'].strip()}\n")
     return f"""# {cfg['name']} dictionary pack: notice
 
 This pack is published under **{m['licence']}** ({m['licence_url']}). It is a

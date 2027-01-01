@@ -86,10 +86,12 @@ def blocker_for(cfg: dict) -> dl.Blocker:
 
 
 def check_examples(exs: object, where: str, sources: set[str], err: Errors,
-                   blocker: dl.Blocker | None = None, strict: bool = False) -> None:
+                   blocker: dl.Blocker | None = None, strict: bool = False,
+                   mono: bool = False) -> None:
     """A list of examples (a sense's, or the entry's own): text and
     translation, a source in the table, and for Tatoeba the credit its licence
-    needs (the sentence id and its translation's id)."""
+    needs (the sentence id and its translation's id). In a monolingual pack
+    ([mono]) there is no translation and no translation's id or author."""
     if exs is None:
         return
     if not isinstance(exs, list) or not exs:
@@ -97,18 +99,23 @@ def check_examples(exs: object, where: str, sources: set[str], err: Errors,
         return
     for j, ex in enumerate(exs):
         w = f"{where} example {j}"
-        if (not isinstance(ex, dict) or set(ex) - EXAMPLE_KEYS
-                or not isinstance(ex.get("t"), str) or not ex["t"]
-                or not isinstance(ex.get("tr"), str) or not ex["tr"]):
+        if mono and (not isinstance(ex, dict) or set(ex) - (EXAMPLE_KEYS - {"tr", "tid", "tby"})
+                     or not isinstance(ex.get("t"), str) or not ex["t"]):
+            err.add(f"{w}: needs t text, no translation and nothing unknown")
+        elif not mono and (not isinstance(ex, dict) or set(ex) - EXAMPLE_KEYS
+                           or not isinstance(ex.get("t"), str) or not ex["t"]
+                           or not isinstance(ex.get("tr"), str) or not ex["tr"]):
             err.add(f"{w}: needs t and tr text and nothing unknown")
         elif ex.get("s") not in sources:
             err.add(f"{w}: source {ex.get('s')!r} is not in the source table")
-        elif ex["s"] == "t" and not (isinstance(ex.get("id"), int) and isinstance(ex.get("tid"), int)):
+        elif ex["s"] == "t" and mono and not isinstance(ex.get("id"), int):
+            err.add(f"{w}: a Tatoeba example needs the id of its sentence")
+        elif ex["s"] == "t" and not mono and not (isinstance(ex.get("id"), int) and isinstance(ex.get("tid"), int)):
             err.add(f"{w}: a Tatoeba example needs the ids of the sentence and its translation")
         elif any(k in ex and not (isinstance(ex[k], str) and ex[k]) for k in ("by", "tby")):
             err.add(f"{w}: by and tby must be the contributor's name")
         elif blocker is not None:
-            why = blocker.reason(ex["t"], "t") or blocker.reason(ex["tr"], "tr")
+            why = blocker.reason(ex["t"], "t") or (None if mono else blocker.reason(ex["tr"], "tr"))
             if why:
                 err.add(f"{w}: holds {why}, which no example may (examples.block_words and the link and digit rules)")
         if isinstance(ex, dict) and isinstance(ex.get("tr"), str) and TR_IPA.search(ex["tr"]):
@@ -176,8 +183,10 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         leaked = dl.dropped_tags(s.get("t"), cfg["filters"]["drop_sense_tags"]) if s.get("t") else []
         if leaked:
             err.add(f"{sw}: tagged {leaked}, which the config drops (offensive, archaic or rare)")
-        check_examples(s.get("ex"), sw, sources, err, blocker_for(cfg) if not packed else None, strict_tr(cfg))
-    check_examples(e.get("ex"), where, sources, err, blocker_for(cfg) if not packed else None, strict_tr(cfg))
+        check_examples(s.get("ex"), sw, sources, err, blocker_for(cfg) if not packed else None, strict_tr(cfg),
+                       dl.monolingual(cfg))
+    check_examples(e.get("ex"), where, sources, err, blocker_for(cfg) if not packed else None, strict_tr(cfg),
+                   dl.monolingual(cfg))
     if e.get("sx") and e.get("ex"):
         err.add(f"{where}: a sensitive entry carries Tatoeba examples")
     for j, row in enumerate(e.get("fm") or []):
