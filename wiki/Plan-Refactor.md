@@ -234,16 +234,16 @@ Measured with scratch scripts over `lib/` (825 Dart files; 234,154 lines outside
 
 **Files too large to work in** (lines):
 
-| File | Lines |
-|---|---:|
-| `lib/app/app_state.dart` | 6,707 |
-| `lib/core/data/deck_parser.dart` | 3,526 |
-| `lib/features/review/review_sheets.dart` | 3,500 |
-| `lib/app/settings.dart` | 3,017 |
-| `lib/app/deck_downloads.dart` | 2,638 |
-| `lib/features/drill/drill_session.dart` | 2,377 |
-| `lib/app/deck_catalog.dart` | 2,304 |
-| `lib/core/placement/item_generators.dart` | 2,075 |
+| File | Lines | After batches 7 and 8 |
+|---|---:|---:|
+| `lib/app/app_state.dart` | 6,707 | 3,197 |
+| `lib/core/data/deck_parser.dart` | 3,526 | 637 |
+| `lib/features/review/review_sheets.dart` | 3,500 | 1,708 |
+| `lib/app/settings.dart` | 3,017 | 2,702 |
+| `lib/app/deck_downloads.dart` | 2,638 | 1,511 |
+| `lib/features/drill/drill_session.dart` | 2,377 | 1,201 |
+| `lib/app/deck_catalog.dart` | 2,304 | 1,457 |
+| `lib/core/placement/item_generators.dart` | 2,075 | not in a batch |
 
 Another 18 files have 1,000 to 1,700 lines. `tools/brand_android.py` (over 1,600 lines) holds the app's Kotlin as Python strings.
 
@@ -365,6 +365,30 @@ To save CI runs and reviews, the batches go in four pull requests: 1 and 2 (Toda
 - **Risk.** Low: code moves only.
 - **How behaviour is shown unchanged.** The compiled code is the same apart from file names; `flutter analyze` and the full suite. The review checks the diff is moves only.
 
+- **Done (2027-01-01).** `app_state.dart` went from 6,785 lines (it had grown since the count above) to 3,197, with nine new parts of the same library: `app_state_services.dart` (155 lines), `app_state_memos.dart` (195), `app_state_speech.dart` (370), `app_state_catalog.dart` (467), `app_state_loading.dart` (272), `app_state_sessions.dart` (811), `app_state_today.dart` (572), `app_state_courses.dart` (437) and `app_state_lessons.dart` (355). The goal of about 1,500 lines was not reached: what is left cannot move without changing a line or taking a risk, and "How the split was done" below says why.
+
+#### How the split was done (batches 7 and 8)
+
+- **The mechanism.** Dart cannot write one class in several files. A whole top-level declaration (a class, a function, a constant) moves to a part as it is. A member of a class moves into an `extension` on that class, in a part of the same library, so that it still sees the class's private members. This is how the code already did it (`_KindReading on _Reader`, `CardSets on AppState`). The extensions of public classes have public names (`AppStateToday`, `DrillSessionSound`, `SettingsStored` and so on), because other files call the members in them.
+- **A member stays in its class** when an extension cannot hold it, or when holding it could change what the app does:
+  - a field, a constructor, a static member, an operator, or a member with an annotation other than `@override`;
+  - it overrides or implements a member of a supertype, or calls `super`;
+  - it calls a protected member directly (`setState`, `notifyListeners`): the analyzer refuses that in an extension;
+  - it names one of the class's static members without the class name: an extension does not see them;
+  - it is used without being called (a tear-off, such as `addListener(_progressChanged)`): two tear-offs of an extension's method are never equal, so a listener could not be removed again;
+  - its name is called somewhere on a value of type `dynamic` (tests do this): such a call cannot reach an extension;
+  - a subclass declares a member of the same name (the tests' `HeldDecks` and `_LateDecks` extend `DeckDownloads`): an extension's member cannot be overridden;
+  - it uses a name that the library also has at the top level: in an extension the top-level name would be found first. `app_state.dart` imports `dart:math`, whose `log` would take the place of `AppState.log` in 37 members (941 lines);
+  - it is written straight under another member that stays, with no empty line between them;
+  - some file uses it without importing the class's own file (most screens reach the settings through `AppScope` alone). Moving it would need a new import in that file, so no file outside the seven was touched.
+- **Tests, tools and pages that read these files.** `test/hint_test.dart` fails a file that has an icon-only tap target and no `Hint`: the rate sheet's `_Choice` therefore stays in `review_sheets.dart`. `test/core_no_flutter_test.dart`, `test/haptics_test.dart`, `test/corner_radii_test.dart` and `tools/check_ui_strings.py` scan every file of `lib/` line by line and see the same lines as before. `_value`, which `tools/validate_decks.py` names in `deck_parser.dart`, `_Reader.top` (the `schema` check ADR-0052 names there), `ThemeSeed` (named in `docs/mockups/settings.html`) and `DeckDownloads.resourcesFor` (named in Plan-Deck-Owned-Data) stay in the files those pages give. The audits and older plans that give `file:line` places were already out of date, and are left as the record of what was read then; a name they give may now be in a part of the same library.
+- **How it is shown to be moves only.**
+  1. A script reads each commit's diff: every line removed is added again, unchanged and as many times, and the only other lines added are `part` and `part of` lines, one `extension ... on ... {` line with one line of words above it and one closing brace for each extension. All seven commits pass; 11,192 lines moved.
+  2. A second script resolves every file of `lib/`, `test/` and `tool/` with the Dart analyzer, before and after, and compares what each name and each expression means (the declaration a name points to, and each expression's type), declaration by declaration, counting a member of one of the new extensions as a member of its class. All 21,866 declarations give the same answer. This is the check for the dangers of an extension: a name that would now point somewhere else shows up here.
+  3. `flutter analyze` reports nothing, `dart format` changes nothing, and the web build compiles. The tests run in CI.
+- **A warning for later work.** `flutter analyze` once reported four errors that were not there: its cache on the disk was out of date after a file's extension had been private and then public again. Setting `ANALYZER_STATE_LOCATION_OVERRIDE` to an empty folder gives a true answer.
+- **What would bring the files under 1,500 lines**, none of it done: add `import 'settings.dart';` (and the like) to the files that use these classes without importing them, about 134 files for the settings, 40 for `AppState`, 31 for `DeckDownloads` and 7 for `DrillSession`, which frees about 1,121, 530, 314 and 31 lines; give `dart:math` a prefix in `app_state.dart` (941 lines); write the class name before the static members used (630 lines in `app_state.dart`, 991 in `settings.dart`, where `restore` alone is 623). Each of these changes lines, so each is more than a move.
+
 ### Batch 8. Split the other very large files the same way
 
 - **Goal.** As batch 7, for `deck_parser.dart`, `review_sheets.dart`, `settings.dart`, `deck_downloads.dart`, `drill_session.dart` and `deck_catalog.dart`.
@@ -372,6 +396,23 @@ To save CI runs and reviews, the batches go in four pull requests: 1 and 2 (Toda
 - **Expected gain.** No file over about 1,500 lines among them.
 - **Risk.** Low.
 - **How behaviour is shown unchanged.** As batch 7.
+
+- **Done (2027-01-01)**, one commit for each file, as batch 7 (see "How the split was done" above).
+
+  | File | Before | After | New parts (lines) |
+  |---|---:|---:|---|
+  | `lib/core/data/deck_parser.dart` | 3,526 | 637 | `deck_parser_fields.dart` (379), `deck_parser_deck.dart` (621), `deck_parser_notes.dart` (398), `deck_parser_core.dart` (726), `deck_parser_layer.dart` (378), `deck_parser_passages.dart` (435) |
+  | `lib/features/review/review_sheets.dart` | 3,500 | 1,708 | `review_sheets_card.dart` (644), `review_sheets_suggest_results.dart` (428), `review_sheets_suggest_boxes.dart` (342), `review_sheets_rate.dart` (393) |
+  | `lib/app/settings.dart` | 3,054 | 2,702 | `settings_stored.dart` (266), `settings_records.dart` (94) |
+  | `lib/app/deck_downloads.dart` | 2,634 | 1,511 | `deck_downloads_index.dart` (347), `deck_downloads_jobs.dart` (533), `deck_downloads_updates.dart` (259) |
+  | `lib/features/drill/drill_session.dart` | 2,373 | 1,201 | `drill_session_progress.dart` (400), `drill_session_answers.dart` (311), `drill_session_sound.dart` (193), `drill_session_questions.dart` (289) |
+  | `lib/app/deck_catalog.dart` | 2,403 | 1,457 | `deck_catalog_entries.dart` (520), `deck_catalog_jobs.dart` (431) |
+
+  - `deck_parser.dart`: the parts have no imports, so `lib/core` still imports no Flutter. Of the reader, only `top`, `id` and `cards` stay in the class (`id` and `cards` are names that tests call on `dynamic` values).
+  - `deck_catalog.dart`: only whole declarations moved (the catalog and its entries; the parsing jobs and snapshots). `DeckCatalog` itself is mostly static (`parseAll` is 495 lines), which an extension cannot hold.
+  - `review_sheets.dart` is still 1,708 lines: 1,167 lines of the "Suggest a change" sheet call `setState` directly and 304 are overrides.
+  - `settings.dart` is still 2,702 lines. Only the stored form (`toStored`), two renames and the two record classes at the end moved. Nearly every other member is read by files that do not import `settings.dart`, and `restore` (623 lines) names the class's static keys.
+  - `deck_downloads.dart` is at 1,511 lines: the rest is fields, members the tests' subclasses override, members used as tear-offs and members that name static members.
 
 ### Batch 9. One copy of the repeated drill and review widgets
 
@@ -447,3 +488,4 @@ Not proposed, for the record: the six interface languages cost 2.76 MB per kind 
 - What batch 4 saves on a phone, where deck files are read from flash and not from a cache.
 - Each screen beyond the five tabs and one unit page.
 - Tests were not run (they run only in CI).
+- Batches 7 and 8: the Android build was not made (no Android SDK here); the web build was, and it compiles.
