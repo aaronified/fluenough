@@ -14,10 +14,14 @@ import unicodedata
 import bz2
 import copy
 import gzip
+import hashlib
+import io
 import json
 import sys
+import tarfile
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -3463,6 +3467,238 @@ class Batch13OptionsTest(unittest.TestCase):
         self.assertTrue(shipped.endswith(
             f"Variety: {cfg['engines'].get('variety', '')}.\n\nReport an error in an entry's meaning "
             "to Wiktionary, where it is fixed at the\nsource, and to Fluenough through the app's Report a problem.\n"))
+
+
+def msgpack(value) -> bytes:
+    """Just enough MessagePack to write a small wordfreq-like file."""
+    if isinstance(value, int):
+        return bytes([value])
+    if isinstance(value, str):
+        data = value.encode("utf-8")
+        return bytes([0xD9, len(data)]) + data
+    if isinstance(value, dict):
+        return bytes([0x80 | len(value)]) + b"".join(msgpack(k) + msgpack(v) for k, v in value.items())
+    return bytes([0xDC]) + len(value).to_bytes(2, "big") + b"".join(map(msgpack, value))
+
+
+def english_record(word, pos, glosses, examples=(), forms=(), **sense):
+    return {"word": word, "pos": pos, "lang_code": "en",
+            "forms": [{"form": f, "tags": t} for f, t in forms],
+            "senses": [{"glosses": [g], "examples": list(examples), **sense} for g in glosses]}
+
+
+class MonolingualTest(unittest.TestCase):
+    """The English pack: a frequency list picks the words, nothing is
+    translated, and there is no pronunciation engine."""
+
+    def setUp(self):
+        self.cfg = dl.load_config("en")
+
+    def wheel(self, root: Path, buckets: list) -> dict:
+        path = root / "words.whl"
+        data = gzip.compress(msgpack([{"format": "cB", "version": 1}, *buckets]))
+        with zipfile.ZipFile(path, "w") as z:
+            z.writestr(self.cfg["sources"]["frequency"]["member"], data)
+        cfg = copy.deepcopy(self.cfg)
+        cfg["sources"]["frequency"]["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
+        cfg["sources"]["frequency"]["url"] = str(path)
+        return cfg
+
+    def test_the_most_common_words_are_taken_in_order_without_numbers(self):
+        with tempfile.TemporaryDirectory() as d:
+            cfg = self.wheel(Path(d), [[], ["the", "2000"], ["House", "house", "go"], ["rare"]])
+            cfg["sources"]["frequency"]["words"] = 3
+            self.assertEqual(df.frequency_words(cfg), ["the", "house", "go"])
+            cfg["sources"]["frequency"]["sha256"] = "0" * 64
+            with self.assertRaises(OSError):
+                df.frequency_words(cfg)
+
+    def test_only_listed_words_are_kept_whatever_their_capitals(self):
+        wanted = {"english", "house"}
+        keep = df.prune(english_record("English", "noun", ["a language"]), self.cfg, wanted)
+        self.assertEqual(keep["word"], "English")
+        self.assertIsNone(df.prune(english_record("mansion", "noun", ["a large house"]), self.cfg, wanted))
+        self.assertIsNone(df.prune(english_record("House", "name", ["a surname"]), self.cfg, wanted))
+
+    def test_a_listed_name_is_kept_as_a_noun(self):
+        month = english_record("May", "name", ["The fifth month."])
+        self.assertEqual(df.prune(month, self.cfg, {"may"})["pos"], "noun")
+
+    def test_a_nested_meaning_has_one_colon_and_is_not_cut_off(self):
+        rec = english_record("go", "verb", ["x"])
+        rec["senses"] = [{"glosses": ["To move:", "To move through space."]},
+                         {"glosses": ["A" * 280 + ".", "To leave, to move away."]}]
+        entries, _ = dc.convert(self.cfg, [rec])
+        self.assertEqual([s["g"] for s in entries[0]["s"]],
+                         ["To move: To move through space.", "To leave, to move away."])
+
+    def test_related_words_the_pack_has_are_taken_before_the_cap(self):
+        house = english_record("house", "noun", ["A building people live in."])
+        house["derived"] = [f"house of {i}" for i in range(20)] + ["household"]
+        household = english_record("household", "noun", ["The people of a house."])
+        entries, _ = dc.convert(self.cfg, [house, household])
+        self.assertEqual(next(e for e in entries if e["h"] == "house")["rel"]["der"], ["household"])
+
+    def test_only_native_speakers_sentences_are_read(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "eng").mkdir()
+            (root / "eng" / "eng_sentences_detailed.tsv.bz2").write_bytes(bz2.compress((
+                "1\teng\tThe house is big.\tann\t\\N\t\\N\n"
+                "2\teng\tThe house is bigs.\tbo\t\\N\t\\N\n"
+                "3\teng\tNobody owns this.\t\\N\t\\N\t\\N\n"
+                "4\teng\t" + "x" * 150 + "\tann\t\\N\t\\N\n").encode("utf-8")))
+            rows = "eng\t5\tann\t\neng\t3\tbo\t\nfra\t5\tbo\t\n".encode("utf-8")
+            with tarfile.open(root / "user_languages.tar.bz2", "w:bz2") as tar:
+                info = tarfile.TarInfo("user_languages.csv")
+                info.size = len(rows)
+                tar.addfile(info, io.BytesIO(rows))
+            out = root / "t.jsonl.gz"
+            counts = df.fetch_tatoeba(self.cfg, out, str(root))
+            got = list(dl.read_jsonl_gz(out))
+        self.assertEqual(got, [{"id": 1, "t": "The house is big.", "by": "ann"}])
+        self.assertEqual(counts["sentences_kept"], 1)
+        self.assertEqual(counts["native_speakers"], 1)
+
+    def records(self):
+        return [
+            english_record("house", "noun", ["A building people live in."], examples=[
+                {"type": "example", "text": "a house by the sea"},
+                {"type": "quotation", "text": "And the house was full."}],
+                forms=[("houses", ["plural"])]),
+            english_record("it", "pron", ["The thing spoken of."]),
+            english_record("IT", "noun", ["Information technology."]),
+            english_record("TV", "noun", ["Television."]),
+        ]
+
+    def test_usage_examples_need_no_translation_and_quotations_are_left_out(self):
+        entries, _ = dc.convert(self.cfg, self.records())
+        house = next(e for e in entries if e["h"] == "house")
+        self.assertEqual(house["s"][0]["ex"], [{"t": "a house by the sea", "s": "w"}])
+
+    def test_an_all_capitals_twin_of_a_word_is_dropped(self):
+        entries, _ = dc.convert(self.cfg, self.records())
+        self.assertEqual(sorted(e["h"] for e in entries), ["TV", "house", "it"])
+
+    def test_sentences_are_linked_without_translations_and_the_english_list_applies(self):
+        entries, _ = dc.convert(self.cfg, self.records())
+        dx.link(self.cfg, entries, [
+            {"id": 7, "t": "We bought a house.", "by": "ann"},
+            {"id": 8, "t": "That house is full of shit.", "by": "ann"}])
+        house = next(e for e in entries if e["h"] == "house")
+        self.assertEqual(house["ex"], [{"t": "We bought a house.", "s": "t", "id": 7, "by": "ann"}])
+
+    def test_a_listed_name_keeps_its_first_meaning_only(self):
+        cfg = copy.deepcopy(self.cfg)
+        cfg["filters"]["keep_names"] = ["May"]
+        records = [english_record("May", "noun", ["The fifth month.", "A town somewhere."])]
+        entries, _ = dc.convert(cfg, records)
+        self.assertEqual([s["g"] for s in entries[0]["s"]], ["The fifth month."])
+
+    def test_a_dropped_word_is_left_out_whatever_its_senses_say(self):
+        cfg = copy.deepcopy(self.cfg)
+        cfg["filters"]["drop_words"] = ["Slurword"]
+        records = [english_record("slurword", "noun", ["A bundle of sticks."]),
+                   english_record("stick", "noun", ["A thin piece of wood."])]
+        entries, _ = dc.convert(cfg, records)
+        self.assertEqual([e["h"] for e in entries], ["stick"])
+
+    def test_a_lower_case_word_is_not_a_capitalised_headword(self):
+        records = [english_record("rule", "noun", ["A regulation."], forms=[("rules", ["plural"])]),
+                   english_record("Rules", "noun", ["A code of football."]),
+                   english_record("it", "pron", ["The thing spoken of."]),
+                   english_record("It", "noun", ["The player who chases."])]
+        entries, _ = dc.convert(self.cfg, records)
+        dx.link(self.cfg, entries, [
+            {"id": 1, "t": "We follow the rules.", "by": "ann"},
+            {"id": 2, "t": "It was raining hard.", "by": "ann"}])
+        got = {e["h"]: [x["id"] for x in e.get("ex", [])] for e in entries}
+        self.assertEqual(got["Rules"], [])
+        self.assertEqual(got["It"], [])
+        self.assertEqual(got["rule"], [1])
+
+    def test_an_example_has_no_translation_here_and_must_have_one_elsewhere(self):
+        example = [{"t": "We bought a house.", "s": "t", "id": 7, "by": "ann"}]
+        for mono, exs, ok in ((True, example, True),
+                              (True, [{**example[0], "tr": "A translation."}], False),
+                              (False, example, False)):
+            err = dv.Errors()
+            dv.check_examples(exs, "entry", {"t"}, err, mono=mono)
+            self.assertEqual(err.total == 0, ok, (mono, exs, err.items))
+
+    def test_the_pack_credits_the_word_list_and_claims_no_pronunciation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            entries, _ = dc.convert(self.cfg, self.records())
+            dx.link(self.cfg, entries, [{"id": 7, "t": "We bought a house.", "by": "ann"}])
+            entries, _ = dn.normalise(self.cfg, entries)
+            cfg = copy.deepcopy(self.cfg)
+            cfg["checks"] = [{"query": "houses", "id": "house#noun", "via": "f"}]
+            sources = {"sources": {"wiktionary": {"date": "2026-10-30"}, "tatoeba": {"date": "2026-12-26"}}}
+            out = Path(tmp) / "en"
+            manifest, _ = db.build(cfg, entries, sources, out)
+            err, _ = dv.validate_pack(cfg, out)
+            notice = (out / "NOTICE.md").read_text(encoding="utf-8")
+        self.assertEqual(err.items, [])
+        self.assertEqual(sorted(manifest["sources"]), ["f", "t", "w"])
+        self.assertNotIn("e", manifest["field_sources"].values())
+        self.assertIn("wordfreq", notice)
+        self.assertIn("SUBTLEX", notice)
+        self.assertIn("native speakers", notice)
+        self.assertNotIn("translation", notice)
+        self.assertNotIn("Pronunciation", notice)
+
+    def linked(self, records, sentences):
+        entries, _ = dc.convert(self.cfg, records)
+        dx.link(self.cfg, entries, [{"id": n, "t": s, "by": "ann"} for n, s in enumerate(sentences, 1)])
+        return {e["id"]: [x["id"] for x in e.get("ex", [])] for e in entries}
+
+    def test_a_piece_of_a_word_cut_at_an_apostrophe_or_a_hyphen_is_not_linked(self):
+        records = [english_record("don", "noun", ["A university teacher."]),
+                   english_record("haven", "noun", ["A safe harbour."]),
+                   english_record("o", "noun", ["A round shape."]),
+                   english_record("al", "noun", ["The Indian mulberry."]),
+                   english_record("e", "noun", ["A letter."]),
+                   english_record("u", "noun", ["A Burmese title."]),
+                   english_record("e-mail", "noun", ["A message sent by computer."])]
+        got = self.linked(records, ["I don't know.", "We haven\u2019t met before.", "It is ten o'clock.",
+                                    "He joined al-Qaida.", "Send me an e-mail.", "She lives in the U.S. now."])
+        self.assertEqual(got, {"don#noun": [], "haven#noun": [], "o#noun": [], "al#noun": [],
+                               "e#noun": [], "u#noun": [], "e-mail#noun": [5]})
+
+    def test_a_typographic_apostrophe_finds_the_same_word(self):
+        got = self.linked([english_record("o'clock", "adv", ["By the clock."])],
+                          ["It is ten o\u2019clock."])
+        self.assertEqual(got, {"o'clock#adv": [1]})
+
+    def test_the_block_lists_still_read_each_part_of_a_word(self):
+        blocker = dl.Blocker(self.cfg)
+        for text in ("It was the ass's ear.", "He is a dumb-ass."):
+            self.assertIsNotNone(blocker.reason(text, "t"), text)
+
+    def test_of_a_noun_and_a_verb_with_as_many_senses_the_noun_gets_the_sentence(self):
+        records = [english_record("colleague", "verb", ["To unite."],
+                                  forms=[("colleagues", ["third-person"]), ("colleagued", ["past"])]),
+                   english_record("colleague", "noun", ["A person one works with."],
+                                  forms=[("colleagues", ["plural"])])]
+        got = self.linked(records, ["This is my colleague."])
+        self.assertEqual(got, {"colleague#noun": [1], "colleague#verb": []})
+        # Both cut at the cap: the counts say nothing, and the forms decide.
+        self.cfg = copy.deepcopy(self.cfg)
+        self.cfg["filters"]["max_senses"] = 1
+        got = self.linked(records, ["This is my colleague."])
+        self.assertEqual(got, {"colleague#noun": [], "colleague#verb": [1]})
+
+    def test_an_all_capitals_word_spelled_like_a_form_of_another_is_dropped(self):
+        records = [english_record("be", "verb", ["To exist."],
+                                  forms=[("am", ["first-person", "present"])]),
+                   english_record("AM", "noun", ["A member of an order."]),
+                   english_record("ai", "noun", ["A sloth."]),
+                   english_record("AI", "noun", ["Artificial intelligence."]),
+                   english_record("television", "noun", ["A receiver of pictures."],
+                                  forms=[("tv", ["abbreviation"])]),
+                   english_record("TV", "noun", ["Television."])]
+        entries, _ = dc.convert(self.cfg, records)
+        self.assertEqual(sorted(e["h"] for e in entries), ["AI", "TV", "ai", "be", "television"])
 
 
 if __name__ == "__main__":

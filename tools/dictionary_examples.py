@@ -54,6 +54,23 @@ of the pack, left to right (a character no entry holds is a token of its own,
 a run of Latin letters one token); every rule above then applies to those
 tokens unchanged. Off by default.
 
+A monolingual language (`monolingual: true`, English) has sentences without
+translations (`{id, t, by}`): each sentence alone is checked, there is no gloss
+match, and an example keeps its id and author.
+
+`examples.tatoeba.exact_case` (English) holds capitals to both sides: a word
+in lower case is never linked to a capitalised headword (`rules` is a form of
+`rule`, not `Rules`, the football code), and a sentence's first word is not
+linked to a capitalised headword when the word also has a lower-case one
+(`It`, `May`). Off by default.
+
+`search.word_joiners` keeps a character between letters inside a word (`don't`,
+`e-mail`), so a piece of a word is never linked to another headword; the
+typographic apostrophe and hyphens are read as the plain ones.
+`examples.tatoeba.tie_pos` (English: noun, then verb) decides between homographs
+with as many senses (fewer than `filters.max_senses`) by part of speech instead
+of by number of forms. Both off by default.
+
 Nothing is written or translated here. Stdlib and PyYAML only.
 """
 
@@ -73,6 +90,8 @@ from dictionary_convert import DEDUPE_MARKS_DEFAULT  # noqa: E402
 
 RARE_BELOW = 3
 HYPHENS = ("-", "\u2010", "\u2011")
+# Typographic twins of a joiner: one spelling for the lookup.
+TWINS = (("\u2019", "'"), ("\u2032", "'"), ("\u2010", "-"), ("\u2011", "-"))
 
 
 def _spelling(text: str) -> str:
@@ -110,6 +129,8 @@ class Linker:
     def __init__(self, cfg: dict, entries: list[dict]) -> None:
         self.cfg = cfg
         self.word_opts = dl.word_options(cfg)
+        joiners = self.word_opts.get("joiners", "")
+        self.twins = [(a, b) for a, b in TWINS if a in joiners and b in joiners]
         info_only = (cfg.get("filters") or {}).get("forms_info_only_tags") or []
         tb = cfg["examples"]["tatoeba"]
         self.max_ngram = tb["max_ngram"]
@@ -124,6 +145,10 @@ class Linker:
         self.pos = [e["p"] for e in entries]
         self.upper = [e["h"][:1].isupper() for e in entries]
         self.size = [(len(e["s"]), len(e.get("fm", []))) for e in entries]
+        # `tie_pos` (optional): parts of speech in order of preference. Of two
+        # listed ones with as many senses, the earlier wins whatever their forms.
+        self.tie_pos = list(tb.get("tie_pos", []))
+        self.sense_cap = cfg["filters"]["max_senses"]
         # A sensitive entry is in the tables (so it still makes a form
         # ambiguous) but is never given a sentence.
         self.sensitive = {i for i, e in enumerate(entries) if e.get("sx")}
@@ -131,9 +156,16 @@ class Linker:
         self.form: dict[str, list[int]] = {}
         self.head_f: dict[str, list[int]] = {}
         self.form_f: dict[str, list[int]] = {}
+        # `exact_case`: capitalised headwords have tables of their own.
+        self.exact_case = bool(tb.get("exact_case"))
+        self.cap_head: dict[str, list[int]] = {}
+        self.cap_head_f: dict[str, list[int]] = {}
         for i, e in enumerate(entries):
             for text in [e["h"]] + list(e.get("hf", [])):
-                self._add(self.head, self.head_f, text, i)
+                if self.exact_case and text[:1].isupper():
+                    self._add(self.cap_head, self.cap_head_f, text, i)
+                else:
+                    self._add(self.head, self.head_f, text, i)
             for f, ftags in e.get("fm", []):
                 if info_only and dl.dropped_tags(ftags, info_only):
                     continue        # a classifier is shown, not a word a sentence is linked by
@@ -146,7 +178,10 @@ class Linker:
     def tokens(self, text: str) -> tuple[list[str], list[bool]]:
         """The words of a sentence and which of them are written with a capital.
         Normally the runs of letters; with `segmenter: longest-match` each run is
-        cut into the longest known headwords and forms, left to right."""
+        cut into the longest known headwords and forms, left to right. A
+        character of `search.word_joiners` between letters is part of the word:
+        `don't` is not `don` and `t`."""
+        text = self._one_spelling(text)
         if not self.segmenter:
             ws = words(text, **self.word_opts)
             orig = dl.words(text, lower=False, **self.word_opts)
@@ -189,8 +224,14 @@ class Linker:
             if len(got) == 1:
                 self.form[bare] = sorted(got)
 
+    def _one_spelling(self, text: str) -> str:
+        """[text] with the typographic twin of a joiner written as the joiner."""
+        for a, b in self.twins:
+            text = text.replace(a, b)
+        return text
+
     def _add(self, exact: dict, folded: dict, text: str, i: int) -> None:
-        ws = words(text, **self.word_opts)
+        ws = words(self._one_spelling(text), **self.word_opts)
         if not ws or len(ws) > self.max_ngram:
             return
         key = " ".join(ws)
@@ -210,10 +251,15 @@ class Linker:
     def _primary(self, found: list[int]) -> list[int]:
         """Of homographs (one string, several parts of speech) the one with the
         most senses, then forms, then the earliest part of speech: a sentence
-        does not say which, and the commonest reading is the likeliest."""
+        does not say which, and the commonest reading is the likeliest. With
+        `tie_pos`, forms do not decide between two listed parts of speech,
+        unless both were cut at `max_senses` (go: neither is the smaller)."""
         if len(found) < 2:
             return found
         best = max(found, key=lambda i: (self.size[i], -i))
+        if self.pos[best] in self.tie_pos and self.size[best][0] < self.sense_cap:
+            tied = [i for i in found if self.size[i][0] == self.size[best][0] and self.pos[i] in self.tie_pos]
+            best = min(tied, key=lambda i: (self.tie_pos.index(self.pos[i]), -self.size[i][1], i))
         return [best]
 
     def _pick(self, heads: dict, forms: dict, key: str, single: bool,
@@ -271,7 +317,12 @@ class Linker:
                 if single and a in covered:
                     continue
                 key = " ".join(ws[a:a + size])
-                got = self._pick(self.head, self.form, key, single)
+                heads = self.head
+                if self.exact_case and single and caps and caps[a]:
+                    if a == 0 and key in self.head:
+                        continue        # only the sentence's start, as far as one can tell
+                    heads = self.cap_head
+                got = self._pick(heads, self.form, key, single)
                 how = 0
                 if got and not single and self.exact_accent and text is not None:
                     got = self._hyphen_ok(key, got, text)
@@ -284,6 +335,8 @@ class Linker:
                     how = 1
                 if got and single and caps and caps[a]:
                     got = [i for i in got if self.upper[i]]
+                elif got and self.exact_case:
+                    got = [i for i in got if not self.upper[i]]
                 if not got:
                     continue
                 if not single:
@@ -302,8 +355,9 @@ def link(cfg: dict, entries: list[dict], pairs) -> dict:
     pairs = list(pairs)
     blocked: Counter[str] = Counter()
     safe = []
+    mono = dl.monolingual(cfg)
     for p in pairs:
-        why = blocker.reason(p["t"], "t") or blocker.reason(p["tr"], "tr")
+        why = blocker.reason(p["t"], "t") or (None if mono else blocker.reason(p["tr"], "tr"))
         if why:
             blocked[why] += 1
         else:
@@ -359,13 +413,13 @@ def link(cfg: dict, entries: list[dict], pairs) -> dict:
     for i, lst in best.items():
         entries[i]["ex"] = []
         for _, _, p in lst:
-            e = {"t": p["t"], "tr": p["tr"], "s": "t", "id": p["id"]}
+            e = {"t": p["t"], "tr": p.get("tr"), "s": "t", "id": p["id"]}
             if "by" in p:
                 e["by"] = p["by"]
-            e["tid"] = p["tid"]
+            e["tid"] = p.get("tid")
             if "tby" in p:
                 e["tby"] = p["tby"]
-            entries[i]["ex"].append(e)
+            entries[i]["ex"].append({k: v for k, v in e.items() if v is not None})
         n_with += 1
     per = Counter(len(v) for v in best.values())
     sense_ex = sum(1 for e in entries if any("ex" in s for s in e["s"]))

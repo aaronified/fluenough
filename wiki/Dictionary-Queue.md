@@ -101,7 +101,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | English Braille (`qbe`) | English Braille | no page (404) | braille | probe: no extract | |
 | Morse Code (`qmo`) | Morse Code | no page (404) | morse | probe: no extract | |
 
-Not applicable: English (the glossing language, not a dictionary language here), IPA, English Braille and Morse Code (notations), Indian and American Sign Language (no dump).
+Not applicable: IPA, English Braille and Morse Code (notations), Indian and American Sign Language (no dump). English, the glossing language, was left out here too; the owner asked for its pack on 2027-01-01 (see "English pack" below).
 
 
 ## Restore points (2026-12-05)
@@ -151,8 +151,32 @@ Audit: 66 packs, 34 languages without one. Two sources added by tool PRs #2115 a
 | sux | 792 | 8,134 | 7,305 Wikidata lexemes (cuneiform, Latin transliteration in `rd`) |
 | New: mai 155, awa 100, bgc 224, brx 66, doi 41, gbm 57, bho 462 (translation tables only), kha 232, tcy 296, mni 620 (Meitei Mayek), tok 168 (Wikidata), egy 8,297 (Wikidata, hieroglyph lemmas) | | | no IPA engine for these |
 
-Still without a pack: `hne` (19 + 4 records), `kfy` (15 + 4): too few. `raj`, `gom`, `isv`, `jbo`, `pli`, `qap`, `vsn`, `qgh`, `qgk`, `ine` additions: unchanged (see rows). Not applicable: en, ipa, qbe, qmo, ins, ase; the fictional languages dropped for licence reasons (tlh, sjn, qya, qdo, qhv).
+Still without a pack: `hne` (19 + 4 records), `kfy` (15 + 4): too few. `raj`, `gom`, `isv`, `jbo`, `pli`, `qap`, `vsn`, `qgh`, `qgk`, `ine` additions: unchanged (see rows). Not applicable: ipa, qbe, qmo, ins, ase (en has had a pack since 2027-01-01, below); the fictional languages dropped for licence reasons (tlh, sjn, qya, qdo, qhv).
 
 Not used: DSAL dictionaries (Kittel's Kannada-English text there is the 1968-71 revised edition, no open licence stated); FreeDict and Apertium (hosts refused from the build environment); public-domain scans on archive.org (Indic-script OCR is not reliable enough, never guessed). Wikidata lexemes add under 300 words for the thin Indic languages (kn 29, ne 23, or 286 with few English glosses), so only sux, egy and tok use them.
 
 Known limits of `x` entries: a translation table pairs a word with the English page's sense, so a few pairs are wrong (kn ಅಂಡಾಶಯ glossed "scrotum"); parts of speech follow the English entry; they have no forms. Native review would help for kn, ne, ps, or.
+
+## English pack (2027-01-01, #2625)
+
+Owner: "Add an english dictionary as well." and "The dictionary will have english meanings for now." (#2625). For learners of English, who use the app in Hindi or Bengali. No meanings in other languages (#2626, #2627). Config `tools/dictionary_langs/en.yaml`; how it differs from the other packs is in [Dictionary-Pack-Format](Dictionary-Pack-Format), "A monolingual config, and a word list".
+
+| Measure | Value |
+|---|---|
+| Entries | 36,356 (76,297 form rows, 71,205 search keys) |
+| Download | 9,432,554 bytes in 43 files |
+| Words | Records of the 40,000 most common words of wordfreq 3.1.1's `large_en` list (CC BY-SA 4.0); inflected forms fold into their base word |
+| Meanings | English Wiktionary through kaikki.org, dump of 2026-10-30 (3.4 GB) |
+| Sentences | Tatoeba, dump of 2026-12-26, by self-declared native speakers only; 22,029 entries have some; 26,155 (72%) have a sentence or a usage example |
+| Pronunciation | none: the app has no English engine, and Wiktionary's is not read |
+
+**Left out:** proper nouns (the month names are kept), multi-word entries, senses tagged archaic, obsolete, rare, offensive, derogatory, pejorative, vulgar, slur, nonstandard, poetic or dialectal, the sexuality topic, names of other alphabets' letters, and a few slur and obscenity headwords whole.
+
+**Checks:** the pipeline's entry and pack gates, 0 errors, 8 test searches answered; `--audit-blocklist`: 0 example sentences hit the block lists. A random sample of 50 entries is in the pack's `SPOTCHECK.md`; no native speaker has reviewed it.
+
+**Lookups** (`python3 tools/dictionary_pack.py dictionaries/en <query>`, first result or two): water → water (noun, verb); went → go; children → child; mice → mice (verb), mouse; better → better (noun, verb; good and well follow); January → January; colour → colour, color; teeth → teeth, tooth; happiest → happy; knives → knife; tv → television.
+
+**Known noise, from the sources:** a few dialect senses tagged only with a place ("tak: to take, Durham"); rare uses listed first ("teeth" as a noun before "tooth"; "Rules", the football code, before "rule"; "ai", the sloth, before "AI"); proper-name frequency lets in some capitalised nouns. No phrasal verbs.
+
+**Known noise, from linking:** a few sentences still reach a word through part of a number or a short form ("1990s" to the numeral "s", "'til" to "til"), and a capital after a full stop is read as a name ("I'm cold. May I..." to the month May). A noun and a verb that both reach the 12-sense cap give their sentences to the verb ("bank").
+

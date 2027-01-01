@@ -17,6 +17,16 @@ is cut off resumes from the last whole line with a Range request). The kaikki
 extract is the base; Wikidata lexemes and Tatoeba (stage 2) have their own
 `kind`s in the config and their own readers here once they are used.
 
+Two options, both used by the English pack:
+
+* `sources.frequency` (wordfreq's word list): only the records of its `words`
+  most common words are kept. The wheel is downloaded from PyPI, checked
+  against the config's sha256, and only the one data file is read from it in
+  memory (nothing in it is run); the words go to `<work>/<lang>/wordlist.txt`.
+* `monolingual: true`: Tatoeba's sentences are read without translations, and
+  with `sources.tatoeba.native_speakers_url` only those whose author says they
+  are a native speaker.
+
 Stdlib and PyYAML only.
 """
 
@@ -25,11 +35,15 @@ from __future__ import annotations
 import argparse
 import bz2
 import gzip
+import hashlib
+import io
 import json
 import sys
+import tarfile
 import time
 import urllib.error
 import urllib.request
+import zipfile
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -63,15 +77,97 @@ def _words(items: object) -> list[str]:
     return out
 
 
-def prune(rec: dict, cfg: dict) -> dict | None:
+def word_key(word: str) -> str:
+    """A word as the frequency list is matched: NFC, case-folded, one
+    apostrophe."""
+    return dl.nfc(word).casefold().replace("\u2019", "'")
+
+
+def unpack(data: bytes, i: int = 0) -> tuple[object, int]:
+    """One MessagePack value of [data] at [i], and where it ends: the types
+    wordfreq's data files hold (maps, arrays, strings, integers)."""
+    b = data[i]
+    i += 1
+    if b <= 0x7F:
+        return b, i
+    if 0xA0 <= b <= 0xBF or b in (0xD9, 0xDA, 0xDB):
+        if b <= 0xBF:
+            n = b & 0x1F
+        else:
+            size = 1 << (b - 0xD9)
+            n, i = int.from_bytes(data[i:i + size], "big"), i + size
+        return data[i:i + n].decode("utf-8"), i + n
+    if 0x80 <= b <= 0x9F or b in (0xDC, 0xDD, 0xDE, 0xDF):
+        if b <= 0x9F:
+            n = b & 0x0F
+        else:
+            size = 2 if b in (0xDC, 0xDE) else 4
+            n, i = int.from_bytes(data[i:i + size], "big"), i + size
+        is_map = 0x80 <= b <= 0x8F or b in (0xDE, 0xDF)
+        items = []
+        for _ in range(2 * n if is_map else n):
+            v, i = unpack(data, i)
+            items.append(v)
+        return (dict(zip(items[::2], items[1::2])) if is_map else items), i
+    if 0xCC <= b <= 0xCF:
+        size = 1 << (b - 0xCC)
+        return int.from_bytes(data[i:i + size], "big"), i + size
+    raise OSError(f"unreadable word list: MessagePack type 0x{b:02x}")
+
+
+def read_bytes(url: str) -> bytes:
+    """The whole file at [url] (or a local path): for small files only."""
+    if "://" not in url:
+        return Path(url).read_bytes()
+    with _open(url, 0) as r:
+        return r.read()
+
+
+def frequency_words(cfg: dict, local: str | None = None) -> list[str]:
+    """The `sources.frequency.words` most common words of wordfreq's list, best
+    first, without the ones holding a digit. The wheel must have the config's
+    sha256."""
+    fq = cfg["sources"]["frequency"]
+    wheel = read_bytes(local or fq["url"])
+    got = hashlib.sha256(wheel).hexdigest()
+    if got != fq["sha256"]:
+        raise OSError(f"the word list's sha256 is {got}, not the config's {fq['sha256']}")
+    with zipfile.ZipFile(io.BytesIO(wheel)) as z:
+        data = gzip.decompress(z.read(fq["member"]))
+    pages, _ = unpack(data)
+    if not pages or pages[0] != {"format": "cB", "version": 1}:
+        raise OSError("the word list is not wordfreq's cB format, version 1")
+    out: list[str] = []
+    seen: set[str] = set()
+    for bucket in pages[1:]:             # one list per centibel, most common first
+        for word in bucket:
+            key = word_key(word)
+            if key in seen or any(c.isdigit() for c in key):
+                continue
+            seen.add(key)
+            out.append(key)
+            if len(out) == fq["words"]:
+                return out
+    return out
+
+
+def prune(rec: dict, cfg: dict, wanted: set[str] | None = None) -> dict | None:
     """[rec] cut down to what the converter reads, or None when the line is
-    not for this language or its part of speech is not kept."""
+    not for this language, its part of speech is not kept or (with a frequency
+    list, [wanted]) its word is not one of the common ones."""
     wk = cfg["sources"]["wiktionary"]
     if rec.get("lang_code") != wk["lang_code"]:
         return None
-    if rec.get("pos") not in cfg["filters"]["pos"]:
+    # `filters.keep_names`: the proper nouns that are kept, as nouns (English
+    # files the months only as names).
+    named = rec.get("pos") == "name" and rec.get("word") in (cfg["filters"].get("keep_names") or [])
+    if not named and rec.get("pos") not in cfg["filters"]["pos"]:
+        return None
+    if wanted is not None and word_key(rec.get("word") or "") not in wanted:
         return None
     out = {k: rec[k] for k in KEEP_ENTRY if k in rec}
+    if named:
+        out["pos"] = "noun"
     eng = cfg.get("engines") or {}
     keep_head = eng.get("ipa_hint") == "head_template_tr" or eng.get("reading_source") == "head_template"
     keep_ruby = eng.get("reading_source") == "head_template"
@@ -174,7 +270,8 @@ def file_lines(path: Path):
         yield from f
 
 
-def fetch_wiktionary(cfg: dict, out: Path, source: str | None) -> dict:
+def fetch_wiktionary(cfg: dict, out: Path, source: str | None,
+                     wanted: set[str] | None = None) -> dict:
     wk = cfg["sources"]["wiktionary"]
     lines = file_lines(Path(source)) if source else stream_lines(wk["url"])
     seen = kept = bad = 0
@@ -187,7 +284,7 @@ def fetch_wiktionary(cfg: dict, out: Path, source: str | None) -> dict:
             except ValueError:
                 bad += 1
                 continue
-            lean = prune(rec, cfg)
+            lean = prune(rec, cfg, wanted)
             if lean is None:
                 continue
             kept += 1
@@ -256,10 +353,64 @@ def stream_bz2_lines(url: str, retries: int = 4):
 def tatoeba_urls(cfg: dict, local: str | None) -> dict:
     tb = cfg["sources"]["tatoeba"]
     base = local or tb["base_url"]
-    a, b = tb["lang"], tb["translation"]
+    a = tb["lang"]
+    if dl.monolingual(cfg):
+        urls = {"sentences": f"{base}/{a}/{a}_sentences_detailed.tsv.bz2"}
+        if tb.get("native_speakers_url"):
+            urls["native_speakers"] = (f"{local}/user_languages.tar.bz2" if local
+                                       else tb["native_speakers_url"])
+        return urls
+    b = tb["translation"]
     return {"links": f"{base}/{a}/{a}-{b}_links.tsv.bz2",
             "sentences": f"{base}/{a}/{a}_sentences_detailed.tsv.bz2",
             "translations": f"{base}/{b}/{b}_sentences_detailed.tsv.bz2"}
+
+
+def native_speakers(url: str, lang: str) -> set[str]:
+    """The Tatoeba users who say they are native speakers of [lang] (level 5 of
+    `user_languages.csv`). The archive is read in memory, never unpacked."""
+    names: set[str] = set()
+    with tarfile.open(fileobj=io.BytesIO(read_bytes(url)), mode="r:bz2") as tar:
+        member = next((m for m in tar.getmembers()
+                       if m.isfile() and m.name.endswith("user_languages.csv")), None)
+        if member is None:
+            raise OSError(f"{url}: no user_languages.csv in it")
+        for line in tar.extractfile(member).read().decode("utf-8").split("\n"):
+            f = line.split("\t")
+            if len(f) >= 3 and f[0] == lang and f[1] == "5" and f[2] not in ("", "\\N"):
+                names.add(f[2])
+    return names
+
+
+def fetch_sentences(cfg: dict, out: Path, local: str | None = None) -> dict:
+    """Tatoeba's sentences of a monolingual language, each with its id and
+    author (CC BY 2.0 FR needs the credit): short enough and, when the config
+    names the file, by a self-declared native speaker."""
+    ex = cfg["examples"]["tatoeba"]
+    lang = cfg["sources"]["tatoeba"]["lang"]
+    urls = tatoeba_urls(cfg, local)
+    natives = native_speakers(urls["native_speakers"], lang) if "native_speakers" in urls else None
+    read = n = 0
+    with open(out, "wb") as raw, gzip.GzipFile(
+            filename="", mode="wb", fileobj=raw, compresslevel=6, mtime=0) as gz:
+        for line in stream_bz2_lines(urls["sentences"]):
+            f = line.split("\t")
+            if len(f) < 4 or not f[0].isdigit():
+                continue
+            read += 1
+            by = "" if f[3] == "\\N" else f[3]
+            if natives is not None and by not in natives:
+                continue
+            text = dl.nfc(f[2]).strip()
+            if not 0 < len(text) <= ex["max_chars"]:
+                continue
+            rec = {"id": int(f[0]), "t": text}
+            if by:
+                rec["by"] = by
+            gz.write((dl.jdump(rec) + "\n").encode("utf-8"))
+            n += 1
+    return {"sentences_read": read, "native_speakers": None if natives is None else len(natives),
+            "sentences_kept": n}
 
 
 def fetch_tatoeba(cfg: dict, out: Path, local: str | None = None) -> dict:
@@ -269,7 +420,9 @@ def fetch_tatoeba(cfg: dict, out: Path, local: str | None = None) -> dict:
     sentences (only the ids the links name). A sentence is kept when it is
     short enough and has a translation; its translation is the oldest linked
     one. Each pair keeps the sentence id and author of both sides (CC BY 2.0 FR
-    needs the credit)."""
+    needs the credit). A monolingual language has no pairs: `fetch_sentences`."""
+    if dl.monolingual(cfg):
+        return fetch_sentences(cfg, out, local)
     ex = cfg["examples"]["tatoeba"]
     urls = tatoeba_urls(cfg, local)
     link: dict[int, int] = {}
@@ -328,6 +481,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--work", required=True, help="working folder (never inside the repo)")
     ap.add_argument("--input", help="a local kaikki JSONL file to read instead of the URL")
     ap.add_argument("--tatoeba-dir", help="a local copy of Tatoeba's per_language folder (tests)")
+    ap.add_argument("--word-list", help="a local copy of the frequency list's wheel")
     ap.add_argument("--source", choices=["all", "wiktionary", "tatoeba"], default="all",
                     help="which source to fetch (default: every one the config names)")
     ap.add_argument("--config", help="a config file (default tools/dictionary_langs/<lang>.yaml)")
@@ -348,7 +502,16 @@ def main(argv: list[str]) -> int:
         t = dl.Measure()
         wk = cfg["sources"]["wiktionary"]
         info = _source_info(args.input or wk["url"], bool(args.input))
-        counts = fetch_wiktionary(cfg, work / "wiktionary.jsonl.gz", args.input)
+        wanted = None
+        if "frequency" in cfg["sources"]:
+            fq = cfg["sources"]["frequency"]
+            ranked = frequency_words(cfg, args.word_list)
+            (work / "wordlist.txt").write_text("".join(w + "\n" for w in ranked), encoding="utf-8")
+            sources["frequency"] = {"url": fq["url"], "licence": fq["licence"],
+                                    "licence_url": fq["licence_url"], "fetched": fetched,
+                                    "date": fq["dump"], "sha256": fq["sha256"], "words": len(ranked)}
+            wanted = set(ranked)
+        counts = fetch_wiktionary(cfg, work / "wiktionary.jsonl.gz", args.input, wanted)
         sources["wiktionary"] = {"url": wk["url"], "licence": wk["licence"],
                                  "licence_url": wk["licence_url"], "fetched": fetched,
                                  "local_input": bool(args.input), **info, **counts}

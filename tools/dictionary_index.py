@@ -66,6 +66,11 @@ def build_index(root: Path) -> dict:
     return {"format": dl.FORMAT_VERSION, "languages": langs}
 
 
+def _example(ex: dict) -> str:
+    """The sentence, and its translation where the pack has one."""
+    return f"{ex['t']} / {ex['tr']}" if ex.get("tr") else ex["t"]
+
+
 def spotcheck(pack_dir: Path, count: int, seed: int) -> str:
     pack = dp.Pack(pack_dir)
     m = pack.manifest
@@ -90,9 +95,9 @@ def spotcheck(pack_dir: Path, count: int, seed: int) -> str:
             tags = f" ({', '.join(s['t'])})" if s.get("t") else ""
             out.append(f"{j}. {s['g']}{tags}")
             for ex in s.get("ex", []):
-                out.append(f"   - {ex['t']} / {ex['tr']}")
+                out.append(f"   - {_example(ex)}")
         for ex in e.get("ex", []):
-            out.append(f"   - [Tatoeba #{ex['id']}, {ex.get('by', '')}] {ex['t']} / {ex['tr']}")
+            out.append(f"   - [Tatoeba #{ex['id']}, {ex.get('by', '')}] {_example(ex)}")
         if e.get("fm"):
             out.append(f"Forms ({len(e['fm'])}): " + "; ".join(f"{f} ({' '.join(t)})" for f, t in e["fm"][:6])
                        + (" ..." if len(e["fm"]) > 6 else ""))
@@ -117,6 +122,10 @@ def build_report(work: Path, pack_dir: Path) -> str:
     val = _load(work / "validate-report.json").get("stats", {})
     w = src.get("sources", {}).get("wiktionary", {})
     e = m["counts"]["entries"]
+    tsrc = src.get("sources", {}).get("tatoeba") or {}
+    freq = src.get("sources", {}).get("frequency")
+    kept = (f"{tsrc['sentences_kept']} short enough and by a self-declared native speaker."
+            if "sentences_kept" in tsrc else f"{tsrc.get('pairs_kept')} with a translation and short enough.")
     out = [f"# Build report: {m['name']} dictionary, version {m['version']}", "",
            f"Format {m['format']}, licence {m['licence']}, `min_app` {m['min_app']} (placeholder until the "
            f"Words tab ships), reviewed: {'yes' if m['reviewed'] else 'not yet'}.", "",
@@ -126,11 +135,14 @@ def build_report(work: Path, pack_dir: Path) -> str:
            f"{w.get('lines_kept')} kept for their part of speech and language.",
            ] + ([f"* Tatoeba: `{src['sources']['tatoeba']['url']}` (per-language exports), dump "
                  f"{src['sources']['tatoeba'].get('date')}, licence {src['sources']['tatoeba']['licence']}; "
-                 f"{src['sources']['tatoeba'].get('sentences_read')} sentences read, "
-                 f"{src['sources']['tatoeba'].get('pairs_kept')} with a translation and short enough."]
-                if "tatoeba" in src.get("sources", {}) else []) + [
-           "* Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); "
-           "Wiktionary's own is not read.", "", "## Measured", "",
+                 f"{src['sources']['tatoeba'].get('sentences_read')} sentences read, {kept}"]
+                if "tatoeba" in src.get("sources", {}) else []) + (
+               [f"* Word choice: the {freq['words']} most common words of `{freq['url']}` (released "
+                f"{freq['date']}, sha256 `{freq['sha256']}`), licence {freq['licence']}."] if freq else []) + [
+           ("* Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); "
+            "Wiktionary's own is not read." if "e" in m["sources"] else
+            "* Pronunciation: none. No engine of the app's speaks this language, and Wiktionary's own is not read."),
+           "", "## Measured", "",
            "| Step | Wall time | Peak memory |", "|---|---|---|"]
     for name, rep in (("fetch (streams the dump)", src), ("convert", conv), ("link examples", exr), ("normalise", norm),
                       ("validate entries", val), ("build", bld)):
