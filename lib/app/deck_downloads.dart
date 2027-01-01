@@ -23,6 +23,10 @@ import 'media_image_cache.dart';
 import 'script_fonts.dart';
 import 'startup_marks.dart';
 
+part 'deck_downloads_index.dart';
+part 'deck_downloads_jobs.dart';
+part 'deck_downloads_updates.dart';
+
 /// A downloaded deck file to check: its path and bytes. Plain data, so that a
 /// batch crosses to an isolate.
 typedef DeckFileBytes = ({String path, Uint8List bytes});
@@ -320,20 +324,6 @@ class DeckDownloads extends ChangeNotifier {
   /// place.
   final bool parseOffUi;
 
-  Future<DeckIndex> _parseIndex(String text) => parseOffUi
-      ? parseIndexInIsolate(
-          text,
-          appVersion: appVersion,
-          onFallback: _log?.warning,
-        )
-      : Future<DeckIndex>.sync(
-          () => DeckIndex.parse(text, appVersion: appVersion),
-        );
-
-  Future<ReviewQueue> _parseQueue(String text) => parseOffUi
-      ? parseReviewQueueInIsolate(text, onFallback: _log?.warning)
-      : Future<ReviewQueue>.sync(() => ReviewQueue.parse(text));
-
   /// With [deferFonts], how long after the first fonts the rest are loaded:
   /// the fonts of the languages the learner learns and the content fonts
   /// come first, the others (the language picker's scripts) after this
@@ -362,59 +352,6 @@ class DeckDownloads extends ChangeNotifier {
   /// is. Set by `AppState`; null says none is.
   bool Function()? lessonOpen;
 
-  /// [language]'s [courseWants], once its course is settled.
-  CourseWants? _courseOf(String language) {
-    final wants = courseWants?.call(language);
-    return wants == null || wants.shown.isEmpty ? null : wants;
-  }
-
-  /// The languages whose layers of [entry] download for a course not yet
-  /// settled: those a learner who speaks [spoken] would learn it from, what
-  /// [courseWants] keeps besides, and English, which fills in for a unit not
-  /// written in them.
-  List<String> _spokenNatives(IndexLanguage entry, List<String> spoken) {
-    final listed = <String>{for (final n in entry.natives) n.code};
-    final also = courseWants?.call(entry.code).also ?? const <String>{};
-    return <String>{
-      ...entry.nativesFor(spoken),
-      for (final code in <String>[...also, englishCode])
-        if (listed.contains(code)) code,
-    }.toList();
-  }
-
-  /// The files of [entry] wanted on the phone, but for the hidden decks added
-  /// ([_wantedFiles]): what its course is shown through, and with [next]
-  /// what it waits for; before that is settled, [_spokenNatives].
-  List<IndexFile> _wanted(
-    IndexLanguage entry,
-    List<String> spoken, {
-    bool next = true,
-  }) {
-    final course = _courseOf(entry.code);
-    if (course == null) return entry.filesFor(_spokenNatives(entry, spoken));
-    return entry.filesForCourse(<List<String>>[
-      course.shown,
-      if (next && course.next.isNotEmpty) course.next,
-    ], every: course.also);
-  }
-
-  /// The files that make [entry] ready to learn: its first decks as its
-  /// course is shown, or before that is settled, in the languages spoken.
-  List<IndexFile> _firstWanted(IndexLanguage entry, List<String> spoken) {
-    final course = _courseOf(entry.code);
-    return course == null
-        ? entry.firstFiles(entry.nativesFor(spoken), count: decksBeforeReady)
-        : entry.firstOf(
-            entry.filesForCourse(<List<String>>[course.shown]),
-            count: decksBeforeReady,
-          );
-  }
-
-  List<IndexFile> _notOnPhone(List<IndexFile> listed) => <IndexFile>[
-    for (final file in listed)
-      if (!_onPhone.containsKey(file.path)) file,
-  ];
-
   // Progress notifications are kept to one per [progressNotifyMs], however
   // many files arrive: the UI redraws the bar, not once per file.
   static const int progressNotifyMs = 100;
@@ -431,47 +368,12 @@ class DeckDownloads extends ChangeNotifier {
   /// Why the files last changed, for the log of the reload that follows.
   String changeCause = 'files downloaded';
 
-  Future<T> _span<T>(
-    String what,
-    FutureOr<T> Function() body, {
-    String isolate = 'main',
-    Map<String, Object?> extra = const <String, Object?>{},
-  }) {
-    final m = marks;
-    return m == null
-        ? Future<T>.sync(body)
-        : m.span(what, body, isolate: isolate, extra: extra);
-  }
-
   // What an update spent on fetching and hashing, summed over its files, and
   // how many files and bytes it checked: one log line each when it ends.
   int _fetchMs = 0;
   int _shaMs = 0;
   int _fetchedFiles = 0;
   int _fetchedBytes = 0;
-
-  void _recordUpdateTotals() {
-    final m = marks;
-    if (m == null) return;
-    m
-      ..record(
-        'update: fetch',
-        _fetchMs,
-        extra: <String, Object?>{
-          'files': _fetchedFiles,
-          'bytes': _fetchedBytes,
-        },
-      )
-      ..record(
-        'update: sha',
-        _shaMs,
-        extra: <String, Object?>{'files': _fetchedFiles},
-      );
-    _fetchMs = 0;
-    _shaMs = 0;
-    _fetchedFiles = 0;
-    _fetchedBytes = 0;
-  }
 
   final DeckFileCheck check;
 
@@ -575,29 +477,6 @@ class DeckDownloads extends ChangeNotifier {
           // `whenComplete` would then wait on for ever.
           _resourceJobs.remove(language);
         });
-  }
-
-  Future<List<LanguageResource>> _readResources(
-    String language,
-    IndexFile file,
-  ) async {
-    final note = 'resources-$language.yaml';
-    try {
-      var text = await files.readNote(note);
-      if (text == null || sha256Hex(utf8.encode(text)) != file.sha256) {
-        final fetched = await _fetchChecked(file);
-        final bytes = fetched.bytes;
-        if (bytes == null) return const <LanguageResource>[];
-        text = utf8.decode(bytes);
-        await files.writeNote(note, text);
-      }
-      final found = parseLanguageResources(text);
-      _resources[language] = (sha256: file.sha256, found: found);
-      return found;
-    } on Object catch (e) {
-      _log?.warning('Resources of $language could not be read: $e');
-      return const <LanguageResource>[];
-    }
   }
 
   // ---------------------------------------------------------------------------
@@ -713,13 +592,8 @@ class DeckDownloads extends ChangeNotifier {
   /// The last index read, or null if none ever was.
   DeckIndex? get index => _index;
 
-  IndexStatus get indexStatus => _indexStatus;
-
   /// Why the index could not be read, when [indexStatus] is failed.
   DeckDownloadFailure? get indexFailure => _indexFailure;
-
-  /// When the last check reached GitHub.
-  DateTime? get checkedAt => _checkedAt;
 
   ReviewQueue _reviewQueue = ReviewQueue.empty;
 
@@ -853,97 +727,7 @@ class DeckDownloads extends ChangeNotifier {
     _notify();
   }
 
-  /// Loads the fonts on the phone for the learner's languages and the
-  /// content fonts, then the others after [otherFontsDelay], off the first
-  /// frame's path (#1699). Called once, after the first frame, by the app.
-  /// Does nothing without [deferFonts], whose fonts [open] loaded. Never
-  /// throws: a font that fails is logged and its script keeps the phone's
-  /// font.
-  Future<void> loadFontsInBackground() async {
-    if (!deferFonts || _disposed) return;
-    try {
-      final first = _firstFontScripts();
-      await _serialFonts(
-        () => _span(
-          'fonts: learner and content',
-          () => _loadFonts(onlyScripts: first),
-          extra: <String, Object?>{
-            'scripts': first?.length ?? 'all',
-            'indexKnown': _index != null,
-          },
-        ),
-      );
-      if (fontsOnDemand) return;
-      final delay = otherFontsDelay;
-      if (delay != null) {
-        await Future<void>.delayed(delay);
-        if (_disposed) return;
-      }
-      await _serialFonts(() => _span('fonts: the others', _loadFonts));
-    } on Object catch (e, st) {
-      _log?.error(
-        describeError('Deck downloads: loading fonts in background', e, st),
-      );
-    }
-  }
-
-  /// The scripts of the fonts loaded first: the content fonts and those of
-  /// the languages the learner learns, as the index lists them; null (every
-  /// font) when that cannot be told yet.
-  Set<String>? _firstFontScripts() {
-    final index = _index;
-    final learning = learningLanguages;
-    if (index == null || learning == null) {
-      return fontsOnDemand ? contentFontScripts.toSet() : null;
-    }
-    return _scriptsOf(index, learning());
-  }
-
-  Set<String> _scriptsOf(DeckIndex index, Iterable<String> languages) =>
-      <String>{
-        ...contentFontScripts,
-        for (final code in languages)
-          for (final font in index.language(code)?.fonts ?? const <IndexFont>[])
-            font.script,
-      };
-
   Future<void> _fontsChain = Future<void>.value();
-
-  /// Runs [job] after the font loads before it: two passes never register a
-  /// font twice.
-  Future<void> _serialFonts(Future<void> Function() job) {
-    final next = _fontsChain.then((_) => job());
-    _fontsChain = next.then((_) {}, onError: (Object _) {});
-    return next;
-  }
-
-  /// Loads the fonts on the phone of [languages], when they are not loaded
-  /// yet: what a language needs once it is in use (it was selected, or the
-  /// index became known). Does nothing without [fontsOnDemand] or the index,
-  /// or when they are all loaded. Never throws.
-  Future<void> loadFontsFor(Iterable<String> languages) async {
-    if (!deferFonts || !fontsOnDemand || _disposed) return;
-    try {
-      final index = _index;
-      if (index == null) return;
-      final scripts = _scriptsOf(index, languages);
-      final waiting = _fontsOnPhone.values.any(
-        (font) =>
-            scripts.contains(font.script) &&
-            !fonts.isLoaded(font) &&
-            (usesFont == null || usesFont!(font.script)),
-      );
-      if (!waiting) return;
-      await _serialFonts(
-        () => _span(
-          'fonts: for ${languages.join(', ')}',
-          () => _loadFonts(onlyScripts: scripts),
-        ),
-      );
-    } on Object catch (e, st) {
-      _log?.error(describeError('Deck downloads: loading fonts of', e, st));
-    }
-  }
 
   /// Loads the fonts on the phone that are not loaded yet, so that text in
   /// their scripts is drawn in them (ADR-0042); with [onlyScripts], only those
@@ -1039,36 +823,8 @@ class DeckDownloads extends ChangeNotifier {
     return true;
   }
 
-  bool _indexFailed(DeckDownloadFailure failure, String why) {
-    // An index read before stays in use: only its status says it is old.
-    _indexStatus = IndexStatus.failed;
-    _indexFailure = failure;
-    _log?.warning('Deck index failed (${failure.name}): $why');
-    _notify();
-    return false;
-  }
-
   /// Makes sure an index is known: the one kept, or one read now.
   Future<bool> ensureIndex() async => _index != null || await refreshIndex();
-
-  /// Runs [attempt], [language]'s download or update. When a file did not
-  /// match the index, it may have changed on `main` since the index was
-  /// read: the index is read again, the updates waiting worked out again
-  /// from it, and [attempt] run once more. Returns why it failed, if it did.
-  Future<DeckDownloadFailure?> _againIfStale(
-    String language,
-    Future<DeckDownloadFailure?> Function() attempt,
-  ) async {
-    final failure = await attempt();
-    if (failure != DeckDownloadFailure.badFile) return failure;
-    _log?.event('Deck files did not match the index: reading it again');
-    if (!await refreshIndex(fresh: true)) {
-      return _failed(language, _indexFailure ?? DeckDownloadFailure.badFile);
-    }
-    if (_spoken case final spoken?) _findUpdates(spoken);
-    _failures.remove(language);
-    return attempt();
-  }
 
   // ---------------------------------------------------------------------------
   // What is on the phone
@@ -1106,22 +862,6 @@ class DeckDownloads extends ChangeNotifier {
     (f) => f.language == language && !f.isLanguageFile && !f.isMedia,
   );
 
-  /// The files of [language] a learner who speaks [spoken] has yet to
-  /// download, as the index lists them.
-  List<IndexFile> missing(String language, List<String> spoken) {
-    final entry = _index?.language(language);
-    if (entry == null) return const <IndexFile>[];
-    return _notOnPhone(_wanted(entry, spoken));
-  }
-
-  /// [missing] of the course as it is shown now, without the language it
-  /// waits for: what the course on screen lacks.
-  List<IndexFile> missingShown(String language, List<String> spoken) {
-    final entry = _index?.language(language);
-    if (entry == null) return const <IndexFile>[];
-    return _notOnPhone(_wanted(entry, spoken, next: false));
-  }
-
   /// The files of [language]'s course taken through [chain] alone that are
   /// not on the phone.
   List<IndexFile> missingIn(String language, List<String> chain) {
@@ -1156,16 +896,6 @@ class DeckDownloads extends ChangeNotifier {
         missingIn(language, next).isEmpty;
   }
 
-  /// Whether some files of [language] cannot be downloaded until the app
-  /// is updated: they are of a newer schema than it reads, or need a newer
-  /// app than this one (`min_app`, ADR-0052).
-  bool needsNewerApp(String language, List<String> spoken) {
-    final entry = _index?.language(language);
-    if (entry == null) return false;
-    final natives = _courseOf(language)?.shown ?? entry.nativesFor(spoken);
-    return entry.appTooOld || entry.unreadable(natives).isNotEmpty;
-  }
-
   /// How many decks, over every language the index lists, wait for an app
   /// update: new decks whose `min_app` is newer than this app, which are
   /// not downloaded (ADR-0052). A deck is counted once, its core and
@@ -1183,49 +913,6 @@ class DeckDownloads extends ChangeNotifier {
     }
     return waiting.length;
   }
-
-  /// How [language] stands on this phone.
-  LanguageDownloadState stateOf(String language, List<String> spoken) {
-    if (_progress.containsKey(language)) {
-      return LanguageDownloadState.downloading;
-    }
-    if (_failures.containsKey(language)) return LanguageDownloadState.failed;
-    if (!languagesOnPhone.contains(language)) {
-      return LanguageDownloadState.notOnPhone;
-    }
-    final index = _index;
-    if (index != null && index.language(language) == null) {
-      return LanguageDownloadState.notOffered;
-    }
-    if (_updates.containsKey(language)) {
-      return LanguageDownloadState.updateWaiting;
-    }
-    if (missing(language, spoken).isNotEmpty) {
-      return LanguageDownloadState.partial;
-    }
-    return LanguageDownloadState.upToDate;
-  }
-
-  /// How far [language]'s download has got, while it downloads.
-  DownloadProgress? progressOf(String language) => _progress[language];
-
-  /// The script of a font [language]'s download is still fetching, or null
-  /// when it fetches none: the downloads then say the font is coming too
-  /// (ADR-0042).
-  String? fontDownloading(String language) {
-    final scripts = _fontScripts[language];
-    return scripts == null || scripts.isEmpty ? null : scripts.first;
-  }
-
-  /// The fonts of [entry] not on the phone, or changed since.
-  List<IndexFont> _fontsToFetch(IndexLanguage entry) => <IndexFont>[
-    for (final font in entry.fonts)
-      if (_fontsOnPhone[font.path]?.sha256 != font.sha256 &&
-          (wantsFont == null ||
-              wantsFont!(font.script) ||
-              _fontsOnPhone.containsKey(font.path)))
-        font,
-  ];
 
   /// The size of the fonts a download of [language] would bring, for a
   /// size said before it (ADR-0042).
@@ -1249,32 +936,6 @@ class DeckDownloads extends ChangeNotifier {
   bool hasFont(String script) =>
       _fontsOnPhone.values.any((font) => font.script == script);
 
-  /// Whether the font of [script] is downloading on its own ([downloadFont]).
-  bool isFontDownloading(String script) => _fontsFetching.contains(script);
-
-  /// Downloads the font of [script] alone, as the learner asked in the font
-  /// check (#611), checks it as every font is, and loads it. Null once it
-  /// is on the phone, else why not.
-  Future<DeckDownloadFailure?> downloadFont(String script) async {
-    if (_fontsFetching.contains(script)) return null;
-    _fontsFetching.add(script);
-    _notify();
-    final key = 'font:$script';
-    try {
-      if (!await ensureIndex()) return _indexFailure;
-      final font = fontOffered(script);
-      if (font == null) return DeckDownloadFailure.notOffered;
-      final failure = await _downloadFonts(key, <IndexFont>[font], (_) {});
-      // One already on the phone, from a course, is loaded at once.
-      if (failure == null) await _loadFonts();
-      return failure;
-    } finally {
-      _failures.remove(key);
-      _fontsFetching.remove(script);
-      _notify();
-    }
-  }
-
   /// Deletes the downloaded font of [script], when the learner asks to
   /// (#611). It stays drawn with the phone's own font; a course that needs
   /// it downloads it again only if the learner says so.
@@ -1296,44 +957,6 @@ class DeckDownloads extends ChangeNotifier {
     }
     _notify();
   }
-
-  /// How much of [language] a learner who speaks [spoken] has on the phone,
-  /// with what has arrived of a download under way: its decks (a deck
-  /// counts once all its files are in) and bytes, of all it has for them,
-  /// and where the first [decksBeforeReady] decks end. Null without an
-  /// index that lists it.
-  LanguageDownload? languageDownload(String language, List<String> spoken) {
-    final entry = _index?.language(language);
-    if (entry == null) return null;
-    final wanted = _wanted(entry, spoken);
-    final fetched = _fetched[language] ?? const <String>{};
-    bool isIn(IndexFile f) =>
-        _onPhone.containsKey(f.path) || fetched.contains(f.path);
-    final byDeck = <String, List<IndexFile>>{};
-    for (final file in wanted) {
-      if (file.deck case final deck?) {
-        (byDeck[deck] ??= <IndexFile>[]).add(file);
-      }
-    }
-    // A deck counts once a learner can open it: a core alone teaches nobody.
-    final teaching = byDeck.values.where((files) => files.any((f) => !f.core));
-    return (
-      decks: teaching.where((files) => files.every(isIn)).length,
-      totalDecks: teaching.length,
-      bytes: wanted.where(isIn).fold(0, (sum, f) => sum + f.size),
-      totalBytes: wanted.fold(0, (sum, f) => sum + f.size),
-      readyBytes: _firstWanted(entry, spoken).fold(0, (sum, f) => sum + f.size),
-      ready: isReady(language, spoken),
-    );
-  }
-
-  /// Whether [language]'s download was cancelled: the rest waits on
-  /// Languages I'm learning, and is not resumed at launch.
-  bool isPaused(String language) => _paused.contains(language);
-
-  /// Whether [language]'s download was finished once: what it lacks now is an
-  /// update, offered as one, not a download cut short.
-  bool isFinished(String language) => _complete.contains(language);
 
   /// Why [language]'s last download failed, until it is tried again.
   DeckDownloadFailure? failureOf(String language) => _failures[language];
@@ -1362,40 +985,6 @@ class DeckDownloads extends ChangeNotifier {
     await _saveState();
   }
 
-  /// Lets [language] download again after [cancel], when the learner asks.
-  void _unpause(String language) {
-    _stopping.remove(language);
-    if (_paused.remove(language)) unawaited(_saveState());
-  }
-
-  /// Downloads what [language] needs before it can be learned by someone
-  /// who speaks [spoken] ([isReady]). Reads the index first if none is
-  /// kept. Returns null once it is ready, else why not.
-  Future<DeckDownloadFailure?> downloadFirst(
-    String language,
-    List<String> spoken,
-  ) {
-    _unpause(language);
-    return _first(language, spoken);
-  }
-
-  Future<DeckDownloadFailure?> _first(String language, List<String> spoken) =>
-      _job(
-        language,
-        () => _againIfStale(language, () async {
-          if (!await ensureIndex()) return _indexFailure;
-          final entry = _index!.language(language);
-          if (entry == null) return DeckDownloadFailure.notOffered;
-          if (entry.appTooOld) return DeckDownloadFailure.appTooOld;
-          return _fetchAndKeep(
-            language,
-            _firstWanted(entry, spoken),
-            groups: false,
-            fonts: _fontsToFetch(entry),
-          );
-        }),
-      );
-
   /// Downloads the rest of [language] for someone who speaks [spoken], a
   /// few decks at a time, and marks it complete. Returns null when all of
   /// it is in, else why not; what came before a failure is kept.
@@ -1406,39 +995,6 @@ class DeckDownloads extends ChangeNotifier {
     _unpause(language);
     return _rest(language, spoken);
   }
-
-  Future<DeckDownloadFailure?> _rest(String language, List<String> spoken) =>
-      _job(
-        language,
-        () => _againIfStale(language, () async {
-          if (!await ensureIndex()) return _indexFailure;
-          final entry = _index!.language(language);
-          if (entry == null) return DeckDownloadFailure.notOffered;
-          if (entry.appTooOld) return DeckDownloadFailure.appTooOld;
-          final failure = await _fetchAndKeep(
-            language,
-            _wanted(entry, spoken),
-            groups: true,
-            fonts: _fontsToFetch(entry),
-          );
-          // A language chosen while this ran is left to the run it starts.
-          if (failure == null &&
-              !_paused.contains(language) &&
-              missing(language, spoken).isEmpty) {
-            _finish(language);
-            await _saveState();
-          }
-          return failure;
-        }),
-      );
-
-  /// "Try again" for [language], on the phone, whose last download or
-  /// update failed: its update again, when one is waiting, else the rest
-  /// of its decks. The rest alone would skip the files an update changes.
-  Future<DeckDownloadFailure?> retry(String language, List<String> spoken) =>
-      _updates.containsKey(language)
-      ? update(<String>[language])
-      : downloadRest(language, spoken);
 
   /// Downloads [language]'s first decks, then the rest in the background,
   /// as on first launch and when a language is added. Completes once it is
@@ -1452,172 +1008,6 @@ class DeckDownloads extends ChangeNotifier {
       unawaited(_rest(language, spoken));
     }
     return failure;
-  }
-
-  /// At launch: finishes the languages whose download was cut short, in
-  /// the background, from the index kept. Touches the network only if one
-  /// was.
-  Future<void> resume(Iterable<String> learning, List<String> spoken) async {
-    for (final language in <String>{...learning, ...languagesOnPhone}) {
-      if (_complete.contains(language) || _paused.contains(language)) continue;
-      if (_index?.language(language) == null) continue;
-      if (missing(language, spoken).isEmpty) {
-        _finish(language);
-        await _saveState();
-        continue;
-      }
-      if (!languagesOnPhone.contains(language)) continue;
-      await _rest(language, spoken);
-    }
-  }
-
-  // ---------------------------------------------------------------------------
-  // Only what is used (ADR-0064, wiki/Plan-Language-Selection.md, Downloads)
-
-  void _finish(String language) {
-    _complete.add(language);
-    _unfinished.remove(language);
-    if (_wantsKey(language) case final key?) _wants[language] = key;
-  }
-
-  /// What [language]'s [courseWants] says, as one string; null before the
-  /// index lists it, and with no [courseWants].
-  String? _wantsKey(String language) {
-    if (_index?.language(language) == null) return null;
-    final wants = courseWants?.call(language);
-    if (wants == null) return null;
-    return <String>[
-      wants.shown.join(','),
-      wants.next.join(','),
-      (wants.also.toList()..sort()).join(','),
-    ].join('|');
-  }
-
-  /// Looks again at what each finished language wants: one that now wants a
-  /// file not on the phone is a download to finish ([resume] takes it, and
-  /// it is no update), and one that no longer does is finished again. Called
-  /// by `AppState` when a setting that [courseWants] reads changes.
-  void wantsChanged(List<String> spoken) {
-    var moved = false;
-    for (final language in <String>{..._complete, ..._unfinished}) {
-      final key = _wantsKey(language);
-      final old = _wants[language];
-      if (key == null || key == old) continue;
-      _wants[language] = key;
-      moved = true;
-      if (old == null) continue;
-      final lacking = missing(language, spoken).isNotEmpty;
-      if (lacking && _complete.remove(language)) {
-        _unfinished.add(language);
-        _updates = Map<String, LanguageChanges>.of(_updates)..remove(language);
-      } else if (!lacking && _unfinished.remove(language)) {
-        _complete.add(language);
-      }
-    }
-    if (!moved) return;
-    _notify();
-    unawaited(_saveState());
-  }
-
-  /// Takes off the phone the layers [language]'s course no longer uses.
-  /// Nothing is deleted unless the kept index lists the language, the course
-  /// is settled ([courseWants]), every file it wants is on the phone and no
-  /// drill or lesson is open ([lessonOpen]). Only a layer the index lists
-  /// goes, by its path: never a hidden deck's, nor one this app cannot read,
-  /// nor the last layer of a deck that stays. The learner's progress, which
-  /// is in the review log, stays. Never throws.
-  Future<void> prune(String language, List<String> spoken) async {
-    try {
-      if (_unwanted(language, spoken).isEmpty) return;
-      await _job(language, () async {
-        var gone = 0;
-        // Asked again in the write itself: a lesson may have opened, or the
-        // choice changed, while this waited its turn.
-        await _writing(() async {
-          final paths = _unwanted(language, spoken);
-          if (paths.isEmpty) return;
-          await files.putAll(const <IndexFile, List<int>>{}, remove: paths);
-          _onPhone = await files.manifest();
-          gone = paths.length;
-        });
-        if (gone == 0) return null;
-        _log?.event('Unused layers removed for $language: $gone files');
-        _notify();
-        await _filesChanged('files removed', <String>[language]);
-        return null;
-      });
-    } on Object catch (e, stack) {
-      _log?.error('Layers of $language could not be removed: $e\n$stack');
-    }
-  }
-
-  /// The paths of [language]'s layers [prune] may delete now; empty when any
-  /// of its conditions does not hold.
-  List<String> _unwanted(String language, List<String> spoken) {
-    final entry = _index?.language(language);
-    if (entry == null ||
-        _courseOf(language) == null ||
-        (lessonOpen?.call() ?? false)) {
-      return const <String>[];
-    }
-    final wanted = _wanted(entry, spoken);
-    if (_notOnPhone(wanted).isNotEmpty) return const <String>[];
-    final paths = <String>{for (final file in wanted) file.path};
-    final kept = <String>{
-      for (final file in wanted)
-        if (file.native != null) file.layerKey,
-    };
-    final hidden = <String>{
-      for (final shelf in entry.shelves)
-        if (shelf.hidden) shelf.file.path,
-    };
-    return <String>[
-      for (final file in entry.files)
-        if (file.native != null &&
-            file.readable &&
-            _onPhone.containsKey(file.path) &&
-            !paths.contains(file.path) &&
-            !hidden.contains(file.path) &&
-            kept.contains(file.layerKey))
-          file.path,
-    ];
-  }
-
-  // ---------------------------------------------------------------------------
-  // Hidden decks (deck-kinds plan, D3, T12)
-
-  /// The hidden decks of [language] that are on the phone, by deck key
-  /// ([IndexShelf.deckKey]): those a learner added. A hidden deck is on the
-  /// phone only because it was added, so this is the set the Decks tab lists
-  /// under "Added from search".
-  Set<String> hiddenDecksOnPhone(String language) {
-    final entry = _index?.language(language);
-    if (entry == null) return const <String>{};
-    return <String>{
-      for (final shelf in entry.shelves)
-        if (shelf.hidden && _onPhone.containsKey(shelf.file.path))
-          shelf.deckKey,
-    };
-  }
-
-  /// Whether the hidden deck [deckKey] of [language] is on the phone.
-  bool hasHiddenDeck(String language, String deckKey) =>
-      hiddenDecksOnPhone(language).contains(deckKey);
-
-  /// The languages whose layers of the hidden deck [deckKey] are fetched:
-  /// the first the course is shown through that has it, else those a learner
-  /// who speaks [spoken] would learn it from.
-  List<String> _hiddenNatives(
-    IndexLanguage entry,
-    String deckKey,
-    List<String> spoken,
-  ) {
-    final have = <String>{
-      for (final shelf in entry.shelves)
-        if (shelf.hidden && shelf.deckKey == deckKey) ?shelf.file.native,
-    };
-    final first = _courseOf(entry.code)?.shown.where(have.contains).firstOrNull;
-    return first == null ? entry.nativesFor(spoken) : <String>[first];
   }
 
   /// Downloads the hidden deck [deckKey] of [language] for a learner who
@@ -1672,75 +1062,6 @@ class DeckDownloads extends ChangeNotifier {
         }
       }),
     );
-  }
-
-  /// Takes the hidden deck [deckKey] of [language] off the phone again. Only a
-  /// hidden deck the index lists is ever removed, never a visible one's files.
-  /// The learner's progress, which is in the review log, stays. Never throws.
-  Future<void> removeHidden(String language, String deckKey) async {
-    try {
-      final entry = _index?.language(language);
-      if (entry == null) {
-        _log?.warning('Hidden deck $deckKey not removed: no index is known');
-        return;
-      }
-      final paths = <String>[
-        for (final shelf in entry.shelves)
-          if (shelf.hidden &&
-              shelf.deckKey == deckKey &&
-              _onPhone.containsKey(shelf.file.path))
-            shelf.file.path,
-      ];
-      if (paths.isEmpty) return;
-      await _writing(() async {
-        await files.putAll(const <IndexFile, List<int>>{}, remove: paths);
-        _onPhone = await files.manifest();
-      });
-      _log?.event('Hidden deck removed from the phone: $deckKey');
-      _notify();
-      await _filesChanged('files downloaded', <String>[language]);
-    } on Object catch (e, stack) {
-      _log?.error('Hidden deck $deckKey could not be removed: $e\n$stack');
-    }
-  }
-
-  /// The files [entry] wants on the phone: [_wanted], and the files of each
-  /// hidden deck a learner added, in the layers on the phone, so that an
-  /// added deck is updated with the rest.
-  List<IndexFile> _wantedFiles(IndexLanguage entry, List<String> spoken) {
-    final added = <String, Set<String>>{};
-    for (final shelf in entry.shelves) {
-      if (!shelf.hidden || !_onPhone.containsKey(shelf.file.path)) continue;
-      final layers = added[shelf.deckKey] ??= <String>{};
-      if (shelf.file.native case final native?) layers.add(native);
-    }
-    return <IndexFile>[
-      ..._wanted(entry, spoken),
-      // With no layer of it known on the phone (renamed, say), those a new
-      // fetch would take.
-      for (final MapEntry(:key, :value) in added.entries)
-        ...entry.hiddenFilesFor(
-          key,
-          value.isEmpty ? _hiddenNatives(entry, key, spoken) : value,
-        ),
-    ];
-  }
-
-  /// Runs [body] as [language]'s one job: a second call while it runs
-  /// waits for the first.
-  Future<DeckDownloadFailure?> _job(
-    String language,
-    Future<DeckDownloadFailure?> Function() body,
-  ) {
-    final running = _jobs[language];
-    late final Future<DeckDownloadFailure?> next;
-    next = (running ?? Future<DeckDownloadFailure?>.value(null))
-        .then((_) => body())
-        .whenComplete(() {
-          if (identical(_jobs[language], next)) _jobs.remove(language);
-        });
-    _jobs[language] = next;
-    return next;
   }
 
   /// Fetches those of [wanted] not on the phone, checks each, and keeps
@@ -1843,36 +1164,6 @@ class DeckDownloads extends ChangeNotifier {
       _stopping.remove(language);
     }
     _log?.event('Decks downloaded for $language: $total files');
-    _notify();
-    await _filesChanged('files downloaded', <String>[language]);
-    return null;
-  }
-
-  /// After [cancel]: keeps those of [got], fetched of [batch], that leave
-  /// whole decks on the phone, with the language's own files, and stops.
-  /// A batch that replaces files ([remove]) is kept whole or not at all.
-  Future<DeckDownloadFailure?> _stopped(
-    String language,
-    List<IndexFile> batch,
-    Map<IndexFile, List<int>> got,
-    List<String> remove,
-  ) async {
-    final whole = <IndexFile, List<int>>{
-      if (remove.isEmpty)
-        for (final MapEntry(key: file, value: bytes) in got.entries)
-          if (file.deck == null ||
-              batch.where((f) => f.deck == file.deck).every(got.containsKey))
-            file: bytes,
-    };
-    _log?.event(
-      'Deck download stopped for $language: ${whole.length} more files kept',
-    );
-    if (whole.isEmpty) {
-      _notify();
-      return null;
-    }
-    final failure = await _keep(language, whole, const <String>[]);
-    if (failure != null) return _failed(language, failure);
     _notify();
     await _filesChanged('files downloaded', <String>[language]);
     return null;
@@ -2068,27 +1359,6 @@ class DeckDownloads extends ChangeNotifier {
     return failed;
   }
 
-  /// Deletes the kept pictures [index] does not list: orphans of a removal
-  /// that ran before the index was known.
-  Future<void> _pruneImages(DeckIndex index) => images.prune(<String>{
-    for (final media in index.sharedMedia) media.sha256,
-  });
-
-  /// Forgets the kept pictures of [language]'s creators, as its removal
-  /// does. A picture the index lists for no language, or for another, stays.
-  Future<void> _removeImagesOf(String language) async {
-    final listed = _index?.sharedMedia ?? const <SharedMediaFile>[];
-    final others = <String>{
-      for (final media in listed)
-        if (media.language != language) media.sha256,
-    };
-    await images.remove(<String>[
-      for (final media in listed)
-        if (media.language == language && !others.contains(media.sha256))
-          media.sha256,
-    ]);
-  }
-
   /// [file], downloaded and checked against its size and hash.
   Future<({List<int>? bytes, DeckDownloadFailure? failure})> _fetchChecked(
     IndexFile file,
@@ -2138,144 +1408,6 @@ class DeckDownloads extends ChangeNotifier {
     }
   }
 
-  /// Downloads [fonts] for [language], one at a time, keeps each as it
-  /// arrives and loads it, and calls [onKept] after each, including one
-  /// that another language's download brought in the meantime. Returns why
-  /// it stopped, or null when all are in.
-  Future<DeckDownloadFailure?> _downloadFonts(
-    String language,
-    List<IndexFont> fonts,
-    void Function(IndexFont font) onKept,
-  ) async {
-    for (final font in fonts) {
-      if (_fontsOnPhone[font.path]?.sha256 != font.sha256) {
-        final asFile = IndexFile(
-          path: font.path,
-          size: font.size,
-          sha256: font.sha256,
-        );
-        await _slots.acquire(language);
-        final ({List<int>? bytes, DeckDownloadFailure? failure}) result;
-        try {
-          result = await _fetchChecked(asFile);
-        } finally {
-          _slots.release(language);
-        }
-        if (result.failure case final failure?) {
-          return _failed(language, failure);
-        }
-        try {
-          await _writing(
-            () => files.putFonts(<IndexFont, List<int>>{font: result.bytes!}),
-          );
-          _fontsOnPhone = await files.fontManifest();
-        } on Object catch (e) {
-          _log?.error('Downloaded font could not be kept: $e');
-          return _failed(language, DeckDownloadFailure.storage);
-        }
-        await _loadFonts();
-      }
-      _fontScripts[language]?.remove(font.script);
-      onKept(font);
-    }
-    return null;
-  }
-
-  /// Checks every file of [got] as the app reads it, then keeps them all,
-  /// with [remove] removed, or keeps none.
-  Future<DeckDownloadFailure?> _keep(
-    String language,
-    Map<IndexFile, List<int>> got,
-    List<String> remove,
-  ) async {
-    final checkWatch = Stopwatch()..start();
-    var checkedBytes = 0;
-    try {
-      return await _keepChecked(got, remove);
-    } finally {
-      for (final MapEntry(key: file, value: bytes) in got.entries) {
-        if (!file.isMedia) checkedBytes += bytes.length;
-      }
-      marks?.record(
-        'update: check + keep',
-        checkWatch.elapsedMilliseconds,
-        extra: <String, Object?>{'files': got.length, 'bytes': checkedBytes},
-      );
-    }
-  }
-
-  Future<DeckDownloadFailure?> _keepChecked(
-    Map<IndexFile, List<int>> got,
-    List<String> remove,
-  ) async {
-    // A recording or an image is checked by its hash alone: it is not
-    // a deck, and is never read as one.
-    final batchCheck = this.batchCheck;
-    if (batchCheck != null) {
-      // The whole parse of every file, in one job on an isolate (#1699).
-      final found = await batchCheck(<DeckFileBytes>[
-        for (final MapEntry(key: file, value: bytes) in got.entries)
-          if (!file.isMedia)
-            (
-              path: file.path,
-              bytes: bytes is Uint8List ? bytes : Uint8List.fromList(bytes),
-            ),
-      ]);
-      if (found != null) {
-        if (found.notUtf8) {
-          _log?.warning('Downloaded deck is not UTF-8: ${found.path}');
-        } else {
-          _log?.warning('Downloaded deck failed its check: ${found.why}');
-        }
-        return DeckDownloadFailure.invalid;
-      }
-    } else {
-      for (final MapEntry(key: file, value: bytes) in got.entries) {
-        if (file.isMedia) continue;
-        final String text;
-        try {
-          text = utf8.decode(bytes);
-        } on FormatException {
-          _log?.warning('Downloaded deck is not UTF-8: ${file.path}');
-          return DeckDownloadFailure.invalid;
-        }
-        final problem = check(file.path, text);
-        if (problem != null) {
-          _log?.warning('Downloaded deck failed its check: $problem');
-          return DeckDownloadFailure.invalid;
-        }
-      }
-    }
-    try {
-      await _writing(() async {
-        await _span(
-          'update: putAll',
-          () => files.putAll(got, remove: remove),
-          extra: <String, Object?>{'files': got.length},
-        );
-        _onPhone = await _span('update: manifest save', files.manifest);
-      });
-    } on Object catch (e) {
-      _log?.error('Downloaded decks could not be kept: $e');
-      return DeckDownloadFailure.storage;
-    }
-    return null;
-  }
-
-  DeckDownloadFailure _failed(String language, DeckDownloadFailure failure) {
-    _failures[language] = failure;
-    _notify();
-    return failure;
-  }
-
-  /// One write to the phone's files at a time, whichever language asks:
-  /// downloads run side by side, what they keep does not.
-  Future<T> _writing<T>(Future<T> Function() body) {
-    final result = _lock.then((_) => body());
-    _lock = result.then<void>((_) {}, onError: (_) {});
-    return result;
-  }
-
   static DeckDownloadFailure _failureOf(FetchFailure failure) =>
       switch (failure) {
         FetchFailure.offline => DeckDownloadFailure.offline,
@@ -2284,49 +1416,11 @@ class DeckDownloads extends ChangeNotifier {
         FetchFailure.badReply => DeckDownloadFailure.badFile,
       };
 
-  // ---------------------------------------------------------------------------
-  // Updates
-
-  /// The updates waiting, by language: files changed or added on GitHub
-  /// since the language was downloaded.
-  Map<String, LanguageChanges> get updates =>
-      Map<String, LanguageChanges>.unmodifiable(_updates);
-
-  /// The bytes the waiting updates would download.
-  int get updateBytes => _updates.values.fold(0, (sum, c) => sum + c.bytes);
-
-  /// Whether to ask now whether to update: an update is waiting that the
-  /// learner has not answered "Not now" to, and has not been asked about
-  /// since the app opened.
-  bool get askToUpdate =>
-      !_asked && _updates.isNotEmpty && _fingerprint() != _declined;
-
-  /// Whether an update is downloading.
-  bool get updating => _updating;
-
-  /// Whether the app looks for deck updates by itself, at launch, at most
-  /// once a day. On unless the learner turns it off: each check is a
-  /// request to GitHub (ADR-0037). "Check for deck updates" works either
-  /// way.
-  bool get checksAutomatically => _autoCheck;
-
   Future<void> setChecksAutomatically(bool on) async {
     if (on == _autoCheck) return;
     _autoCheck = on;
     _notify();
     await _saveState();
-  }
-
-  /// Whether the learner reviews decks (Settings' "Review decks"): then a
-  /// change to reviewers' proposals alone is an update, as they see
-  /// proposals; for a learner it is not, and comes along quietly with the
-  /// next change they do see (#444). Set by `AppState`.
-  bool get reviewer => _reviewer;
-
-  set reviewer(bool on) {
-    if (on == _reviewer) return;
-    _reviewer = on;
-    if (_spoken case final spoken?) _findUpdates(spoken);
   }
 
   /// Compares the index with the files on the phone, at most once a day
@@ -2348,176 +1442,6 @@ class DeckDownloads extends ChangeNotifier {
     if (_updates.isNotEmpty) {
       _log?.event('Deck updates found for ${_updates.keys.join(', ')}');
     }
-  }
-
-  /// Works out [updates] from the index kept and the files on the phone,
-  /// for the languages whose download was finished.
-  void _findUpdates(List<String> spoken) {
-    final index = _index;
-    if (index == null) return;
-    final updates = <String, LanguageChanges>{};
-    for (final language in languagesOnPhone) {
-      if (!_complete.contains(language)) continue;
-      final entry = index.language(language);
-      if (entry == null) continue;
-      final changes = changesFor(
-        language,
-        _wantedFiles(entry, spoken),
-        _onPhone,
-        reviewer: _reviewer,
-        // Only the fonts an update would fetch: one the learner chose not to
-        // download is no update (#2437).
-        fonts: _fontsToFetch(entry),
-        fontsOnPhone: _fontsOnPhone,
-      );
-      if (!changes.isEmpty) updates[language] = changes;
-    }
-    _updates = updates;
-    _notify();
-  }
-
-  /// Answers "Not now": the update waits on Languages I'm learning, and
-  /// is not asked about again until something else changes.
-  Future<void> declineUpdate() async {
-    _asked = true;
-    _declined = _fingerprint();
-    await _saveState();
-    _notify();
-  }
-
-  /// Marks the question asked, so that it is asked once per launch.
-  void markAsked() {
-    _asked = true;
-    _notify();
-  }
-
-  /// Downloads the updates waiting for [languages], or for all. Each
-  /// language's update is kept whole or not at all. Returns null when all
-  /// are in, else the first failure; the other languages are still tried.
-  Future<DeckDownloadFailure?> update([Iterable<String>? languages]) async {
-    _asked = true;
-    _updating = true;
-    _notify();
-    marks?.watchFrames('update', window: const Duration(seconds: 30));
-    final updateWatch = Stopwatch()..start();
-    DeckDownloadFailure? first;
-    var changed = false;
-    final changedLanguages = <String>[];
-    try {
-      // Every language at once: they share the bound on files in flight.
-      final failures = await Future.wait(<Future<DeckDownloadFailure?>>[
-        for (final language in (languages ?? _updates.keys).toList())
-          if (_updates.containsKey(language))
-            _job(
-              language,
-              () => _againIfStale(language, () async {
-                // Read here, as the index read again may have changed them.
-                final changes = _updates[language];
-                return changes == null ? null : _applyUpdate(language, changes);
-              }),
-            ).then((failure) {
-              if (failure == null) {
-                changed = true;
-                changedLanguages.add(language);
-                _updates = Map<String, LanguageChanges>.of(_updates)
-                  ..remove(language);
-              }
-              return failure;
-            }),
-      ]);
-      first = failures.nonNulls.firstOrNull;
-    } finally {
-      _updating = false;
-      _notify();
-    }
-    marks?.record(
-      'update: all languages',
-      updateWatch.elapsedMilliseconds,
-      extra: <String, Object?>{'changed': changed},
-    );
-    _recordUpdateTotals();
-    if (changed) await _filesChanged('update', changedLanguages);
-    return first;
-  }
-
-  Future<DeckDownloadFailure?> _applyUpdate(
-    String language,
-    LanguageChanges changes,
-  ) async {
-    _failures.remove(language);
-    final total = changes.fetch.length + changes.fonts.length;
-    final totalBytes = changes.bytes;
-    var done = 0;
-    var bytes = 0;
-    _progress[language] = (
-      done: 0,
-      total: total,
-      bytes: 0,
-      totalBytes: totalBytes,
-    );
-    _fontScripts[language] = <String>[
-      for (final font in changes.fonts) font.script,
-    ];
-    _notify();
-    void kept(IndexFont font) {
-      done++;
-      bytes += font.size;
-      _progress[language] = (
-        done: done,
-        total: total,
-        bytes: bytes,
-        totalBytes: totalBytes,
-      );
-      _notify();
-    }
-
-    try {
-      final fontFailure = await _downloadFonts(language, changes.fonts, kept);
-      if (fontFailure != null) return fontFailure;
-      final result = await _fetchFiles(language, changes.fetch, (file) {
-        done++;
-        bytes += file.size;
-        _progress[language] = (
-          done: done,
-          total: total,
-          bytes: bytes,
-          totalBytes: totalBytes,
-        );
-        _notifyProgress();
-      });
-      if (result.failure case final failure?) {
-        return _failed(language, failure);
-      }
-      final got = result.got;
-      final failure = await _keep(language, got, changes.remove);
-      if (failure != null) return _failed(language, failure);
-    } finally {
-      _progress.remove(language);
-      _fontScripts.remove(language);
-    }
-    _log?.event(
-      'Decks updated for $language: ${changes.fetch.length} files, '
-      '${changes.fonts.length} fonts, ${changes.remove.length} replaced',
-    );
-    return null;
-  }
-
-  /// A fingerprint of the updates waiting, to know whether the learner
-  /// already said "Not now" to them. For a learner, a file's content hash:
-  /// a proposal made since is no reason to ask again (#444).
-  String _fingerprint() {
-    final parts = <String>[
-      for (final changes in _updates.values) ...<String>[
-        for (final f in changes.fetch)
-          if (_reviewer)
-            '${f.path}:${f.sha256}'
-          else if (!changes.quiet.contains(f))
-            '${f.path}:${f.contentSha256}',
-        for (final path in changes.remove) '-$path',
-        for (final f in changes.fonts) 'font:${f.path}:${f.sha256}',
-      ],
-    ]..sort();
-    return sha256Hex(utf8.encode(parts.join('\n')));
   }
 
   // ---------------------------------------------------------------------------
@@ -2552,34 +1476,6 @@ class DeckDownloads extends ChangeNotifier {
     await _filesChanged('files downloaded', <String>[language]);
   }
 
-  /// Deletes the fonts no language on the phone lists any more, after one
-  /// was removed (ADR-0042). A font shared with a language that stays is
-  /// kept. Where a language on the phone is not in the index, what it needs
-  /// is not known, and every font stays.
-  Future<void> _removeUnusedFonts() async {
-    final index = _index;
-    if (index == null) return;
-    final used = <String>{};
-    for (final code in languagesOnPhone) {
-      final entry = index.language(code);
-      if (entry == null) return;
-      used.addAll(<String>[for (final font in entry.fonts) font.path]);
-    }
-    final unused = <String>[
-      for (final path in _fontsOnPhone.keys)
-        if (!used.contains(path)) path,
-    ];
-    if (unused.isEmpty) return;
-    try {
-      await _writing(() async {
-        await files.removeFonts(unused);
-        _fontsOnPhone = await files.fontManifest();
-      });
-    } on Object catch (e) {
-      _log?.warning('Deck downloads: could not remove fonts: $e');
-    }
-  }
-
   // ---------------------------------------------------------------------------
 
   Future<void> _saveState() async {
@@ -2597,25 +1493,6 @@ class DeckDownloads extends ChangeNotifier {
       );
     } on Object catch (e) {
       _log?.warning('Deck downloads: could not keep their state: $e');
-    }
-  }
-
-  Future<void> _filesChanged([
-    String cause = 'files downloaded',
-    List<String>? languages,
-  ]) async {
-    changeCause = cause;
-    await _loadFonts();
-    final changed = onFilesChanged;
-    if (changed != null && !_disposed) await changed();
-    final told = onLanguageChanged;
-    if (told == null || _disposed) return;
-    try {
-      for (final language in languages ?? <String?>[null]) {
-        await told(language);
-      }
-    } on Object catch (e) {
-      _log?.warning('Deck downloads: a language could not be read again: $e');
     }
   }
 
