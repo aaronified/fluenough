@@ -27,9 +27,69 @@ class ChoiceTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
+    final look = ChoiceLook.of(
+      context,
+      right: right,
+      chosen: chosen,
+      answered: answered,
+    );
+    return MergeSemantics(
+      child: Semantics(
+        button: true,
+        enabled: !answered,
+        selected: chosen,
+        value: look.value,
+        child: look.surface(
+          onTap: onTap,
+          minHeight: AppSizes.primaryButton,
+          child: Padding(
+            padding: const EdgeInsetsDirectional.symmetric(
+              horizontal: 16,
+              vertical: 14,
+            ),
+            child: Row(
+              children: <Widget>[
+                Icon(look.icon, color: look.foreground),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: label(
+                    theme.textTheme.bodyLarge!.copyWith(
+                      color: look.foreground,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// How a choice is drawn and said in its state, for [ChoiceTile] and
+/// `PictureTile`: the right one, the one chosen wrongly, or any other, each
+/// with its colours, its icon and its word for screen readers.
+class ChoiceLook {
+  const ChoiceLook._({
+    required this.background,
+    required this.foreground,
+    required this.icon,
+    required this.value,
+    required this.border,
+    required this.answered,
+  });
+
+  factory ChoiceLook.of(
+    BuildContext context, {
+    required bool right,
+    required bool chosen,
+    required bool answered,
+  }) {
+    final l10n = AppLocalizations.of(context)!;
+    final scheme = Theme.of(context).colorScheme;
     final wrong = chosen && !right;
     final (Color bg, Color fg, IconData icon) = right
         ? (
@@ -44,57 +104,51 @@ class ChoiceTile extends StatelessWidget {
             scheme.onSurface,
             Icons.radio_button_unchecked,
           );
-    return MergeSemantics(
-      child: Semantics(
-        button: true,
-        enabled: !answered,
-        selected: chosen,
-        value: right
-            ? l10n.readingChoiceRight
-            : wrong
-            ? l10n.readingChoiceChosen
-            : null,
-        child: Material(
-          color: bg,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(AppRadii.field),
-            side: BorderSide(
-              color: answered && !right && !wrong
-                  ? scheme.outlineVariant
-                  : scheme.outline,
-            ),
-          ),
-          clipBehavior: Clip.antiAlias,
-          child: InkWell(
-            onTap: answered ? null : onTap,
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(
-                minHeight: AppSizes.primaryButton,
-              ),
-              child: Padding(
-                padding: const EdgeInsetsDirectional.symmetric(
-                  horizontal: 16,
-                  vertical: 14,
-                ),
-                child: Row(
-                  children: <Widget>[
-                    Icon(icon, color: fg),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: label(
-                        theme.textTheme.bodyLarge!.copyWith(
-                          color: fg,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ),
-        ),
-      ),
+    return ChoiceLook._(
+      background: bg,
+      foreground: fg,
+      icon: icon,
+      value: right
+          ? l10n.readingChoiceRight
+          : wrong
+          ? l10n.readingChoiceChosen
+          : null,
+      border: answered && !right && !wrong
+          ? scheme.outlineVariant
+          : scheme.outline,
+      answered: answered,
     );
   }
+
+  final Color background;
+  final Color foreground;
+  final IconData icon;
+
+  /// What a screen reader says of its state: right, chosen, or nothing.
+  final String? value;
+
+  final Color border;
+  final bool answered;
+
+  /// The choice's surface around [child], at least [minHeight] tall: it takes
+  /// a tap until the question is answered.
+  Widget surface({
+    required VoidCallback onTap,
+    required double minHeight,
+    required Widget child,
+  }) => Material(
+    color: background,
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(AppRadii.field),
+      side: BorderSide(color: border),
+    ),
+    clipBehavior: Clip.antiAlias,
+    child: InkWell(
+      onTap: answered ? null : onTap,
+      child: ConstrainedBox(
+        constraints: BoxConstraints(minHeight: minHeight),
+        child: child,
+      ),
+    ),
+  );
 }

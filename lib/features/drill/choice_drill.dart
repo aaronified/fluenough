@@ -1,30 +1,24 @@
 import 'package:flutter/material.dart' hide Card;
 
-import '../../app/settings.dart';
-import '../../core/feedback/content_report.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../core/scheduling/ask.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/widgets/card_picture.dart';
-import '../../ui/widgets/drill_frame.dart';
 import '../../ui/widgets/feedback_banner.dart';
 import '../../ui/widgets/ipa_line.dart';
-import '../../ui/widgets/reading_first.dart';
 import '../../ui/widgets/speaker.dart';
 import '../../ui/widgets/target_text.dart';
 import '../../ui/widgets/whole_words.dart';
 import '../../ui/theme.dart';
 import 'cant_now.dart';
+import 'choice_parts.dart';
 import 'choice_tile.dart';
 import 'drill_session.dart';
-import 'going_on.dart';
-import 'picture_tile.dart';
 import 'rule_forms.dart';
 import 'set_drill.dart';
 import 'taught_details.dart';
-import '../decks/ipa_info_dot.dart';
 
 /// Multiple choice (ADR-0024), recorded as soon as an option is picked:
 ///
@@ -63,25 +57,14 @@ class ChoiceDrill extends StatelessWidget {
     final ask = session.ask;
     final picked = session.picked;
     final answered = picked != null;
-    final right = picked != null && session.isRight(picked);
     // The word as the card shows it, in the learner's script.
     final answer = shownTarget(context, card, language);
 
-    return DrillFrame(
-      skill: session.skill,
-      deckName: session.deck.deck.name,
-      position: session.position,
-      total: session.total,
-      report: ContentTarget.card(
-        card.id,
-        deck: session.deck.deck,
-        listsOptions: true,
-      ),
-      progress: session.progress,
+    return choiceFrame(
+      context,
+      session: session,
       onClose: onClose,
-      needsSound: _hears && !answered,
-      going: goingOn(session, answered: answered),
-      choicesBelow: true,
+      hears: _hears,
       card: <Widget>[
         ...switch (ask) {
           Ask.chooseMeaning || Ask.chooseFormMeaning => _meaningCard(
@@ -90,133 +73,78 @@ class ChoiceDrill extends StatelessWidget {
             language,
             answered,
           ),
-          Ask.hearAndChoose ||
-          Ask.hearMeaning => _heardCard(context, card, language, answered),
+          Ask.hearAndChoose || Ask.hearMeaning => heardWord(
+            context,
+            session: session,
+            label: ask == Ask.hearMeaning
+                ? l10n.drillChooseHeardMeaning
+                : l10n.drillChooseHeard,
+          ),
           _ => _wordCard(context, card, language, answered),
         },
         ...answeredSetList(context, session, answered: answered),
         ...answeredRuleForms(context, session, answered: answered),
       ],
-      belowCard: <Widget>[
-        Semantics(
-          container: true,
-          label: l10n.drillOptionsGroup,
-          // The signs of a choice of signs are pictures, two by two, as a
-          // picture choice's are (ADR-0056).
-          child: !ask.choosesMeaning && card.isSign
-              ? _signOptions(answered: answered, picked: picked)
-              : Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: <Widget>[
-                    // Answered, only the right option and, when the learner chose
-                    // wrong, the one they chose, marked wrong (owner, 2026-10-31,
-                    // doubt 13); the others are not shown.
-                    for (final (place, option) in <Card>[
-                      for (final option in session.options)
-                        if (!answered ||
-                            session.isRight(option) ||
-                            picked.id == option.id)
-                          option,
-                    ].indexed) ...[
-                      if (place > 0) const SizedBox(height: 10),
-                      ChoiceTile(
-                        right: answered && session.isRight(option),
-                        chosen: picked?.id == option.id,
-                        answered: answered,
-                        onTap: () => session.pick(option),
-                        label: (style) => ask == Ask.hearMeaning
-                            ? _OptionMeaning(card: option, style: style)
-                            : ask.choosesMeaning
-                            ? WholeWords(
-                                child: Text(option.native, style: style),
-                              )
-                            : _OptionWord(
-                                card: option,
-                                language: language,
-                                readingFirst:
-                                    !session.expectsScript &&
-                                    !session.hidesReading(option),
-                                style: style,
-                              ),
-                      ),
-                    ],
-                  ],
-                ),
+      // The signs of a choice of signs are pictures, two by two, as a
+      // picture choice's are (ADR-0056), with nothing written until it is
+      // answered ([PictureTile]).
+      options: !ask.choosesMeaning && card.isSign
+          ? pictureOptions(session)
+          : Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: <Widget>[
+                // Answered, only the right option and, when the learner chose
+                // wrong, the one they chose, marked wrong (owner, 2026-10-31,
+                // doubt 13); the others are not shown.
+                for (final (place, option) in <Card>[
+                  for (final option in session.options)
+                    if (!answered ||
+                        session.isRight(option) ||
+                        picked.id == option.id)
+                      option,
+                ].indexed) ...[
+                  if (place > 0) const SizedBox(height: 10),
+                  ChoiceTile(
+                    right: answered && session.isRight(option),
+                    chosen: picked?.id == option.id,
+                    answered: answered,
+                    onTap: () => session.pick(option),
+                    label: (style) => ask == Ask.hearMeaning
+                        ? _OptionMeaning(card: option, style: style)
+                        : ask.choosesMeaning
+                        ? WholeWords(child: Text(option.native, style: style))
+                        : _OptionWord(
+                            card: option,
+                            language: language,
+                            readingFirst:
+                                !session.expectsScript &&
+                                !session.hidesReading(option),
+                            style: style,
+                          ),
+                  ),
+                ],
+              ],
+            ),
+      wrong: () => FeedbackBanner(
+        kind: FeedbackKind.wrong,
+        title: l10n.feedbackWrong,
+        // A sign's FSW text is never shown: its meaning is the answer, and
+        // its picture is on the card.
+        detail: l10n.feedbackAnswer(
+          card.isSign
+              ? card.native
+              : ask.choosesMeaning
+              ? ask.optionOf(card)
+              : answer.text,
         ),
-      ],
-      feedback: !answered
-          ? null
-          : alreadyAnswered(context, session) ??
-                (right
-                    ? FeedbackBanner(
-                        kind: FeedbackKind.correct,
-                        title: l10n.feedbackCorrect,
-                      )
-                    : FeedbackBanner(
-                        kind: FeedbackKind.wrong,
-                        title: l10n.feedbackWrong,
-                        // A sign's FSW text is never shown: its meaning is
-                        // the answer, and its picture is on the card.
-                        detail: l10n.feedbackAnswer(
-                          card.isSign
-                              ? card.native
-                              : ask.choosesMeaning
-                              ? ask.optionOf(card)
-                              : answer.text,
-                        ),
-                        quotes: <String>[
-                          if (!ask.choosesMeaning && !card.isSign) answer.text,
-                        ],
-                        language: ask.choosesMeaning ? null : answer.language,
-                      )),
+        quotes: <String>[if (!ask.choosesMeaning && !card.isSign) answer.text],
+        language: ask.choosesMeaning ? null : answer.language,
+      ),
       // Nothing is left to do once answered: going on is the swipe and the
       // chevron.
       actions: answered
           ? const <Widget>[]
           : <Widget>[if (_hears) CantNowButton(session: session)],
-    );
-  }
-
-  /// The options of a choice of signs: four sign pictures, two by two, with
-  /// nothing written until it is answered ([PictureTile]).
-  Widget _signOptions({required bool answered, required Card? picked}) {
-    final options = session.options;
-    final shown = <int>[
-      for (var i = 0; i < options.length; i++)
-        if (!answered ||
-            session.isRight(options[i]) ||
-            picked?.id == options[i].id)
-          i,
-    ];
-    Widget tile(int place) => Expanded(
-      child: place >= 0 && place < options.length
-          ? PictureTile(
-              card: options[place],
-              number: place + 1,
-              total: options.length,
-              right: answered && session.isRight(options[place]),
-              chosen: picked?.id == options[place].id,
-              answered: answered,
-              onTap: () => session.pick(options[place]),
-            )
-          : const SizedBox.shrink(),
-    );
-    return Column(
-      children: <Widget>[
-        for (var row = 0; row < shown.length; row += 2) ...<Widget>[
-          if (row > 0) const SizedBox(height: 12),
-          IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: <Widget>[
-                tile(shown[row]),
-                const SizedBox(width: 12),
-                tile(row + 1 < shown.length ? shown[row + 1] : -1),
-              ],
-            ),
-          ),
-        ],
-      ],
     );
   }
 
@@ -228,56 +156,22 @@ class ChoiceDrill extends StatelessWidget {
     bool answered,
   ) {
     final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
     // A letter's sound is its meaning: how it is read and its voice wait for
     // the answer (#2392).
     final hidden = session.hidesReading(card);
-    final lines = readingLines(
-      context,
-      reading: hidden ? null : card.reading,
-      ipa: hidden ? null : card.ipa,
-      target: card.target,
-    );
-    final reading = lines.reading;
     return <Widget>[
-      Text(
-        l10n.drillChooseMeaning,
-        textAlign: TextAlign.center,
-        style: theme.textTheme.labelLarge!.copyWith(
-          color: scheme.onSurfaceVariant,
+      ...shownWord(
+        context,
+        session: session,
+        card: card,
+        label: l10n.drillChooseMeaning,
+        lines: readingLines(
+          context,
+          reading: hidden ? null : card.reading,
+          ipa: hidden ? null : card.ipa,
+          target: card.target,
         ),
       ),
-      if (reading != null && session.readsFirst)
-        ReadingFirst(
-          reading: reading,
-          target: card.target,
-          card: card,
-          language: language,
-          fontSize: 48,
-          ipaFont: lines.swapped,
-          readingWrapper: (r) =>
-              ReadingWithInfo(reading: r, card: card, swapped: lines.swapped),
-        )
-      else ...<Widget>[
-        TargetText.hero(card.target, language: language, card: card),
-        if (reading != null)
-          ReadingWithInfo(
-            swapped: lines.swapped,
-            card: card,
-            reading: ReadingText(
-              reading,
-              swapped: lines.swapped,
-              textAlign: TextAlign.center,
-              style: theme.textTheme.bodyLarge!.copyWith(
-                fontSize: 18,
-                color: scheme.onSurfaceVariant,
-              ),
-            ),
-          ),
-      ],
-      // How it is said: the word is shown, so this gives nothing away.
-      if (lines.ipa case final ipa?) IpaWithInfo(ipa, card: card, fontSize: 16),
       // From the start: the word is shown anyway.
       if (!hidden) ?_speaker(),
       // The word is on the card already: what its lesson showed under it.
@@ -342,53 +236,6 @@ class ChoiceDrill extends StatelessWidget {
           wordColor: scheme.primary,
           meaning: false,
           between: _speaker(),
-        ),
-    ];
-  }
-
-  /// The play button and Slower; once answered, the meaning.
-  List<Widget> _heardCard(
-    BuildContext context,
-    Card card,
-    LanguageInfo language,
-    bool answered,
-  ) {
-    final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
-    final slower = session.slower;
-    return <Widget>[
-      Speaker(onPlay: session.play, playing: session.playing, size: 136),
-      Text(
-        session.ask == Ask.hearMeaning
-            ? l10n.drillChooseHeardMeaning
-            : l10n.drillChooseHeard,
-        textAlign: TextAlign.center,
-        style: theme.textTheme.titleMedium!.copyWith(
-          color: scheme.onSurfaceVariant,
-        ),
-      ),
-      FilterChip(
-        label: Text(l10n.drillSlower(SettingsNotifier.slowerFactor)),
-        selected: slower,
-        onSelected: (_) => session.toggleSlower(),
-        showCheckmark: false,
-        shape: const StadiumBorder(),
-        side: slower
-            ? BorderSide(color: scheme.secondaryContainer)
-            : BorderSide(color: scheme.outline),
-        labelStyle: theme.textTheme.labelLarge!.copyWith(
-          fontWeight: FontWeight.w600,
-          color: slower ? scheme.onSecondaryContainer : scheme.onSurfaceVariant,
-        ),
-      ),
-      if (answered)
-        TaughtDetails(
-          card: card,
-          language: language,
-          reading: TaughtReading.inReview(session),
-          wordSize: 28,
-          wordColor: scheme.primary,
         ),
     ];
   }

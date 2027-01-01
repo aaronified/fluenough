@@ -4,6 +4,7 @@ import '../../core/decks/script_fonts.dart';
 import '../../core/models/braille.dart';
 import '../../l10n/app_localizations.dart';
 import '../theme.dart';
+import 'keyboard_edit.dart';
 
 /// The app's own braille keyboard, under a typed answer in a braille course
 /// (owner, 2026-10-20: "Braille will need a keyboard too"; ADR-0043).
@@ -55,39 +56,15 @@ class _BrailleKeyboardState extends State<BrailleKeyboard> {
     _replace(cell);
   }
 
-  /// Puts [text] in place of the selection, or at the cursor; at the end
-  /// where the field has no cursor yet.
-  void _replace(String text) {
-    final value = widget.controller.value;
-    final selection = value.selection;
-    final start = selection.isValid ? selection.start : value.text.length;
-    final end = selection.isValid ? selection.end : value.text.length;
-    final next = value.text.replaceRange(start, end, text);
-    widget.controller.value = TextEditingValue(
-      text: next,
-      selection: TextSelection.collapsed(offset: start + text.length),
-    );
-    widget.onChanged?.call(next);
-  }
+  void _replace(String text) =>
+      typeInto(widget.controller, text, widget.onChanged);
 
-  void _backspace() {
-    final value = widget.controller.value;
-    final selection = value.selection;
-    if (value.text.isEmpty) return;
-    var start = selection.isValid ? selection.start : value.text.length;
-    final end = selection.isValid ? selection.end : value.text.length;
-    if (start == end) {
-      if (start == 0) return;
-      // Every braille cell, and a space, is one UTF-16 code unit.
-      start--;
-    }
-    final next = value.text.replaceRange(start, end, '');
-    widget.controller.value = TextEditingValue(
-      text: next,
-      selection: TextSelection.collapsed(offset: start),
-    );
-    widget.onChanged?.call(next);
-  }
+  // Every braille cell, and a space, is one UTF-16 code unit.
+  void _backspace() => deleteBack(
+    widget.controller,
+    widget.onChanged,
+    startOf: (_, cursor) => cursor - 1,
+  );
 
   @override
   Widget build(BuildContext context) {

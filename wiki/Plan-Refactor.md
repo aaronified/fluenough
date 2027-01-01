@@ -247,7 +247,7 @@ Measured with scratch scripts over `lib/` (825 Dart files; 234,154 lines outside
 
 Another 18 files have 1,000 to 1,700 lines. `tools/brand_android.py` (over 1,600 lines) holds the app's Kotlin as Python strings.
 
-**Duplicated code.** 608 of 136,973 code lines (0.4%) sit in a block of 14 or more lines that appears twice. The pairs: `choice_drill.dart` and `picture_choice_drill.dart` (34 lines), `review_page.dart` and `offensive_review_page.dart` (28), `choice_tile.dart` and `picture_tile.dart` (21), `braille_keyboard.dart` and `ipa_keyboard.dart` (17), `card_fields.dart` and `card_notes.dart` (16), `sections.dart` and `sentence_bank.dart` (16). Duplication is not this code's problem.
+**Duplicated code.** 608 of 136,973 code lines (0.4%) sit in a block of 14 or more lines that appears twice. The pairs: `choice_drill.dart` and `picture_choice_drill.dart` (34 lines), `review_page.dart` and `offensive_review_page.dart` (28), `choice_tile.dart` and `picture_tile.dart` (21), `braille_keyboard.dart` and `ipa_keyboard.dart` (17), `card_fields.dart` and `card_notes.dart` (16), `sections.dart` and `sentence_bank.dart` (16). Duplication is not this code's problem. Batch 9 merged the six pairs (2027-01-01).
 
 **Dead code and unused files.**
 
@@ -380,6 +380,30 @@ To save CI runs and reviews, the batches go in four pull requests: 1 and 2 (Toda
 - **Expected gain.** About 130 lines. Small.
 - **Risk.** Low to medium: the two screens of a pair must draw exactly as before.
 - **How behaviour is shown unchanged.** The drill and review widget tests and the layout tests at 1.4x text; the screen-capture harness's before and after pictures of the choice drills, the picture drills, both review pages and both keyboards.
+- **Done (2027-01-01).** The six pairs each have one copy of what they repeated; 144 fewer lines in all (12 files changed and 5 new ones, 781 lines added and 925 removed). Nothing a learner can see changes, so there is no changelog line.
+  - **What was merged.** Every shared part is a function that returns the same widgets as before, so no widget is added between the old ones and the widget tree does not change.
+    - `choice_drill.dart` and `picture_choice_drill.dart`: the frame with its feedback, the word shown, the word heard with Slower, and the two-by-two pictures (also the signs of a choice of signs) are in `lib/features/drill/choice_parts.dart`.
+    - `choice_tile.dart` and `picture_tile.dart`: the colours, icon and screen-reader word of a choice's state and its tappable surface are `ChoiceLook` in `choice_tile.dart`. The reading drill, the reviewer check and both placements draw their choices through the same `ChoiceTile`.
+    - `braille_keyboard.dart` and `ipa_keyboard.dart`: typing into the field and deleting back are in `lib/ui/widgets/keyboard_edit.dart`; each keyboard says only how far one backspace goes.
+    - `review_page.dart` and `offensive_review_page.dart`: the word of a row (word, reading, meaning, lines under it, the tap that opens it) is `reviewWordCell` in `lib/features/review/review_word_cell.dart`, used by the three rows.
+    - `card_fields.dart` and `card_notes.dart`: `pairsOf` is in `lib/core/models/card_pairs.dart`; `card_notes.dart` exports it, so no caller changes. The two copies were the same text.
+    - `sections.dart` and `sentence_bank.dart`: reading the root of a file of a kind and its lists of mappings are in `lib/core/data/kind_file.dart`, with the same messages.
+  - **Pictures compared.** The harness drew 47 screens before and after, each in its three variants (English light 1.0x, English dark 1.4x, Bengali light 1.4x) and down to three screens of scrolling: 243 pictures, all the same pixel for pixel. (One first differed by a blinking text cursor and was the same when drawn again.) The screens:
+    - the choice drills: choose the meaning, choose the word and choose what was heard, each before answering, answered right and answered wrong; hear and choose the meaning, the same three states;
+    - the picture drills, word shown and word heard: before answering, answered right, and answered wrong three ways;
+    - both keyboards, as first drawn and after keys, space and backspace were pressed (the field's text is in the picture);
+    - the ordinary review page: a unit's cards, a card checked, a card's sheet, suggest a change;
+    - the offensive review's explanation, its age question and its empty list, for Spanish and Hindustani;
+    - other screens that draw a `ChoiceTile` or sit around the changed ones: the three reading questions, two placement questions, a lesson, a session's first card and its answer, typing in the script, Today, a unit's word and a deck's word sheet.
+  - **Semantics, keys, focus and gestures.** For the same 47 screens (English, light) the harness wrote out the semantics tree (labels, values, hints, flags such as button, enabled, selected and focusable, actions such as tap and focus, and every rectangle) and the whole widget tree (every widget with its key). The 47 semantics trees are the same before and after, character for character. So are the widget trees, but for one line in one of them, a "needs paint" mark on an animation that depends on when the tree was read.
+  - **The parts that are not screens.** A scratch program gave the three readers of `kind_file.dart` 33 inputs (the real `sections.yaml`, sentence bank and Telugu answers, with and without a byte-order mark, and empty, broken, wrong-kind, newer-schema and badly listed files): results, problems and error messages are the same before and after. `flutter analyze` reports nothing.
+  - **Could not be compared by picture.**
+    - The two rows of the offensive review (`_WordRow` and `_PairRow`): no deck the harness can load lists an offensive word, so the page draws empty. They use the same `reviewWordCell` as the ordinary row, which was compared; their own buttons were not touched.
+    - A choice among signs: the harness has no sign-language deck. It draws the same `pictureOptions` as the picture drill, which was compared.
+    - A choice of a rules table's form and its meaning (`Ask.chooseForm`, `Ask.chooseFormMeaning`) and the reviewer check page were not drawn; they go through the same code as the screens above.
+    - Sound, and the keyboards inside a drill (they were drawn alone, on a page of the harness).
+  - **Left as it is.** The deck heading of the two review pages still repeats for 14 lines (its texts and tallies differ); it was not one of the six blocks.
+  - No test was changed. The tests were not run here (they run only in CI).
 
 ### Batch 10 (only if batch 2's log lines still show a slow first Today). Build Today's lower sections when they scroll into view
 
