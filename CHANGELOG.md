@@ -28,6 +28,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Badge names stay in one piece.** On Achievements, a long word under a badge is drawn a little smaller instead of being broken in the middle.
 - **Text buttons under a paragraph keep their first letters.** A button whose label ran to two lines, such as "Open download page" in Tamil with large text, had the start of each line shaved off.
 - **The app log's filters show their whole label.** A long one is drawn a little smaller instead of fading out at its end.
+- **The download screen names the language.** It shows the language's name instead of its short code.
+- **The "How you learn" popup keeps up.** It now follows a change of theme or app language while it is open.
 
 ## [0.21.0] - 2026-12-29
 
