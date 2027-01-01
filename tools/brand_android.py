@@ -73,6 +73,11 @@ in CI, in the release workflow and on a first checkout. It
   channel app.fluenough/asr (load, run, close) that lib/app/
   channel_asr_runtime.dart calls; and the one line in MainActivity that
   registers it. Each only if it is not there already;
+- leaves the x86_64 libraries out of a release build (owner, 2027-01-01):
+  android/app/build.gradle.kts gets a block that drops every library of
+  another processor kind from the release build type, whichever plugin or
+  dependency brought it, so the release APK holds arm64-v8a and
+  armeabi-v7a only. Debug builds keep x86_64, for emulators;
 
 - sets up flutter_local_notifications, which shows the daily reminder (#90).
   The reminder is scheduled inexactly, so there is no exact-alarm
@@ -796,6 +801,31 @@ def listen(text: str) -> str:
 ORT_VERSION = "1.31.1"
 ORT_LIB = f"com.microsoft.onnxruntime:onnxruntime-android:{ORT_VERSION}"
 ORT_MIN_SDK = 24
+# The release APK is for ARM only (owner, 2027-01-01; wiki Plan-Refactor):
+# arm64-v8a and armeabi-v7a. x86_64 was 37% of the 0.21.0 APK, and the
+# devices that have an x86 processor (emulators aside, some Chromebooks) run
+# ARM libraries by translation. Flutter's Gradle plugin sets the app's
+# abiFilters to all three kinds itself, and `--target-platform` leaves out
+# only Flutter's own two libraries, not those the plugins and ONNX Runtime
+# bring. So the other kinds are dropped where the libraries are packed, for
+# the release build type alone: a debug build keeps x86_64 and still runs on
+# an emulator. tools/check_apk_libs.py checks the built APK in the release
+# workflow.
+RELEASE_ABIS = ("arm64-v8a", "armeabi-v7a")
+RELEASE_LEFT_OUT = ("x86_64", "x86", "riscv64")
+RELEASE_LIBS_MARK = "// Release builds are for ARM only"
+RELEASE_LIBS_GRADLE = (
+    f"\n{RELEASE_LIBS_MARK}: {' and '.join(RELEASE_ABIS)}"
+    " (tools/brand_android.py).\n"
+    "androidComponents {\n"
+    '    onVariants(selector().withBuildType("release")) { variant ->\n'
+    + "".join(
+        f'        variant.packaging.jniLibs.excludes.add("**/{abi}/**")\n'
+        for abi in RELEASE_LEFT_OUT
+    )
+    + "    }\n"
+    "}\n"
+)
 PROGUARD_RULES = Path("android/app/proguard-rules.pro")
 PROGUARD_KEEP = "-keep class ai.onnxruntime.** { *; }"
 ASR_CHANNEL = "app.fluenough/asr"
@@ -1369,6 +1399,14 @@ def desugar(text: str) -> str:
     return text
 
 
+def release_libs(text: str) -> str:
+    """[text], the app's build.gradle.kts, with the block that leaves every
+    library but the ARM ones out of a release build, unless it has it."""
+    if RELEASE_LIBS_MARK in text:
+        return text
+    return text.rstrip("\n") + "\n" + RELEASE_LIBS_GRADLE
+
+
 def min_sdk(text: str) -> str:
     """[text], the app's build.gradle.kts, with minSdk at least
     ORT_MIN_SDK, which onnxruntime-android needs: Flutter's own default is
@@ -1615,7 +1653,9 @@ def apply(root: Path) -> str:
     (root / DATA_EXTRACTION).write_text(DATA_EXTRACTION_XML, encoding="utf-8")
     (root / SHARE_PROVIDER_FILE).write_text(SHARE_PROVIDER_KOTLIN, encoding="utf-8")
     manifest.write_text(declared, encoding="utf-8")
-    gradle.write_text(min_sdk(desugar(build)), encoding="utf-8")
+    gradle.write_text(
+        release_libs(min_sdk(desugar(build))), encoding="utf-8"
+    )
     rules = root / PROGUARD_RULES
     rules.write_text(
         proguard(rules.read_text(encoding="utf-8") if rules.is_file() else ""),

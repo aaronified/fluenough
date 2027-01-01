@@ -600,6 +600,23 @@ class ApplyTest(unittest.TestCase):
         )
         self.assertIn("-keep class ai.onnxruntime.**", brand_android.proguard("-dontwarn x.**\n"))
 
+    def _a_release_build_leaves_out_every_library_but_the_arm_ones(self) -> None:
+        # Owner, 2027-01-01: the release APK is arm64-v8a and armeabi-v7a.
+        # The other kinds are dropped for the release build type alone, so a
+        # debug build still runs on an x86_64 emulator.
+        brand_android.apply(self.root)
+        gradle = self.gradle.read_text(encoding="utf-8")
+        block = gradle[gradle.index("androidComponents {"):]
+        self.assertEqual(gradle.count("androidComponents {"), 1)
+        self.assertIn('onVariants(selector().withBuildType("release"))', block)
+        self.assertIn('jniLibs.excludes.add("**/x86_64/**")', block)
+        for abi in brand_android.RELEASE_ABIS:
+            self.assertNotIn(f"/{abi}/", block)
+        self.assertNotIn("abiFilters", gradle)
+        self.assertNotIn('withBuildType("debug")', gradle)
+        brand_android.apply(self.root)
+        self.assertEqual(self.gradle.read_text(encoding="utf-8"), gradle)
+
     def _an_activity_without_the_engine_hook_is_an_error(self) -> None:
         with self.assertRaises(brand_android.BrandError):
             brand_android.asr("class MainActivity : FlutterActivity() {}")
@@ -677,6 +694,7 @@ class ApplyTest(unittest.TestCase):
             self._the_on_device_listener_runtime_is_added_once,
             self._downloads_go_on_in_a_foreground_service,
             self._the_minimum_sdk_is_raised_only_when_below_what_onnx_runtime_needs,
+            self._a_release_build_leaves_out_every_library_but_the_arm_ones,
             self._an_activity_without_the_engine_hook_is_an_error,
         )
         for case in cases:
