@@ -1095,7 +1095,13 @@ class _SkillsSlidersSheetState extends State<SkillsSlidersSheet>
     return ListenableBuilder(
       listenable: app.settings,
       builder: (context, _) => SingleChildScrollView(
-        padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 16),
+        // Clear of the system navigation bar, which the sheet is drawn under.
+        padding: const EdgeInsetsDirectional.fromSTEB(
+          16,
+          0,
+          16,
+          16,
+        ).clearingSystemBar(context),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
