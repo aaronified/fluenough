@@ -99,7 +99,22 @@ class EmptyState extends StatelessWidget {
             ],
             if (action != null) ...<Widget>[
               const SizedBox(height: 20),
-              action!,
+              // A label that wraps to two lines at large text is as tall as
+              // the button: the vertical part keeps it off the button's edge
+              // and changes nothing for a label of one line.
+              FilledButtonTheme(
+                data: FilledButtonThemeData(
+                  style: theme.filledButtonTheme.style?.copyWith(
+                    padding: const WidgetStatePropertyAll(
+                      EdgeInsetsDirectional.symmetric(
+                        horizontal: 24,
+                        vertical: 8,
+                      ),
+                    ),
+                  ),
+                ),
+                child: action!,
+              ),
             ],
           ],
         ),

@@ -8,6 +8,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/card_text_scale.dart';
+import '../../ui/widgets/whole_words.dart';
 
 /// The app's own log (#162), a line an entry, oldest at the top and the
 /// newest at the foot, where it opens. The text can be selected. Opened
@@ -170,7 +171,9 @@ class _RangeRow extends StatelessWidget {
               ])
                 ChoiceChip(
                   key: ValueKey<String>('log-range-${r.name}'),
-                  label: Text(text(r)),
+                  // A label wider than the page is drawn smaller, not faded
+                  // out at its end.
+                  label: WholeWords(oneLine: 0, child: Text(text(r))),
                   selected: r == range,
                   onSelected: (_) => onChanged(r),
                 ),

@@ -18,6 +18,10 @@ import 'culture_parts.dart';
 /// yet, or today.
 enum _Stand { thisOne, met, notYet, today }
 
+/// Where the timeline screen's text starts, as on every other page: the
+/// gutter, then the inset of text beside a card's.
+const double _inset = AppSizes.gutter + AppSizes.textInset;
+
 _Stand _standOf(AppState state, TimelineEntry entry, String? creatorId) {
   if (entry.kind == TimelineEntryKind.today) return _Stand.today;
   if (creatorId != null && entry.creator?.id == creatorId) {
@@ -268,9 +272,9 @@ class CultureTimelinePage extends StatelessWidget {
         children.add(
           Padding(
             padding: const EdgeInsetsDirectional.fromSTEB(
-              AppSizes.textInset,
+              _inset,
               16,
-              AppSizes.textInset,
+              _inset,
               4,
             ),
             child: Semantics(
@@ -297,7 +301,7 @@ class CultureTimelinePage extends StatelessWidget {
       children.add(
         ListTile(
           contentPadding: const EdgeInsetsDirectional.symmetric(
-            horizontal: AppSizes.textInset,
+            horizontal: _inset,
           ),
           leading: Icon(_iconOf(stand), color: _colorOf(context, stand)),
           title: Text(
@@ -326,7 +330,7 @@ class CultureTimelinePage extends StatelessWidget {
               children: <Widget>[
                 Padding(
                   padding: const EdgeInsetsDirectional.symmetric(
-                    horizontal: AppSizes.textInset,
+                    horizontal: _inset,
                   ),
                   child: Text(
                     creator == null

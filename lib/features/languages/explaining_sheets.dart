@@ -219,7 +219,9 @@ Future<void> _showSheet(BuildContext context, Widget sheet) =>
       isScrollControlled: true,
       useSafeArea: true,
       showDragHandle: true,
-      builder: (_) => sheet,
+      // The sheet's own safe area covers only the top, so the last row would
+      // be drawn under the system navigation bar without this one.
+      builder: (_) => SafeArea(top: false, child: sheet),
     );
 
 class _ExplainSheet extends StatefulWidget {

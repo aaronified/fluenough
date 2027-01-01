@@ -189,95 +189,158 @@ class _HoursPopup extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final count = NumberFormat.decimalPattern(l10n.localeName);
+    final valueStyle = theme.textTheme.titleMedium!.copyWith(
+      fontWeight: FontWeight.w700,
+    );
+    final captionStyle = theme.textTheme.bodySmall!.copyWith(
+      color: scheme.onSurfaceVariant,
+    );
     Widget figure(String value, String caption) => Column(
       crossAxisAlignment: CrossAxisAlignment.end,
       mainAxisSize: MainAxisSize.min,
       children: <Widget>[
-        Text(
-          value,
-          style: theme.textTheme.titleMedium!.copyWith(
-            fontWeight: FontWeight.w700,
-          ),
-        ),
-        Text(
-          caption,
-          style: theme.textTheme.bodySmall!.copyWith(
-            color: scheme.onSurfaceVariant,
-          ),
+        Text(value, style: valueStyle),
+        WholeWords(
+          child: Text(caption, textAlign: TextAlign.end, style: captionStyle),
         ),
       ],
     );
-    Widget row(Widget name, double spent, double? left) => Padding(
-      padding: const EdgeInsetsDirectional.symmetric(vertical: 8),
-      child: Row(
-        children: <Widget>[
-          Expanded(child: name),
-          const SizedBox(width: 12),
-          figure(
-            HoursTiles._spent(l10n, spent),
-            l10n.progressHoursSpentCaption,
-          ),
-          const SizedBox(width: 16),
-          figure(
-            left == null ? l10n.progressHoursNone : count.format(left.ceil()),
-            l10n.progressHoursLeftCaption,
-          ),
-        ],
-      ),
-    );
-    return AlertDialog(
-      title: Text(l10n.progressHoursPopupTitle),
-      content: SizedBox(
-        width: double.maxFinite,
-        child: SingleChildScrollView(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: <Widget>[
-              for (final entry in hours.rows)
-                row(
+    String leftText(double? left) =>
+        left == null ? l10n.progressHoursNone : count.format(left.ceil());
+    // The two figures beside the name; or under it, each in its half, where
+    // their captions (long in Tamil, at large text) would leave the name no
+    // room, or run past the popup's edge.
+    Widget row(Widget name, double spent, double? left, {required bool wide}) {
+      final spentFigure = figure(
+        HoursTiles._spent(l10n, spent),
+        l10n.progressHoursSpentCaption,
+      );
+      final leftFigure = figure(leftText(left), l10n.progressHoursLeftCaption);
+      return Padding(
+        padding: const EdgeInsetsDirectional.symmetric(vertical: 8),
+        child: wide
+            ? Row(
+                children: <Widget>[
+                  Expanded(child: name),
+                  const SizedBox(width: 12),
+                  spentFigure,
+                  const SizedBox(width: 16),
+                  leftFigure,
+                ],
+              )
+            : Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                spacing: 4,
+                children: <Widget>[
+                  name,
                   Row(
+                    mainAxisAlignment: MainAxisAlignment.end,
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: <Widget>[
-                      LanguageGlyphTile(
-                        glyph: entry.glyph,
-                        language: entry.language,
-                        background: scheme.secondaryContainer,
-                        foreground: scheme.onSecondaryContainer,
-                      ),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: Text(
-                          l10n.languageNameOf(
-                            entry.language.code,
-                            entry.language.name,
-                          ),
-                        ),
-                      ),
+                      Flexible(child: spentFigure),
+                      const SizedBox(width: 16),
+                      Flexible(child: leftFigure),
                     ],
                   ),
-                  entry.spent,
-                  entry.left,
-                ),
-              const Divider(),
-              row(
-                Text(
-                  l10n.progressHoursTotal,
-                  style: const TextStyle(fontWeight: FontWeight.w700),
-                ),
-                hours.rows.fold<double>(0, (a, r) => a + r.spent),
-                hours.rows.any((r) => r.left != null)
-                    ? hours.rows.fold<double>(0, (a, r) => a + (r.left ?? 0))
-                    : null,
+                ],
               ),
-              const SizedBox(height: 8),
-              Text(
-                l10n.progressHoursPopupNote,
-                style: theme.textTheme.bodySmall!.copyWith(
-                  color: scheme.onSurfaceVariant,
-                ),
+      );
+    }
+
+    final scaler = MediaQuery.textScalerOf(context);
+    final direction = Directionality.of(context);
+    double widthOf(String text, TextStyle style) {
+      final painter = TextPainter(
+        text: TextSpan(text: text, style: style),
+        textDirection: direction,
+        textScaler: scaler,
+        maxLines: 1,
+      )..layout();
+      final width = painter.width;
+      painter.dispose();
+      return width;
+    }
+
+    double widest(Iterable<String> values, String caption) => <double>[
+      widthOf(caption, captionStyle),
+      for (final value in values) widthOf(value, valueStyle),
+    ].reduce((a, b) => a > b ? a : b);
+    final totalSpent = hours.rows.fold<double>(0, (a, r) => a + r.spent);
+    final double? totalLeft = hours.rows.any((r) => r.left != null)
+        ? hours.rows.fold<double>(0, (a, r) => a + (r.left ?? 0))
+        : null;
+    // The figures' room, their gaps (12 and 16), and 96 for a name.
+    final needed =
+        widest(<String>[
+          for (final r in hours.rows) HoursTiles._spent(l10n, r.spent),
+          HoursTiles._spent(l10n, totalSpent),
+        ], l10n.progressHoursSpentCaption) +
+        widest(<String>[
+          for (final r in hours.rows) leftText(r.left),
+          leftText(totalLeft),
+        ], l10n.progressHoursLeftCaption) +
+        12 +
+        16 +
+        96;
+    return AlertDialog(
+      // A long word of the title is drawn smaller, never broken.
+      title: WholeWords(child: Text(l10n.progressHoursPopupTitle)),
+      content: SizedBox(
+        width: double.maxFinite,
+        child: LayoutBuilder(
+          builder: (context, box) {
+            final wide = needed <= box.maxWidth;
+            return SingleChildScrollView(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  for (final entry in hours.rows)
+                    row(
+                      Row(
+                        children: <Widget>[
+                          LanguageGlyphTile(
+                            glyph: entry.glyph,
+                            language: entry.language,
+                            background: scheme.secondaryContainer,
+                            foreground: scheme.onSecondaryContainer,
+                          ),
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Text(
+                              l10n.languageNameOf(
+                                entry.language.code,
+                                entry.language.name,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      entry.spent,
+                      entry.left,
+                      wide: wide,
+                    ),
+                  const Divider(),
+                  row(
+                    Text(
+                      l10n.progressHoursTotal,
+                      style: const TextStyle(fontWeight: FontWeight.w700),
+                    ),
+                    totalSpent,
+                    totalLeft,
+                    wide: wide,
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    l10n.progressHoursPopupNote,
+                    style: theme.textTheme.bodySmall!.copyWith(
+                      color: scheme.onSurfaceVariant,
+                    ),
+                  ),
+                ],
               ),
-            ],
-          ),
+            );
+          },
         ),
       ),
       actions: <Widget>[

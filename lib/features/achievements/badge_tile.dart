@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/whole_words.dart';
 import 'achievement_texts.dart';
 import 'badge_glyph.dart';
 import 'badge_view.dart';
@@ -75,19 +76,25 @@ class BadgeTile extends StatelessWidget {
               spacing: 4,
               children: <Widget>[
                 BadgeGlyph(view: view),
-                Text(
-                  view.def.name(l10n),
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.labelMedium!.copyWith(
-                    fontWeight: FontWeight.w600,
-                    color: scheme.onSurface,
+                // A word wider than the tile (Tamil, at large text) is drawn
+                // smaller, never broken.
+                WholeWords(
+                  child: Text(
+                    view.def.name(l10n),
+                    textAlign: TextAlign.center,
+                    style: theme.textTheme.labelMedium!.copyWith(
+                      fontWeight: FontWeight.w600,
+                      color: scheme.onSurface,
+                    ),
                   ),
                 ),
-                Text(
-                  badgeStatus(l10n, view),
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.labelSmall!.copyWith(
-                    color: scheme.onSurfaceVariant,
+                WholeWords(
+                  child: Text(
+                    badgeStatus(l10n, view),
+                    textAlign: TextAlign.center,
+                    style: theme.textTheme.labelSmall!.copyWith(
+                      color: scheme.onSurfaceVariant,
+                    ),
                   ),
                 ),
               ],

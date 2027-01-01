@@ -299,14 +299,18 @@ class _SpeechTestSheetState extends State<SpeechTestSheet> {
   /// [buttons] in a row of equal halves, or one above the other when a
   /// label, with its icon and padding, does not fit its half on one line.
   Widget _halves(BuildContext context, List<(Widget, String)> buttons) {
-    final style = Theme.of(context).textTheme.labelLarge!;
+    // The theme's own button label (16 px, bold): measuring a smaller style
+    // kept two labels side by side that then wrapped inside their buttons.
+    final style = Theme.of(context).textTheme.titleMedium!
+        .copyWith(fontWeight: FontWeight.w700);
     final scaler = MediaQuery.textScalerOf(context);
     final direction = Directionality.of(context);
     return LayoutBuilder(
       builder: (context, box) {
         const gap = 8.0;
-        // The icon (18), its gap (8) and the button's padding (16 + 24).
-        const chrome = 66.0;
+        // The icon (18), its gap (8) and the filled button's padding (24
+        // on each side; the outlined one has 20).
+        const chrome = 74.0;
         final half =
             (box.maxWidth - gap * (buttons.length - 1)) / buttons.length;
         var fits = true;

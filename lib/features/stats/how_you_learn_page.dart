@@ -733,58 +733,64 @@ const double _popoverSide = 16;
 /// [language] are fitted to the learner, as the page shows them, in a popup
 /// with Close, as the app's other info dots open theirs.
 Future<void> showHowYouLearnPopover(BuildContext context, String? language) {
-  final l10n = AppLocalizations.of(context)!;
-  final theme = Theme.of(context);
-  final name = language == null
-      ? null
-      : _languageName(l10n, AppScope.read(context), language);
   return showDialog<void>(
     context: context,
-    builder: (context) => AlertDialog(
-      // Wide, as a popup can be: 16 from the screen's edges, and the content
-      // across all of it (owner, 2026-11-04: "too thin").
-      insetPadding: const EdgeInsets.symmetric(
-        horizontal: _popoverSide,
-        vertical: 24,
-      ),
-      titlePadding: const EdgeInsetsDirectional.fromSTEB(
-        _popoverSide,
-        24,
-        _popoverSide,
-        0,
-      ),
-      contentPadding: const EdgeInsetsDirectional.only(top: 12, bottom: 8),
-      title: Text(
-        name == null ? l10n.howYouLearnTitle : l10n.howYouLearnTitleIn(name),
-      ),
-      content: SizedBox(
-        width: double.maxFinite,
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: <Widget>[
-            Padding(
-              padding: const EdgeInsetsDirectional.symmetric(
-                horizontal: _popoverSide,
-              ),
-              child: Text(
-                l10n.howYouLearnIntro,
-                style: theme.textTheme.bodySmall!.copyWith(
-                  color: theme.colorScheme.onSurfaceVariant,
+    // The words and colours are read from the dialog's own context, so they
+    // follow the app's language and theme while it is open.
+    builder: (context) {
+      final l10n = AppLocalizations.of(context)!;
+      final theme = Theme.of(context);
+      final name = language == null
+          ? null
+          : _languageName(l10n, AppScope.read(context), language);
+      return AlertDialog(
+        // Wide, as a popup can be: 16 from the screen's edges, and the content
+        // across all of it (owner, 2026-11-04: "too thin").
+        insetPadding: const EdgeInsets.symmetric(
+          horizontal: _popoverSide,
+          vertical: 24,
+        ),
+        titlePadding: const EdgeInsetsDirectional.fromSTEB(
+          _popoverSide,
+          24,
+          _popoverSide,
+          0,
+        ),
+        contentPadding: const EdgeInsetsDirectional.only(top: 12, bottom: 8),
+        title: Text(
+          name == null ? l10n.howYouLearnTitle : l10n.howYouLearnTitleIn(name),
+        ),
+        content: SizedBox(
+          width: double.maxFinite,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Padding(
+                padding: const EdgeInsetsDirectional.symmetric(
+                  horizontal: _popoverSide,
+                ),
+                child: Text(
+                  l10n.howYouLearnIntro,
+                  style: theme.textTheme.bodySmall!.copyWith(
+                    color: theme.colorScheme.onSurfaceVariant,
+                  ),
                 ),
               ),
-            ),
-            const SizedBox(height: 8),
-            Flexible(child: HowYouLearnView(language: language, compact: true)),
-          ],
+              const SizedBox(height: 8),
+              Flexible(
+                child: HowYouLearnView(language: language, compact: true),
+              ),
+            ],
+          ),
         ),
-      ),
-      actions: <Widget>[
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(),
-          child: Text(l10n.commonClose),
-        ),
-      ],
-    ),
+        actions: <Widget>[
+          TextButton(
+            onPressed: () => Navigator.of(context).pop(),
+            child: Text(l10n.commonClose),
+          ),
+        ],
+      );
+    },
   );
 }

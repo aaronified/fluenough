@@ -561,6 +561,10 @@ class _TabStripState extends State<ResultTabStrip>
   @override
   void didUpdateWidget(ResultTabStrip old) {
     super.didUpdateWidget(old);
+    // A tab just tapped is still sliding in, and the page hears of it only
+    // when it has arrived: a rebuild meanwhile (the search bar losing the
+    // focus to that very tap, a download ending) must not send it back.
+    if (_controller.indexIsChanging) return;
     final at = widget.tabs.indexWhere((t) => t.kind == widget.selected);
     if (at >= 0 && at != _controller.index) _controller.index = at;
   }

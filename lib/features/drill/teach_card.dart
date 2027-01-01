@@ -516,7 +516,7 @@ class _IpaButton extends StatelessWidget {
               child: Padding(
                 padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
                 child: Text(
-                  l10n.wordSheetIpa(ipa),
+                  ipaUnbroken(l10n.wordSheetIpa(ipa)),
                   textDirection: TextDirection.ltr,
                   style: theme.textTheme.bodyMedium!.copyWith(
                     fontSize: 16,

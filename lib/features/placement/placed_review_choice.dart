@@ -162,35 +162,40 @@ Future<void> showPlacedReviewSheet(
   builder: (context) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    return SingleChildScrollView(
-      padding: const EdgeInsetsDirectional.fromSTEB(
-        AppSizes.gutter,
-        0,
-        AppSizes.gutter,
-        AppSizes.gutter,
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: <Widget>[
-          Text(
-            l10n.placedReviewSheetTitle(language),
-            style: theme.textTheme.titleLarge,
-          ),
-          const SizedBox(height: 12),
-          PlacedReviewOptions(
-            value: current,
-            onChanged: (choice) {
-              onChanged(choice);
-              Navigator.of(context).pop();
-            },
-          ),
-          Text(
-            l10n.placedReviewSheetNote,
-            style: theme.textTheme.bodySmall!.copyWith(
-              color: theme.colorScheme.onSurfaceVariant,
+    // The sheet's own safe area covers only the top, so the note would be
+    // drawn under the system navigation bar without this one.
+    return SafeArea(
+      top: false,
+      child: SingleChildScrollView(
+        padding: const EdgeInsetsDirectional.fromSTEB(
+          AppSizes.gutter,
+          0,
+          AppSizes.gutter,
+          AppSizes.gutter,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Text(
+              l10n.placedReviewSheetTitle(language),
+              style: theme.textTheme.titleLarge,
             ),
-          ),
-        ],
+            const SizedBox(height: 12),
+            PlacedReviewOptions(
+              value: current,
+              onChanged: (choice) {
+                onChanged(choice);
+                Navigator.of(context).pop();
+              },
+            ),
+            Text(
+              l10n.placedReviewSheetNote,
+              style: theme.textTheme.bodySmall!.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+              ),
+            ),
+          ],
+        ),
       ),
     );
   },

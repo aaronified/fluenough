@@ -4,6 +4,15 @@ import '../../app/app_scope.dart';
 import '../../l10n/app_localizations.dart';
 import 'whole_words.dart';
 
+/// [ipa] as it is drawn: a line never ends inside a word. Unicode lets a line
+/// break before the stress marks ˈ and ˌ, which would leave `/por fa` on one
+/// line and `ˈbor/` on the next; a word joiner (U+2060, no width) before a
+/// mark inside a word forbids it.
+String ipaUnbroken(String ipa) =>
+    ipa.replaceAllMapped(_stressInside, (m) => '${m[1]}\u2060${m[2]}');
+
+final RegExp _stressInside = RegExp(r'([^\s/\[(])([ˈˌ])');
+
 /// How a word is said, in the IPA (ADR-0025): `/paːlu/`, muted, under the
 /// word or its answer, as the word sheet shows it. IPA pronunciations in Settings
 /// switches it; see [ipaToShow].
@@ -40,7 +49,7 @@ class IpaLine extends StatelessWidget {
       excludeSemantics: true,
       child: WholeWords(
         child: Text(
-          l10n.wordSheetIpa(ipa),
+          ipaUnbroken(l10n.wordSheetIpa(ipa)),
           textAlign: textAlign,
           textDirection: TextDirection.ltr,
           style: theme.textTheme.bodyMedium!.copyWith(
@@ -138,7 +147,7 @@ class ReadingText extends StatelessWidget {
       excludeSemantics: true,
       child: WholeWords(
         child: Text(
-          text,
+          ipaUnbroken(text),
           textAlign: textAlign,
           textDirection: TextDirection.ltr,
           style: (style ?? const TextStyle()).forIpa(true),

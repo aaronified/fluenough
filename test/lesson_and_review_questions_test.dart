@@ -466,7 +466,9 @@ cards:
           DrillRequest.untaught(spanish, skill: Skill.recognition),
           preset: const DrillPreset(target: 'la ventana'),
         );
-        expect(ipaLine(ventana), findsOneWidget);
+        // Drawn with a word joiner before the stress mark, so that the line
+        // never breaks there; the screen reader's label stays plain.
+        expect(ipaLine(ipaUnbroken(ventana)), findsOneWidget);
         expect(
           tester.getSemantics(find.byType(IpaLine)).label,
           l10nOf(tester).ipaSemantics('la benˈtana'),

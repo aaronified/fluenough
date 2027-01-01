@@ -356,9 +356,9 @@ class _ActionRow extends StatelessWidget {
     final buttons = stacked
         ? TextButtonTheme(
             data: TextButtonThemeData(
-              style: theme.textButtonTheme.style?.merge(
-                AppButtonStyles.inline(context),
-              ),
+              // The inline style first, so that its shape is the one kept.
+              style: AppButtonStyles.inline(context)
+                  .merge(theme.textButtonTheme.style),
             ),
             child: wrapped,
           )

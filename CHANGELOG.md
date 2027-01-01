@@ -7,6 +7,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **The note under "Placed words" is readable.** The sheet that sets how placed words are reviewed no longer runs under the phone's navigation buttons.
+- **Long filter names are shown in full.** In the language list, a filter whose name needs three lines no longer loses its last line.
+- **Deck pages fit large text.** The count on Learn stays clear of the screen's edge, and two-line button labels no longer touch the button's edge.
+- **The "Explain in" sheet stays above the navigation buttons.** Its last row is no longer drawn under the phone's navigation bar.
+- **Pronunciations stay in one piece.** A word's pronunciation is no longer split across two lines at its stress mark.
+- **The culture timeline lines up with other pages.** Its text no longer starts at the very edge of the screen.
+- **Search tabs keep your tap.** A result tab tapped straight after typing is no longer sent back to the first tab.
+- **Answer buttons match in height.** In a typed drill, the two buttons under the answer are the same height when one label needs two lines.
+- **The Pronunciation popup fits large text.** A long Practise label no longer runs past the popup's edge.
+- **The card counter keeps clear of the screen's edge.** In a minimal pairs drill, the "1/2" at the top no longer touches the edge.
+- **The "more below" arrow tells the truth.** Under a question, the arrow no longer shows when every answer is already on the screen.
+- **More sheets stay above the navigation buttons.** The Unlock button of the reviewer key, and the last rows of the sheets for a language's skills, its script, a question's reason and a word's tags, are no longer drawn under the phone's navigation bar.
+- **Empty pages fit large text.** The button on a page with nothing to show yet no longer has its two-line label touching the button's edge.
+- **The speaking test's buttons keep their labels on one line.** "Say this word" and "Say anything" now sit one above the other when they do not fit side by side.
+- **A paused activity is readable with large text.** In Activities and memory, Resume moves under "Paused until" instead of squeezing it into a narrow column.
+- **Hours by language fits long words.** In Tamil and Telugu with large text, the hours spent and left no longer run past the popup's edge.
+- **Badge names stay in one piece.** On Achievements, a long word under a badge is drawn a little smaller instead of being broken in the middle.
+- **Text buttons under a paragraph keep their first letters.** A button whose label ran to two lines, such as "Open download page" in Tamil with large text, had the start of each line shaved off.
+- **The app log's filters show their whole label.** A long one is drawn a little smaller instead of fading out at its end.
+- **The download screen names the language.** It shows the language's name instead of its short code.
+- **The "How you learn" popup keeps up.** It now follows a change of theme or app language while it is open.
+
 ## [0.21.0] - 2026-12-29
 
 ### Changed

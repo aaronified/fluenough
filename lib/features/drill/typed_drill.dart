@@ -334,55 +334,64 @@ class _TypedDrillState extends State<TypedDrill> {
           CantNowButton(session: session),
           const SizedBox(height: 4),
         ],
-        Row(
-          children: <Widget>[
-            Expanded(
-              child: OutlinedButton(
-                onPressed: session.dontKnow,
-                style: outlined,
-                child: Text(l10n.drillDontKnow, textAlign: TextAlign.center),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              Expanded(
+                child: OutlinedButton(
+                  onPressed: session.dontKnow,
+                  style: outlined,
+                  child: Text(l10n.drillDontKnow, textAlign: TextAlign.center),
+                ),
               ),
-            ),
-            const SizedBox(width: 8),
-            Expanded(
-              child: FilledButton(
-                onPressed: empty ? null : _check,
-                style: filled,
-                child: Text(l10n.drillCheck, textAlign: TextAlign.center),
+              const SizedBox(width: 8),
+              Expanded(
+                child: FilledButton(
+                  onPressed: empty ? null : _check,
+                  style: filled,
+                  child: Text(l10n.drillCheck, textAlign: TextAlign.center),
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ];
     }
     if (session.readOnly) return const <Widget>[];
     if (answer.awaitsJudgement) {
       return <Widget>[
-        Row(
-          children: <Widget>[
-            Expanded(
-              child: OutlinedButton(
-                onPressed: () => session.judge(TypoJudgement.countWrong),
-                style: outlined,
-                child: Text(l10n.drillCountWrong, textAlign: TextAlign.center),
-              ),
-            ),
-            const SizedBox(width: 8),
-            Expanded(
-              child: FilledButton(
-                onPressed: () => session.judge(TypoJudgement.knewIt),
-                style: filled.copyWith(
-                  textStyle: WidgetStatePropertyAll(
-                    theme.textTheme.titleMedium!.copyWith(
-                      fontSize: 15,
-                      fontWeight: FontWeight.w700,
-                    ),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              Expanded(
+                child: OutlinedButton(
+                  onPressed: () => session.judge(TypoJudgement.countWrong),
+                  style: outlined,
+                  child: Text(
+                    l10n.drillCountWrong,
+                    textAlign: TextAlign.center,
                   ),
                 ),
-                child: Text(l10n.drillKnewIt, textAlign: TextAlign.center),
               ),
-            ),
-          ],
+              const SizedBox(width: 8),
+              Expanded(
+                child: FilledButton(
+                  onPressed: () => session.judge(TypoJudgement.knewIt),
+                  style: filled.copyWith(
+                    textStyle: WidgetStatePropertyAll(
+                      theme.textTheme.titleMedium!.copyWith(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ),
+                  child: Text(l10n.drillKnewIt, textAlign: TextAlign.center),
+                ),
+              ),
+            ],
+          ),
         ),
       ];
     }

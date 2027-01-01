@@ -122,6 +122,14 @@ class _CapSheetState extends State<_CapSheet> {
             ),
             const SizedBox(height: 8),
             FilledButton(
+              // Two names make this label two lines at most sizes: without
+              // the vertical part its text would touch the button's edge.
+              style: FilledButton.styleFrom(
+                padding: const EdgeInsetsDirectional.symmetric(
+                  horizontal: 24,
+                  vertical: 8,
+                ),
+              ),
               onPressed: () => Navigator.of(context).pop(_off),
               child: Text(l10n.privateCapSwap(nameOf(_off), widget.newName)),
             ),

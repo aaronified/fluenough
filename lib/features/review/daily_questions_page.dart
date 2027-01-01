@@ -714,7 +714,13 @@ class _ReasonSheetState extends State<_ReasonSheet> {
     return Padding(
       padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(context).bottom),
       child: SingleChildScrollView(
-        padding: const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 24),
+        // Clear of the system navigation bar, which the sheet is drawn under.
+        padding: const EdgeInsetsDirectional.fromSTEB(
+          24,
+          0,
+          24,
+          24,
+        ).clearingSystemBar(context),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           spacing: 12,

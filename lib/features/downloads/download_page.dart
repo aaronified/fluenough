@@ -144,7 +144,10 @@ class _DownloadPageState extends State<DownloadPage> {
                   const SizedBox(height: 24),
                   for (final code in widget.languages)
                     _LanguageProgress(
-                      name: names[code] ?? code,
+                      // Before the list of languages has ever been read
+                      // there is only the code, which the interface language
+                      // may still have a name for.
+                      name: names[code] ?? l10n.languageNameOf(code, code),
                       code: code,
                       state: state,
                       downloads: downloads,

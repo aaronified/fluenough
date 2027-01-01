@@ -26,7 +26,9 @@ Future<void> showReviewerKey(BuildContext context) async {
       showDragHandle: true,
       isScrollControlled: true,
       useSafeArea: true,
-      builder: (_) => const ReviewerKeySheet(),
+      // The sheet's own safe area covers only the top: without this one the
+      // Unlock button is drawn under the system navigation bar.
+      builder: (_) => const SafeArea(top: false, child: ReviewerKeySheet()),
     );
     if (unlocked != true || !context.mounted) return;
   }
