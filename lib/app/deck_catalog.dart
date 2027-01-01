@@ -896,15 +896,20 @@ SnapshotParse parseWithSnapshot({
   var scope = YamlTreeScope(kept);
   var used = reusable;
   Catalog? fromKept;
+  // Whether a kept tree was found not to be one: the stored snapshot is
+  // then written again, though it lists the same files.
+  var damaged = false;
   if (kept.isNotEmpty) {
     try {
       final parsed = scope.run(() => parse(files));
-      if (!parsed.broken.any((b) => reusable.containsKey(b.path))) {
+      if (!scope.damaged &&
+          !parsed.broken.any((b) => reusable.containsKey(b.path))) {
         fromKept = parsed;
       }
     } on Object {
       fromKept = null;
     }
+    damaged = scope.damaged;
   }
   final Catalog catalog;
   if (fromKept != null) {
@@ -927,14 +932,14 @@ SnapshotParse parseWithSnapshot({
       if (used.containsKey(path)) {
         tree = used[path];
       } else if (node != null) {
-        tree = plainTree(node);
+        tree = treeToJson(plainTree(node));
       } else {
         continue;
       }
       next[path] = SnapshotFile(sha: sha, tree: tree);
     }
     final snap = CatalogSnapshot(app: app, files: next);
-    if (!forceWrite && stored != null && stored.sameFilesAs(snap)) {
+    if (!forceWrite && !damaged && stored != null && stored.sameFilesAs(snap)) {
       return SnapshotParse(catalog, null, hashed, used.length, shas);
     }
     return SnapshotParse(catalog, snap.encode(), hashed, used.length, shas);

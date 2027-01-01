@@ -6,7 +6,7 @@ Owner's order (2027-01-01): "refactor the code. One agent max at a time." and "T
 
 This page was written on 2027-01-01 from `main` at `d1d1268e0` and the 0.21.0 release APK. It measured and planned; it changed no app code. Every number below says how it was taken and what it cannot tell.
 
-**Status (2027-01-01).** Batches 1 and 2 are built, in one pull request. In the harness of 2.3 the first drawing of Today went from 6.5 s of long main-thread tasks to 2.8 s, and Today is worked out once instead of three times; the numbers are in 2.5. The release APK leaves out x86_64 (owner decision, section 5): a release build is 128.9 MB instead of 205.7 MB. The other batches are not started.
+**Status (2027-01-01).** Batches 1 and 2 are built, in one pull request. In the harness of 2.3 the first drawing of Today went from 6.5 s of long main-thread tasks to 2.8 s, and Today is worked out once instead of three times; the numbers are in 2.5. The release APK leaves out x86_64 (owner decision, section 5): a release build is 128.9 MB instead of 205.7 MB. Batch 3 is built: the warm load's snapshot stage takes about 40% less time (2.6). The other batches are not started.
 
 ## Summary
 
@@ -187,6 +187,23 @@ The screens did not change: Today (three scroll pages), the five tabs and the fi
 
 Limits: as in 2.3 (a desktop browser, five languages loaded at once, seeded history). The fixture's profile has earned badges and a fact that were never recorded, so it writes all three records at the first start; a phone's ordinary start writes fewer. The phone's own numbers are the two new log lines (batch 2).
 
+### 2.6 After batch 3 (2027-01-01)
+
+Measured as 2.2 was: a scratch Dart program over `lib/core` only, compiled with `dart compile exe`, on the same files (the decks repository's Spanish, Telugu and Japanese with their English layers; the file counts and bytes are those of 2.2), on the same machine. It differs from 2.2's program in one way: it reads the snapshot with the app's own reader (`CatalogSnapshot.tryDecode`), so "decode the snapshot" is one figure where 2.2 had two (decode the JSON, copy the trees). "Before" is `main` as it was before this batch, measured again in the same session; each figure is the range of runs three to seven of one process.
+
+| Stage | Spanish (479 files) | Telugu (417 files) | Japanese (720 files) |
+|---|---:|---:|---:|
+| Decode the snapshot, before | 144 to 161 ms | 140 to 160 ms | 343 to 465 ms |
+| Decode the snapshot, after batch 3 | 84 to 107 ms | 84 to 87 ms | 233 to 265 ms |
+| Deck parsers over the kept trees, before | 175 to 203 ms | 122 to 151 ms | 390 to 423 ms |
+| Deck parsers over the kept trees, after batch 3 | 173 to 199 ms | 134 to 148 ms | 390 to 426 ms |
+| Write the snapshot's text again (only when a file changed), before | 100 to 118 ms | 97 to 133 ms | 330 to 409 ms |
+| Write the snapshot's text again, after batch 3 | 45 to 64 ms | 49 to 51 ms | 136 to 156 ms |
+
+So the copy is gone (about 60 ms for Spanish and Telugu, about 180 ms for Japanese), the parsers read the decoded JSON at the speed they read the copy, and a snapshot that has to be written again is made in under half the time, because a tree that was kept is no longer copied on its way out either.
+
+Limits: as in 2.2 (a desktop processor, files in the operating system's cache, the deck parsers only). Memory was not measured: the process's peak size moved by more between two runs of one build than between the builds.
+
 ## 3. Code health
 
 Measured with scratch scripts over `lib/` (825 Dart files; 234,154 lines outside `lib/l10n`).
@@ -260,6 +277,12 @@ To save CI runs and reviews, the batches go in four pull requests: 1 and 2 (Toda
 - **Expected gain.** 75 ms of about 350 ms for Spanish and 155 to 196 ms of about 950 ms for Japanese on the desktop (about 20% of the warm load), and less memory in the worker.
 - **Risk.** Low to medium. The parsers must see the same values and types as before.
 - **How behaviour is shown unchanged.** `yaml_tree_test`, `catalog_snapshot_test`, `catalog_isolate_test`, `language_unit_test`. Add a test that parses every file of the sample deck pack from YAML and from a snapshot round trip and compares the resulting catalogs.
+- **Done (2027-01-01).**
+  - *What was built.* A snapshot's trees are used as `jsonDecode` gives them back. `CatalogSnapshot.tryDecode` no longer copies them, the nodes the parsers read (`lib/core/data/yaml_tree.dart`) read the decoded JSON where it is, and a map kept as `~pairs` is made into a map when a parser first reaches it. `SnapshotFile.tree` now holds a tree as JSON holds it, so a snapshot that is written again does not copy the kept trees a second time. The snapshot's layout and its `format` number are unchanged: a snapshot already on a phone is read as it is, and an older app reads one this app wrote.
+  - *One thing moved, and how it is kept safe.* The copy used to check every `~pairs` map while the snapshot was decoded, and a snapshot with a bad one was no snapshot at all. That check now happens when the map is reached. A bad one throws, and the scope the parsers run in remembers it (`YamlTreeScope.damaged`) whatever the parser makes of the error; the files are then all read from their YAML, as for any failed read of kept trees, and the snapshot is written again even though it lists the same files, so that the bad one does not stay. Nothing but a damaged snapshot file has such a map.
+  - *How it was checked here* (tests run only in CI). A scratch program read all 27,343 YAML files of the decks repository and the sample deck: for each, the nodes over the decoded JSON answered every question (keys, their types and order, `containsKey` on the map and on its `nodes`, each value and its type) as the nodes over the old copy did and as the YAML's own nodes do, and the deck parsers gave the same deck or the same error from all three; 31 of the files have a map with keys that are not text. A second scratch program ran the app's own language job on Toki Pona, Spanish, Telugu, Japanese and Hindustani: the catalog parsed from YAML, the one from a cold load and the one from a warm load given text that is not YAML were compared field by field by reflection (up to 177 million characters of description for one language) and were the same, as were the summaries.
+  - *Tests.* `test/yaml_tree_test.dart` now keeps its tree through JSON, as the app does, and checks number, boolean and null keys, a key spelt `~pairs`, that nothing is copied, and that pairs that are not pairs are told as damage at the root and deeper. `test/snapshot_same_catalog_test.dart`: every file of the sample deck gives the same catalog, and each of its languages the same unit and summary, from YAML and from a snapshot round trip; each kept tree reads as its YAML does; a snapshot decoded and written again is the same text.
+  - *Measured* in 2.6: decoding the snapshot takes about 40% less time.
 
 ### Batch 4. Do not read a deck file's text when the snapshot already has its tree
 

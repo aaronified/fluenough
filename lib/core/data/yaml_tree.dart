@@ -12,6 +12,11 @@ import 'package:yaml/yaml.dart';
 /// The parsers cannot tell the two apart, except that a node from a kept
 /// tree has no position in the file, which only an error message uses.
 ///
+/// A kept tree is held as JSON holds it ([treeToJson]), which is what
+/// `jsonDecode` gives back from a snapshot, and its nodes read that as it
+/// is: nothing is copied, and only a map whose keys are not all text is
+/// made again, when it is first reached.
+///
 /// Pure Dart, no Flutter: this is in `lib/core` and stays so.
 final Object _scopeKey = Object();
 
@@ -20,7 +25,7 @@ final Object _scopeKey = Object();
 YamlNode loadYamlTree(String text) {
   final scope = Zone.current[_scopeKey];
   if (scope is! YamlTreeScope) return loadYamlNode(text);
-  if (scope.kept.containsKey(text)) return _wrap(scope.kept[text]);
+  if (scope.kept.containsKey(text)) return _nodeFor(scope.kept[text]);
   final node = loadYamlNode(text);
   scope.parsed[text] = node;
   return node;
@@ -28,14 +33,22 @@ YamlNode loadYamlTree(String text) {
 
 /// What [loadYamlTree] reads from, and notes, while [run] runs.
 class YamlTreeScope {
-  /// [kept] holds the plain tree (see [plainTree]) of each text it knows.
+  /// [kept] holds the tree of each text it knows, as [treeToJson] writes one
+  /// and `jsonDecode` reads it back.
   YamlTreeScope(Map<String, Object?> kept) : kept = Map.of(kept);
 
-  /// Plain trees by text, as a snapshot kept them. Not changed here.
+  /// Kept trees by text, as a snapshot kept them. Not changed here.
   final Map<String, Object?> kept;
 
   /// The nodes read from YAML by [loadYamlTree] while [run] ran, by text.
   final Map<String, YamlNode> parsed = <String, YamlNode>{};
+
+  /// Whether a kept tree turned out not to be one while [run] ran: a map of
+  /// pairs that is not pairs, which only a damaged snapshot has. What was
+  /// parsed from the kept trees is then not to be used, whatever the parser
+  /// made of the error.
+  bool get damaged => _damaged;
+  bool _damaged = false;
 
   /// Runs [body] with this scope active, in a zone of its own.
   T run<T>(T Function() body) =>
@@ -67,22 +80,48 @@ Object? plainTree(YamlNode node) {
   return node.value;
 }
 
-/// A kept tree as nodes. Not `YamlMap.wrap` and `YamlList.wrap`: in package
-/// yaml 3.1.4 the `nodes` of those answer `containsKey('x')` with false,
-/// because their keys are `YamlScalar`s, which have no `==`, so every field
-/// read as absent. These answer as `loadYamlNode`'s nodes do.
-YamlNode _wrap(Object? tree) => _nodeFor(tree);
-
 /// A position with no place in any file, for nodes that have none.
 final _noSpan = YamlScalar.wrap(null).span;
 
+/// A kept tree as a node. Not `YamlMap.wrap` and `YamlList.wrap`: in package
+/// yaml 3.1.4 the `nodes` of those answer `containsKey('x')` with false,
+/// because their keys are `YamlScalar`s, which have no `==`, so every field
+/// read as absent. These answer as `loadYamlNode`'s nodes do.
 YamlNode _nodeFor(Object? value) {
-  if (value is Map) return _TreeMap(value);
+  if (value is Map) {
+    if (value.length == 1 && value.containsKey(_pairs)) {
+      return _TreeMap(_mapOfPairs(value[_pairs]));
+    }
+    return _TreeMap(value);
+  }
   if (value is List) return _TreeList(value);
   return YamlScalar.wrap(value);
 }
 
-/// A [YamlMap] over a plain map, as the YAML loader makes one.
+/// The map that [treeToJson] wrote as [pairs], with its keys as they were.
+/// Its values stay as JSON holds them: each is read when it is reached.
+Map<Object?, Object?> _mapOfPairs(Object? pairs) {
+  if (pairs is List) {
+    final out = <Object?, Object?>{};
+    var sound = true;
+    for (final pair in pairs) {
+      if (pair is! List ||
+          pair.length != 2 ||
+          pair[0] is Map ||
+          pair[0] is List) {
+        sound = false;
+        break;
+      }
+      out[pair[0]] = pair[1];
+    }
+    if (sound) return out;
+  }
+  final scope = Zone.current[_scopeKey];
+  if (scope is YamlTreeScope) scope._damaged = true;
+  throw const FormatException('A kept YAML tree is damaged');
+}
+
+/// A [YamlMap] over a kept map, as the YAML loader makes one.
 class _TreeMap extends MapBase<dynamic, dynamic> implements YamlMap {
   _TreeMap(this._map) {
     nodes = _TreeMapNodes(_map);
@@ -167,7 +206,7 @@ class _TreeMapNodes extends MapBase<dynamic, YamlNode> {
   YamlNode? remove(Object? key) => _readOnly();
 }
 
-/// A [YamlList] over a plain list, as the YAML loader makes one.
+/// A [YamlList] over a kept list, as the YAML loader makes one.
 class _TreeList extends ListBase<dynamic> implements YamlList {
   _TreeList(this._list) {
     nodes = _TreeListNodes(_list);
@@ -246,7 +285,10 @@ Object? treeToJson(Object? tree) {
   return tree;
 }
 
-/// The inverse of [treeToJson], from what `jsonDecode` reads.
+/// The inverse of [treeToJson], from what `jsonDecode` reads: a copy of the
+/// whole tree. The app does not make one, since the nodes of a kept tree
+/// read the JSON as it is; this says what they must read it as, and the
+/// tests hold them to it.
 Object? treeFromJson(Object? json) {
   if (json is Map) {
     if (json.length == 1 && json.containsKey(_pairs)) {

@@ -377,6 +377,55 @@ void main() {
     }
   });
 
+  test(
+    'a kept tree that is damaged is read from YAML and kept again',
+    () async {
+      final files = await _files();
+      final fromYaml = DeckCatalog.parseAll(files);
+      final sound = MemorySnapshotStore();
+      await _catalog(files, sound).load();
+
+      // A map with number keys is kept as pairs. Spoil the first one found,
+      // wherever it is in its file's tree, and a whole file's tree.
+      bool spoil(Object? tree) {
+        if (tree is Map) {
+          for (final key in tree.keys.toList()) {
+            if (key == '~pairs') {
+              tree[key] = 7;
+              return true;
+            }
+            if (spoil(tree[key])) return true;
+          }
+        } else if (tree is List) {
+          return tree.any(spoil);
+        }
+        return false;
+      }
+
+      for (final whole in <bool>[false, true]) {
+        final json = jsonDecode(sound.text!) as Map<String, dynamic>;
+        final kept = json['files'] as Map<String, dynamic>;
+        if (whole) {
+          (kept['decks/themes.yaml'] as Map<String, dynamic>)['tree'] =
+              <String, Object?>{'~pairs': 'not pairs'};
+        } else {
+          expect(kept.values.any(spoil), isTrue, reason: 'a numbers file');
+        }
+        final damaged = jsonEncode(json);
+        expect(damaged, isNot(sound.text));
+        final store = MemorySnapshotStore(damaged);
+
+        final catalog = await _catalog(files, store).load();
+        expect(
+          _describe(catalog),
+          _describe(fromYaml),
+          reason: 'whole: $whole',
+        );
+        expect(store.text, sound.text, reason: 'the damaged one is replaced');
+      }
+    },
+  );
+
   test('a new app version keeps the old one\'s snapshot', () async {
     final files = await _files();
     final store = MemorySnapshotStore();
