@@ -6,6 +6,8 @@ Owner's order (2027-01-01): "refactor the code. One agent max at a time." and "T
 
 This page was written on 2027-01-01 from `main` at `d1d1268e0` and the 0.21.0 release APK. It measured and planned; it changed no app code. Every number below says how it was taken and what it cannot tell.
 
+**Status (2027-01-01).** Batches 1 and 2 are built, in one pull request. In the harness of 2.3 the first drawing of Today went from 6.5 s of long main-thread tasks to 2.8 s, and Today is worked out once instead of three times; the numbers are in 2.5. The other batches are not started.
+
 ## Summary
 
 - **Size.** The APK is 205.7 MB, and 202.8 MB of it (98.6%) is native libraries for three kinds of processor. Nearly half of the file (99.5 MB) is the speech runtime (ONNX Runtime) for the on-device listener, which only Telugu uses today. The app's own code is 20.6 MB per processor kind; decks, dictionaries and speech models are not in the APK at all.
@@ -155,12 +157,35 @@ Limits, which matter: this is JavaScript in a desktop browser, not compiled ARM 
 
 The Decks tab in the same profile was 2.1 s busy, nearly all of it drawing (browser work), with no app function over 120 ms.
 
+Point 2 above was a reading of the code, and the counts batch 2 added showed it to be wrong for this harness: see 2.5.
+
 ### 2.4 Other things read in the code
 
 - **Lists.** 72 `ListView(children: ...)` and 73 `SingleChildScrollView` against 10 lazy builders. A `ListView` with children still builds its rows lazily, so most are fine. Today is one `SingleChildScrollView`: everything below the fold (streak, situations, culture) is built and laid out for the first frame. Not measured apart from the whole.
 - **Synchronous file reads** are in five files (`disk_deck_files.dart`, `downloaded_decks.dart`, `repository_decks.dart`, `file_snapshot_store.dart`, `card_media.dart`); the deck ones run on the worker isolates. No finding.
 - **One notifier for the whole app.** 137 files subscribe to `AppState` with `AppScope.of(context)` (198 places). Hidden tabs already sleep (`VisibleListenableBuilder`). The cost is less the rebuilds than the dropped memos in point 2 above.
 - The audit of 2026-12 already lists smaller costs (backups unpacked whole to list them, the review log copied to an isolate after each answer, the download tallies walking every file; [Audit-App-Cross-Cutting](Audit-App-Cross-Cutting)). They are bug-audit items and are not repeated as batches here.
+
+### 2.5 After batches 1 and 2 (2027-01-01)
+
+Measured the same way as 2.3 (the same scratch entry point, fixture state and five languages, `flutter build web --release`, headless Chromium at 360x780, the same script), on the same machine on the same day. "Before" was measured again rather than copied from 2.3, so that the three columns come from one session; each figure is the two runs' range.
+
+| Step | Before | After batch 1 | After batches 1 and 2 |
+|---|---|---|---|
+| Show the shell (Today) for the first time: main-thread tasks over 50 ms, in all | 6.47 to 6.54 s (six tasks, the longest 2.42 to 2.46 s) | 4.08 to 4.21 s (six tasks, the longest 1.79 to 1.81 s) | 2.79 s (five tasks, the longest 1.87 to 1.90 s) |
+| Today builds of 100 ms or more in that step | three: 771 to 784, 480 to 487, 666 to 681 ms | three: 572 to 578, 314 to 319, 422 to 438 ms | one: 571 to 601 ms |
+| Session queues built in that step | not counted | 42 | 14 |
+| Times Today's numbers were worked out in that step | not counted | 3 (first, then a settings notification twice) | 1 |
+| Decks, first visit: tasks over 50 ms, in all | 490 to 492 ms | 426 to 449 ms | 459 to 485 ms |
+| Open the first unit from Decks: tasks over 50 ms, in all | not measured again | 342 to 378 ms | 403 to 406 ms |
+
+The CPU profile of the first Today (`--profile` web build, as in 2.3) went from 9.2 s busy to 4.1 s busy. `Catalog.byId` went from 2.75 s of its own time to 2 ms (the making of its map, once). `SessionQueue.build` with what it calls went from 4.68 s to 0.88 s, `LanguageWork.languageHasWork` from 2.76 s to 0.40 s, `TodayNumbers.of` from 2.51 s to 0.73 s, `placedReviewOf` from 1.78 s to 0.11 s.
+
+What made Today work its numbers out three times, as the new counts tell it (`today why=first x1; settings x2`, `dropped why=settings x10`): not a notification of `AppState`, but three of the settings, each of which raised the settings' version and so dropped every kept queue. All three are records the app writes for itself just after the first frame: the version whose "What's new" was seen, the fact shown today, and the badges earned. On a phone the fact is written on the first start of each day, the badges when one is newly earned, and the update check's time once a day a few seconds in.
+
+The screens did not change: Today (three scroll pages), the five tabs and the first unit's page were captured from the "before" and the "after" builds and the nine PNG files are the same byte for byte.
+
+Limits: as in 2.3 (a desktop browser, five languages loaded at once, seeded history). The fixture's profile has earned badges and a fact that were never recorded, so it writes all three records at the first start; a phone's ordinary start writes fewer. The phone's own numbers are the two new log lines (batch 2).
 
 ## 3. Code health
 
@@ -212,6 +237,7 @@ To save CI runs and reviews, the batches go in four pull requests: 1 and 2 (Toda
 - **Expected gain.** `byId` was 2.75 s of 9.2 s (30%) of the first Today in the web profile of 2.3. On a phone the list is one language's decks, so the share will be smaller; the log marks of batch 2 will say.
 - **Risk.** Low. A `Catalog` is not changed after it is built; the one thing to keep is which entry wins when an id appears twice.
 - **How behaviour is shown unchanged.** The existing suite reads decks through `byId` everywhere (`session_cache_test`, `lesson_and_review_today_test`, `lazy_catalog_test`, `catalog_set_test`, `deck_format_catalog_test`). Add one test: for a catalog with hidden decks and a repeated id, the indexed answer equals the old loop's for every id and for an unknown id.
+- **Done (2027-01-01).** As planned. `Catalog` copies its two lists into fixed lists when it is made, so the map cannot go stale. Test: `test/catalog_by_id_test.dart`. Measured in 2.5: the first Today's long tasks fell from about 6.5 s to about 4.1 s.
 
 ### Batch 2. Work Today out once at the start, and log how often it is worked out
 
@@ -220,6 +246,12 @@ To save CI runs and reviews, the batches go in four pull requests: 1 and 2 (Toda
 - **Expected gain.** In the harness Today was built three times (870, 513 and 702 ms); the aim is once. The phone's own numbers come from the new log lines.
 - **Risk.** Medium. A value kept too long would show a stale count. Every case kept must be one where no queue can differ.
 - **How behaviour is shown unchanged.** `session_cache_test`, `today_tiles_test`, `today_summary_test`, `today_backlog_test`, `language_bar_dot_test`, `shell_language_bar_test`, `startup_marks_test`, `startup_stalls_test`. Add a test in the style of `courseMemoComputed`: after each kind of notification now kept, the session built again equals the kept one; and after an answer, a settings change and a deck change the value is rebuilt.
+- **Done (2027-01-01), and it differs from the plan above where the counts said so.**
+  - *The counts.* `QueueCounts` (`lib/app/queue_counts.dart`) counts the session queues built, the times Today's numbers were worked out and the times a language's kept values were dropped, each by what had changed in its stamp (`answer`, `progress`, `settings`, `structure`, `clock`, `unit`, and for Today also `on view`, `voices`, `pace`, `language`, `status`, or `idle value pending`), and the structural notifications by their cause (`catalog loaded`, `decks reloaded`, `voices`, `profile` and so on). `main.dart` writes them to the app log twice: `Startup: queues, first ready frame: ...` and, ten seconds later, `Startup: queues, ten seconds on: ...`.
+  - *What was kept.* The start-time notifications of `AppState` the plan named were already kept (`_notifyKeepingStructure`: voices that answer as before, a unit read, the day, the shown language) or are not notifications of `AppState` at all (the fonts, the download index and the tab each have a notifier of their own, or none). What the counts showed instead is in 2.5: the settings' own records. So `SettingsNotifier` now says when a notification is of one of six records the app writes for itself (`notifyingOwnRecord`): the day a fact was shown, the badges earned, the update check's time, the newest release it found, the update downloaded, and the version whose news was seen. `AppState` does not raise the settings' version for those. Each was checked by reading every place that reads it: the fact record is read by `todaysFacts` alone, the badges by the achievements' own jobs, the update records by the update checker, its banner and its Settings section, the version by the "What's new" prompt. None is read by a queue, a count, the path or Today's numbers. Every listener is still told and the store still saves them; a setting that a listener changes while a record is being told is told as a setting.
+  - *What was left alone.* `memoToday` still keeps nothing while a value waits for an idle slot. The only values that wait are the day plans of the fifth and later languages, which Today's numbers themselves hold (each language's ring), so a kept value would show a stale ring. It did not happen in the harness (`idle value pending` was never counted), and on a phone one language is loaded at a time. Any other setting, and every structural notification, drops what is kept as before.
+  - *Tests.* `test/own_record_settings_test.dart`: for each of the six records, the queues, the language dots and Today's numbers are the very same values after it is written, and equal to what a fresh state that starts with the record works out; an answer, a learner's setting, a deck change, and a setting changed inside a record's notification all work them out again. `test/startup_marks_test.dart`: the counts and their log line.
+  - *Measured* in 2.5: Today is built once instead of three times, and the first Today's long tasks fell from about 4.1 s (after batch 1) to 2.8 s.
 
 ### Batch 3. Use the snapshot's trees without copying them
 

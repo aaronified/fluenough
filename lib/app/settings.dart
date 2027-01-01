@@ -800,7 +800,7 @@ class SettingsNotifier extends ChangeNotifier {
       ..._factsShown,
       '$language/$factId': at,
     });
-    notifyListeners();
+    _notifyOwnRecord();
   }
 
   /// The languages the learner speaks, by code, best known first (#53).
@@ -1288,7 +1288,7 @@ class SettingsNotifier extends ChangeNotifier {
         scope: Map<String, DateTime>.unmodifiable(next),
       },
     );
-    notifyListeners();
+    _notifyOwnRecord();
   }
 
   /// The badges of [scope] the learner has been shown (#323), or null before
@@ -1938,18 +1938,18 @@ class SettingsNotifier extends ChangeNotifier {
   /// forgets that a newer version is out.
   DateTime? get lastUpdateCheck => _lastUpdateCheck;
   set lastUpdateCheck(DateTime? value) =>
-      _set(_lastUpdateCheck, value, (v) => _lastUpdateCheck = v);
+      _setOwnRecord(_lastUpdateCheck, value, (v) => _lastUpdateCheck = v);
 
   String? get latestRelease => _latestRelease;
   set latestRelease(String? value) =>
-      _set(_latestRelease, value, (v) => _latestRelease = v);
+      _setOwnRecord(_latestRelease, value, (v) => _latestRelease = v);
 
   /// The version whose APK was last downloaded to install, until a launch
   /// finds it installed and deletes the download. Not something the learner
   /// sets.
   String? get pendingUpdate => _pendingUpdate;
   set pendingUpdate(String? value) =>
-      _set(_pendingUpdate, value, (v) => _pendingUpdate = v);
+      _setOwnRecord(_pendingUpdate, value, (v) => _pendingUpdate = v);
 
   /// The app version whose "What's new" the learner last had a chance to see
   /// (#944), such as `0.7.0`: written silently on a fresh install, and when
@@ -1957,7 +1957,7 @@ class SettingsNotifier extends ChangeNotifier {
   /// something the learner sets. Kept per profile, like every setting.
   String? get lastSeenVersion => _lastSeenVersion;
   set lastSeenVersion(String? value) =>
-      _set(_lastSeenVersion, value, (v) => _lastSeenVersion = v);
+      _setOwnRecord(_lastSeenVersion, value, (v) => _lastSeenVersion = v);
 
   /// Today's last skill-tile numbers as text, kept for the next launch
   /// (#875); see `TodaySummaries`. A cache, not a setting: it notifies
@@ -2917,6 +2917,48 @@ class SettingsNotifier extends ChangeNotifier {
     if (current == next) return;
     assign(next);
     notifyListeners();
+  }
+
+  /// Whether the notification being sent is of one of the app's own records:
+  /// the day a fact was shown ([markFactShown]), the badges earned
+  /// ([rememberAchievements]), the update check's answers
+  /// ([lastUpdateCheck], [latestRelease], [pendingUpdate]) and the version
+  /// whose news was seen ([lastSeenVersion]). The learner sets none of them
+  /// and no practice queue, count or path reads one, so what is kept of
+  /// those stays good (wiki Plan-Refactor, batch 2). It is stored and told
+  /// to every listener like any other setting.
+  ///
+  /// Only a setting read by nothing that `AppState` keeps for a queue may
+  /// notify this way: a value kept too long would show a stale count.
+  bool get notifyingOwnRecord => _notifyingOwnRecord;
+  bool _notifyingOwnRecord = false;
+  bool _ownRecordNext = false;
+
+  void _notifyOwnRecord() {
+    _ownRecordNext = true;
+    notifyListeners();
+  }
+
+  /// Every notification passes here, so that [notifyingOwnRecord] is true
+  /// only while an own record's is sent: a setting a listener changes
+  /// meanwhile notifies as any setting does, and the record's own
+  /// notification then carries on as it was.
+  @override
+  void notifyListeners() {
+    final outer = _notifyingOwnRecord;
+    _notifyingOwnRecord = _ownRecordNext;
+    _ownRecordNext = false;
+    try {
+      super.notifyListeners();
+    } finally {
+      _notifyingOwnRecord = outer;
+    }
+  }
+
+  void _setOwnRecord<T>(T current, T next, void Function(T) assign) {
+    if (current == next) return;
+    assign(next);
+    _notifyOwnRecord();
   }
 }
 

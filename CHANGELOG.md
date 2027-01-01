@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Today opens faster.** When the app starts, Today works out what is waiting once instead of several times, so your reviews show sooner.
+
 ### Fixed
 
 - **The note under "Placed words" is readable.** The sheet that sets how placed words are reviewed no longer runs under the phone's navigation buttons.
