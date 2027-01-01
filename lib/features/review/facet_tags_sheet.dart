@@ -7,6 +7,7 @@ import '../../core/review/facets.dart';
 import '../../core/review/fix_text.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/system_bar.dart';
 import 'facet_labels.dart';
 
 /// Opens the tags sheet of one facet of [card] (ADR-0058, decisions 5 and
@@ -162,7 +163,13 @@ class _FacetTagsSheetState extends State<FacetTagsSheet> {
     return Padding(
       padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(context).bottom),
       child: SingleChildScrollView(
-        padding: const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 16),
+        // Clear of the system navigation bar, which the sheet is drawn under.
+        padding: const EdgeInsetsDirectional.fromSTEB(
+          24,
+          0,
+          24,
+          16,
+        ).clearingSystemBar(context),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,

@@ -28,6 +28,7 @@ import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
+import '../../ui/widgets/system_bar.dart';
 import '../decks/path_parts.dart' show joinParts;
 import '../downloads/download_text.dart';
 import '../placement/added_course_offer.dart';
@@ -77,7 +78,13 @@ Future<Set<String>?> askScript(
             onTap: () => Navigator.of(context).pop(pick),
           );
       return SingleChildScrollView(
-        padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 16),
+        // Clear of the system navigation bar, which the sheet is drawn under.
+        padding: const EdgeInsetsDirectional.fromSTEB(
+          16,
+          0,
+          16,
+          16,
+        ).clearingSystemBar(context),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
