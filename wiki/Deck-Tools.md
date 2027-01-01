@@ -978,6 +978,27 @@ python3 tools/check_release_version.py v0.3.4 pubspec.yaml
 Exit status is 0 when they match, 1 when they differ or `pubspec.yaml` has no
 `version:` line, and 2 if the arguments are wrong or the file cannot be read.
 
+## `check_apk_libs.py`
+
+Fails when a release APK holds a native library for a kind of processor
+other than `arm64-v8a` and `armeabi-v7a`, or lacks one of the two (owner,
+2027-01-01: x86_64 is left out of the release). Each of the two must hold
+`libflutter.so` and `libapp.so`: a folder with only the plugins' libraries
+(ONNX Runtime, `libdartjni`) is packed even when Flutter did not build for
+that kind, and such an APK would not start there. `tools/brand_android.py`
+leaves the other kinds out of a release build; this checks the built file,
+and the release workflow runs it before publishing. It prints every library
+with its size and whether it is stored or compressed, and the APK's size.
+Standard library only.
+
+```sh
+python3 tools/check_apk_libs.py build/app/outputs/flutter-apk/app-release.apk
+```
+
+Exit status is 0 when the libraries are for the two ARM kinds only and both
+kinds hold Flutter's engine and the app's code, 1 when they do not, and 2 if
+the arguments are wrong or the file cannot be read.
+
 ## The README's screenshots
 
 `readme_fonts.py`, `s25_shell.cjs`, `s25_frame.py` and `make_gif.py` remake

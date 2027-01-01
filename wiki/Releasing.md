@@ -101,6 +101,37 @@ python3 tools/check_release_version.py v0.3.4 pubspec.yaml
 Exit status is 0 when they match, 1 when they differ or `pubspec.yaml` has no
 `version:` line, and 2 if the arguments are wrong or the file cannot be read.
 
+## Which phones the APK runs on
+
+A release is one file, `app-release.apk`, for ARM phones and tablets, 64-bit
+and 32-bit (`arm64-v8a` and `armeabi-v7a`). x86_64 libraries are left out
+(owner, 2027-01-01). A Chromebook with an x86 processor still installs it
+and runs the ARM code by translation, which is slower. An x86_64 emulator
+image without ARM translation cannot run the release APK: use a debug build
+there, which keeps x86_64. The native libraries stay uncompressed in the APK
+(owner, 2027-01-01: "Don't compress if that means longer install").
+
+## `check_apk_libs.py`
+
+Fails when a release APK holds a native library for a kind of processor
+other than `arm64-v8a` and `armeabi-v7a`, or lacks one of the two (owner,
+2027-01-01: x86_64 is left out of the release). Each of the two must hold
+`libflutter.so` and `libapp.so`: a folder with only the plugins' libraries
+(ONNX Runtime, `libdartjni`) is packed even when Flutter did not build for
+that kind, and such an APK would not start there. `tools/brand_android.py`
+leaves the other kinds out of a release build; this checks the built file,
+and the release workflow runs it before publishing. It prints every library
+with its size and whether it is stored or compressed, and the APK's size.
+Standard library only.
+
+```sh
+python3 tools/check_apk_libs.py build/app/outputs/flutter-apk/app-release.apk
+```
+
+Exit status is 0 when the libraries are for the two ARM kinds only and both
+kinds hold Flutter's engine and the app's code, 1 when they do not, and 2 if
+the arguments are wrong or the file cannot be read.
+
 ## Changelog and plan
 
 The changelog is [CHANGELOG.md](https://github.com/aaronified/fluenough/blob/main/CHANGELOG.md). The signing and first-release plan is [Plan-Release-Signing](Plan-Release-Signing).

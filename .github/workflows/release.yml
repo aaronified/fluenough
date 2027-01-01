@@ -1,6 +1,8 @@
 name: Release
 
-# Builds a release-signed universal APK and attaches it to a GitHub Release.
+# Builds a release-signed APK and attaches it to a GitHub Release. It is one
+# file for ARM phones, 64-bit and 32-bit (arm64-v8a and armeabi-v7a); x86_64
+# is left out (owner, 2027-01-01), which took 37% off the download.
 #
 # Runs for a version tag like v0.2.0, and the owner cuts one from the Actions
 # tab: run this workflow from main and type the version (0.5.3, no "v"). The
@@ -479,11 +481,23 @@ jobs:
 
       # versionName is the tag without its "v"; the guard above has already
       # checked its shape. versionCode is the run number: see the top.
+      #
+      # --target-platform keeps Flutter from compiling the app for x86_64 at
+      # all. It does not leave out the x86_64 libraries the plugins and ONNX
+      # Runtime bring: the block tools/brand_android.py adds to the Gradle
+      # file does that, for release builds only.
       - name: Build the release APK
         run: |
           flutter build apk --release \
+            --target-platform android-arm,android-arm64 \
             --build-name="${TAG#v}" \
             --build-number=${{ github.run_number }}
+
+      # One file for ARM phones. A library for another kind of processor, or
+      # a missing ARM folder, stops the release here; the step also prints
+      # every library and the APK's size.
+      - name: Check the APK holds the ARM libraries only
+        run: python3 tools/check_apk_libs.py build/app/outputs/flutter-apk/app-release.apk
 
       # If AGP ever ignored the injected properties, the build above would
       # still succeed, quietly signed with the debug key. An APK like that
@@ -575,7 +589,7 @@ jobs:
       - name: Build the sample deck pack
         run: python3 tools/build_sample_pack.py "$RUNNER_TEMP/fluenough-sample-decks.zip"
 
-      # The universal APK, which installs on any device, so a single file
+      # The one APK, for 64-bit and 32-bit ARM phones alike, so a single file
       # leaves nobody guessing which build is theirs; and the sample deck pack.
       - name: Attach the APK and the sample deck pack to the release
         uses: softprops/action-gh-release@v3
