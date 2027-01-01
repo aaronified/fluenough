@@ -515,9 +515,6 @@ class V3Picker {
   /// The tested skills with fewer than four clean items at the end.
   List<PlacementSkill> get shortSkills => _short;
 
-  /// Whether the run reached a hard cap.
-  bool get atCap => items >= config.maxItems || seconds >= config.maxSeconds;
-
   _SkillState _of(PlacementSkill skill) =>
       _state.putIfAbsent(skill, _SkillState.new);
 

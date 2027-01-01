@@ -140,17 +140,6 @@ String searchForm(String text) => foldForSearch(text);
 /// The words of [query], in [searchForm].
 List<String> queryWords(String query) => searchWords(query);
 
-/// Whether every word of [query] is found, ignoring case and Latin
-/// diacritics, in one of [fields], exactly. An empty query matches nothing:
-/// the search shows nothing until something is typed. With [folded] the
-/// fields are already in [searchForm], as a cached index holds them.
-bool matchesAll(String query, Iterable<String> fields, {bool folded = false}) {
-  final searchable = folded
-      ? fields.toList()
-      : <String>[for (final f in fields) searchForm(f)];
-  return rankWords(queryWords(query), searchable, typos: false) != null;
-}
-
 /// What a deck is, for the `kind:` token and its chip, read from what decks
 /// carry today, with no new deck field: reading; grammar (a pattern, a
 /// grammar or rules deck, or the grammar tag); script (the script tag); a

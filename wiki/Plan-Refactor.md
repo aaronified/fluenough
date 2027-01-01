@@ -257,6 +257,8 @@ Another 18 files have 1,000 to 1,700 lines. `tools/brand_android.py` (over 1,600
 - `light.png` and `dark.png` at the repository's root (220 KB each) are tracked and named by nothing.
 - The whole-catalog loading path is still in the code beside the per-language one (`CatalogMode.whole`, `kLazyCatalogDefault`, the hidden `catalogMode` setting). [Plan-Lazy-Language-Loading](Plan-Lazy-Language-Loading) calls its removal P-D. See "Owner decisions".
 
+Batch 6 removed the first file, 50 of the functions, 87 of the strings and the two pictures (2027-01-01); what it kept and why is under Batch 6.
+
 None of this is in the APK: the compiler already leaves unused code out. Removing it makes the source leaner, not the download.
 
 **Unused dependencies and assets.** None found. Every package in `pubspec.yaml` is imported by the app, and every bundled asset is read (the pictures by a name built from deck data). `pubspec.lock` is not committed, so a release resolves its packages afresh (already recorded as APP-CROSS-003).
@@ -339,6 +341,21 @@ To save CI runs and reviews, the batches go in four pull requests: 1 and 2 (Toda
 - **Expected gain.** About 160 lines of Dart plus the confirmed functions, about 640 string entries, 440 KB of tracked files. No change to the APK.
 - **Risk.** Low. A string or function that is reached by a name built at run time would be missed by the scan, so each deletion must compile and pass.
 - **How behaviour is shown unchanged.** `flutter analyze` and the full suite; the `.arb` files still hold the same keys as each other.
+- **Done (2027-01-01).** 1,043 lines of Dart, 87 interface strings in each of the six languages (936 lines of the `.arb` files) and the two pictures (440 KB) are gone. The APK does not change: none of it was compiled in.
+  - **How each deletion was proved.** A name was deleted only when it is written exactly once, as a whole word, in every tracked text file of the repository: `lib/`, `test/`, `tools/` (the Kotlin held as Python strings included), `tool/`, the workflows, `docs/`, the wiki and the root files, leaving out only `decks/`, `dictionaries/`, `review-answers/`, the changelog and this page. The generated `*.g.dart` files were searched as well. Dart has no way to call a function or read a string by a name built at run time, and the tests and tools that read the `.arb` files (`hint_test`, `daily_questions_test`, `planned_languages_test`, `tools/check_arb.py`, `tools/readme_languages.py`, the brand tools) read keys by a prefix or by names that stay. After the deletions `flutter analyze` (which covers `test/`) reports nothing, `tools/check_arb.py` reports nothing, and the six `.arb` files hold the same keys.
+  - **Files.** `lib/features/profiles/spoken_languages_picker.dart` (imported by nothing; the one page that named it, Plan-Deck-Owned-Data, no longer does), `light.png` and `dark.png` (named by nothing; they came in with a documentation commit on 2026-12-12).
+  - **Functions and getters (50).** `activeDays`, `adultOn`, `asksInOwnScript`, `asksScriptsInOwnScript`, `atCap`, `balancePattern`, `balancedKeep`, `brailleDots`, `buildAsync`, `buildBaseQuestions`, `canAddDecks`, `checkBatchInPlace`, `checkedByChecks`, `cuesNeutral`, `deckDescription`, `effectiveDeckPairSwaps`, `flaggedRefs`, `fromCard` (`TimelineWork`), `groupByFamily`, `halfOnMiss`, `hasB1Plan`, `isCognate`, `isFactsFile`, `isolatingTotal`, `knownShare`, `levelOfDeck`, `lowerBound`, `mailAt`, `matchesAll`, `minimumQuestions`, `nativesInOrder`, `newIntroducedOn`, `ofDeck`, `parseLog`, `pickLocalised`, `pickerOrder`, `placedUnit`, `probabilityFailingOnly`, `pseudowordCount`, `randomNumber`, `readAnswers`, `readAnswersOf`, `replaceDeck`, `runCourses`, `showFlagged`, `speakerTaps`, `timeLeft`, `toggleValue`, `undoQuestion`, `updateCredit`.
+  - **What those left with no user, found by a second pass of the same proof or by the analyzer.** `FamilyGroup`, `taughtFromSpoken`, `creditSlip`, `creditBase`, `creditKappa`, `PlacementBaseQuestion`, `PlacementSplit`, `PlacementPart`, `placementTopicOrder`, the private `_rangeEnd` and `_only`, and two imports.
+  - **Strings.** 87 keys, with their descriptions, from all six files. The scan of this page counted 106; 102 are used by no code today.
+  - **Kept, and why.**
+    - 15 strings no code uses, because another wiki page names them: `deckMetaTheme`, `downloadsTaughtFrom`, `howYouLearnCardMore`, `languagesTileStatusA1`, `progressOpen`, `progressSentencesTitle`, `readingToQuestions`, `settingsLearn`, `settingsSound`, `settingsSpoken`, `unitPhrasebook` (the translators' glossary, Translation-Terms, gives them as the places a term appears), `skillReadScript`, `skillWriteScript`, `skillsRow` (Plan-Language-Selection) and `learnNotYet` (Plan-Learned-Rule). They can go once those pages are corrected.
+    - `placementProfileOf` (`lib/app/settings.dart`), used by nothing: it is the only reader of a record the app writes on purpose, "so that a placement can be told from the constants that made it".
+    - `PlacementQuestionRequest` and the enums it is made of (`PlacementTopic`, `PlacementQuestionRole`, `PlacementVariant`), used by nothing outside their file: Plan-Placement-V2 describes the first by name. `PlacementSkill`, in the same file, is used.
+    - Every enum value, used or not (for example `pickMany`, `tilesWord`, and the unused variants of `PlacementVariant`): an enum can be read back by its name from saved data.
+    - Everything in the database tables (`lib/core/data/tables/`), whose getters are columns read by generated code, and every override of a framework or package member.
+    - Every name that is also written somewhere else, in a test, a tool or a page, even if only there: the 61 functions only tests use, and the three files only tests and tools use, stay as planned.
+    - The whole-catalog loading path (`CatalogMode.whole`): an owner decision (section 5).
+  - No test was removed or changed: none exercised any of this.
 
 ### Batch 7. Split `app_state.dart` without changing a line of logic
 

@@ -881,10 +881,6 @@ class Reviews {
     ]);
   }
 
-  /// The mail made at [at], or null.
-  SentMail? mailAt(DateTime at) =>
-      mails.where((m) => m.at.isAtSameMomentAs(at)).firstOrNull;
-
   /// With [deckIds] of [mail] put back, for a mail that never went: what
   /// they carried waits to send again, as the decks stood before the mail,
   /// and the mail's answers are the caller's to put back. The mail's record

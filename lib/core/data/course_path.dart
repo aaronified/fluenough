@@ -319,16 +319,6 @@ mixin _B1Plan {
   /// The path's own words per level, or null for the units' sums.
   Map<Milestone, int>? get levels;
 
-  /// Whether the path has a B1 plan: some unit is a mapping that plans it,
-  /// with a planned deck, a size, grammar topics or a milestone.
-  bool get hasB1Plan => plan.any(
-    (unit) =>
-        unit.isPlanned ||
-        unit.words != null ||
-        unit.grammar.isNotEmpty ||
-        unit.milestone != null,
-  );
-
   /// The index in [plan] of the unit where [milestone] ends, or null.
   int? milestoneIndex(Milestone milestone) {
     for (final (i, unit) in plan.indexed) {

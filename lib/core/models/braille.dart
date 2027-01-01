@@ -17,15 +17,3 @@ String brailleCell(Iterable<int> dots) {
   }
   return String.fromCharCode(brailleBlank + bits);
 }
-
-/// The dots of [cell], one braille character, in order; empty for the
-/// blank cell or for a character that is not braille.
-List<int> brailleDots(String cell) {
-  if (cell.length != 1) return const <int>[];
-  final bits = cell.codeUnitAt(0) - brailleBlank;
-  if (bits < 0 || bits > 0xFF) return const <int>[];
-  return <int>[
-    for (var dot = 1; dot <= 8; dot++)
-      if (bits & (1 << (dot - 1)) != 0) dot,
-  ];
-}

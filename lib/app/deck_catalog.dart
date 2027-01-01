@@ -2364,10 +2364,6 @@ class DeckCatalog {
       return '$source: $e';
     }
   }
-
-  /// Whether [text] is a facts file (`kind: facts`), which is valid beside
-  /// the decks but is read by the facts loader, not `DeckParser`.
-  static bool isFactsFile(String text) => kindOf(text) == 'facts';
 }
 
 /// Each card of [decks] by its id, as each native language's decks write it: a

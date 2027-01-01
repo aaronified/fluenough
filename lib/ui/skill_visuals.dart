@@ -46,19 +46,6 @@ extension SkillVisuals on Skill {
     Skill.grammar || Skill.reading => label(l10n),
   };
 
-  /// The line under a skill on a deck's screen. [language] is the deck's
-  /// language name, from the deck file.
-  String deckDescription(AppLocalizations l10n, String language) =>
-      switch (this) {
-        Skill.recognition => l10n.skillRecognitionDeckDesc(language),
-        Skill.production => l10n.skillProductionDeckDesc(language),
-        Skill.listening => l10n.skillListeningDeckDesc,
-        Skill.speaking => l10n.skillSpeakingDeckDesc(language),
-        Skill.grammar => l10n.skillGrammarDeckDesc,
-        Skill.reading => l10n.skillReadingDeckDesc,
-        Skill.pair => l10n.skillPairDeckDesc,
-      };
-
   /// The line under a skill's switch in Settings while it is on: what the
   /// learner is asked.
   String settingsOn(AppLocalizations l10n) => switch (this) {

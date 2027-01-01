@@ -166,14 +166,6 @@ class PlacementLanguageData {
   /// (or no entry) means no deck pair can be built.
   final List<(String, String)>? deckPairSwaps;
 
-  /// The swaps a deck-derived pair may differ by: [deckPairSwaps], else the
-  /// built-in ones of [language], and none when [pairsFromDecks] is off.
-  List<(String, String)> get effectiveDeckPairSwaps => !pairsFromDecks
-      ? const <(String, String)>[]
-      : (deckPairSwaps ??
-            deckPairSwapsByLanguage[language] ??
-            const <(String, String)>[]);
-
   final Map<String, int> _deckOf = <String, int>{};
   final Map<String, Card> _byId = <String, Card>{};
 
@@ -185,15 +177,6 @@ class PlacementLanguageData {
 
   /// The card [id] of the course, or null.
   Card? cardById(String id) => _byId[id];
-
-  /// The level a deck belongs to, 1 for A1, 2 for A2, 3 for B1, 0 for a deck
-  /// the path marks no level for.
-  int levelOfDeck(int index) {
-    for (final (i, mark) in levelMarkDecks.indexed) {
-      if (index <= mark) return i + 1;
-    }
-    return 0;
-  }
 }
 
 /// The built-in letter swaps that tell two sounds apart, for the languages

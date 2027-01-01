@@ -2015,9 +2015,6 @@ class AppState extends ChangeNotifier {
     return _loading = _load();
   }
 
-  /// Whether decks can be added: the catalog has somewhere to keep them.
-  bool get canAddDecks => deckCatalog.added != null;
-
   /// What adding [text], the file [fileName], as a deck would do (#22).
   DeckCheck checkDeck(String text, String fileName) => checkAddedDeck(
     text,

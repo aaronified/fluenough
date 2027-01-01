@@ -109,13 +109,6 @@ class SpokenLanguage {
     ];
   }
 
-  /// The answers to keep for this language when [read] are the scripts
-  /// read: one per script, each read or not.
-  Map<String, bool> readAnswers(Iterable<String> read) {
-    final set = read.toSet();
-    return <String, bool>{for (final s in _asked) readKey(s): set.contains(s)};
-  }
-
   /// The group it is listed in, folded by default (`indo_aryan`,
   /// `dravidian`, `tibeto_burman`, `austroasiatic`, `germanic`, `romance`,
   /// `sinitic`, `koreanic`, `japonic`, `constructed`), or null for a language
@@ -130,10 +123,6 @@ class SpokenLanguage {
   /// The sheet's answer "I can read the Bengali script", in the same
   /// script, or null.
   final String? scriptCanRead;
-
-  /// Whether the sheet asks in the language's own script: both sentences
-  /// are there, checked or not (owner, 2026-10-18).
-  bool get asksInOwnScript => scriptQuestion != null && scriptCanRead != null;
 
   /// Whether the texts above were written by Claude and no speaker has
   /// checked them (`script_text: "unchecked"`, #552). The sheet shows them all
@@ -150,10 +139,6 @@ class SpokenLanguage {
   /// of each script, by script key, in the language's own first script. A
   /// script with none is answered in English (#552).
   final Map<String, String> scriptCanReadFor;
-
-  /// Whether the sheet's heading for several scripts is in the language's
-  /// own script.
-  bool get asksScriptsInOwnScript => scriptsQuestion != null;
 
   /// The own-script "I can read it" answer for [script] of a language
   /// written in several, or null: none written.
@@ -282,18 +267,6 @@ String readKeyLanguage(String key) => key.split(':').first;
 
 /// A key `scripts_read` keeps: a language's code, or a code and a script.
 final RegExp readKeyPattern = RegExp(r'^[a-z]{2,3}(:[a-z_]+)?$');
-
-/// The answers in [answers] for the languages [codes], every script's.
-Map<String, bool> readAnswersOf(
-  Iterable<String> codes,
-  Map<String, bool> answers,
-) {
-  final keep = codes.toSet();
-  return <String, bool>{
-    for (final MapEntry(:key, :value) in answers.entries)
-      if (keep.contains(readKeyLanguage(key))) key: value,
-  };
-}
 
 /// The languages to offer first (#490): those of the phone's locales, then
 /// English, then the languages of the phone's region, at most [limit], only

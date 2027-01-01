@@ -71,10 +71,6 @@ class SkillAssurance {
   /// What is shown and credited; never the most probable class.
   final int placedClass;
 
-  /// Whether a higher class is more probable than the placed one: the result
-  /// reads "at least unit N".
-  bool get lowerBound => placedClass < leadingClass;
-
   /// The name shown to the learner.
   final AssuranceLabel label;
 
@@ -90,10 +86,6 @@ class SkillAssurance {
 
   /// How many answers were evidence for this skill.
   final int questions;
-
-  /// "Positioned at unit N": the learner knows units up to N and learns from
-  /// N + 1; 0 for none.
-  int get placedUnit => placedLevel + 1;
 
   bool get isVerified => label == AssuranceLabel.verified;
 }

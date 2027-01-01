@@ -256,10 +256,6 @@ class DrillSession extends ChangeNotifier {
   /// The clock of a [daily] session.
   DailyCountdown? get clock => daily?.clock;
 
-  /// What the clock shows: the time left now.
-  Duration get timeLeft =>
-      daily?.clock.remainingAt(_state.now()) ?? Duration.zero;
-
   (int, DrillPhase)? _screen;
 
   @override

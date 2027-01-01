@@ -48,10 +48,6 @@
   "@commonDone": {
     "description": "Button that finishes a screen, such as the session summary."
   },
-  "commonKeep": "Keep",
-  "@commonKeep": {
-    "description": "Button that backs out of deleting something and keeps it."
-  },
   "commonUndo": "Undo",
   "@commonUndo": {
     "description": "Button that reverses the action just taken."
@@ -1419,14 +1415,6 @@
   "todayFactBody": "One short, true thing about a language you’re learning, each day.",
   "@todayFactBody": {
     "description": "Body of the daily fact card while it is not built yet."
-  },
-  "decksSearchHint": "Search by deck, language or theme",
-  "@decksSearchHint": {
-    "description": "Placeholder and label of the deck search field. Each word searched for is matched on its own, so 'hindi market' finds Hindi's Market deck."
-  },
-  "decksFilterLabel": "Filter by language",
-  "@decksFilterLabel": {
-    "description": "Screen-reader name of the row of language chips."
   },
   "decksFilterAll": "All",
   "@decksFilterAll": {
@@ -4229,10 +4217,6 @@
   "@drillRaiseVolume": {
     "description": "On a listening card while the phone's media volume is at zero and sound is on in the app: the card is greyed out until the volume is raised."
   },
-  "settingsSoundOffSkipped": "Questions you need sound for are skipped while sound is off",
-  "@settingsSoundOffSkipped": {
-    "description": "SnackBar shown when Sound is turned off in Settings."
-  },
   "speakerLongPressHint": "switch playing words automatically",
   "@speakerLongPressHint": {
     "description": "Screen-reader hint for a speaker's long press, after \"double tap and hold to\"."
@@ -4763,17 +4747,9 @@
   "@drillRetryPractice": {
     "description": "Speaking drill: under the result of a try again that was not right. Nothing is recorded for it."
   },
-  "drillHearYourself": "Hear yourself",
-  "@drillHearYourself": {
-    "description": "Speaking drill, once answered: records the learner saying the word, plays it back, then plays the voice."
-  },
   "drillHearYourselfRecording": "Say it now…",
   "@drillHearYourselfRecording": {
     "description": "Speaking drill: the Hear yourself button while it records the learner, for a few seconds."
-  },
-  "drillHearYourselfPlaying": "Playing yours, then the voice…",
-  "@drillHearYourselfPlaying": {
-    "description": "Speaking drill: the Hear yourself button while the learner's recording plays, then the voice."
   },
   "drillHearYourselfRefused": "Fluenough can’t use the microphone. Allow it in your phone’s settings, under Apps, Fluenough, Permissions.",
   "@drillHearYourselfRefused": {
@@ -5392,25 +5368,6 @@
       "contrast": {"type": "String", "example": "a breath after the consonant"}
     }
   },
-  "feedbackSaidContrastMeaning": "You said “{said}”, which means {meaning}. The difference is {contrast}.",
-  "@feedbackSaidContrastMeaning": {
-    "description": "As feedbackSaidContrast, when a deck has the word heard: {meaning} is its meaning.",
-    "placeholders": {
-      "said": {"type": "String", "example": "খাল"},
-      "meaning": {"type": "String", "example": "canal"},
-      "contrast": {"type": "String", "example": "a breath after the consonant"}
-    }
-  },
-  "feedbackSaidAnswer": "You said “{said}”",
-  "@feedbackSaidAnswer": {
-    "description": "Speaking: detail under a wrong answer, with what the recogniser heard.",
-    "placeholders": {
-      "said": {
-        "type": "String",
-        "example": "फल"
-      }
-    }
-  },
   "feedbackReadingWithTarget": "{reading} ({target})",
   "@feedbackReadingWithTarget": {
     "description": "The answer when typing romanisation: the reading, then the word in its script.",
@@ -5890,10 +5847,6 @@
   "@settingsSwitchProfile": {
     "description": "Button that goes to the profile picker."
   },
-  "settingsSectionLearning": "Learning",
-  "@settingsSectionLearning": {
-    "description": "Settings section heading."
-  },
   "settingsRomanisation": "Latin-letter readings",
   "@settingsRomanisation": {
     "description": "Switch: show a reading in Latin letters under words written in other scripts. Was “Latin-letter readings”. Also the label of the chip that shows readings on a passage."
@@ -5958,21 +5911,9 @@
   "@settingsAdultConfirm": {
     "description": "Button in the dialog shown as Adult content (18+) is switched on: confirms the learner’s age and switches it on."
   },
-  "settingsSectionSound": "Sound",
-  "@settingsSectionSound": {
-    "description": "Settings section heading."
-  },
   "settingsSound": "Sound",
   "@settingsSound": {
     "description": "Switch: sound for the whole app. Off, nothing is spoken and listening is skipped."
-  },
-  "settingsSoundOn": "Words are spoken; listening questions are asked",
-  "@settingsSoundOn": {
-    "description": "Under the Sound switch, while it is on. Shown while the switch is on: says what happens now, and changes the moment it is flipped."
-  },
-  "settingsSoundOff": "Nothing is spoken; listening questions are skipped",
-  "@settingsSoundOff": {
-    "description": "Under the Sound switch, while it is off. Shown while the switch is off: says what happens now, and changes the moment it is flipped."
   },
   "settingsAutoplay": "Play words automatically",
   "@settingsAutoplay": {
@@ -5985,18 +5926,6 @@
   "settingsAutoplayOff": "Words play only when you tap the speaker",
   "@settingsAutoplayOff": {
     "description": "Under Play words automatically, while it is off. The speaker is the play button on a card. Shown while the switch is off: says what happens now, and changes the moment it is flipped."
-  },
-  "settingsAutoplayOnSoundOff": "Nothing plays while sound is off; then words play by themselves",
-  "@settingsAutoplayOnSoundOff": {
-    "description": "Under Play words automatically, while it is on but the Sound switch is off, which greys it out: nothing plays now, and once sound is on words play by themselves."
-  },
-  "settingsAutoplayOffSoundOff": "Nothing plays while sound is off; then only when you tap the speaker",
-  "@settingsAutoplayOffSoundOff": {
-    "description": "Under Play words automatically, while it is off and the Sound switch is off too, which greys it out: nothing plays now, and once sound is on words play only from the speaker button on a card."
-  },
-  "settingsSkillSoundOff": "Skipped while sound is off",
-  "@settingsSkillSoundOff": {
-    "description": "Under a skill switch in Settings that needs sound (Heard words, Phonemic contrasts), while it is on but the Sound switch is off: its questions are skipped now."
   },
   "settingsSpeechRate": "Speech rate",
   "@settingsSpeechRate": {
@@ -6033,14 +5962,6 @@
         "example": "4"
       }
     }
-  },
-  "settingsSectionLook": "Look and language",
-  "@settingsSectionLook": {
-    "description": "Settings section heading."
-  },
-  "settingsAppearance": "Appearance",
-  "@settingsAppearance": {
-    "description": "Row that opens the appearance screen."
   },
   "settingsAppearanceSummary": "{theme} · {colour}",
   "@settingsAppearanceSummary": {
@@ -6122,14 +6043,6 @@
   "@speakingOfferBody": {
     "description": "Under speakingOfferTitle: why the phone asks for the microphone after Continue."
   },
-  "onboardingSpokenTitle": "Which languages do you already know?",
-  "@onboardingSpokenTitle": {
-    "description": "First-launch question: the languages the learner already knows, not the one they want to learn, which is asked separately. The same choice as the Settings screen spokenTitle."
-  },
-  "onboardingSpokenBody": "They decide your daily facts and which decks you can review.",
-  "@onboardingSpokenBody": {
-    "description": "Under that question: what the answer is used for."
-  },
   "scriptName": "{script, select, bengali{Eastern Nagari} devanagari{Devanagari} gurmukhi{Gurmukhi} shahmukhi{Shahmukhi} gujarati{Gujarati} odia{Odia} kannada{Kannada} telugu{Telugu} tamil{Tamil} malayalam{Malayalam} ol_chiki{Ol Chiki} arabic{Arabic} perso_arabic{Perso-Arabic} perso_arabic_naskh{Perso-Arabic (Naskh)} meitei_mayek{Meitei Mayek} kaithi{Kaithi} egyptian_hieroglyphs{Egyptian hieroglyphs} cuneiform{Cuneiform} linear_b{Linear B} brahmi{Brahmi} sitelen_pona{Sitelen pona} signwriting{SignWriting} latin{Latin} cyrillic{Cyrillic} greek{Greek} hebrew{Hebrew} thai{Thai} han{Kanji} han_simplified{Simplified Hanzi} han_traditional{Traditional Hanzi} kana{Kana} hangul{Hangul} ipa{IPA} braille{Braille} morse{Morse code} other{}}",
   "@scriptName": {
     "description": "A script's own name, never a language's (owner, 2026-10-17, #551: \"All scripts should have their own names, not just inherit the language\"). {script} is the code in assets/languages.yaml and the deck files: bengali is Eastern Nagari, the script of Bengali, Assamese and Manipuri; arabic is the Arabic script of Modern Standard Arabic; perso_arabic is the Perso-Arabic script as Hindustani, Urdu, Kashmiri and Sindhi write it, in Nastaliq (#623, #959); shahmukhi is the Perso-Arabic alphabet as Punjabi writes it. han_simplified and han_traditional are the two forms of Chinese characters Mandarin is written in, shown as Simplified Hanzi and Traditional Hanzi, and han the same characters as Japanese writes them, shown as Kanji (owner, 2026-10-24: the Japanese call their Chinese script kanji). The codes never change, only the names shown; kana is Japanese's hiragana and katakana, hangul Korean's alphabet, and cyrillic Interslavic's second script (#613). A code with no name here gives nothing, and the app then names the script after its language. Every sentence that names a script takes this.",
@@ -6139,30 +6052,6 @@
         "example": "bengali"
       }
     }
-  },
-  "spokenTitle": "Languages you know",
-  "@spokenTitle": {
-    "description": "Title of the screen opened from Settings where the learner picks and ranks the languages they know, and says whether they read each one's script (#462). Was “Languages you speak”."
-  },
-  "spokenBody": "They decide your daily facts and which decks you can review.",
-  "@spokenBody": {
-    "description": "Under the title of the Languages you know screen opened from Settings: what the answer changes."
-  },
-  "knownSearchHint": "Search languages",
-  "@knownSearchHint": {
-    "description": "Languages you know: the search field's hint and label."
-  },
-  "knownYourLanguages": "Your languages",
-  "@knownYourLanguages": {
-    "description": "Languages you know: heading above the chosen languages."
-  },
-  "knownYourLanguagesNote": "best known first",
-  "@knownYourLanguagesNote": {
-    "description": "Languages you know: beside that heading; the first chosen is the one known best."
-  },
-  "knownTopPicks": "Top picks",
-  "@knownTopPicks": {
-    "description": "Languages you know: heading above a few languages chosen from the phone's language and region."
   },
   "knownFamily": "{family, select, indo_aryan{Indo-Aryan} iranian{Iranian} dravidian{Dravidian} tibeto_burman{Tibeto-Burman} austroasiatic{Austroasiatic} germanic{Germanic} romance{Romance} sinitic{Sinitic} koreanic{Koreanic} japonic{Japonic} constructed{Constructed} slavic{Slavic} hellenic{Hellenic} italic{Italic} celtic{Celtic} uralic{Uralic} turkic{Turkic} afroasiatic{Afroasiatic} austronesian{Austronesian} kra_dai{Kra-Dai} niger_congo{Niger-Congo} quechuan{Quechuan} indo_european{Indo-European} isolate{Language isolates} sign{Sign languages} other{Other languages}}",
   "@knownFamily": {
@@ -6212,50 +6101,6 @@
       }
     }
   },
-  "knownSearchNone": "No language matches “{query}”.",
-  "@knownSearchNone": {
-    "description": "Languages you know: when the search finds nothing.",
-    "placeholders": {
-      "query": {
-        "type": "String",
-        "example": "xyz"
-      }
-    }
-  },
-  "knownAnswerRead": "Can read the {script} script",
-  "@knownAnswerRead": {
-    "description": "Languages you know: under a chosen language, its answer. {script} is the script's own name, scriptName (#551).",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Eastern Nagari"
-      }
-    }
-  },
-  "knownAnswerReadSeveral": "Can read {scripts}",
-  "@knownAnswerReadSeveral": {
-    "description": "Languages you know: under a chosen language written in several scripts, its answer when more than one of them is read (#551). {scripts} are the scripts' own names, joined by commonListSeparator.",
-    "placeholders": {
-      "scripts": {
-        "type": "String",
-        "example": "Gurmukhi, Shahmukhi"
-      }
-    }
-  },
-  "knownAnswerSpeak": "Can only speak {language}",
-  "@knownAnswerSpeak": {
-    "description": "Languages you know: under a chosen language, its answer.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Hindi"
-      }
-    }
-  },
-  "knownSave": "Save",
-  "@knownSave": {
-    "description": "Languages you know, opened from Settings: the button that keeps the answers. Setup gone through again has Done instead."
-  },
   "settingsSpoken": "Languages I know",
   "@settingsSpoken": {
     "description": "Settings row that opens the spoken-languages screen."
@@ -6275,16 +6120,6 @@
       "language": {
         "type": "String",
         "example": "English"
-      }
-    }
-  },
-  "downloadsToDownload": "{size} to download",
-  "@downloadsToDownload": {
-    "description": "Under a language on the choose-what-to-learn screen that is not on the phone yet: how much choosing it downloads. {size} is a size such as 310 KB.",
-    "placeholders": {
-      "size": {
-        "type": "String",
-        "example": "310 KB"
       }
     }
   },
@@ -6404,16 +6239,6 @@
   "@deckDownloadsRowDownloading": {
     "description": "Second line of the deck updates row on the Decks tab's course card (#464) while the course's decks download or update."
   },
-  "deckDownloadsRowDownloadingFont": "Downloading decks and the {script} font…",
-  "@deckDownloadsRowDownloadingFont": {
-    "description": "Second line of the deck updates row on the Decks tab's course card while the course's decks download or update, and a font for the course's script downloads with them (ADR-0042). {script} is the script's own name, scriptName: Telugu, or Eastern Nagari for Bengali.",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Telugu"
-      }
-    }
-  },
   "deckDownloadsCheck": "Check for deck updates",
   "@deckDownloadsCheck": {
     "description": "Row at the top of Languages I’m learning, opened from Settings, that checks GitHub for changed decks (#467)."
@@ -6447,16 +6272,6 @@
   "deckDownloadsAutoOff": "Only when you tap Check for deck updates",
   "@deckDownloadsAutoOff": {
     "description": "Under Check automatically, at the top of Languages I’m learning, while it is off. Says what happens now, and changes the moment it is flipped."
-  },
-  "deckDownloadsUpdateAll": "Update all, {size}",
-  "@deckDownloadsUpdateAll": {
-    "description": "Button at the top of Languages I’m learning that downloads every waiting update. {size} is how much, such as 120 KB.",
-    "placeholders": {
-      "size": {
-        "type": "String",
-        "example": "120 KB"
-      }
-    }
   },
   "deckDownloadsUpdate": "Update",
   "@deckDownloadsUpdate": {
@@ -7301,10 +7116,6 @@
   "@howYouLearnCardMore": {
     "description": "Under How you learn on its Progress card, once some skill is adjusted."
   },
-  "howYouLearnCardBefore": "Your reviews will fit how you remember once a skill has enough answers. Adjust to me is in Settings.",
-  "@howYouLearnCardBefore": {
-    "description": "Under How you learn on its Progress card, before any skill is adjusted: what will happen, and where."
-  },
   "howYouLearnOpenHint": "Open How you learn",
   "@howYouLearnOpenHint": {
     "description": "Screen-reader hint on the cards that open How you learn."
@@ -7515,40 +7326,9 @@
       }
     }
   },
-  "settingsSectionData": "Your data",
-  "@settingsSectionData": {
-    "description": "Settings section heading."
-  },
-  "settingsSectionLogs": "Logs",
-  "@settingsSectionLogs": {
-    "description": "Settings section heading, for the app's own log (#162)."
-  },
-  "settingsLogAbout": "What the app did and what went wrong, kept on this phone for 7 days, to add to a report if you choose. Never your answers or cards.",
-  "@settingsLogAbout": {
-    "description": "Under the Logs section in Settings: what the app log holds (#162)."
-  },
-  "settingsLogView": "View app log",
-  "@settingsLogView": {
-    "description": "Settings row that opens the app's own log (#162)."
-  },
-  "settingsLogViewDesc": "{count, plural, =0{Nothing logged yet} =1{1 line} other{{count} lines}}",
-  "@settingsLogViewDesc": {
-    "description": "Under View app log: how many lines the app log holds.",
-    "placeholders": {
-      "count": {
-        "type": "int",
-        "example": "120",
-        "format": "decimalPattern"
-      }
-    }
-  },
   "settingsLogCopied": "App log copied",
   "@settingsLogCopied": {
     "description": "SnackBar after the app log is copied."
-  },
-  "settingsLogExportDesc": "Text file",
-  "@settingsLogExportDesc": {
-    "description": "Under Export app log: the kind of file it saves."
   },
   "settingsLogExportFailed": "Couldn’t save the app log",
   "@settingsLogExportFailed": {
@@ -7662,14 +7442,6 @@
   "@settingsDeleteWarningYours": {
     "description": "settingsDeleteWarning for the profile that has no name of its own, so that no name is put in the sentence"
   },
-  "settingsProfileDeleted": "Profile deleted",
-  "@settingsProfileDeleted": {
-    "description": "SnackBar after a profile is deleted."
-  },
-  "settingsSectionBackup": "Back up to the cloud",
-  "@settingsSectionBackup": {
-    "description": "Settings section heading, under Your data: copying progress to an online storage service (#112)."
-  },
   "settingsBackupDropbox": "Dropbox",
   "@settingsBackupDropbox": {
     "description": "A cloud backup option. The service's name, as it writes it in this language."
@@ -7689,10 +7461,6 @@
   "settingsBackupNextcloud": "Nextcloud",
   "@settingsBackupNextcloud": {
     "description": "A cloud backup option: a Nextcloud server, often the learner's own. The software's name."
-  },
-  "settingsBackupHelp": "Your progress stays on this phone. Export it to keep a copy anywhere else.",
-  "@settingsBackupHelp": {
-    "description": "Line under the cloud backup options: nothing leaves the phone unless the learner exports it."
   },
   "whatsNewTitle": "What's new",
   "@whatsNewTitle": {
@@ -8501,16 +8269,6 @@
   "@reviewSettingsSendAgain": {
     "description": "Settings row for when the review mail did not go: puts the decks the last mail carried back to send, and opens the send sheet."
   },
-  "reviewSettingsSendAgainDesc": "{count, plural, =1{If it did not go, its deck waits to send again} other{If it did not go, its {count} decks wait to send again}}",
-  "@reviewSettingsSendAgainDesc": {
-    "description": "Under Send the last mail again: how many decks the last mail carried.",
-    "placeholders": {
-      "count": {
-        "type": "int",
-        "example": "2"
-      }
-    }
-  },
   "reviewSettingsHelped": "Decks you helped build",
   "@reviewSettingsHelped": {
     "description": "Settings row listing the decks that list this reviewer's reviewer code among their reviewers."
@@ -8761,10 +8519,6 @@
   "@reviewLanguagesHeading": {
     "description": "Heading over the languages on Waiting for review, each a folded group."
   },
-  "reviewUnsentTitle": "Reviewed, not sent",
-  "@reviewUnsentTitle": {
-    "description": "Row on Waiting for review, and the title of the page it opens: the reviews kept on this phone, not sent yet."
-  },
   "reviewUnsentCount": "{decks, plural, =1{1 deck} other{{decks} decks}}, {cards, plural, =1{1 card} other{{cards} cards}}, not sent",
   "@reviewUnsentCount": {
     "description": "Under Reviewed, not sent: how many decks and cards wait to be sent.",
@@ -8782,30 +8536,6 @@
   "reviewUnsentNone": "Nothing waits to be sent",
   "@reviewUnsentNone": {
     "description": "Under Reviewed, not sent, when every review is sent."
-  },
-  "reviewUnsentIntro": "Kept on this phone until you send them. Tap a card to change or drop a suggestion.",
-  "@reviewUnsentIntro": {
-    "description": "At the top of the Reviewed, not sent page."
-  },
-  "reviewUnsentLooksRight": "{count, plural, =1{1 card looks right} other{{count} cards look right}}",
-  "@reviewUnsentLooksRight": {
-    "description": "One folded row of a deck on the Reviewed, not sent page: the cards marked Looks right.",
-    "placeholders": {
-      "count": {
-        "type": "int",
-        "example": "19"
-      }
-    }
-  },
-  "reviewUnsentOther": "{count, plural, =1{1 more card with a rating or an answer} other{{count} more cards with a rating or an answer}}",
-  "@reviewUnsentOther": {
-    "description": "Row of a deck on the Reviewed, not sent page: cards reviewed with a rating, a pair check or an answer to a proposal, not shown here.",
-    "placeholders": {
-      "count": {
-        "type": "int",
-        "example": "3"
-      }
-    }
   },
   "reviewUnsentSignedOff": "Signed off",
   "@reviewUnsentSignedOff": {
@@ -10668,45 +10398,9 @@
       }
     }
   },
-  "reviewSendTitle": "Send reviews",
-  "@reviewSendTitle": {
-    "description": "Title of the send sheet."
-  },
-  "reviewSendBody": "One mail takes every deck you tick, a file for each. Your mail app opens with Fluenough’s address and the files filled in. Read it, then send it.",
-  "@reviewSendBody": {
-    "description": "At the top of the send sheet."
-  },
-  "reviewSendSame": "Send it from the mail address you always use. Your code is public, so the Fluenough team goes by the address too.",
-  "@reviewSendSame": {
-    "description": "In the send sheet, under reviewSendBody."
-  },
-  "reviewSendDeck": "{deck} ({language})",
-  "@reviewSendDeck": {
-    "description": "A deck in the send sheet: its name and language.",
-    "placeholders": {
-      "deck": {
-        "type": "String",
-        "example": "Family"
-      },
-      "language": {
-        "type": "String",
-        "example": "Telugu"
-      }
-    }
-  },
   "reviewSendDeckCount": "{count, plural, =0{Signed off} =1{1 card} other{{count} cards}}",
   "@reviewSendDeckCount": {
     "description": "Under a deck in the send sheet: how many card reviews it sends.",
-    "placeholders": {
-      "count": {
-        "type": "int",
-        "example": "12"
-      }
-    }
-  },
-  "reviewSendDeckSigned": "{count, plural, =1{1 card, signed off} other{{count} cards, signed off}}",
-  "@reviewSendDeckSigned": {
-    "description": "Under a signed-off deck in the send sheet.",
     "placeholders": {
       "count": {
         "type": "int",
@@ -10886,15 +10580,6 @@
   "@soundsOfWordNone": {
     "description": "Said when the sounds-of-this-word button finds no IPA card whose symbol occurs in the word."
   },
-  "pickerGroupAvailable": "Available · {count}",
-  "@pickerGroupAvailable": {
-    "description": "Group heading in the language picker: the languages not chosen, and how many.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "pickerAlpha": "Alpha",
   "@pickerAlpha": {
     "description": "Tag on a language's card: its course is still being written up to level A1."
@@ -10914,24 +10599,6 @@
   "pickerAlphaUnplannedLabel": "Alpha: its levels are not mapped out yet",
   "@pickerAlphaUnplannedLabel": {
     "description": "What a screen reader says for the Alpha tag of a course whose path has no level plan yet, so nothing says how much of A1 is written."
-  },
-  "pickerAlphaUnplannedNotice": "{language} is in alpha: its course has no level plan yet, so how far it goes is not known. Start with what is there. More decks arrive as they are written.",
-  "@pickerAlphaUnplannedNotice": {
-    "description": "Notice inside an Alpha course's card once it is chosen, when its path has no level plan yet.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerAlphaNotice": "{language} is in alpha: its first level, A1, is still being written. Start with what is there. More decks arrive as they are written.",
-  "@pickerAlphaNotice": {
-    "description": "Notice inside an Alpha course's card once it is chosen.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
   },
   "scriptTestQuestion": "What is this?",
   "@scriptTestQuestion": {
@@ -11325,10 +10992,6 @@
   "settingsProfilesAbout": "Profiles and a PIN lock are coming.",
   "@settingsProfilesAbout": {
     "description": "On the Profiles page, under the rows that are not switched on yet: what is coming. No version and no date"
-  },
-  "settingsLogActionsLabel": "App log actions",
-  "@settingsLogActionsLabel": {
-    "description": "What a screen reader says for the bar of Copy, Export and Clear on the app log."
   },
   "settingsDataToday": "Today",
   "@settingsDataToday": {
@@ -12336,20 +11999,6 @@
       }
     }
   },
-  "progressSentencesSemantics": "Sentences: {open} open of {taught} taught",
-  "@progressSentencesSemantics": {
-    "description": "Screen-reader label of the Sentences tile.",
-    "placeholders": {
-      "open": {
-        "type": "String",
-        "example": "86"
-      },
-      "taught": {
-        "type": "String",
-        "example": "210"
-      }
-    }
-  },
   "progressLevelTitle": "Course level",
   "@progressLevelTitle": {
     "description": "Title of the Progress tile that shows the course's level."
@@ -13115,16 +12764,6 @@
       }
     }
   },
-  "searchScriptIsNative": "{script} is the script it is taught in.",
-  "@searchScriptIsNative": {
-    "description": "Line of a switch row where the script is the course's native script (#527).",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Devanagari"
-      }
-    }
-  },
   "searchSwitch": "Switch",
   "@searchSwitch": {
     "description": "Button that shows another course and runs the search there (#527)."
@@ -13224,10 +12863,6 @@
   "hintDelete": "Delete",
   "@hintDelete": {
     "description": "Hint shown on a long press on the bin icon on a language sheet, which deletes its data. One word, no full stop."
-  },
-  "hintAdd": "Add",
-  "@hintAdd": {
-    "description": "Hint shown on a long press on the plus icon on the Languages page, which adds a language. One word, no full stop."
   },
   "hintEdit": "Edit",
   "@hintEdit": {
@@ -13611,10 +13246,6 @@
   "offerLevelBody": "A short test, about five minutes, finds where you should start. You can also take it later from Settings.",
   "@offerLevelBody": {
     "description": "Under offerLevelTitle, over the buttons Find my level and Start at the beginning. \"Your languages\" is the row in Settings."
-  },
-  "languagesLevelNotFoundSub": "Not found yet. One step checks all four skills.",
-  "@languagesLevelNotFoundSub": {
-    "description": "Under Find my level."
   },
   "languagesDecksRemoved": "Its decks will be removed the next time the app opens.",
   "@languagesDecksRemoved": {
@@ -14068,20 +13699,6 @@
   "@languagesToastPhraseGestures": {
     "description": "The Gestures skill of a sign language, in a skill toast."
   },
-  "languagesToastPool": "{language} removed. Add it back from Add a language.",
-  "@languagesToastPool": {
-    "description": "Toast and snackbar after a language's last skill is set to Leave.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Hindustani"
-      }
-    }
-  },
-  "languagesUndo": "Undo",
-  "@languagesUndo": {
-    "description": "Snackbar action that sets a language's skills back."
-  },
   "languagesToastAdded": "{language} added",
   "@languagesToastAdded": {
     "description": "Toast after a language is added.",
@@ -14235,10 +13852,6 @@
         "example": "urdu"
       }
     }
-  },
-  "languagesAdded": "Added",
-  "@languagesAdded": {
-    "description": "Badge on a language already on the Languages page."
   },
   "languagesNoCourse": "No course yet",
   "@languagesNoCourse": {
@@ -14546,16 +14159,6 @@
       }
     }
   },
-  "reviewSendAnswers": "{count, plural, =1{1 daily question answer goes in the same mail} other{{count} daily question answers go in the same mail}}",
-  "@reviewSendAnswers": {
-    "description": "In the send sheet and under Reviews to send in Settings: the answers to the daily questions that wait and are sent with the reviews.",
-    "placeholders": {
-      "count": {
-        "type": "int",
-        "example": "10"
-      }
-    }
-  },
   "reviewQuestionsSendWith": "{count, plural, =1{1 deck review goes in the same mail.} other{{count} deck reviews go in the same mail.}}",
   "@reviewQuestionsSendWith": {
     "description": "Under the daily questions' Send answers button: reviews waiting to send go in the same mail.",
@@ -14575,22 +14178,6 @@
         "example": "10"
       }
     }
-  },
-  "reviewQuestionsSendOpened": "Your mail app is open. Send the mail from there.",
-  "@reviewQuestionsSendOpened": {
-    "description": "Shown once the mail app opened with the daily questions' answers."
-  },
-  "reviewQuestionsSendFailed": "The answers could not be shared. They stay on this phone.",
-  "@reviewQuestionsSendFailed": {
-    "description": "Shown when the daily questions' answers could not be shared."
-  },
-  "reviewQuestionsUndo": "Undo",
-  "@reviewQuestionsUndo": {
-    "description": "Takes back the last daily question's answer."
-  },
-  "reviewQuestionsAnswerSaved": "Answer saved",
-  "@reviewQuestionsAnswerSaved": {
-    "description": "Announced after a daily question is answered."
   },
   "pairCompareSounds": "Compare sounds",
   "@pairCompareSounds": {
@@ -15208,10 +14795,6 @@
   "@languagesVerifyKnown": {
     "description": "Languages page, a language’s row: checks the skills marked as known."
   },
-  "languagesVerifyKnownSub": "Checks the skills you marked as known.",
-  "@languagesVerifyKnownSub": {
-    "description": "Under Verify what you know."
-  },
   "languagesCheckAgain": "Check your level again",
   "@languagesCheckAgain": {
     "description": "Languages page, a language's row, for a level an earlier version found and the learner has not confirmed: runs Find my level on the skills that were credited, then compares."
@@ -15326,26 +14909,6 @@
   "@settingsRestoreNewerNote": {
     "description": "Restore sheet, when the backup was made by a newer app than this one: what an older app does not know about is lost, such as levels the learner corrected."
   },
-  "languagesAddQuestion": "What do you want to learn?",
-  "@languagesAddQuestion": {
-    "description": "The heading of Add a language's first screen, above the search and the big tiles of the popular languages."
-  },
-  "languagesSeeAll": "See all languages",
-  "@languagesSeeAll": {
-    "description": "The link under the big tiles on Add a language that opens the full list of languages."
-  },
-  "languagesAllLanguages": "Languages",
-  "@languagesAllLanguages": {
-    "description": "The heading of the alphabetical list of the languages that have a course, on Add a language's full list."
-  },
-  "languagesTileStatusA1B1": "A1 to B1 ready",
-  "@languagesTileStatusA1B1": {
-    "description": "The line under a language's name on a tile of Add a language: the course has A1, A2 and B1 fully written."
-  },
-  "languagesTileStatusA1A2": "A1 and A2 ready",
-  "@languagesTileStatusA1A2": {
-    "description": "The line under a language's name on a tile of Add a language: the course has A1 and A2 fully written."
-  },
   "languagesTileStatusA1": "A1 ready",
   "@languagesTileStatusA1": {
     "description": "The line under a language's name on a tile of Add a language: the course has A1 fully written."
@@ -15354,31 +14917,9 @@
   "@languagesTileStatusBeginner": {
     "description": "The line under a language's name on a tile of Add a language: the course has A1 partly written."
   },
-  "languagesScriptsAndSounds": "Scripts and sounds",
-  "@languagesScriptsAndSounds": {
-    "description": "The heading of the group on Add a language's full list that holds the notations taught like languages, the IPA and English Braille."
-  },
-  "languagesScriptsAndSoundsNote": "Learn to read and say, not a language to speak.",
-  "@languagesScriptsAndSoundsNote": {
-    "description": "The line under the Scripts and sounds heading on Add a language."
-  },
   "languagesComingSoon": "Coming soon",
   "@languagesComingSoon": {
     "description": "The header of the folded group on Add a language's full list that holds the languages that have no course yet."
-  },
-  "languagesNoCourseLabel": "{name}, no course yet",
-  "@languagesNoCourseLabel": {
-    "description": "What a screen reader reads for a language in Coming soon on Add a language, which cannot be picked.",
-    "placeholders": {
-      "name": {
-        "type": "String",
-        "example": "Afrikaans"
-      }
-    }
-  },
-  "languagesCourseMadeKey": "How much of the course is made",
-  "@languagesCourseMadeKey": {
-    "description": "The title of the key at the top of Add a language's full list: each language's bar shows how much of its A1, A2, B1 and Culture parts is written. It describes the course, not the learner's own progress."
   },
   "languagesCourseMadeLabel": "How much of the course is made: {levels}",
   "@languagesCourseMadeLabel": {
@@ -15393,10 +14934,6 @@
   "languagesVerifiedHeading": "Verified by native speakers",
   "@languagesVerifiedHeading": {
     "description": "The label of the row in a language's details that says how far native speakers have checked its course."
-  },
-  "languagesVerifiedKey": "Verified by native speakers:",
-  "@languagesVerifiedKey": {
-    "description": "The start of the key above Add a language's list: it names the three verification states that follow."
   },
   "languagesVerifiedShort": "Verified:",
   "@languagesVerifiedShort": {
@@ -15425,14 +14962,6 @@
   "languagesVerifiedFullDetail": "Native speakers have checked all of this course.",
   "@languagesVerifiedFullDetail": {
     "description": "Under the verification state in a language's details: state Completely."
-  },
-  "languagesNoDecksLabel": "No decks yet",
-  "@languagesNoDecksLabel": {
-    "description": "What a screen reader reads for the empty A1, A2, B1 line of a language with no decks."
-  },
-  "languagesFirstWordsLabel": "First words only",
-  "@languagesFirstWordsLabel": {
-    "description": "What a screen reader reads for the empty A1, A2, B1 line of a language that has a first-words deck and no path written yet."
   },
   "languagesVerifiedLabel": "Verified by native speakers: {state}",
   "@languagesVerifiedLabel": {
@@ -16267,16 +15796,6 @@
   "@topicOnUnit": {
     "description": "Heading above the topics a unit page lists as chips."
   },
-  "topicLevelLine": "Starts at {level}",
-  "@topicLevelLine": {
-    "description": "Spoken label of a topic's level.",
-    "placeholders": {
-      "level": {
-        "type": "String",
-        "example": "A2"
-      }
-    }
-  },
   "languagesCulture": "Culture",
   "@languagesCulture": {
     "description": "Switch in a language’s details: culture items (proverbs, songs, verse) in that language’s path, on Today and in reviews. Opens its options in place."
@@ -17077,8 +16596,6 @@
   "@privateNotActive": {"description": "Tag: the private package is installed but switched off."},
   "privateNeedsSlot": "Needs a free slot",
   "@privateNeedsSlot": {"description": "Tag: the private package is off because three others are active."},
-  "privateNoVoiceTag": "No voice",
-  "@privateNoVoiceTag": {"description": "Tag: the phone has no voice for this private language."},
   "privateSubtitle": "{ownName} · {id} · revision {revision}",
   "@privateSubtitle": {"description": "Line under a private package’s name: its name for itself, package id and revision.", "placeholders": {"ownName": {"type": "String"}, "id": {"type": "String"}, "revision": {"type": "int"}}},
   "privateSize": "Size",
@@ -17101,8 +16618,6 @@
   "@privateSwitchOff": {"description": "Under the Active switch of a private package that is off."},
   "privateSwitchNeeds": "Off. Three are active, the most at a time.",
   "@privateSwitchNeeds": {"description": "Under the Active switch of a package waiting for a free slot."},
-  "privateSwitchLabel": "Active: {name}",
-  "@privateSwitchLabel": {"description": "Screen reader label of a private package’s Active switch.", "placeholders": {"name": {"type": "String"}}},
   "privateUpdate": "Update",
   "@privateUpdate": {"description": "Button on a private package: choose a newer file of it."},
   "privateExport": "Export",
@@ -17431,8 +16946,6 @@
   "@reviewTagAudioWrong": {"description": "Pointer tag: the audio is wrong."},
   "reviewTagsSave": "Save",
   "@reviewTagsSave": {"description": "Button of the tags sheet that saves the tags and the replacement text."},
-  "reviewTagsFix": "Replacement text",
-  "@reviewTagsFix": {"description": "Screen-reader label of the field that holds the replacement text, which starts as the current text."},
   "reviewTagsPaste": "Paste",
   "@reviewTagsPaste": {"description": "Tooltip of the button that pastes the clipboard into the replacement field."},
   "reviewTagsKeyboardHint": "Enable the {language} keyboard in phone settings.",
@@ -19284,20 +18797,6 @@
       "form": {
         "type": "String",
         "example": "niños"
-      }
-    }
-  },
-  "wordsRowLine": "{pos}: {gloss}",
-  "@wordsRowLine": {
-    "description": "On a word's row: part of speech and first meaning.",
-    "placeholders": {
-      "pos": {
-        "type": "String",
-        "example": "noun"
-      },
-      "gloss": {
-        "type": "String",
-        "example": "child"
       }
     }
   },

@@ -226,9 +226,6 @@ class DrillDown {
 
   final Set<String> _done = <String>{};
 
-  /// The most isolating items of a run.
-  int get isolatingTotal => cases.fold<int>(0, (a, c) => a + c.isolating);
-
   String _key(PlacementSkill s, int band) => '${s.name}@$band';
 
   bool _abandoned = false;

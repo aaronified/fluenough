@@ -165,36 +165,6 @@ class ItemBank {
     return (cx, g, all, profile);
   }
 
-  /// The same bank as [build], built in steps with a [pause] between them,
-  /// reporting [onProgress] (0 to 1) after each, and stopping with null when
-  /// [cancelled] says so.
-  static Future<ItemBank?> buildAsync(
-    PlacementLanguageData data, {
-    int seed = 1,
-    Future<void> Function()? pause,
-    void Function(double progress)? onProgress,
-    bool Function()? cancelled,
-  }) async {
-    final cx = GenContext(data, seed: seed);
-    final g = ItemGenerators(cx);
-    final steps = _steps(g).toList();
-    // The word tiles and the audit weigh as one step.
-    final total = steps.length + 1;
-    final all = <RegItem>[];
-    for (var i = 0; i < steps.length; i++) {
-      if (cancelled?.call() ?? false) return null;
-      all.addAll(steps[i].make());
-      onProgress?.call((i + 1) / total);
-      await pause?.call();
-    }
-    if (cancelled?.call() ?? false) return null;
-    onProgress?.call(steps.length / total);
-    await pause?.call();
-    final bank = _finish(data, cx, g, all);
-    onProgress?.call(1);
-    return bank;
-  }
-
   /// The formats a run may begin with ([starterOf]): the cheap generators,
   /// which make the most asked items.
   static const Set<String> starterFormats = <String>{

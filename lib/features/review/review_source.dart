@@ -54,23 +54,6 @@ OtherChecks otherChecksOf(DeckEntry deck, List<Card> cards) {
   return out;
 }
 
-/// The other reviewers' card-level checks only, as before facet answers were
-/// published: [otherChecksOf] without `facet_checks`.
-OtherChecks checkedByChecks(DeckEntry deck, List<Card> cards) {
-  final out = <String, Map<Facet, List<ReviewCheck>>>{};
-  for (final card in cards) {
-    final codes = deck.deck.checkedBy[card.id];
-    if (codes == null || codes.isEmpty) continue;
-    out[card.id] = <Facet, List<ReviewCheck>>{
-      for (final facet in facetsOf(card))
-        facet: <ReviewCheck>[
-          for (final code in codes) ReviewCheck(rater: code),
-        ],
-    };
-  }
-  return out;
-}
-
 /// The queue's view of [pair]'s course: its units, as the Decks tab numbers
 /// them, each with the decks that hold cards to review.
 ReviewSource reviewSourceOf(AppState state, ReviewPair pair) {

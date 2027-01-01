@@ -251,9 +251,6 @@ class GroupedTile extends StatelessWidget {
     final toggle => toggle.value ? subtitleOn : subtitleOff,
   };
 
-  /// A switch's value, or null for any other row.
-  bool? get toggleValue => _toggle?.value;
-
   /// Usually an [Icon]; drawn in [titleColor], or `onSurfaceVariant`, unless
   /// it sets a colour.
   final Widget? leading;

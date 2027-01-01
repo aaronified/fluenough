@@ -737,10 +737,6 @@ extension ProgressQueries on ProgressStore {
     parameters: parameters.forPair((cardId: cardId, mode: mode)),
   );
 
-  /// New pairs introduced on [day]'s calendar date.
-  int newIntroducedOn(DateTime day) =>
-      log.where((e) => !e.attempt && e.wasNew && isSameDay(e.at, day)).length;
-
   /// Reviews given on [day]'s calendar date.
   int reviewsOn(DateTime day) =>
       log.practised.where((e) => isSameDay(e.at, day)).length;

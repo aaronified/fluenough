@@ -42,20 +42,6 @@ class DecksDao extends DatabaseAccessor<AppDatabase> with _$DecksDaoMixin {
 @DriftAccessor(tables: [Cards])
 class CardsDao extends DatabaseAccessor<AppDatabase> with _$CardsDaoMixin {
   CardsDao(super.attachedDatabase);
-
-  /// Makes [rows] the whole of [deckId]'s content, in one transaction.
-  Future<void> replaceDeck(String deckId, List<CardsCompanion> rows) =>
-      transaction(() async {
-        await (delete(cards)..where((c) => c.deckId.equals(deckId))).go();
-        await batch((b) => b.insertAll(cards, rows));
-      });
-
-  /// [deckId]'s cards, in deck order.
-  Future<List<CardRow>> ofDeck(String deckId) =>
-      (select(cards)
-            ..where((c) => c.deckId.equals(deckId))
-            ..orderBy([(c) => OrderingTerm.asc(c.position)]))
-          .get();
 }
 
 /// Scheduling state per `(card, mode)`: a cache that replaying
