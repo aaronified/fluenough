@@ -28,6 +28,10 @@ import 'verification_mark.dart';
 const int finderListRows = 12;
 const int finderSearchRows = 20;
 
+/// What a chip keeps free around its label, both sides together: its padding
+/// and its label's, 8 each at each side, and a little to spare for its border.
+const double _chipPadding = 36;
+
 /// The finder a learner picks a language from, shared by the Add a language
 /// page and the first launch (wiki/Plan-Language-Selection.md, slice 5, the
 /// approved mockup `language-selection.html`, in git history).
@@ -463,36 +467,58 @@ class _LanguagePickListState extends State<LanguagePickList> {
 
   /// "Filters", then each filter that is on, which a tap takes off.
   Widget _chips(AppLocalizations l10n, AppState? state, FinderFilters filters) {
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(top: 8),
+      child: LayoutBuilder(
+        builder: (context, box) => _chipWrap(l10n, state, filters, box),
+      ),
+    );
+  }
+
+  /// The chips of [_chips], in the width of [box].
+  Widget _chipWrap(
+    AppLocalizations l10n,
+    AppState? state,
+    FinderFilters filters,
+    BoxConstraints box,
+  ) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final label = theme.textTheme.labelLarge!;
-    return Padding(
-      padding: const EdgeInsetsDirectional.only(top: 8),
-      child: Wrap(
-        spacing: 8,
-        runSpacing: 4,
-        children: <Widget>[
+    // A chip measures its label unbounded first and keeps that height when
+    // the label then has to wrap further, which cuts the last line off. So
+    // the label is never wider than a chip as wide as the row can hold: the
+    // row less the chip's own padding at both sides.
+    final labelWidth = box.maxWidth.isFinite && box.maxWidth > _chipPadding
+        ? box.maxWidth - _chipPadding
+        : double.infinity;
+    return Wrap(
+      spacing: 8,
+      runSpacing: 4,
+      children: <Widget>[
+        ActionChip(
+          key: const ValueKey<String>('finder-filters'),
+          avatar: Icon(Icons.tune, color: scheme.primary),
+          label: Text(l10n.finderFilters),
+          labelStyle: label.copyWith(color: scheme.primary),
+          side: BorderSide(color: scheme.primary),
+          onPressed: () => _openFilters(filters),
+        ),
+        for (final filter in filters.active)
           ActionChip(
-            key: const ValueKey<String>('finder-filters'),
-            avatar: Icon(Icons.tune, color: scheme.primary),
-            label: Text(l10n.finderFilters),
-            labelStyle: label.copyWith(color: scheme.primary),
-            side: BorderSide(color: scheme.primary),
-            onPressed: () => _openFilters(filters),
-          ),
-          for (final filter in filters.active)
-            ActionChip(
-              key: ValueKey<String>('finder-chip-${filter.name}'),
-              tooltip: l10n.searchChipRemove(
-                _chipText(l10n, state, filters, filter),
-              ),
-              color: WidgetStatePropertyAll<Color>(scheme.secondaryContainer),
-              side: BorderSide(color: scheme.secondaryContainer),
-              labelStyle: label.copyWith(
-                color: scheme.onSecondaryContainer,
-                fontWeight: FontWeight.w700,
-              ),
-              label: Row(
+            key: ValueKey<String>('finder-chip-${filter.name}'),
+            tooltip: l10n.searchChipRemove(
+              _chipText(l10n, state, filters, filter),
+            ),
+            color: WidgetStatePropertyAll<Color>(scheme.secondaryContainer),
+            side: BorderSide(color: scheme.secondaryContainer),
+            labelStyle: label.copyWith(
+              color: scheme.onSecondaryContainer,
+              fontWeight: FontWeight.w700,
+            ),
+            label: ConstrainedBox(
+              constraints: BoxConstraints(maxWidth: labelWidth),
+              child: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: <Widget>[
                   Flexible(
@@ -510,10 +536,10 @@ class _LanguagePickListState extends State<LanguagePickList> {
                   ),
                 ],
               ),
-              onPressed: () => _set(filters.without(filter)),
             ),
-        ],
-      ),
+            onPressed: () => _set(filters.without(filter)),
+          ),
+      ],
     );
   }
 

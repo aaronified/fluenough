@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **The note under "Placed words" is readable.** The sheet that sets how placed words are reviewed no longer runs under the phone's navigation buttons.
+- **Long filter names are shown in full.** In the language list, a filter whose name needs three lines no longer loses its last line.
+
 ## [0.21.0] - 2026-12-29
 
 ### Changed
