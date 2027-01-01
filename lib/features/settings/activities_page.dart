@@ -8,6 +8,7 @@ import '../../app/skill.dart';
 import '../../core/models/deck.dart';
 import '../../app/browser_words.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/card_text_scale.dart';
 import '../../ui/language_name.dart';
 import '../../ui/skill_visuals.dart';
 import '../../ui/widgets/grouped_list.dart';
@@ -161,10 +162,21 @@ class ActivitiesPage extends StatelessWidget {
                 .formatTimeOfDay(TimeOfDay.fromDateTime(until)),
           ),
           subtitle: skill.settingsLabel(l10n),
-          trailing: TextButton(
-            onPressed: () => settings.resume(skill),
-            child: Text(l10n.settingsResume),
-          ),
+          // Beside the text at normal sizes; under it when the text is
+          // large, where a long "Resume" left the title a word wide.
+          trailing: isLargeText(context)
+              ? null
+              : TextButton(
+                  onPressed: () => settings.resume(skill),
+                  child: Text(l10n.settingsResume),
+                ),
+          action: isLargeText(context)
+              ? TextButton(
+                  style: AppButtonStyles.inline(context),
+                  onPressed: () => settings.resume(skill),
+                  child: Text(l10n.settingsResume),
+                )
+              : null,
         )
       else
         GroupedTile(

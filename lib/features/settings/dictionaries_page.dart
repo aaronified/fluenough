@@ -37,7 +37,11 @@ class _DictionariesPageState extends State<DictionariesPage> {
     super.didChangeDependencies();
     if (_started) return;
     _started = true;
-    unawaited(AppScope.read(context).dictionaries.load());
+    // After this build: loading tells its listeners at once, and the pages
+    // under this one are among them, which may not be marked while the tree
+    // is being built.
+    final service = AppScope.read(context).dictionaries;
+    unawaited(Future<void>.microtask(service.load));
   }
 
   Future<void> _check(DictionaryService service) async {
