@@ -157,7 +157,10 @@ class _TreeMap extends MapBase<dynamic, dynamic> implements YamlMap {
   set last(_) => _readOnly();
 
   @override
-  Iterable<dynamic> get keys => _map.keys;
+  // Cast, as the decoded map's own keys are an Iterable<String>, which
+  // throws where a YAML map's keys take any value (an `orElse` giving null,
+  // a list of them that is added to).
+  Iterable<dynamic> get keys => _map.keys.cast<Object?>();
 
   @override
   int get length => _map.length;

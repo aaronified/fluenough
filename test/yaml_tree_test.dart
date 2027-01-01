@@ -152,6 +152,16 @@ void main() {
     expect((kept.nodes['odd']! as YamlMap)['other'], 1);
     final only = kept.nodes['only']! as YamlMap;
     expect(only.keys, <Object?>['~pairs']);
+    // The keys take any value, as a YAML map's do, though the kept map's
+    // own (of `nested`, all strings) are an Iterable<String>.
+    final nested = kept.nodes['nested']! as YamlMap;
+    for (final map in <YamlMap>[loadYamlNode(_text) as YamlMap, kept, nested]) {
+      expect(
+        map.keys.firstWhere((k) => k == #none, orElse: () => null),
+        isNull,
+      );
+      expect(map.keys.toList()..add(1), hasLength(map.length + 1));
+    }
     final deep = (only.nodes['~pairs']! as YamlMap).nodes['deep']! as YamlList;
     expect(deep.toList(), <Object?>[1.5, '1.5', 15, '~pairs']);
     expect(deep[0], isA<double>());

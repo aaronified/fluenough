@@ -44,8 +44,10 @@ class _Disk implements DeckFiles {
   final Map<String, String> shas = <String, String>{};
   final Map<String, int> sizes = <String, int>{};
 
-  /// Files that are listed and cannot be opened.
-  final Set<String> gone = <String>{};
+  /// Files that are listed and are not on the disk. A file that is there,
+  /// of the right size, and cannot be read is not told from a sound one by
+  /// the real `holds`, which only asks the disk for its size.
+  final Set<String> missing = <String>{};
 
   /// Every file read, in the order it was read.
   final List<String> read = <String>[];
@@ -70,7 +72,7 @@ class _Disk implements DeckFiles {
     final out = <String, String>{};
     for (final path in paths) {
       if (!texts.containsKey(path)) continue;
-      if (gone.contains(path)) {
+      if (missing.contains(path)) {
         failed.add(path);
         continue;
       }
@@ -83,7 +85,7 @@ class _Disk implements DeckFiles {
   @override
   bool holds(String path, {int? size}) =>
       texts.containsKey(path) &&
-      !gone.contains(path) &&
+      !missing.contains(path) &&
       (size == null || utf8.encode(texts[path]!).length == size);
 
   /// Runs the language's job over the files as they are now.
@@ -109,7 +111,7 @@ class _Disk implements DeckFiles {
   /// What parsing every file from its YAML gives.
   Catalog fromYaml() => DeckCatalog.parseLanguage('es', <String, String>{
     for (final e in texts.entries)
-      if (!gone.contains(e.key)) e.key: e.value,
+      if (!missing.contains(e.key)) e.key: e.value,
   });
 }
 
@@ -233,11 +235,11 @@ void main() {
     expect(longer.snapshot, isNull);
   });
 
-  test('a listed file that cannot be opened is left out, and told', () {
+  test('a listed file that is not on the disk is left out, and told', () {
     final disk = _Disk();
     final snapshot = disk.load(null).snapshot!;
 
-    disk.gone.add(_b);
+    disk.missing.add(_b);
     final outcome = disk.load(snapshot);
     expect(outcome.unreadable, <String>[_b]);
     expect(disk.read, isEmpty);
@@ -382,10 +384,10 @@ void main() {
     expect(disk.read, isEmpty);
     expect(_describe(warm.catalog), _describe(cold.catalog));
 
-    // The given text is what is left when the disk's cannot be opened. With
+    // The given text is what is left when the disk's is not there. With
     // the snapshot, the hash the phone holds still vouches for the kept
     // tree, as it did; without one, the given text is what is parsed.
-    disk.gone.add(_b);
+    disk.missing.add(_b);
     final kept = disk.load(cold.snapshot, memory: given);
     expect(kept.unreadable, <String>[_b]);
     expect(_describe(kept.catalog), _describe(cold.catalog));
