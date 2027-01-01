@@ -1,5 +1,3 @@
-import 'dart:math';
-
 import '../models/number_rules.dart';
 
 /// Every accepted spelling of [n], from 1 to 9,999, the usual one first. Empty
@@ -44,18 +42,6 @@ List<int> spellableNumbers(
   for (var n = min; n <= max; n++)
     if (spellNumber(rules, n).isNotEmpty) n,
 ];
-
-/// A number from [min] to [max] that [rules] can spell, picked by [random].
-/// Null if there is none.
-int? randomNumber(
-  NumberRules rules,
-  Random random, {
-  int min = 1000,
-  int max = 9999,
-}) {
-  final pool = spellableNumbers(rules, min: min, max: max);
-  return pool.isEmpty ? null : pool[random.nextInt(pool.length)];
-}
 
 List<String>? _belowHundred(NumberRules rules, int n) {
   final word = rules.words[n];

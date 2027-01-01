@@ -6,6 +6,7 @@ import '../../core/models/ipa_clusters.dart';
 import '../../l10n/app_localizations.dart';
 import '../theme.dart';
 import 'hint.dart';
+import 'keyboard_edit.dart';
 import 'ipa_symbol_names.dart';
 
 /// The app's own keyboard of IPA symbols, under a typed answer in the IPA
@@ -73,41 +74,14 @@ class _IpaKeyboardState extends State<IpaKeyboard> {
     if (old.symbols != widget.symbols) _keys = null;
   }
 
-  /// Puts [text] in place of the selection, or at the cursor; at the end
-  /// where the field has no cursor yet.
-  void _insert(String text) {
-    final value = widget.controller.value;
-    final selection = value.selection;
-    final start = selection.isValid ? selection.start : value.text.length;
-    final end = selection.isValid ? selection.end : value.text.length;
-    final next = value.text.replaceRange(start, end, text);
-    widget.controller.value = TextEditingValue(
-      text: next,
-      selection: TextSelection.collapsed(offset: start + text.length),
-    );
-    widget.onChanged?.call(next);
-  }
+  void _insert(String text) =>
+      typeInto(widget.controller, text, widget.onChanged);
 
   /// Deletes the selection, or the symbol before the cursor: the whole
   /// user-perceived symbol, a letter with its marks (`ipaClusterStart`), so
   /// that one press takes `ã` or `t͡ʃ` and never leaves a mark on nothing.
-  void _backspace() {
-    final value = widget.controller.value;
-    final selection = value.selection;
-    if (value.text.isEmpty) return;
-    var start = selection.isValid ? selection.start : value.text.length;
-    final end = selection.isValid ? selection.end : value.text.length;
-    if (start == end) {
-      if (start == 0) return;
-      start = ipaClusterStart(value.text, start);
-    }
-    final next = value.text.replaceRange(start, end, '');
-    widget.controller.value = TextEditingValue(
-      text: next,
-      selection: TextSelection.collapsed(offset: start),
-    );
-    widget.onChanged?.call(next);
-  }
+  void _backspace() =>
+      deleteBack(widget.controller, widget.onChanged, startOf: ipaClusterStart);
 
   String _tabName(AppLocalizations l10n, IpaKind kind) => switch (kind) {
     IpaKind.vowels => l10n.ipaTabVowels,

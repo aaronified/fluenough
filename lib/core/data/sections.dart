@@ -1,8 +1,6 @@
-import 'package:yaml/yaml.dart';
-
 import '../models/deck.dart';
 import 'deck_parser.dart';
-import 'yaml_tree.dart';
+import 'kind_file.dart';
 
 /// The Decks tab's sections, the deck genres, the professions and the search
 /// kinds, as data (`decks/sections.yaml`, wiki/Plan-Deck-Kinds-And-Topics.md,
@@ -195,57 +193,18 @@ class DeckSections {
 /// broken deck and the downloader keeps the bundled copy; reads every entry
 /// tolerantly otherwise.
 DeckSections parseSections(String text, {String source = 'sections.yaml'}) {
-  DeckParseException bad(String message, [YamlNode? at]) => DeckParseException(
-    message,
+  final file = kindFileRoot(
+    text,
     source: source,
-    line: at == null ? null : at.span.start.line + 1,
-    column: at == null ? null : at.span.start.column + 1,
+    kind: 'sections',
+    supported: supportedSectionsSchema,
   );
-
-  final YamlNode root;
-  try {
-    root = loadYamlTree(withoutBom(text));
-  } on YamlException catch (e) {
-    throw bad(e.message);
-  }
-  if (root is! YamlMap || root['kind'] != 'sections') {
-    throw bad('a sections file is a mapping with "kind: sections"', root);
-  }
-  final schema = root['schema'];
-  if (schema is int && schema > supportedSectionsSchema) {
-    throw bad(
-      'sections schema $schema is newer than this app reads '
-      '($supportedSectionsSchema)',
-      root,
-    );
-  }
-  final YamlMap file = root;
   final problems = <String>[];
 
   /// The mapping items of [key], each as plain Dart; one that is not a mapping
   /// costs itself.
-  List<Map<Object?, Object?>> items(String key) {
-    final node = file.nodes[key];
-    if (node == null || node.value == null) return const [];
-    if (node is! YamlList) {
-      problems.add('$key is not a list, left out');
-      return const [];
-    }
-    final out = <Map<Object?, Object?>>[];
-    for (final (i, item) in node.nodes.indexed) {
-      try {
-        final tree = plainTree(item);
-        if (tree is Map) {
-          out.add(tree);
-        } else {
-          problems.add('$key[$i] is not a mapping, left out');
-        }
-      } on Object catch (e) {
-        problems.add('$key[$i] could not be read ($e), left out');
-      }
-    }
-    return out;
-  }
+  List<Map<Object?, Object?>> items(String key) =>
+      mappingItems(file, key, problems);
 
   /// The id of [item], or null (and a problem) when it has none or it was
   /// taken already.

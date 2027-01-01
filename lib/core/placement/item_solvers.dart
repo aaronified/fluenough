@@ -156,20 +156,6 @@ class ContextCues {
   }
 }
 
-/// Whether no solver of [cues] (one score list per option, per cue) can tell
-/// option [correct] from the others: the right option is neither the unique
-/// highest nor the unique lowest of any cue, and no tie makes it likelier
-/// than chance.
-bool cuesNeutral(List<List<double>> perOption, int correct) {
-  final n = perOption.length;
-  if (n < 2) return false;
-  for (var c = 0; c < perOption.first.length; c++) {
-    final r = expectedBoth(<double>[for (final o in perOption) o[c]], correct);
-    if (r.high > 1 / n + 1e-9 || r.low > 1 / n + 1e-9) return false;
-  }
-  return true;
-}
-
 /// What a gamer that knows the first words of the path knows: for each of the
 /// word's spellings, its English words.
 Map<String, Set<String>> buildKnownText(Iterable<VocabWord> early) {
@@ -329,40 +315,6 @@ class DirectionBalance {
       if (dirs[c] == -1) _lower[c]++;
     }
   }
-}
-
-/// The pattern of option 0 among [scores] for balancing: [rankPattern], or 3
-/// when all options score alike (a solver then has a quarter of four).
-int balancePattern(List<double> scores) {
-  final first = scores.first;
-  if (scores.every((v) => (v - first).abs() < 1e-9)) return 3;
-  return rankPattern(scores);
-}
-
-/// The items of [patterns] (one list of per-cue patterns each) to keep so
-/// that, in every cue, at most a quarter of the items have the right option
-/// highest and at most a quarter lowest: the last offenders are dropped.
-List<int> balancedKeep(List<List<int>> patterns) {
-  final keep = <int>[for (var i = 0; i < patterns.length; i++) i];
-  if (patterns.isEmpty) return keep;
-  var changed = true;
-  while (changed && keep.isNotEmpty) {
-    changed = false;
-    final n = keep.length;
-    for (var c = 0; c < patterns.first.length && !changed; c++) {
-      for (var pat = 0; pat < 2 && !changed; pat++) {
-        final over = <int>[
-          for (final i in keep)
-            if (patterns[i][c] == pat) i,
-        ];
-        if (over.length * 4 > n) {
-          keep.remove(over.last);
-          changed = true;
-        }
-      }
-    }
-  }
-  return keep;
 }
 
 // ---------------------------------------------------------------------------

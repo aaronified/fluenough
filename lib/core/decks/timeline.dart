@@ -7,7 +7,6 @@
 /// so that it is tested without a device; its screen is a later task.
 library;
 
-import '../models/card.dart';
 import '../models/creator.dart';
 import '../models/level.dart';
 
@@ -22,21 +21,6 @@ class TimelineWork {
     this.deckId,
   });
 
-  /// The work a [card] of a deck whose level is [deckLevel] quotes, or null
-  /// for a card with no creator or no year in its source.
-  static TimelineWork? fromCard(Card card, {Level? deckLevel, String? deckId}) {
-    final year = card.sourceBlock?.year;
-    if (card.creators.isEmpty || year == null) return null;
-    return TimelineWork(
-      cardId: card.id,
-      creatorIds: card.creators,
-      year: year,
-      yearEnd: _rangeEnd(card.sourceBlock?.date, year),
-      level: card.level ?? deckLevel,
-      deckId: deckId,
-    );
-  }
-
   final String cardId;
   final String? deckId;
   final List<String> creatorIds;
@@ -47,15 +31,6 @@ class TimelineWork {
 
   /// The level the work suits: the card's, else its deck's.
   final Level? level;
-}
-
-int? _rangeEnd(String? date, int first) {
-  if (date == null) return null;
-  final m = RegExp(r'^(?:c\.\s?)?-?\d{1,4}(?:\s+to\s+|-)(-?\d{1,4})$')
-      .firstMatch(date.trim());
-  if (m == null) return null;
-  final end = int.parse(m.group(1)!);
-  return end > first ? end : null;
 }
 
 /// A creator's span.

@@ -1,7 +1,5 @@
-import 'package:yaml/yaml.dart';
-
 import 'deck_parser.dart';
-import 'yaml_tree.dart';
+import 'kind_file.dart';
 
 /// The sentence bank and the answers of a course (Plan-Sentence-Building in
 /// the wiki, "File format"): deck-owned data, downloaded with the decks. Pure
@@ -210,65 +208,6 @@ class SentenceAnswers {
   }
 }
 
-/// The YAML root of [text] when it is a mapping of [kind] of a schema this
-/// app reads; throws [DeckParseException] otherwise.
-YamlMap _root(String text, String source, String kind) {
-  DeckParseException bad(String message, [YamlNode? at]) => DeckParseException(
-    message,
-    source: source,
-    line: at == null ? null : at.span.start.line + 1,
-    column: at == null ? null : at.span.start.column + 1,
-  );
-
-  final YamlNode root;
-  try {
-    root = loadYamlTree(withoutBom(text));
-  } on YamlException catch (e) {
-    throw bad(e.message);
-  }
-  if (root is! YamlMap || root['kind'] != kind) {
-    throw bad('a $kind file is a mapping with "kind: $kind"', root);
-  }
-  final schema = root['schema'];
-  if (schema is int && schema > supportedSentenceBankSchema) {
-    throw bad(
-      '$kind schema $schema is newer than this app reads '
-      '($supportedSentenceBankSchema)',
-      root,
-    );
-  }
-  return root;
-}
-
-/// The mapping items of [key] in [file], each as plain Dart; one that is not
-/// a mapping costs itself.
-List<Map<Object?, Object?>> _items(
-  YamlMap file,
-  String key,
-  List<String> problems,
-) {
-  final node = file.nodes[key];
-  if (node == null || node.value == null) return const [];
-  if (node is! YamlList) {
-    problems.add('$key is not a list, left out');
-    return const [];
-  }
-  final out = <Map<Object?, Object?>>[];
-  for (final (i, item) in node.nodes.indexed) {
-    try {
-      final tree = plainTree(item);
-      if (tree is Map) {
-        out.add(tree);
-      } else {
-        problems.add('$key[$i] is not a mapping, left out');
-      }
-    } on Object catch (e) {
-      problems.add('$key[$i] could not be read ($e), left out');
-    }
-  }
-  return out;
-}
-
 /// A non-empty string, or null.
 String? _text(Object? value) =>
     value is String && value.trim().isNotEmpty ? value : null;
@@ -291,12 +230,17 @@ SentenceBank parseSentenceBank(
   String text, {
   String source = 'sentence-bank-en.yaml',
 }) {
-  final file = _root(text, source, 'sentence-bank');
+  final file = kindFileRoot(
+    text,
+    source: source,
+    kind: 'sentence-bank',
+    supported: supportedSentenceBankSchema,
+  );
   final problems = <String>[];
   final language = file['language'];
   final sentences = <BankSentence>[];
   final seen = <String>{};
-  for (final (i, item) in _items(file, 'sentences', problems).indexed) {
+  for (final (i, item) in mappingItems(file, 'sentences', problems).indexed) {
     final id = item['id'];
     if (id is! String || !_bankId.hasMatch(id)) {
       problems.add('sentences[$i] has no id like sb-0001, left out');
@@ -355,7 +299,12 @@ SentenceAnswers parseSentenceAnswers(
   String text, {
   String source = 'sentence-answers.yaml',
 }) {
-  final file = _root(text, source, 'sentence-answers');
+  final file = kindFileRoot(
+    text,
+    source: source,
+    kind: 'sentence-answers',
+    supported: supportedSentenceBankSchema,
+  );
   final language = file['language'];
   if (language is! String || !_code.hasMatch(language)) {
     throw DeckParseException(
@@ -367,7 +316,7 @@ SentenceAnswers parseSentenceAnswers(
   final problems = <String>[];
   final answers = <SentenceAnswer>[];
   final seen = <String>{};
-  for (final (i, item) in _items(file, 'answers', problems).indexed) {
+  for (final (i, item) in mappingItems(file, 'answers', problems).indexed) {
     final id = item['id'];
     if (id is! String || !_bankId.hasMatch(id)) {
       problems.add('answers[$i] has no id like sb-0001, left out');

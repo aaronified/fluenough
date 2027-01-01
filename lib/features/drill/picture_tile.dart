@@ -6,6 +6,7 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/card_picture.dart';
 import '../../ui/widgets/hint.dart';
 import '../../ui/widgets/sign_image.dart';
+import 'choice_tile.dart';
 
 /// One picture of a picture choice (#91), half the width, or one sign of a
 /// choice among signs (ADR-0056, [Card.isSign]), drawn larger. It shows the
@@ -42,21 +43,12 @@ class PictureTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
-    final wrong = chosen && !right;
-    final (Color bg, Color fg, IconData icon) = right
-        ? (
-            scheme.primaryContainer,
-            scheme.onPrimaryContainer,
-            Icons.check_circle_outline,
-          )
-        : wrong
-        ? (scheme.errorContainer, scheme.onErrorContainer, Icons.highlight_off)
-        : (
-            scheme.surfaceContainerLow,
-            scheme.onSurface,
-            Icons.radio_button_unchecked,
-          );
+    final look = ChoiceLook.of(
+      context,
+      right: right,
+      chosen: chosen,
+      answered: answered,
+    );
     final label = answered
         ? card.native
         : l10n.drillPictureOption(number, total);
@@ -68,79 +60,54 @@ class PictureTile extends StatelessWidget {
         enabled: !answered,
         selected: chosen,
         label: label,
-        value: right
-            ? l10n.readingChoiceRight
-            : wrong
-            ? l10n.readingChoiceChosen
-            : null,
+        value: look.value,
         excludeSemantics: true,
-        child: Material(
-          color: bg,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(AppRadii.field),
-            side: BorderSide(
-              color: answered && !right && !wrong
-                  ? scheme.outlineVariant
-                  : scheme.outline,
-            ),
-          ),
-          clipBehavior: Clip.antiAlias,
-          child: InkWell(
-            onTap: answered ? null : onTap,
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(
-                minHeight: AppSizes.primaryButton * 2,
+        child: look.surface(
+          onTap: onTap,
+          minHeight: AppSizes.primaryButton * 2,
+          child: Stack(
+            children: <Widget>[
+              Padding(
+                padding: const EdgeInsetsDirectional.fromSTEB(12, 16, 12, 12),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: <Widget>[
+                    // A sign card's picture is the sign (ADR-0056), larger
+                    // than an emoji.
+                    if (card.isSign)
+                      SignImage(card, size: 112)
+                    else if (card.hasPicture)
+                      CardPicture(card, size: 72)
+                    else
+                      // A choice of signs in a deck with too few signs to
+                      // offer: another card is its meaning.
+                      Text(
+                        card.native,
+                        textAlign: TextAlign.center,
+                        style: theme.textTheme.titleMedium,
+                      ),
+                    if (answered) ...<Widget>[
+                      const SizedBox(height: 8),
+                      Text(
+                        card.native,
+                        textAlign: TextAlign.center,
+                        style: theme.textTheme.labelLarge!.copyWith(
+                          color: look.foreground,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
               ),
-              child: Stack(
-                children: <Widget>[
-                  Padding(
-                    padding: const EdgeInsetsDirectional.fromSTEB(
-                      12,
-                      16,
-                      12,
-                      12,
-                    ),
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: <Widget>[
-                        // A sign card's picture is the sign (ADR-0056), larger
-                        // than an emoji.
-                        if (card.isSign)
-                          SignImage(card, size: 112)
-                        else if (card.hasPicture)
-                          CardPicture(card, size: 72)
-                        else
-                          // A choice of signs in a deck with too few signs to
-                          // offer: another card is its meaning.
-                          Text(
-                            card.native,
-                            textAlign: TextAlign.center,
-                            style: theme.textTheme.titleMedium,
-                          ),
-                        if (answered) ...<Widget>[
-                          const SizedBox(height: 8),
-                          Text(
-                            card.native,
-                            textAlign: TextAlign.center,
-                            style: theme.textTheme.labelLarge!.copyWith(
-                              color: fg,
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
-                        ],
-                      ],
-                    ),
-                  ),
-                  PositionedDirectional(
-                    top: 8,
-                    end: 8,
-                    child: ExcludeSemantics(
-                      child: Icon(icon, color: fg, size: 22),
-                    ),
-                  ),
-                ],
+              PositionedDirectional(
+                top: 8,
+                end: 8,
+                child: ExcludeSemantics(
+                  child: Icon(look.icon, color: look.foreground, size: 22),
+                ),
               ),
-            ),
+            ],
           ),
         ),
       ),

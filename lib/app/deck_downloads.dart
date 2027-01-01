@@ -55,10 +55,6 @@ typedef DeckBatchCheck = Future<DeckFileProblem?> Function(
   List<DeckFileBytes> files,
 );
 
-/// [checkDeckBatch] on the calling isolate: for tests.
-Future<DeckFileProblem?> checkBatchInPlace(List<DeckFileBytes> files) async =>
-    checkDeckBatch(files);
-
 /// [checkDeckBatch] on an isolate of its own, so that parsing every file of a
 /// download never holds the UI isolate (#1699). Where an isolate cannot run it
 /// checks in place, with the same result.

@@ -29,9 +29,6 @@ class TagStrength {
   /// The share of the taught pairs that are not known now, 0 to 1: higher
   /// is weaker.
   double get weakness => (taught - known) / taught;
-
-  /// The share known, 0 to 1.
-  double get knownShare => known / taught;
 }
 
 /// The strength of every tag of the pairs in [reviews] (oldest first), at

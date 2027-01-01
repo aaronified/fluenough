@@ -22,6 +22,7 @@ import 'review_page.dart' show ReviewFoot, ReviewInfo;
 import 'review_sheets.dart';
 import 'review_waiting.dart' show hasReviewsToSend;
 import 'review_words.dart';
+import 'review_word_cell.dart';
 
 /// A language's "Offensive words" review (docs/plans/deck-browser.md,
 /// "Offensive words are reviewed apart, and only on purpose"; #428).
@@ -527,7 +528,6 @@ class _WordRow extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final reading = card.reading;
     final rating = this.rating;
     final meaning = card.native;
     final region = rating?.region;
@@ -553,54 +553,20 @@ class _WordRow extends StatelessWidget {
       padding: const EdgeInsetsDirectional.fromSTEB(4, 4, 12, 4),
       child: Row(
         children: <Widget>[
-          Expanded(
-            child: Semantics(
-              hint: l10n.unitOpenWord,
-              child: MergeSemantics(
-                child: InkWell(
-                  onTap: onOpen,
-                  borderRadius: BorderRadius.circular(AppRadii.field),
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(minHeight: 56),
-                    child: Padding(
-                      padding: const EdgeInsetsDirectional.fromSTEB(
-                        10,
-                        6,
-                        8,
-                        6,
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        children: <Widget>[
-                          TargetText(
-                            card.target,
-                            language: deck.language,
-                            fontSize: 20,
-                            textAlign: TextAlign.start,
-                          ),
-                          if (reading != null)
-                            Text(
-                              reading,
-                              style: theme.textTheme.bodySmall!.copyWith(
-                                color: scheme.onSurfaceVariant,
-                              ),
-                            ),
-                          Text(meaning, style: theme.textTheme.bodyMedium),
-                          for (final line in extra)
-                            Text(
-                              line,
-                              style: theme.textTheme.labelSmall!.copyWith(
-                                color: scheme.onSurfaceVariant,
-                              ),
-                            ),
-                        ],
-                      ),
-                    ),
+          reviewWordCell(
+            context,
+            card: card,
+            language: deck.language,
+            onOpen: onOpen,
+            lines: <Widget>[
+              for (final line in extra)
+                Text(
+                  line,
+                  style: theme.textTheme.labelSmall!.copyWith(
+                    color: scheme.onSurfaceVariant,
                   ),
                 ),
-              ),
-            ),
+            ],
           ),
           const SizedBox(width: 8),
           FilledButton.tonalIcon(
@@ -639,7 +605,6 @@ class _PairRow extends StatelessWidget {
     final scheme = theme.colorScheme;
     final card = pair.card;
     final language = pair.deck.language;
-    final reading = card.reading;
     final meaning = card.native;
     final check = this.check;
     final small = theme.textTheme.labelSmall!.copyWith(
@@ -653,60 +618,26 @@ class _PairRow extends StatelessWidget {
       padding: const EdgeInsetsDirectional.fromSTEB(4, 4, 12, 4),
       child: Row(
         children: <Widget>[
-          Expanded(
-            child: Semantics(
-              hint: l10n.unitOpenWord,
-              child: MergeSemantics(
-                child: InkWell(
-                  onTap: onOpen,
-                  borderRadius: BorderRadius.circular(AppRadii.field),
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(minHeight: 56),
-                    child: Padding(
-                      padding: const EdgeInsetsDirectional.fromSTEB(
-                        10,
-                        6,
-                        8,
-                        6,
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        children: <Widget>[
-                          TargetText(
-                            card.target,
-                            language: language,
-                            fontSize: 20,
-                            textAlign: TextAlign.start,
-                          ),
-                          if (reading != null)
-                            Text(
-                              reading,
-                              style: theme.textTheme.bodySmall!.copyWith(
-                                color: scheme.onSurfaceVariant,
-                              ),
-                            ),
-                          Text(meaning, style: theme.textTheme.bodyMedium),
-                          Text.rich(
-                            quotingTarget(alikeTitle(l10n, pair.pair), <String>[
-                              pair.pair.partner.target,
-                            ], language),
-                            style: small,
-                          ),
-                          if (check != null)
-                            Text(
-                              check.real
-                                  ? l10n.reviewAlikeConfirmed
-                                  : l10n.reviewAlikeRejected,
-                              style: small,
-                            ),
-                        ],
-                      ),
-                    ),
-                  ),
-                ),
+          reviewWordCell(
+            context,
+            card: card,
+            language: language,
+            onOpen: onOpen,
+            lines: <Widget>[
+              Text.rich(
+                quotingTarget(alikeTitle(l10n, pair.pair), <String>[
+                  pair.pair.partner.target,
+                ], language),
+                style: small,
               ),
-            ),
+              if (check != null)
+                Text(
+                  check.real
+                      ? l10n.reviewAlikeConfirmed
+                      : l10n.reviewAlikeRejected,
+                  style: small,
+                ),
+            ],
           ),
           const SizedBox(width: 8),
           FilledButton.tonalIcon(

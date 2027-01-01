@@ -30,11 +30,6 @@ abstract final class SettingsFixtures {
   static AppState appearanceLive(AppState app) =>
       GalleryFixtures.state(app, features: FeatureRegistry.all());
 
-  /// Settings with adult content (18+) on: its line says rude words show.
-  static AppState adultOn(AppState app) => GalleryFixtures.state(app)
-    ..settings.adultContent = true
-    ..shellTab.value = ShellTab.settings;
-
   /// Voices with speaking on: Hindi and Spanish heard on the phone, Telugu
   /// only online, not yet allowed, and Spanish with two voices to choose
   /// from, one needing a connection.

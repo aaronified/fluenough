@@ -417,23 +417,6 @@ class CatalogLanguage {
     return most;
   }
 
-  /// Its natives, those the learner speaks first in their order, the rest
-  /// after by name, as [nameOf] shows it: the English one without it.
-  List<CatalogNative> nativesInOrder(
-    List<String> spoken, {
-    String Function(CatalogNative native)? nameOf,
-  }) {
-    String shown(CatalogNative n) => nameOf?.call(n) ?? n.name;
-    final mine = spokenNatives(spoken);
-    final rest = natives.where((n) => !spoken.contains(n.code)).toList()
-      ..sort((a, b) => shown(a).compareTo(shown(b)));
-    return <CatalogNative>[...mine, ...rest];
-  }
-
-  /// Whether it is taught from a language the learner speaks.
-  bool taughtFromSpoken(List<String> spoken) =>
-      natives.any((n) => spoken.contains(n.code));
-
   /// The course's progress, as a learner who speaks [spoken] would take it.
   B1Progress? progressFor(List<String> spoken, {String? native}) {
     if (native != null) {
@@ -525,24 +508,6 @@ typedef ShownName = String Function(CatalogLanguage language);
 int _byShownName(CatalogLanguage a, CatalogLanguage b, ShownName? nameOf) =>
     (nameOf?.call(a) ?? a.name).compareTo(nameOf?.call(b) ?? b.name);
 
-/// [languages] in the picker's order (`language-picker.md`, "Two groups"):
-/// those taught from a language in [spoken] first, then the rest, each
-/// part A to Z by the name shown ([nameOf]).
-List<CatalogLanguage> pickerOrder(
-  Iterable<CatalogLanguage> languages,
-  List<String> spoken, {
-  ShownName? nameOf,
-}) {
-  final sorted = languages.toList()
-    ..sort((a, b) {
-      final mine =
-          (a.taughtFromSpoken(spoken) ? 0 : 1) -
-          (b.taughtFromSpoken(spoken) ? 0 : 1);
-      return mine != 0 ? mine : _byShownName(a, b, nameOf);
-    });
-  return sorted;
-}
-
 /// Popular (owner, 2026-10-18, #626): the most complete courses, at most
 /// [limit], that have at least A1 written: Beta or Complete, never Alpha, and
 /// with a B1 plan to say so. Most written first, then by the name shown
@@ -566,36 +531,4 @@ List<CatalogLanguage> popularOf(
         return by != 0 ? by : _byShownName(a, b, nameOf);
       });
   return popular.take(limit).toList();
-}
-
-/// A language family and the courses in it.
-typedef FamilyGroup = ({String id, List<CatalogLanguage> languages});
-
-/// [languages] grouped by family, as Languages you know groups its own
-/// (#626): the families in [order], then `other` for a course in none, each
-/// listed only when it holds a course, the languages in it by the name shown
-/// ([nameOf]). [familyOf] gives a language's family by code.
-List<FamilyGroup> groupByFamily(
-  Iterable<CatalogLanguage> languages, {
-  required List<String> order,
-  required Map<String, String> familyOf,
-  ShownName? nameOf,
-}) {
-  final ids = <String>[
-    for (final id in order)
-      if (id != 'other') id,
-    'other',
-  ];
-  return <FamilyGroup>[
-    for (final id in ids)
-      if (<CatalogLanguage>[
-            for (final language in languages)
-              if ((familyOf[language.code] ?? 'other') == id) language,
-          ]
-          case final members when members.isNotEmpty)
-        (
-          id: id,
-          languages: members..sort((a, b) => _byShownName(a, b, nameOf)),
-        ),
-  ];
 }

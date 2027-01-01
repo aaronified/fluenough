@@ -15,7 +15,6 @@ import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
-import '../../ui/widgets/target_text.dart';
 import '../decks/checked_by_line.dart';
 import '../decks/path_model.dart';
 import 'how_reviewing_works.dart' show FirstReviewGuide;
@@ -25,6 +24,7 @@ import 'review_sheets.dart';
 import 'review_waiting.dart';
 import 'review_words.dart';
 import '../../ui/card_text_scale.dart';
+import 'review_word_cell.dart';
 
 /// Reviewing a unit (the owner's design, "Review a unit"): the rater code
 /// and how far the review has got at the top; each card with "Suggest a
@@ -354,7 +354,6 @@ class _ReviewRow extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final state = AppScope.read(context);
-    final reading = card.reading;
     final review = this.review;
     final LanguageInfo language = deck.language;
     // The label inside each button, so that the button keeps its own tap
@@ -455,55 +454,21 @@ class _ReviewRow extends StatelessWidget {
       padding: const EdgeInsetsDirectional.fromSTEB(4, 4, 12, 4),
       child: Row(
         children: <Widget>[
-          Expanded(
-            child: Semantics(
-              hint: l10n.unitOpenWord,
-              child: MergeSemantics(
-                child: InkWell(
-                  onTap: onOpen,
-                  borderRadius: BorderRadius.circular(AppRadii.field),
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(minHeight: 56),
-                    child: Padding(
-                      padding: const EdgeInsetsDirectional.fromSTEB(
-                        10,
-                        6,
-                        8,
-                        6,
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        children: <Widget>[
-                          TargetText(
-                            card.target,
-                            language: language,
-                            fontSize: 20,
-                            textAlign: TextAlign.start,
-                            card: card,
-                          ),
-                          if (reading != null)
-                            Text(
-                              reading,
-                              style: theme.textTheme.bodySmall!.copyWith(
-                                color: scheme.onSurfaceVariant,
-                              ),
-                            ),
-                          Text(card.native, style: theme.textTheme.bodyMedium),
-                          for (final line in extra)
-                            Text(
-                              line,
-                              style: theme.textTheme.labelSmall!.copyWith(
-                                color: scheme.onSurfaceVariant,
-                              ),
-                            ),
-                        ],
-                      ),
-                    ),
+          reviewWordCell(
+            context,
+            card: card,
+            language: language,
+            onOpen: onOpen,
+            ownFont: true,
+            lines: <Widget>[
+              for (final line in extra)
+                Text(
+                  line,
+                  style: theme.textTheme.labelSmall!.copyWith(
+                    color: scheme.onSurfaceVariant,
                   ),
                 ),
-              ),
-            ),
+            ],
           ),
           Semantics(
             label: l10n.reviewSuggestOn(card.native),

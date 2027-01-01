@@ -322,7 +322,4 @@ class CognateScorer {
 
   /// The cognate score of a card.
   double scoreCard(Card card) => score(romanised(card), card.native);
-
-  /// Whether [card] is a near-cognate of its English meaning.
-  bool isCognate(Card card) => scoreCard(card) >= threshold;
 }

@@ -375,9 +375,6 @@ class Reviewing {
     return run is Map ? ReviewRun.decode(jsonEncode(run)) : null;
   }
 
-  /// The courses that have a run.
-  Set<String> get runCourses => _runs().keys.toSet();
-
   /// Keeps [run] as [course]'s so that a closed review resumes, or with null
   /// forgets it; other courses' runs stay. The answers are not in it:
   /// [answerFacet] keeps them as they are given.
@@ -594,10 +591,6 @@ class Reviewing {
   /// [question] put off to tomorrow.
   void skipQuestion(ReviewQuestion question) =>
       settings.reviewQuestions = questions.since(today).skip(question, today);
-
-  /// The answer to [question] taken back, while it is not sent.
-  void undoQuestion(ReviewQuestion question) =>
-      settings.reviewQuestions = questions.undo(question);
 
   /// The answers waiting to send.
   List<LoggedAnswer> get unsentAnswers => questions.unsent;

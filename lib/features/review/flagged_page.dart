@@ -57,14 +57,6 @@ String flaggedReason(AppLocalizations l10n, FlaggedCard card) => <String>[
   for (final facet in card.contestedFacets) facetTitle(l10n, facet),
 ].map((s) => s.toLowerCase()).join(', ');
 
-/// Opens the flagged and contested list.
-Future<void> showFlagged(BuildContext context) => Navigator.of(context).push(
-  MaterialPageRoute<void>(
-    settings: const RouteSettings(name: '/review-flagged'),
-    builder: (_) => const FlaggedPage(),
-  ),
-);
-
 /// Flagged and contested (ADR-0058, decisions 5 and 10; docs/mockups/
 /// reviewer-ux.html, frame 1b) on a page of its own: [FlaggedList] under a
 /// title. The Reviewing page shows the same list as its second tab.

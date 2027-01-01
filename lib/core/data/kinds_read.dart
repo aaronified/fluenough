@@ -142,14 +142,3 @@ List<String> textList(Object? raw, String path, KindsProblems problems) {
   }
   return List<String>.unmodifiable(out);
 }
-
-/// The text of [byLanguage] in the first of [spoken] that has one, else
-/// English, else the first there is, else the empty string.
-String pickLocalised(Map<String, String> byLanguage, Iterable<String> spoken) {
-  for (final code in spoken) {
-    final text = byLanguage[code];
-    if (text != null) return text;
-  }
-  return byLanguage['en'] ??
-      (byLanguage.values.isEmpty ? '' : byLanguage.values.first);
-}

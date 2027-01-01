@@ -1833,11 +1833,6 @@ class SettingsNotifier extends ChangeNotifier {
   set matchTapToHear(bool value) =>
       _set(_matchTapToHear, value, (v) => _matchTapToHear = v);
 
-  /// How many times a speaker has been tapped to play while [autoplay] was
-  /// off: every tenth says that a long press plays words automatically, so
-  /// that those who tap it most hear of it. Not something the learner sets.
-  int get speakerTaps => _speakerTaps;
-
   /// Counts a tap on a speaker, and returns the count.
   int countSpeakerTap() {
     _speakerTaps++;

@@ -290,9 +290,6 @@ class StatsNumbers {
   /// today. Independent of the range.
   final List<int> heatmap;
 
-  /// Days in [heatmap] with at least one review.
-  int get activeDays => heatmap.where((n) => n > 0).length;
-
   /// Reviews in [heatmap].
   int get heatmapReviews => heatmap.fold(0, (sum, n) => sum + n);
 

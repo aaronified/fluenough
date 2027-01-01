@@ -166,12 +166,6 @@ List<LogEntry> logInRange(
   }
 }
 
-/// [entries] read back from [text], as [logText] writes them, skipping any
-/// line that is not one.
-List<LogEntry> parseLog(String text) => <LogEntry>[
-  for (final line in text.split('\n')) ?LogEntry.parse(line.trimRight()),
-];
-
 /// How many stack frames an error keeps: enough to find where, not the
 /// whole stack.
 const int logStackFrames = 8;

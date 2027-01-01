@@ -479,13 +479,6 @@ List<Facet> facetsToConfirm(
 bool anyFlagged(Map<Facet, FacetAnswer> answers) =>
     answers.values.any((a) => a.isFlagged);
 
-/// The queue for the flagged-only mode: the cards of [queue], one after the
-/// other, as [QueueCardRef]s.
-List<QueueCardRef> flaggedRefs(FlaggedQueue queue) => <QueueCardRef>[
-  for (final card in queue.cards)
-    QueueCardRef(deckId: card.deckId, cardId: card.cardId),
-];
-
 /// Whether a facet that other speakers have checked still needs another
 /// speaker: some check exists and fewer distinct speakers than the quorum
 /// made one. It depends only on how many speakers checked, never on what
