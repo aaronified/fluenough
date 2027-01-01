@@ -136,12 +136,13 @@ void main() {
     test('$what keeps the queues and Today, which are what a fresh state '
         'works out', () async {
       final state = await make(_settings());
-      final before = buildAll(state);
       final first = state.buildSession(today('xa'));
       final numbers = TodayNumbers.of(state);
       final work = <bool>[
         for (final code in _codes) state.languageHasWork(code),
       ];
+      // Taken last: Today's numbers build more queues than the three here.
+      final before = buildAll(state);
       final worked = Map<String, int>.of(state.queueCounts.todayWorked);
       final dropped = Map<String, int>.of(state.queueCounts.keptDropped);
 
@@ -185,8 +186,9 @@ void main() {
 
   test('an answer works its language and Today out again', () async {
     final state = await make(_settings());
-    final before = buildAll(state);
+    // Today first: its numbers build more queues than the three counted.
     final numbers = TodayNumbers.of(state);
+    final before = buildAll(state);
     // A record written first must not keep what the answer changes.
     state.settings.latestRelease = '99.0.0';
 
@@ -206,8 +208,9 @@ void main() {
   test('a setting the learner changes works every language and Today out '
       'again', () async {
     final state = await make(_settings());
-    final before = buildAll(state);
+    // Today first: its numbers build more queues than the three counted.
     final numbers = TodayNumbers.of(state);
+    final before = buildAll(state);
 
     state.settings.autoAdjust = !state.settings.autoAdjust;
 
@@ -233,8 +236,9 @@ void main() {
 
   test('a deck change works every language and Today out again', () async {
     final state = await make(_settings());
-    final before = buildAll(state);
+    // Today first: its numbers build more queues than the three counted.
     final numbers = TodayNumbers.of(state);
+    final before = buildAll(state);
 
     await state.reloadDecks();
 
@@ -249,8 +253,9 @@ void main() {
   test('a setting changed by a listener while a record is told still works '
       'everything out again', () async {
     final state = await make(_settings());
-    final before = buildAll(state);
+    // Today first: its numbers build more queues than the three counted.
     final numbers = TodayNumbers.of(state);
+    final before = buildAll(state);
 
     var changed = false;
     state.settings.addListener(() {

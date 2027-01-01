@@ -6768,7 +6768,6 @@ class _NewWords {
   final Map<String, int> todaysScript = <String, int>{};
 }
 
-/// Values kept for one language, with what they were worked out from.
 /// What Today's numbers were worked out from ([AppState.memoToday]).
 typedef _TodayStamp = (_Stamp, Object, int, Object?, String?, CatalogStatus);
 
@@ -6782,6 +6781,7 @@ typedef _Stamp = ({
   int unit,
 });
 
+/// Values kept for one language, with what they were worked out from.
 class _Kept {
   _Stamp? stamp;
   final Map<Object, Object?> values = <Object, Object?>{};
