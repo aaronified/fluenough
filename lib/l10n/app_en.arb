@@ -341,38 +341,6 @@
       }
     }
   },
-  "skillProductionDeckDesc": "See the meaning, give it in {language}",
-  "@skillProductionDeckDesc": {
-    "description": "Under Production on a deck's screen.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Hindi"
-      }
-    }
-  },
-  "skillListeningDeckDesc": "Hear it, say what it means",
-  "@skillListeningDeckDesc": {
-    "description": "Under Listening on a deck's screen."
-  },
-  "skillSpeakingDeckDesc": "See the meaning, say it in {language}",
-  "@skillSpeakingDeckDesc": {
-    "description": "Under Speaking on a deck's screen.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Hindi"
-      }
-    }
-  },
-  "skillGrammarDeckDesc": "Type the right form of the word",
-  "@skillGrammarDeckDesc": {
-    "description": "Under Grammar on a deck's screen."
-  },
-  "skillPairDeckDesc": "Tell similar sounds apart",
-  "@skillPairDeckDesc": {
-    "description": "Under Minimal pairs on a deck's screen."
-  },
   "skillRecognitionSettingsTitle": "Seen words",
   "@skillRecognitionSettingsTitle": {
     "description": "Title of a skill’s switch in Settings, in the learner’s words. The skill is recognition: the learner sees a word and recalls or chooses its meaning. Sentence case. Elsewhere the skill keeps its short name."
@@ -4253,10 +4221,6 @@
       }
     }
   },
-  "skillReadingDeckDesc": "Read a passage, answer questions",
-  "@skillReadingDeckDesc": {
-    "description": "Under Reading on a reading deck's screen."
-  },
   "skillReadingSettingsOn": "Read a short passage, answer questions",
   "@skillReadingSettingsOn": {
     "description": "Under a skill’s switch in Settings, while it is on. The skill is reading: short passages with questions. Shown while the switch is on: says what happens now, and changes the moment it is flipped."
@@ -6060,44 +6024,6 @@
       "family": {
         "type": "String",
         "example": "dravidian"
-      }
-    }
-  },
-  "knownFamilyCount": "{count, plural, =1{1 language} other{{count} languages}}",
-  "@knownFamilyCount": {
-    "description": "Languages you know: how many languages a family holds, beside its name.",
-    "placeholders": {
-      "count": {
-        "type": "int",
-        "example": "24"
-      }
-    }
-  },
-  "knownFamilyCollapsed": "{family}, {count, plural, =1{1 language} other{{count} languages}}, collapsed",
-  "@knownFamilyCollapsed": {
-    "description": "Not shown: what a screen reader says for a folded family's row.",
-    "placeholders": {
-      "family": {
-        "type": "String",
-        "example": "Indo-Aryan"
-      },
-      "count": {
-        "type": "int",
-        "example": "24"
-      }
-    }
-  },
-  "knownFamilyExpanded": "{family}, {count, plural, =1{1 language} other{{count} languages}}, expanded",
-  "@knownFamilyExpanded": {
-    "description": "Not shown: what a screen reader says for an open family's row.",
-    "placeholders": {
-      "family": {
-        "type": "String",
-        "example": "Indo-Aryan"
-      },
-      "count": {
-        "type": "int",
-        "example": "24"
       }
     }
   },

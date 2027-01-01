@@ -1,8 +1,8 @@
 import 'assurance_model.dart';
 
-// The vocabulary of a "Find my level" run (wiki/Plan-Placement-V2.md,
-// sections 2 and 3): skills, mastery topics, the questions of the expert
-// track and the split questions that check a composite miss.
+// The names a "Find my level" run's questions are described with
+// (wiki/Plan-Placement-V2.md, sections 2 and 3): skills, mastery topics,
+// roles, variants and the request for one question.
 
 /// The skills a run tests: Script is the learner's script where the language
 /// has one (a language with two, such as Hindustani, has a second).
