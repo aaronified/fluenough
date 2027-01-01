@@ -24,6 +24,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Empty pages fit large text.** The button on a page with nothing to show yet no longer has its two-line label touching the button's edge.
 - **The speaking test's buttons keep their labels on one line.** "Say this word" and "Say anything" now sit one above the other when they do not fit side by side.
 - **A paused activity is readable with large text.** In Activities and memory, Resume moves under "Paused until" instead of squeezing it into a narrow column.
+- **Hours by language fits long words.** In Tamil and Telugu with large text, the hours spent and left no longer run past the popup's edge.
+- **Badge names stay in one piece.** On Achievements, a long word under a badge is drawn a little smaller instead of being broken in the middle.
 
 ## [0.21.0] - 2026-12-29
 
