@@ -31,10 +31,18 @@ YamlNode loadYamlTree(String text) {
   return node;
 }
 
+/// The text that stands for the file at [path] where its text was not read,
+/// because a kept tree is all its parsers need: a [YamlTreeScope] holds the
+/// tree under it, and so finds a kept tree by its file's path. It starts
+/// with a character no YAML file may hold, so it is never a file's own text,
+/// and outside a scope that knows it, it is text that is not YAML.
+String keptTreeText(String path) => '\u0000kept tree of $path';
+
 /// What [loadYamlTree] reads from, and notes, while [run] runs.
 class YamlTreeScope {
   /// [kept] holds the tree of each text it knows, as [treeToJson] writes one
-  /// and `jsonDecode` reads it back.
+  /// and `jsonDecode` reads it back. A tree kept for a file, whatever its
+  /// text is now, is held under [keptTreeText] of its path.
   YamlTreeScope(Map<String, Object?> kept) : kept = Map.of(kept);
 
   /// Kept trees by text, as a snapshot kept them. Not changed here.

@@ -32,6 +32,7 @@ class LanguageJob {
     this.seed,
     this.adult = false,
     this.stored,
+    this.sizes = const <String, int>{},
   });
 
   /// The language's code, such as `te`.
@@ -41,12 +42,19 @@ class LanguageJob {
   /// sections, and what no disk holds.
   final Map<String, String> files;
 
-  /// The language's files the job reads for itself; null for none.
+  /// The language's files the job reads for itself; null for none. One
+  /// whose tree the snapshot holds under the SHA-256 in [shas] is not read
+  /// at all (see [parseWithSnapshot]).
   final DeckFiles? disk;
 
   /// The SHA-256 of the language's files the phone already knows by path.
-  /// A file it lacks is hashed by the job.
+  /// A file it lacks is read and hashed by the job.
   final Map<String, String> shas;
+
+  /// The size in bytes of the files the phone already knows by path, from
+  /// the same place as [shas]: a file of [disk] that is left unread must be
+  /// there with this size, where one is given.
+  final Map<String, int> sizes;
 
   /// The language's own snapshot.
   final SnapshotReader? snapshot;
@@ -96,8 +104,9 @@ class LanguageOutcome {
   /// one is still right.
   final String? snapshot;
 
-  /// Files the job read itself, their bytes, files it hashed, kept trees it
-  /// reused, files whose YAML it read, and files it could not read.
+  /// Files the job read itself (those of its disk that the snapshot could
+  /// not vouch for), the length of their text, files it hashed, kept trees
+  /// it reused, files whose YAML it read, and files it could not read.
   final int filesRead;
   final int bytesRead;
   final int hashed;
@@ -106,19 +115,12 @@ class LanguageOutcome {
   final List<String> unreadable;
 }
 
-/// Runs [job]: reads its files, parses the language with the snapshot's
-/// trees where the SHA-256s allow, and works out its summary. Pure but for
-/// the reads [LanguageJob.disk] and [LanguageJob.snapshot] make.
+/// Runs [job]: reads the snapshot, then the files it cannot vouch for,
+/// parses the language with the snapshot's trees where the SHA-256s allow,
+/// and works out its summary. Pure but for the reads [LanguageJob.disk] and
+/// [LanguageJob.snapshot] make.
 LanguageOutcome runLanguageJob(LanguageJob job) {
   final unreadable = <String>[];
-  final read = job.disk?.readAll(unreadable) ?? const <String, String>{};
-  final files = read.isEmpty
-      ? job.files
-      : <String, String>{...job.files, ...read};
-  var bytes = 0;
-  for (final text in read.values) {
-    bytes += text.length;
-  }
   var stored = job.snapshot?.read();
   var seeded = false;
   if (stored == null) {
@@ -126,8 +128,11 @@ LanguageOutcome runLanguageJob(LanguageJob job) {
     seeded = stored != null;
   }
   final parsed = parseWithSnapshot(
-    files: files,
+    files: job.files,
+    disk: job.disk,
     knownShas: job.shas,
+    knownSizes: job.sizes,
+    unreadable: unreadable,
     snapshot: stored,
     app: job.app,
     parse: (all) => DeckCatalog.parseLanguage(job.code, all),
@@ -161,11 +166,11 @@ LanguageOutcome runLanguageJob(LanguageJob job) {
     snapshot: parsed.snapshot,
     scoped: parsed.catalog.forAdult(adult: job.adult),
     adult: job.adult,
-    filesRead: read.length,
-    bytesRead: bytes,
+    filesRead: parsed.filesRead,
+    bytesRead: parsed.bytesRead,
     hashed: parsed.hashed,
     reused: parsed.reused,
-    parsed: files.length - parsed.reused,
+    parsed: parsed.files - parsed.reused,
     unreadable: unreadable,
   );
 }

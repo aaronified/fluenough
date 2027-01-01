@@ -11,6 +11,15 @@ abstract interface class DeckFiles {
   /// Reads every file, by catalog path. A file that cannot be read is left
   /// out and its path is added to [failed]. Never throws.
   Map<String, String> readAll(List<String> failed);
+
+  /// Reads the files at [paths], those of them this holds, by catalog path,
+  /// as [readAll] reads every one.
+  Map<String, String> readPaths(Iterable<String> paths, List<String> failed);
+
+  /// Whether the file at [path] is there to be read, without reading it,
+  /// and, where [size] is given and the file's size can be told without
+  /// reading it, is [size] bytes long. Never throws.
+  bool holds(String path, {int? size});
 }
 
 /// [DeckFiles] already read, as the web build and the tests have them, and
@@ -42,6 +51,17 @@ class MemoryDeckFiles implements DeckFiles {
 
   @override
   Map<String, String> readAll(List<String> failed) => texts;
+
+  @override
+  Map<String, String> readPaths(Iterable<String> paths, List<String> failed) =>
+      <String, String>{
+        for (final path in paths)
+          if (texts.containsKey(path)) path: texts[path]!,
+      };
+
+  // The text is here already: there is no size on a disk to tell.
+  @override
+  bool holds(String path, {int? size}) => texts.containsKey(path);
 }
 
 /// [DeckFiles] made of several, read one after the other.
@@ -59,6 +79,18 @@ class JoinedDeckFiles implements DeckFiles {
   Map<String, String> readAll(List<String> failed) => <String, String>{
     for (final part in parts) ...part.readAll(failed),
   };
+
+  @override
+  Map<String, String> readPaths(Iterable<String> paths, List<String> failed) {
+    final wanted = paths.toList();
+    return <String, String>{
+      for (final part in parts) ...part.readPaths(wanted, failed),
+    };
+  }
+
+  @override
+  bool holds(String path, {int? size}) =>
+      parts.any((part) => part.holds(path, size: size));
 }
 
 /// A stored snapshot a worker reads for itself.
