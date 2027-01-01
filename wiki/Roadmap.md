@@ -378,6 +378,7 @@ A plan with no tracking issue is flagged.
 - [progress screen revamp — mastery across all skills](https://github.com/aaronified/fluenough/wiki/Plan-Progress-Revamp), **no tracking issue**
 - [the question engine, derived from card data](https://github.com/aaronified/fluenough/wiki/Plan-Question-Engine) (Written 2026-10-13), **no tracking issue**
 - [question engine revamp and milestone exams](https://github.com/aaronified/fluenough/wiki/Plan-Question-Engine-2-And-Exams) (Written 2026-10-26, for **0), **no tracking issue**
+- [refactor for a leaner and faster app](https://github.com/aaronified/fluenough/wiki/Plan-Refactor), **no tracking issue**
 - [sign and publish the first release](https://github.com/aaronified/fluenough/wiki/Plan-Release-Signing), tracks #232
 - [a Research and standards page, with the sources](https://github.com/aaronified/fluenough/wiki/Plan-Research-And-Standards) (Written 2026-10-06), tracks #214
 - [a staging branch for review mails](https://github.com/aaronified/fluenough/wiki/Plan-Review-Staging), **no tracking issue**
