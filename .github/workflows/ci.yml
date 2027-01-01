@@ -456,15 +456,6 @@ jobs:
       # schema fails analyse, test and build on a file CI never made.
       - run: dart run build_runner build
       - run: flutter build apk --debug
-      # TEMPORARY (removed before merge): prove the release APK's libraries.
-      - name: TEMPORARY release APK proof
-        run: |
-          unzip -Z1 build/app/outputs/flutter-apk/app-debug.apk | grep '^lib/' | sort
-          flutter build apk --release --target-platform android-arm,android-arm64
-          apk=build/app/outputs/flutter-apk/app-release.apk
-          ls -l "$apk"
-          unzip -v "$apk" | grep -E ' lib/|^-|files$'
-          python3 tools/check_apk_libs.py "$apk"
       - uses: actions/upload-artifact@v7
         with:
           name: fluenough-debug-apk

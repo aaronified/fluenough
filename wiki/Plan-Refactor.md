@@ -6,7 +6,7 @@ Owner's order (2027-01-01): "refactor the code. One agent max at a time." and "T
 
 This page was written on 2027-01-01 from `main` at `d1d1268e0` and the 0.21.0 release APK. It measured and planned; it changed no app code. Every number below says how it was taken and what it cannot tell.
 
-**Status (2027-01-01).** Batches 1 and 2 are built, in one pull request. In the harness of 2.3 the first drawing of Today went from 6.5 s of long main-thread tasks to 2.8 s, and Today is worked out once instead of three times; the numbers are in 2.5. The other batches are not started.
+**Status (2027-01-01).** Batches 1 and 2 are built, in one pull request. In the harness of 2.3 the first drawing of Today went from 6.5 s of long main-thread tasks to 2.8 s, and Today is worked out once instead of three times; the numbers are in 2.5. The release APK leaves out x86_64 (owner decision, section 5): a release build is 128.9 MB instead of 205.7 MB. The other batches are not started.
 
 ## Summary
 
@@ -27,7 +27,7 @@ This page was written on 2027-01-01 from `main` at `d1d1268e0` and the 0.21.0 re
 
 | Part | Download (bytes) | Share | Why it is there |
 |---|---:|---:|---|
-| Native libraries, x86_64 | 76,767,016 | 37.3% | `flutter build apk --release` builds one "universal" APK for three kinds of processor (`.github/workflows/release.yml`). x86_64 is emulators and a few Chromebooks. |
+| Native libraries, x86_64 | 76,767,016 | 37.3% | `flutter build apk --release` builds one "universal" APK for three kinds of processor (`.github/workflows/release.yml`). x86_64 is emulators and the Chromebooks that have an x86 processor, which can also run ARM libraries by translation. Left out of the release from 2027-01-01 (section 5). |
 | Native libraries, arm64-v8a | 68,557,496 | 33.3% | Almost every phone sold in the last several years. |
 | Native libraries, armeabi-v7a | 57,461,572 | 27.9% | Older and low-cost 32-bit phones. |
 | Java/Kotlin code (dex) | 1,008,181 | 0.5% | The plugins' Android side and ONNX Runtime's Java classes; already shrunk by R8. Unpacked 2,179,300. |
@@ -323,14 +323,21 @@ These would change which phones can install the app, what is in the release, or 
 
 | Question | Measured gain | Main downside |
 |---|---|---|
-| Leave x86_64 out of the release APK? | 76.8 MB (37% of the APK). | Emulators and x86 Chromebooks could no longer install it. |
+| Leave x86_64 out of the release APK? **Done** (owner, 2027-01-01, see below). | 76.8 MB (37% of the APK). Measured on a release build in CI: 128,904,937 bytes against 205,728,919. | Chromebooks with an x86 processor are not shut out: Google's ChromeOS device-support page says they run ARM code by translation (32-bit ARM on every one that runs Android apps), so they install the APK and run it translated, which is slower than x86_64 code was. An x86_64 emulator image without ARM translation cannot run the release APK; debug builds keep x86_64. |
 | Ship the speech runtime (ONNX Runtime) outside the APK, downloaded with a language's listener pack, or build a cut-down runtime with only the operations the model uses? | Downloading it: 34.3 MB for arm64, 99.5 MB of the universal APK (48%). A cut-down build: not measured. | Downloading: the app would fetch and load native code (checked by SHA-256 as the pack's files are), and the release must publish the library files. Cutting down: ONNX Runtime must be built from source in the release workflow for each kind of processor. |
 | Release one APK per kind of processor (or arm64 only) instead of one universal APK? | An arm64 APK would be about 71 MB and an armeabi-v7a one about 60 MB, against 206 MB. | The in-app updater and the release page must pick the right file; today "a single file leaves nobody guessing" (the release workflow's words). arm64 only would shut out 32-bit phones. |
-| Compress the native libraries inside the APK? | Download 205.7 MB to about 86.6 MB (58% less). For the universal APK the phone's use also falls, to about 155 MB (the APK plus one unpacked set of libraries). | Android then unpacks the libraries at install, which is slower, and for a one-processor APK the phone's use would go up, not down (about 99 MB against 71 MB). Worth less if the APK is split. |
+| Compress the native libraries inside the APK? **Not done** (owner, 2027-01-01, see below). | Download 205.7 MB to about 86.6 MB (58% less). For the universal APK the phone's use also falls, to about 155 MB (the APK plus one unpacked set of libraries). | Android then unpacks the libraries at install, which is slower, and for a one-processor APK the phone's use would go up, not down (about 99 MB against 71 MB). Worth less if the APK is split. |
 | Build with `--split-debug-info`, and with `--obfuscate`? | 3.08 MB per kind of processor (14.9% of the Dart code), 3.28 MB with obfuscation; about 9 MB of the universal APK. | Errors in the app log show addresses instead of names unless the release's symbol file is kept and used to read them. Obfuscation also changes any type name the app prints. |
 | Remove the old whole-catalog loading path (P-D of Plan-Lazy-Language-Loading)? | Less code in the busiest files (`deck_catalog.dart`, `catalog_set.dart`, `app_state.dart`); size gain not measured. | The hidden roll-back switch (`catalogMode`) goes; after that a roll-back is a revert and a new release. |
 
 Taken together (arm64 only, the speech runtime downloaded, split debug info), the APK would be about 34 MB: 68.6 MB of arm64 libraries, minus 34.3 MB, minus 3.1 MB, plus 2.9 MB of everything else.
+
+### Answers
+
+- **x86_64 and compression** (owner, 2027-01-01, asked "Should I change the release build to leave out x86_64 and compress the libraries, as its own pull request?": "Don't compress if that means longer install (how much longer?)"). x86_64 is left out of the release APK, and the libraries stay uncompressed, as they were. How much longer an install would take with compressed libraries is not measured: it needs a phone, and there is none here.
+- **What was built.** `tools/brand_android.py` adds a block to the generated Gradle file that drops every library that is not `arm64-v8a` or `armeabi-v7a` from release builds, whichever plugin or dependency brought it (Flutter's `--target-platform` alone leaves ONNX Runtime's and the plugins' x86_64 libraries in). The release workflow also passes `--target-platform android-arm,android-arm64`, and a new step (`tools/check_apk_libs.py`) fails the release if the APK holds a library outside those two folders or lacks one of them. It is still one file, `app-release.apk`, so the in-app updater and the release page are unchanged. Nothing in the app reads or expects an x86_64 library.
+- **Measured** on a release build made in CI on the pull request's branch (signed with the debug key, so a signed release may differ by a few kilobytes): 128,904,937 bytes (128.9 MB), against 205,728,919 (205.7 MB) for the 0.21.0 release, 76.8 MB or 37.3% less. `lib/` holds `arm64-v8a` (68,557,496 bytes) and `armeabi-v7a` (57,461,572 bytes) only, six libraries each, all stored without compression. The debug APK of the same run still holds `lib/x86_64/`.
+- The other rows' gains above were measured on the 0.21.0 APK, with x86_64 in it. With x86_64 out, compressing would bring the download from 128.9 MB to about 57 MB (the two ARM sets compressed are 53.9 MB, section 1.5).
 
 Not proposed, for the record: the six interface languages cost 2.76 MB per kind of processor, and the only way to shrink that is to ship fewer of them.
 
