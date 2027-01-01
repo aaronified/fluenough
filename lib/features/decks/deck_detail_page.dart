@@ -407,6 +407,12 @@ class _Header extends StatelessWidget {
           OutlinedButton.icon(
             style: OutlinedButton.styleFrom(
               minimumSize: const Size.fromHeight(AppSizes.primaryButton),
+              // The script's name wraps the label onto two lines at 1.4x,
+              // which without this would touch the outline.
+              padding: const EdgeInsetsDirectional.symmetric(
+                horizontal: 20,
+                vertical: 8,
+              ),
             ),
             onPressed: () => AppNavigator.openScriptGuide(context, guide.key),
             icon: const Icon(Icons.lightbulb_outline),
@@ -601,14 +607,23 @@ class _ActionBar extends StatelessWidget {
     final style = FilledButton.styleFrom(
       minimumSize: const Size.fromHeight(AppSizes.primaryButton),
     );
+    // The badge starts 12 px in from the button's end and grows outwards,
+    // into the page's 16 px margin: three digits, or two at 1.4x text, would
+    // reach the edge of the screen. Whatever it has beyond 8 px of that
+    // margin moves it further in (left to right only: the other way it
+    // already grows inwards). 11 is the badge's text size, 0.62 a digit's
+    // share of it at the widest, 8 the badge's own padding.
+    final count = formatCount(context, untaught);
+    final badgeWidth =
+        MediaQuery.textScalerOf(context).scale(11) * 0.62 * count.length + 8;
+    final inward = (badgeWidth - 20).clamp(0.0, 48.0);
+    final ltr = Directionality.of(context) == TextDirection.ltr;
     final learn = Badge(
       isLabelVisible: untaught > 0,
+      offset: Offset(ltr ? 4 - inward : -4, -4),
       backgroundColor: scheme.error,
       textColor: scheme.onError,
-      label: Text(
-        formatCount(context, untaught),
-        semanticsLabel: l10n.deckLearnBadge(untaught),
-      ),
+      label: Text(count, semanticsLabel: l10n.deckLearnBadge(untaught)),
       child: LearnButton(
         relearn: relearn,
         onPressed: learnEnabled ? onLearn : null,

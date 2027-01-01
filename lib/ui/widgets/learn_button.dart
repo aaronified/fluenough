@@ -45,8 +45,11 @@ class LearnButton extends StatelessWidget {
         style: FilledButton.styleFrom(
           minimumSize: const Size.fromHeight(AppSizes.primaryButton),
           // Tighter than the default 24, so the label keeps its room beside
-          // the tall icon in the narrower slot of a deck page at 1.4x.
-          padding: const EdgeInsets.symmetric(horizontal: 14),
+          // the tall icon in the narrower slot of a deck page at 1.4x. The
+          // vertical part shows only at 1.4x, where the label and the
+          // subtext together are as tall as the button and would touch its
+          // edge.
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
         ),
         onPressed: onPressed,
         child: Builder(

@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **The note under "Placed words" is readable.** The sheet that sets how placed words are reviewed no longer runs under the phone's navigation buttons.
 - **Long filter names are shown in full.** In the language list, a filter whose name needs three lines no longer loses its last line.
+- **Deck pages fit large text.** The count on Learn stays clear of the screen's edge, and two-line button labels no longer touch the button's edge.
+- **The "Explain in" sheet stays above the navigation buttons.** Its last row is no longer drawn under the phone's navigation bar.
+- **Pronunciations stay in one piece.** A word's pronunciation is no longer split across two lines at its stress mark.
+- **The culture timeline lines up with other pages.** Its text no longer starts at the very edge of the screen.
+- **Search tabs keep your tap.** A result tab tapped straight after typing is no longer sent back to the first tab.
 
 ## [0.21.0] - 2026-12-29
 
