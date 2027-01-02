@@ -68,6 +68,8 @@ The first English pack (2027-01-01) chose its words with the word list of the wo
 
 Two lists are ranked together, by the product of a word's two counts, so that neither alone decides: one of everyday speech and one of writing.
 
+`sources.frequency.also` keeps words by name: contractions, a few abbreviations, and everyday words, taken from lists written by category and from base words whose inflected forms rank high. No word is added there because the first pack had it: that would bring wordfreq's choice back in.
+
 | List | What it counts | Licence, read at its publisher's page | Version used |
 |---|---|---|---|
 | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave | Film and television subtitles: OpenSubtitles 2018 of the OPUS collection | "MIT License for code. CC-by-sa-4.0 for content." ([README](https://github.com/hermitdave/FrequencyWords/blob/525f9b560de45753a5ea01069454e72e9aa541c6/README.md)) | `content/2018/en/en_full.txt` at commit `525f9b560de45753a5ea01069454e72e9aa541c6` (2022-02-07) |

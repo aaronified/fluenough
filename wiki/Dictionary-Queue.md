@@ -164,16 +164,16 @@ Owner: "Add an english dictionary as well." and "The dictionary will have englis
 | Measure | Value |
 |---|---|
 | Version | `2026-10-30-2` (`pack.revision`); a phone that has the first pack, `2026-10-30`, is offered it |
-| Entries | 36,584 (77,224 form rows, 72,056 search keys) |
-| Download | 9,526,869 bytes in 43 files |
+| Entries | 36,510 (77,060 form rows, 71,892 search keys) |
+| Download | 9,511,155 bytes in 43 files |
 | Words | Records of the 38,000 highest ranked words of two lists taken together, [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (film and television subtitles, CC BY-SA 4.0) and the English [Google Books Ngram](https://storage.googleapis.com/books/ngrams/books/datasetsv3.html) 1-grams of 2000 to 2019 (CC BY 3.0), and of the words named in `sources.frequency.also` (contractions and everyday words); inflected forms fold into their base word ([Plan-Dictionary](Plan-Dictionary), "Which words go in") |
 | Meanings | English Wiktionary through kaikki.org, dump of 2026-10-30 (3.4 GB) |
-| Sentences | Tatoeba, dump of 2026-12-26, by self-declared native speakers only; 22,492 entries have some; 26,582 (73%) have a sentence or a usage example |
+| Sentences | Tatoeba, dump of 2027-01-02, by self-declared native speakers only; 22,437 entries have some; 26,525 (73%) have a sentence or a usage example |
 | Pronunciation | none: the app has no English engine, and Wiktionary's is not read |
 
 **Left out:** proper nouns (the month names are kept), multi-word entries, senses tagged archaic, obsolete, rare, offensive, derogatory, pejorative, vulgar, slur, nonstandard, poetic or dialectal, the sexuality topic, names of other alphabets' letters, and a few slur and obscenity headwords whole.
 
-**Against the first pack** (the word list was replaced, [Plan-Dictionary](Plan-Dictionary)): 23,345 of its 25,426 headwords are kept (92%) and 2,217 are new; of its 36,356 entries 33,770 are kept. Lost are mostly newer and specialist words (desalination, supercomputer, Pleistocene, mariachi); gained are words of speech and stories (scrawny, larder, grown-up, mother-in-law, a.m.). Of 1,450 everyday words checked, one cannot be looked up (seatbelt, which Wiktionary files as two words); in the first pack 25 could not (aubergine, chopstick, lentil, stapler, t-shirt and wifi among them).
+**Against the first pack** (the word list was replaced, [Plan-Dictionary](Plan-Dictionary)): 23,289 of its 25,426 headwords are kept (92%) and 2,217 are new; of its 36,356 entries 33,696 are kept. Lost are mostly newer and specialist words (desalination, supercomputer, Pleistocene, mariachi), with some everyday ones (hijab, typo, screenshot, whiteboard, ukulele); gained are words of speech and stories (scrawny, larder, grown-up, mother-in-law, a.m.). Of 1,450 everyday words checked, one cannot be looked up (seatbelt, which Wiktionary files as two words); in the first pack 25 could not (aubergine, chopstick, lentil, stapler, t-shirt and wifi among them).
 
 **Checks:** the pipeline's entry and pack gates, 0 errors, 11 test searches answered; `--audit-blocklist`: 0 example sentences hit the block lists. A random sample of 50 entries is in the pack's `SPOTCHECK.md`; no native speaker has reviewed it.
 
