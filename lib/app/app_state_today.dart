@@ -515,7 +515,7 @@ extension AppStateToday on AppState {
   }
 }
 
-/// What a daily round draws on ([AppState._dailyPools]).
+/// What a daily round draws on ([AppStateToday._dailyPools]).
 class _DailyPools {
   const _DailyPools({
     required this.due,
@@ -551,7 +551,7 @@ class _NewWords {
   final Set<String> credited = <String>{};
 
   /// The `(card, skill)` pairs answered before today and those answered
-  /// today, for [AppState.newPairsToday].
+  /// today, for [AppStateToday.newPairsToday].
   final Set<(String, DrillMode)> earlierPairs = <(String, DrillMode)>{};
   final Map<(String, DrillMode), int> todaysPairs =
       <(String, DrillMode), int>{};

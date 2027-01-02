@@ -752,7 +752,7 @@ extension AppStateSessions on AppState {
   }
 }
 
-/// One answer to record: [AppState.recordAll].
+/// One answer to record: [AppStateSessions.recordAll].
 typedef AnswerRecord = ({
   SessionItem item,
   int grade,

@@ -1422,7 +1422,7 @@ class AppState extends ChangeNotifier {
   /// Shows each course that waits for a language
   /// ([SettingsNotifier.courseNext]) in it, once every file of it is on the
   /// phone and no drill or lesson is open, and takes off the phone what a
-  /// course no longer uses ([DeckDownloads.prune]). Never throws.
+  /// course no longer uses ([DeckDownloadsJobs.prune]). Never throws.
   Future<void> settleDownloads() async {
     // After what is being built now: a page may be closing.
     await Future<void>.value();

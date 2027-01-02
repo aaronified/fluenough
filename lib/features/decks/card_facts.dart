@@ -14,7 +14,7 @@ import '../../ui/theme.dart';
 class CardFacts extends StatelessWidget {
   const CardFacts({super.key, required this.facts});
 
-  /// The facts naming the card ([AppState.factsNaming]); never empty.
+  /// The facts naming the card ([AppStateCatalog.factsNaming]); never empty.
   final List<CardFact> facts;
 
   @override

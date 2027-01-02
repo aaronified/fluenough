@@ -241,7 +241,7 @@ class DrillRequest {
   final String? passage;
 
   /// The day's mixed session in [language]: reviews, then new words, sized
-  /// by the daily minutes ([AppState.nextDailyRound]).
+  /// by the daily minutes ([AppStateToday.nextDailyRound]).
   final bool daily;
 
   /// A day's session that is a Keep going stretch (#1010).

@@ -12,7 +12,7 @@ enum CourseDownload {
 
   /// Some of its files were never fetched, and nothing is fetching them: the
   /// download was cut short, or new decks came out since it finished
-  /// ([DeckDownloads.isFinished]).
+  /// ([DeckDownloadsJobs.isFinished]).
   partial,
 }
 

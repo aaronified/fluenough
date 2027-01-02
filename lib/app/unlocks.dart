@@ -87,7 +87,7 @@ typedef RuleEntry = ({Rule rule, DeckEntry deck});
 /// The unlock gate and the counts of words, rules and sentences
 /// (docs/plans/words-rules-sentences.md), worked out from the learner's
 /// log once, and again only after progress, settings or the decks change
-/// ([AppState.derived]).
+/// ([AppStateSessions.derived]).
 extension UnlockState on AppState {
   /// The parameters that schedule a review's pair, so that known here is
   /// known on Progress.

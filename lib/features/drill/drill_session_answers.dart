@@ -188,8 +188,8 @@ extension DrillSessionAnswers on DrillSession {
   bool get asksForScript => _askedForScript && _phase == DrillPhase.prompt;
 
   /// [typed] as the word of another card that means what the current card's
-  /// prompt says ([AppState.sameMeaningAs]), or null. Only where the meaning
-  /// is what is shown: a word heard is one word.
+  /// prompt says ([AppStateSessions.sameMeaningAs]), or null. Only where the
+  /// meaning is what is shown: a word heard is one word.
   ({GradedAnswer graded, bool romanised})? _gradeSameMeaning(
     String typed,
     AnswerGrader grader,

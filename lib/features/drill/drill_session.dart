@@ -65,7 +65,7 @@ enum SelfTake {
 }
 
 /// What an answer to a learn question changed: a small notice for the
-/// screen, shown once ([DrillSession.takeLearnNotice]).
+/// screen, shown once ([DrillSessionProgress.takeLearnNotice]).
 enum LearnNotice {
   /// Both questions were right: the item is learned.
   learned,
@@ -211,7 +211,7 @@ class TypedAnswer {
 /// been answered (ADR-0007). The drill page's `State` owns it and disposes it
 /// with the route.
 ///
-/// Every answer is recorded through [AppState.record] the moment it is
+/// Every answer is recorded through [AppStateSessions.record] the moment it is
 /// given: a rating, a checked answer, "Don't know", the verdict on a near
 /// miss, or a reading question's choice. Nothing waits for the end of the
 /// session, so ending part-way loses nothing. A session that is not
@@ -925,11 +925,11 @@ class DrillSession extends ChangeNotifier {
   /// The current choice question's options, the card itself among them, in
   /// the order shown: up to [optionCount], each showing something different.
   /// In Hear, the word's minimal-pair partner is the first of the others
-  /// where it has one ([AppState.pairOf], ADR-0034). Then come the card's
-  /// hand-picked wrong alternatives, its [Card.confusables] that name a card
-  /// of the course, in random order (a confusable written out as a word is
+  /// where it has one ([AppStateSessions.pairOf], ADR-0034). Then come the
+  /// card's hand-picked wrong alternatives, its [Card.confusables] that name a
+  /// card of the course, in random order (a confusable written out as a word is
   /// not a card, so it is not used here). The rest are drawn from
-  /// [AppState.choicePool], those sharing most with the card (its word
+  /// [AppStateSessions.choicePool], those sharing most with the card (its word
   /// family, part of speech, tags) first.
   List<Card> get options => _options ??= _pickOptions();
 

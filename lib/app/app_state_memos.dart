@@ -178,7 +178,7 @@ extension AppStateMemos on AppState {
   }
 }
 
-/// What a kept value was worked out from ([AppState._stampOf]).
+/// What a kept value was worked out from ([AppStateMemos._stampOf]).
 typedef _Stamp = ({
   int answers,
   int progress,

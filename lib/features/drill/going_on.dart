@@ -10,8 +10,8 @@ import 'drill_session.dart';
 /// "Swipe-only everywhere"). [answered] is whether there is nothing left to
 /// grade, so that going on is live; a screen gone back to is always
 /// answered. Back is there for a card taught, a set shown and a question
-/// once it is answered ([DrillSession.canGoBack]). The chevrons stay in view
-/// ([pinned]) unless a screen has its own way to go on, as the review's
+/// once it is answered ([DrillSessionProgress.canGoBack]). The chevrons stay in
+/// view ([pinned]) unless a screen has its own way to go on, as the review's
 /// ratings are.
 DrillGoing goingOn(
   DrillSession session, {
