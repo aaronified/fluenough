@@ -60,7 +60,24 @@ Owner: "Add an english dictionary as well." then "The dictionary will have engli
 - Meanings in other languages only where Wiktionary itself has them, with no translating of our own: #2626 (after #2625).
 - Open sources for dictionaries from one language to another: #2627. Its research is reviewed by the owner before it goes in.
 
-**How the English pack is built** (`tools/dictionary_langs/en.yaml`, choices of the build, the owner may override): the most common words of [wordfreq](https://github.com/rspeer/wordfreq)'s English list (CC BY-SA 4.0, the pack's own licence), not the whole of Wiktionary, so that the download stays with the other large packs; meanings and usage examples from English Wiktionary; example sentences from Tatoeba by contributors who say they are native speakers; no proper nouns except the month names, and no multi-word entries; a short list of slurs and obscenities left out whole (`filters.drop_words`); no pronunciation, because `tools/transcribe.py` has no English engine and source IPA is never copied. The format's monolingual and word-list options are in [Dictionary-Pack-Format](Dictionary-Pack-Format).
+**How the English pack is built** (`tools/dictionary_langs/en.yaml`, choices of the build, the owner may override): the most common words of English ("Which words go in" below), not the whole of Wiktionary, so that the download stays with the other large packs; meanings and usage examples from English Wiktionary; example sentences from Tatoeba by contributors who say they are native speakers; no proper nouns except the month names, and no multi-word entries; a short list of slurs and obscenities left out whole (`filters.drop_words`); no pronunciation, because `tools/transcribe.py` has no English engine and source IPA is never copied. The format's monolingual and word-list options are in [Dictionary-Pack-Format](Dictionary-Pack-Format).
+
+### Which words go in (owner, 2027-01-02)
+
+The first English pack (2027-01-01) chose its words with the word list of the wordfreq 3.1.1 release. wordfreq's current repository says it must not be used in projects developed with generative AI, and Fluenough is developed with generative AI. Asked "Should I replace wordfreq and republish the rebuilt English dictionary?", the owner answered: **"Yes. Then release."** (2027-01-02). The word list was replaced and the pack rebuilt; nothing is taken from wordfreq any more.
+
+Two lists are ranked together, by the product of a word's two counts, so that neither alone decides: one of everyday speech and one of writing.
+
+`sources.frequency.also` keeps words by name: contractions, a few abbreviations, and everyday words, taken from lists written by category and from base words whose inflected forms rank high. No word is added there because the first pack had it: that would bring wordfreq's choice back in.
+
+| List | What it counts | Licence, read at its publisher's page | Version used |
+|---|---|---|---|
+| [FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave | Film and television subtitles: OpenSubtitles 2018 of the OPUS collection | "MIT License for code. CC-by-sa-4.0 for content." ([README](https://github.com/hermitdave/FrequencyWords/blob/525f9b560de45753a5ea01069454e72e9aa541c6/README.md)) | `content/2018/en/en_full.txt` at commit `525f9b560de45753a5ea01069454e72e9aa541c6` (2022-02-07) |
+| [Google Books Ngram datasets](https://storage.googleapis.com/books/ngrams/books/datasetsv3.html) by Google | English books, 1-grams, the years 2000 to 2019 | "licensed under a Creative Commons Attribution 3.0 Unported License" | version 20200217, 1-gram files 6 to 23 of 24 (files 0 to 5 have no word in Latin letters) |
+
+Neither publisher's page or repository says anything against use in AI-developed projects (read 2027-01-02). OPUS gives the subtitles the licence of their source and asks for a link to <http://www.opensubtitles.org/> ([its release notes](https://github.com/Helsinki-NLP/OPUS/blob/master/corpus/OpenSubtitles/v2018/README)); the pack's notice has the link and the paper OPUS asks to have cited. opensubtitles.org and opus.nlpl.eu could not be read from the build environment, so the subtitle site's own terms have not been read. Only the ranking is used: no count is in the pack.
+
+Not used: the Leipzig corpora and the New General Service List (their sites could not be read, so the licences are unchecked); SUBTLEX (no licence found at its publisher); Wikipedia counts (encyclopaedic words); English Fiction 1-grams or subtitles alone (too few formal and modern words); Tatoeba counts (too small); lists under non-commercial or no-derivatives licences.
 
 ## Design summary
 

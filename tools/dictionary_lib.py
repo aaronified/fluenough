@@ -38,7 +38,8 @@ SOURCE_CODES = {
     "t": "tatoeba",        # Tatoeba sentences (stage 2)
     "d": "wikidata",       # Wikidata lexemes (stage 2)
     "e": "engine",         # the app's own IPA and reading engines
-    "f": "frequency",      # the word list that chose the headwords (`sources.frequency`)
+    "f": "frequency",      # the word counts that chose the headwords (`sources.frequency`);
+    "f2": "frequency",     # one code per list
 }
 
 
@@ -105,12 +106,17 @@ def check_config(cfg: object, where: object = "config") -> None:
                 "budget_file_bytes"):
         need(isinstance(pack.get(key), int) and pack[key] > 0,
              f"pack.{key} must be a positive number")
+    rev = pack.get("revision")
+    need(rev is None or (isinstance(rev, int) and 2 <= rev <= 9),
+         "pack.revision is a number from 2 to 9")
     srcs = cfg.get("sources")
     need(isinstance(srcs, dict) and "wiktionary" in srcs,
          "sources must name wiktionary (the base)")
     for name, s in srcs.items():
-        need(isinstance(s, dict) and s.get("kind") and s.get("licence"),
-             f"sources.{name} needs kind and licence")
+        # Each frequency list has its own licence (checked below).
+        if name != "frequency":
+            need(isinstance(s, dict) and s.get("kind") and s.get("licence"),
+                 f"sources.{name} needs kind and licence")
     wk = srcs["wiktionary"]
     for key in ("dump", "url", "lang_code", "page_url", "licence_url"):
         need(isinstance(wk.get(key), str) and wk[key], f"sources.wiktionary.{key} is required")
@@ -133,10 +139,29 @@ def check_config(cfg: object, where: object = "config") -> None:
              "examples.tatoeba.require_gloss_match needs translations, which a monolingual config has none of")
     fq = srcs.get("frequency")
     if fq is not None:
-        need(fq.get("kind") == "wordfreq", "sources.frequency.kind must be wordfreq")
-        for key in ("name", "url", "sha256", "member", "licence_url", "page_url", "dump", "credit"):
-            need(isinstance(fq.get(key), str) and fq[key], f"sources.frequency.{key} is required text")
-        need(isinstance(fq.get("words"), int) and fq["words"] > 0, "sources.frequency.words must be a number")
+        need(isinstance(fq, dict), "sources.frequency must be a mapping")
+        for key in ("words", "absent_rank"):
+            need(isinstance(fq.get(key), int) and fq[key] > 0, f"sources.frequency.{key} must be a number")
+        also = fq.get("also", [])
+        need(isinstance(also, list) and all(isinstance(x, str) and x for x in also),
+             "sources.frequency.also must be a list of words")
+        lists = fq.get("lists")
+        need(isinstance(lists, list) and 1 <= len(lists) <= 2, "sources.frequency.lists names one or two lists")
+        for i, x in enumerate(lists):
+            at = f"sources.frequency.lists[{i}]"
+            need(isinstance(x, dict) and x.get("kind") in ("word_counts", "google_1gram"),
+                 f"{at}.kind must be word_counts or google_1gram")
+            for key in ("name", "licence", "licence_url", "page_url", "dump", "credit"):
+                need(isinstance(x.get(key), str) and x[key], f"{at}.{key} is required text")
+            files = x.get("files")
+            need(isinstance(files, list) and files and all(
+                isinstance(f, dict) and isinstance(f.get("url"), str) and f["url"]
+                and isinstance(f.get("sha256"), str) and len(f["sha256"]) == 64 for f in files),
+                f"{at}.files is a list of {{url, sha256}}")
+            if x["kind"] == "google_1gram":
+                years = x.get("years")
+                need(isinstance(years, list) and len(years) == 2 and all(isinstance(y, int) for y in years)
+                     and years[0] <= years[1], f"{at}.years is [from, to]")
     ex = cfg.get("examples")
     if ex is not None:
         need(isinstance(ex, dict), "examples must be a mapping")

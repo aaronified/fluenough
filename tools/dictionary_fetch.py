@@ -19,10 +19,11 @@ extract is the base; Wikidata lexemes and Tatoeba (stage 2) have their own
 
 Two options, both used by the English pack:
 
-* `sources.frequency` (wordfreq's word list): only the records of its `words`
-  most common words are kept. The wheel is downloaded from PyPI, checked
-  against the config's sha256, and only the one data file is read from it in
-  memory (nothing in it is run); the words go to `<work>/<lang>/wordlist.txt`.
+* `sources.frequency` (word counts): only the records of its `words` highest
+  ranked words, and of the words it lists in `also`, are kept. Each list's
+  files are read as they arrive, never stored, and must have the config's
+  sha256; a word's rank is by the product of its counts in the lists. The
+  words go to `<work>/<lang>/wordlist.txt`.
 * `monolingual: true`: Tatoeba's sentences are read without translations, and
   with `sources.tatoeba.native_speakers_url` only those whose author says they
   are a native speaker.
@@ -36,14 +37,19 @@ import argparse
 import bz2
 import gzip
 import hashlib
+import heapq
 import io
 import json
+import os
+import re
 import sys
 import tarfile
 import time
 import urllib.error
 import urllib.request
-import zipfile
+import zlib
+from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -64,6 +70,13 @@ KEEP_EXAMPLE = ("text", "translation", "english", "type")
 # arguments and `tr`, and a form's `ruby`.
 HEAD_ARGS = ("1", "2", "tr", "head")
 USER_AGENT = "fluenough-dictionary-tools (open-source, wiktextract reader)"
+# A word a frequency list may rank: letters, with an apostrophe or a hyphen
+# inside. No digits; no full stops, so abbreviations come from `also`; no
+# leading apostrophe, so a tokeniser's pieces ("'s", "'ll") are not words.
+LISTED_WORD = re.compile(r"[^\W\d_]+(?:['\u2019-][^\W\d_]+)*")
+# A Google Books word used less often than this in the years counted is not
+# kept: far below any rank that matters, and it keeps the memory down.
+MIN_BOOK_COUNT = 100
 
 
 def _words(items: object) -> list[str]:
@@ -83,38 +96,6 @@ def word_key(word: str) -> str:
     return dl.nfc(word).casefold().replace("\u2019", "'")
 
 
-def unpack(data: bytes, i: int = 0) -> tuple[object, int]:
-    """One MessagePack value of [data] at [i], and where it ends: the types
-    wordfreq's data files hold (maps, arrays, strings, integers)."""
-    b = data[i]
-    i += 1
-    if b <= 0x7F:
-        return b, i
-    if 0xA0 <= b <= 0xBF or b in (0xD9, 0xDA, 0xDB):
-        if b <= 0xBF:
-            n = b & 0x1F
-        else:
-            size = 1 << (b - 0xD9)
-            n, i = int.from_bytes(data[i:i + size], "big"), i + size
-        return data[i:i + n].decode("utf-8"), i + n
-    if 0x80 <= b <= 0x9F or b in (0xDC, 0xDD, 0xDE, 0xDF):
-        if b <= 0x9F:
-            n = b & 0x0F
-        else:
-            size = 2 if b in (0xDC, 0xDE) else 4
-            n, i = int.from_bytes(data[i:i + size], "big"), i + size
-        is_map = 0x80 <= b <= 0x8F or b in (0xDE, 0xDF)
-        items = []
-        for _ in range(2 * n if is_map else n):
-            v, i = unpack(data, i)
-            items.append(v)
-        return (dict(zip(items[::2], items[1::2])) if is_map else items), i
-    if 0xCC <= b <= 0xCF:
-        size = 1 << (b - 0xCC)
-        return int.from_bytes(data[i:i + size], "big"), i + size
-    raise OSError(f"unreadable word list: MessagePack type 0x{b:02x}")
-
-
 def read_bytes(url: str) -> bytes:
     """The whole file at [url] (or a local path): for small files only."""
     if "://" not in url:
@@ -123,31 +104,129 @@ def read_bytes(url: str) -> bytes:
         return r.read()
 
 
-def frequency_words(cfg: dict, local: str | None = None) -> list[str]:
-    """The `sources.frequency.words` most common words of wordfreq's list, best
-    first, without the ones holding a digit. The wheel must have the config's
-    sha256."""
-    fq = cfg["sources"]["frequency"]
-    wheel = read_bytes(local or fq["url"])
-    got = hashlib.sha256(wheel).hexdigest()
-    if got != fq["sha256"]:
-        raise OSError(f"the word list's sha256 is {got}, not the config's {fq['sha256']}")
-    with zipfile.ZipFile(io.BytesIO(wheel)) as z:
-        data = gzip.decompress(z.read(fq["member"]))
-    pages, _ = unpack(data)
-    if not pages or pages[0] != {"format": "cB", "version": 1}:
-        raise OSError("the word list is not wordfreq's cB format, version 1")
-    out: list[str] = []
-    seen: set[str] = set()
-    for bucket in pages[1:]:             # one list per centibel, most common first
-        for word in bucket:
-            key = word_key(word)
-            if key in seen or any(c.isdigit() for c in key):
+class _Hashed:
+    """A stream that takes the sha256 of what is read through it."""
+
+    def __init__(self, f) -> None:
+        self.f, self.sha = f, hashlib.sha256()
+
+    def read(self, n: int = -1) -> bytes:
+        b = self.f.read() if n < 0 else self.f.read(n)
+        self.sha.update(b)
+        return b
+
+
+def _word_counts(src: _Hashed, counts: Counter) -> None:
+    """`word count` lines."""
+    for line in src.read().decode("utf-8").split("\n"):
+        word, _, n = line.rstrip("\r").rpartition(" ")
+        if LISTED_WORD.fullmatch(word) and n.isdigit():
+            counts[word] += int(n)
+
+
+def _google_1gram(src: _Hashed, counts: Counter, years: list) -> None:
+    """A gzipped Google Books 1-gram file (version 3): `ngram<TAB>year,
+    matches,volumes<TAB>...`, the years ascending. The matches of the years
+    [from, to] are summed; the part-of-speech rows (`cat_NOUN`) are left
+    out, their word has a row of its own."""
+    first, last = years
+    with gzip.GzipFile(fileobj=src, mode="rb") as gz:
+        for line in io.BufferedReader(gz, 1 << 20):
+            ngram, _, rest = line.partition(b"\t")
+            if b"_" in ngram:
                 continue
-            seen.add(key)
+            word = ngram.decode("utf-8", "replace")
+            if not LISTED_WORD.fullmatch(word):
+                continue
+            total = 0
+            for col in reversed(rest.split(b"\t")):
+                year, matches, _ = col.split(b",")
+                y = int(year)
+                if y < first:
+                    break
+                if y <= last:
+                    total += int(matches)
+            if total >= MIN_BOOK_COUNT:
+                counts[word] += total
+
+
+def read_list_file(spec: dict, part: dict, local: str | None = None,
+                   retries: int = 3) -> Counter:
+    """The word counts of one file of a frequency list, read as it arrives.
+    It must have the config's sha256; a cut or wrong transfer starts over.
+    [local] is a folder holding the file by its name (tests)."""
+    url = part["url"]
+    for attempt in range(retries + 1):
+        counts: Counter = Counter()
+        try:
+            path = Path(local) / url.rsplit("/", 1)[1] if local else None
+            with (open(path or url, "rb") if path or "://" not in url else _open(url, 0)) as raw:
+                src = _Hashed(raw)
+                if spec["kind"] == "google_1gram":
+                    _google_1gram(src, counts, spec["years"])
+                else:
+                    _word_counts(src, counts)
+                while src.read(1 << 20):
+                    pass
+            got = src.sha.hexdigest()
+            if got != part["sha256"]:
+                raise OSError(f"{url}: its sha256 is {got}, not the config's {part['sha256']}")
+            return counts
+        except (OSError, urllib.error.URLError, EOFError, ValueError, zlib.error) as e:
+            if attempt == retries or local:
+                raise OSError(str(e)) from e
+            dl.say(f"fetch: {e}; trying again ({attempt + 1}/{retries})")
+            time.sleep(2 * (attempt + 1))
+    raise OSError(f"{url}: not read")
+
+
+def _read_files(spec: dict, local: str | None):
+    """The counts of each file of a list, in order. A list in many large files
+    is read several files at a time."""
+    parts = spec["files"]
+    if local or len(parts) == 1:
+        for part in parts:
+            yield read_list_file(spec, part, local)
+        return
+    with ProcessPoolExecutor(max_workers=min(4, os.cpu_count() or 1, len(parts))) as pool:
+        yield from pool.map(read_list_file, [spec] * len(parts), parts)
+
+
+def frequency_words(cfg: dict, local: str | None = None) -> list[str]:
+    """The words of `sources.frequency`, best first: the `words` highest ranked,
+    then those of `also` that are not among them. A word's rank is by the
+    product of its counts in the lists (their geometric mean); in a list that
+    lacks it, or has it fewer times, it counts as that list's `absent_rank`th
+    word, so that one list alone does not decide."""
+    fq = cfg["sources"]["frequency"]
+    lists: list[Counter] = []
+    for spec in fq["lists"]:
+        counts: Counter = Counter()
+        for i, found in enumerate(_read_files(spec, local), 1):
+            counts.update(found)
+            if len(spec["files"]) > 1:
+                dl.say(f"fetch: {spec['name']}: file {i} of {len(spec['files'])} read")
+        keyed: Counter = Counter()
+        for word, n in counts.items():
+            keyed[word_key(word)] += n
+        if not keyed:
+            raise OSError(f"{spec['name']}: no word counts")
+        lists.append(keyed)
+    floors = [heapq.nlargest(fq["absent_rank"], c.values())[-1] for c in lists]
+
+    def rank(word: str) -> tuple:
+        score = 1
+        for counts, floor in zip(lists, floors):
+            score *= max(counts.get(word, 0), floor)
+        return -score, word
+
+    out = heapq.nsmallest(fq["words"], set().union(*lists), key=rank)
+    have = set(out)
+    for word in fq.get("also") or []:
+        key = word_key(word)
+        if key not in have:
+            have.add(key)
             out.append(key)
-            if len(out) == fq["words"]:
-                return out
     return out
 
 
@@ -481,7 +560,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--work", required=True, help="working folder (never inside the repo)")
     ap.add_argument("--input", help="a local kaikki JSONL file to read instead of the URL")
     ap.add_argument("--tatoeba-dir", help="a local copy of Tatoeba's per_language folder (tests)")
-    ap.add_argument("--word-list", help="a local copy of the frequency list's wheel")
+    ap.add_argument("--word-lists", help="a local folder with the frequency lists' files (tests)")
     ap.add_argument("--source", choices=["all", "wiktionary", "tatoeba"], default="all",
                     help="which source to fetch (default: every one the config names)")
     ap.add_argument("--config", help="a config file (default tools/dictionary_langs/<lang>.yaml)")
@@ -505,11 +584,15 @@ def main(argv: list[str]) -> int:
         wanted = None
         if "frequency" in cfg["sources"]:
             fq = cfg["sources"]["frequency"]
-            ranked = frequency_words(cfg, args.word_list)
+            ft = dl.Measure()
+            ranked = frequency_words(cfg, args.word_lists)
             (work / "wordlist.txt").write_text("".join(w + "\n" for w in ranked), encoding="utf-8")
-            sources["frequency"] = {"url": fq["url"], "licence": fq["licence"],
-                                    "licence_url": fq["licence_url"], "fetched": fetched,
-                                    "date": fq["dump"], "sha256": fq["sha256"], "words": len(ranked)}
+            sources["frequency"] = {
+                "fetched": fetched, "ranked": min(fq["words"], len(ranked)), "words": len(ranked),
+                "lists": [{"name": x["name"], "licence": x["licence"], "licence_url": x["licence_url"],
+                           "page_url": x["page_url"], "date": x["dump"], "files": x["files"]}
+                          for x in fq["lists"]]}
+            measure["frequency"] = ft.done()
             wanted = set(ranked)
         counts = fetch_wiktionary(cfg, work / "wiktionary.jsonl.gz", args.input, wanted)
         sources["wiktionary"] = {"url": wk["url"], "licence": wk["licence"],
