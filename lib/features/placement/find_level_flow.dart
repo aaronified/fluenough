@@ -132,8 +132,8 @@ class ReviewTestMode {
 /// declaration is then not asked again. A result below a level said there is
 /// kept for the page to show both ([SettingsNotifier.levelClashOf]).
 ///
-/// The check is held as a lesson is ([AppState.beginLesson]): a course that
-/// waits for another language goes on as it is, and no deck the check asks
+/// The check is held as a lesson is ([AppStateLoading.beginLesson]): a course
+/// that waits for another language goes on as it is, and no deck the check asks
 /// about is deleted, until it ends (ADR-0064).
 Future<FindLevelEnd> startFindLevel(
   BuildContext context, {

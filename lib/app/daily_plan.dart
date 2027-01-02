@@ -166,12 +166,12 @@ class DailyRun {
   final int taughtBefore;
 
   /// The new skills of taught words introduced today when the session
-  /// began ([AppState.newPairsToday]), counted with those this session
+  /// began ([AppStateToday.newPairsToday]), counted with those this session
   /// serves against [DailyBudget.newPairsPerDay].
   final int pairsBefore;
 
   /// The script words taught today when the session began
-  /// ([AppState.scriptWordsToday]), counted with those it teaches against
+  /// ([AppStateToday.scriptWordsToday]), counted with those it teaches against
   /// [DailyBudget.catchUpScriptWords].
   final int scriptBefore;
 

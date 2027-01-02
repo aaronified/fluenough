@@ -99,7 +99,7 @@ class InputModeChoice extends StatelessWidget {
 }
 
 /// Under a typed answer refused for its Latin letters
-/// ([DrillSession.asksForScript], #2395): which script it is wanted in.
+/// ([DrillSessionAnswers.asksForScript], #2395): which script it is wanted in.
 class WrongLettersLine extends StatelessWidget {
   const WrongLettersLine({super.key, required this.session});
 

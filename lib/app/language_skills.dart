@@ -89,9 +89,9 @@ extension LanguageSkillsOnState on AppState {
       };
 
   /// Whether [language]'s course has lessons in the letters of [script]: one
-  /// of its letter decks ([AppState.letterScriptOf]) is written in it. With no
-  /// deck of the language on the phone, what the index says of its own script.
-  /// Null where neither says.
+  /// of its letter decks ([AppStateCourses.letterScriptOf]) is written in it.
+  /// With no deck of the language on the phone, what the index says of its own
+  /// script. Null where neither says.
   bool? teachesLetters(SpokenLanguage language, String script) {
     final code = language.code;
     final decks = decksOf(code);

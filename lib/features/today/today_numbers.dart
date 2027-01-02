@@ -122,8 +122,8 @@ TodayPace? todayPaceOf(AppState state, {bool onScreen = true}) {
 /// asks, whatever number of skills a word is due in.
 ///
 /// A skill tile counts something else, and exactly what tapping it serves
-/// (#1009): every card waiting in its skill ([AppState.skillTile]), a word
-/// due in several skills in each of them.
+/// (#1009): every card waiting in its skill ([AppStateSessions.skillTile]), a
+/// word due in several skills in each of them.
 class TodayNumbers {
   const TodayNumbers({
     required this.hasDecks,

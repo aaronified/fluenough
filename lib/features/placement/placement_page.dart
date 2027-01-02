@@ -657,8 +657,8 @@ class _PlacementPageState extends State<PlacementPage> {
     );
   }
 
-  /// [lemma] as [AppState.targetShown] shows a card of [language]'s course
-  /// written so; as it is where none is.
+  /// [lemma] as [AppStateCourses.targetShown] shows a card of [language]'s
+  /// course written so; as it is where none is.
   ({String text, LanguageInfo language}) _lemmaShown(
     AppState state,
     LanguageInfo language,

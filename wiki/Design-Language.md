@@ -218,7 +218,7 @@ theme only.
 | Situations | `situations/situation_page.dart`, `situation_inspect_page.dart`, `situations_editor.dart` | page: lists; the rest theme only |
 | Topic and its drill sheet | `topics/topic_page.dart`, `topic_drill_sheet.dart` | page: lists; sheet: theme only |
 | Review, offensive review | `review/review_page.dart`, `offensive_review_page.dart` | lists |
-| Review flow | `review/review_flow_page.dart`, `review_card_view.dart`, `review_sheets.dart`, `proposal_card.dart`, `second_speaker_views.dart`, `review_queue_page.dart` | card face and proposal: outline; sheets theme only |
+| Review flow | `review/review_flow_page.dart`, `review_card_view.dart`, `review_sheets.dart` and its parts (`review_sheets_*.dart`), `proposal_card.dart`, `second_speaker_views.dart`, `review_queue_page.dart` | card face and proposal: outline; sheets theme only |
 | Waiting, to send, sent | `review/waiting_page.dart`, `reviews_to_send_page.dart`, `reviewed_sent_page.dart` | group cards: outline |
 | Other review pages, sheets and dialogs | the rest of `review/` | theme only |
 | Private decks | `private/private_decks_section.dart`, `private_import_page.dart`, `private_update_page.dart`, `private_download_page.dart` | cards: outline |

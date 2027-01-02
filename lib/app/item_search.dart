@@ -17,8 +17,8 @@ import 'deck_catalog.dart';
 /// own word search finds the plain words, so the corpus holds only what that
 /// search does not ([SearchSource.plainCards] is off).
 ///
-/// Built from the language's unit ([AppState.catalogOf]): a level labels a
-/// result and never hides it (owner, 2026-11-16).
+/// Built from the language's unit ([AppStateCatalog.catalogOf]): a level labels
+/// a result and never hides it (owner, 2026-11-16).
 class ItemSearchIndex {
   ItemSearchIndex._({
     required this.language,

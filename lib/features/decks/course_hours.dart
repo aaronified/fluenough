@@ -16,13 +16,13 @@ import '../../core/private/private_ids.dart';
 typedef CourseHours = ({double spent, double left});
 
 /// How many times [courseHours] has worked the hours out, rather than
-/// reading them from [AppState.derived].
+/// reading them from [AppStateSessions.derived].
 @visibleForTesting
 int courseHoursComputed = 0;
 
 /// [language]'s hours, from [state]'s log and the decks its course has.
 /// Worked out once, and again only after progress, settings or the decks
-/// change ([AppState.derived]).
+/// change ([AppStateSessions.derived]).
 ///
 /// Spent counts every review of the language, each capped at a minute
 /// ([StudyHours.capped]), and the time on its teach cards (#886). Left
