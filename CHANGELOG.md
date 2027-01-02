@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.22.0] - 2027-01-02
+
 ### Changed
 
 - **Today opens faster.** When the app starts, Today works out what is waiting once instead of several times, so your reviews show sooner.
