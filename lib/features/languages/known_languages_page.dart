@@ -23,6 +23,7 @@ import 'language_page.dart';
 import 'language_sheets.dart';
 import 'language_views.dart';
 import 'skill_sliders.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// The languages the learner knows: the app's first, then those listed that
 /// no course is learned of, in their order, else by name.
@@ -95,7 +96,7 @@ class _KnownLanguagesPageState extends State<KnownLanguagesPage> {
     final state = AppScope.of(context);
     final theme = Theme.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.knownTitle)),
+      appBar: AppBar(title: FitTitle(l10n.knownTitle)),
       body: SafeArea(
         bottom: false,
         child: ListenableBuilder(

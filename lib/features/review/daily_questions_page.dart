@@ -21,6 +21,7 @@ import 'facet_labels.dart';
 import 'review_languages_page.dart' show NoReviewLanguages;
 import 'review_loader.dart';
 import 'review_waiting.dart' show pairOf, reviewPairsOf;
+import '../../ui/widgets/fit_title.dart';
 
 /// Opens the daily questions (#519), or those of one [course].
 Future<void> showDailyQuestions(BuildContext context, {ReviewPair? course}) =>
@@ -239,7 +240,7 @@ class _DailyQuestionsPageState extends State<DailyQuestionsPage> {
     final state = AppScope.of(context);
     _refreshQueue(state);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reviewQuestionsTitle)),
+      appBar: AppBar(title: FitTitle(l10n.reviewQuestionsTitle)),
       body: ReviewLoader(
         child: ListenableBuilder(
           listenable: state.settings,

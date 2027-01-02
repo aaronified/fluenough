@@ -11,6 +11,7 @@ import '../../ui/widgets/page_parts.dart';
 import '../../ui/theme.dart';
 import 'stats_numbers.dart';
 import 'tag_names.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// How many words a tag's practice asks about at most.
 const int kTagPracticeCount = 20;
@@ -84,7 +85,7 @@ class _AllTagsPageState extends State<AllTagsPage> {
     final state = AppScope.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.statsAllTagsTitle),
+        title: FitTitle(l10n.statsAllTagsTitle),
         actions: <Widget>[
           PopupMenuButton<_TagSort>(
             icon: const Icon(Icons.sort),

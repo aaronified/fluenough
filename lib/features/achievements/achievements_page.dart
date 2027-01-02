@@ -10,6 +10,7 @@ import '../downloads/course_download_note.dart';
 import '../stats/stats_numbers.dart';
 import 'achievements_view.dart';
 import 'badge_sheet.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// The badges of a language and of the app (#323, #324; the approved mockup
 /// `achievements`), opened from the latest-badge line on Progress and from
@@ -38,7 +39,7 @@ class AchievementsPage extends StatelessWidget {
     final state = AppScope.of(context);
     final code = language ?? state.shownLanguage;
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.achvTitle)),
+      appBar: AppBar(title: FitTitle(l10n.achvTitle)),
       body: SafeArea(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,

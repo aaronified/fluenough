@@ -29,6 +29,7 @@ import 'language_views.dart';
 import 'languages_menu.dart';
 import 'learning_card.dart';
 import '../../app/language_directory_loader.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// How many course cards show before "Show all".
 const int shownCourses = 5;
@@ -112,7 +113,7 @@ class _LanguagesPageState extends State<LanguagesPage> {
     final all = _all;
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.languagesTitle),
+        title: FitTitle(l10n.languagesTitle),
         actions: <Widget>[LanguagesMenu(spokenList: all)],
       ),
       body: SafeArea(

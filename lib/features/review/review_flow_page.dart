@@ -15,6 +15,7 @@ import 'how_reviewing_works.dart' show FirstReviewGuide;
 import 'review_card_view.dart';
 import 'review_source.dart';
 import 'second_speaker_views.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Which of the review screens' ways of walking through cards this is.
 enum ReviewMode {
@@ -396,7 +397,7 @@ class _ReviewFlowPageState extends State<ReviewFlowPage> {
             onPressed: _back,
             icon: const Icon(Icons.arrow_back),
           ),
-          title: Text(_title, overflow: TextOverflow.ellipsis),
+          title: FitTitle(_title),
           actions: <Widget>[
             IconButton(
               key: ReviewFlowPage.closeKey,

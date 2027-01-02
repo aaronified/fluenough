@@ -103,6 +103,11 @@ class UpdateCheckRow extends StatelessWidget {
   ) =>
       updates.backupFailed ? '$line\n${l10n.settingsUpdateBackupFailed}' : line;
 
+  /// The row's button sits beside its text.
+  static ButtonStyle _inRow(BuildContext context) => ButtonStyle(
+    textStyle: WidgetStatePropertyAll(AppButtonStyles.rowLabel(context)),
+  );
+
   Widget _checkRow(BuildContext context, UpdateChecker updates) {
     final l10n = AppLocalizations.of(context)!;
     final current = updates.current;
@@ -136,6 +141,7 @@ class UpdateCheckRow extends StatelessWidget {
         subtitle: l10n.settingsUpdateAvailableDesc(current),
         actions: <Widget>[
           FilledButton.tonal(
+            style: _inRow(context),
             onPressed: updates.checkAndInstall,
             child: Text(l10n.settingsUpdateDownload),
           ),
@@ -196,6 +202,7 @@ class UpdateCheckRow extends StatelessWidget {
         subtitle: l10n.settingsUpdateDownloadedDesc,
         actions: <Widget>[
           FilledButton.tonal(
+            style: _inRow(context),
             onPressed: updates.installDownloaded,
             child: Text(l10n.settingsUpdateInstall),
           ),

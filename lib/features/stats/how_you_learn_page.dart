@@ -16,6 +16,7 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/mode_pill.dart';
 import '../../ui/widgets/pace_parts.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// The order skills are listed in: Today's tiles', grammar understood
 /// before produced as on the Grammar tile, then passages, then the script
@@ -58,7 +59,7 @@ class HowYouLearnPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.howYouLearnTitle)),
+      appBar: AppBar(title: FitTitle(l10n.howYouLearnTitle)),
       body: SafeArea(top: false, child: HowYouLearnView(language: language)),
     );
   }

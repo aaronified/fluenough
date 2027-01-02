@@ -17,6 +17,7 @@ import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
+import '../../ui/widgets/fit_title.dart';
 
 // The projects and credit lines the page lists are found in `lib/core`, so
 // that a language's summary holds them; they are named here as they always
@@ -287,7 +288,7 @@ class SourcesPage extends StatelessWidget {
     if (embedded) return list;
     final l10n = AppLocalizations.of(context)!;
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.settingsSources)),
+      appBar: AppBar(title: FitTitle(l10n.settingsSources)),
       body: list,
     );
   }

@@ -12,6 +12,7 @@ import '../../ui/widgets/report_button.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'log_consent.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// What each [ReportKind] looks like and asks, in the reporter's language.
 extension ReportKindText on ReportKind {
@@ -174,7 +175,7 @@ class _ReportPageState extends State<ReportPage> {
     final failure = _failure;
     final state = AppScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reportTitle)),
+      appBar: AppBar(title: FitTitle(l10n.reportTitle)),
       body: ListView(
         padding: const EdgeInsetsDirectional.fromSTEB(
           16,

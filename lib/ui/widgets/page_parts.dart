@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../theme.dart';
 import 'system_bar.dart';
 import 'whole_words.dart';
+import 'fit_title.dart';
 
 /// The large title at the top of a tab: "Decks", "Progress", "Settings".
 /// 32/40 semibold, 24 from the start edge, marked as a heading.
@@ -147,7 +148,7 @@ class PlaceholderPage extends StatelessWidget {
       );
     }
     return Scaffold(
-      appBar: AppBar(title: Text(title)),
+      appBar: AppBar(title: FitTitle(title)),
       body: const SizedBox.expand(),
     );
   }

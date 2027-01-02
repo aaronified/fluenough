@@ -46,6 +46,7 @@ import 'language_skills_sheet.dart';
 import 'language_views.dart';
 import 'skill_checks.dart';
 import 'skill_sliders.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// "Which script for X?": one of [language]'s scripts, or both of two, or
 /// null when the sheet is left. [name] is the language's name as the page
@@ -466,7 +467,7 @@ class _LanguagePageState extends State<LanguagePage>
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(
+        title: FitTitle(
           // A course by its title; a language known by what the app calls it.
           // The app's language in two scripts is named in both, as one of
           // them is known here.
@@ -481,7 +482,6 @@ class _LanguagePageState extends State<LanguagePage>
                     : courseTitle(l10n, state, all, code)
               : shippedName(code) ??
                     languageTitle(l10n, language, standing, view.nameIn(l10n)),
-          maxLines: 2,
         ),
       ),
       body: SafeArea(

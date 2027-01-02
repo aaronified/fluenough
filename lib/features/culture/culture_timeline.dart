@@ -12,6 +12,7 @@ import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../decks/result_marks.dart';
 import 'culture_parts.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// How an event of the line stands to the learner: this one (the work or the
 /// person being looked at), met (every card of the item is taught), not met
@@ -317,7 +318,7 @@ class CultureTimelinePage extends StatelessWidget {
       );
     }
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.cultureTimelineTitle)),
+      appBar: AppBar(title: FitTitle(l10n.cultureTimelineTitle)),
       body: entries.isEmpty
           ? EmptyState(icon: Icons.timeline, title: l10n.cultureTimelineEmpty)
           : ListView(

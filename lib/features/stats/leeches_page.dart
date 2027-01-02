@@ -17,6 +17,7 @@ import '../../ui/widgets/target_text.dart';
 import '../decks/word_sheet.dart';
 import 'leeches.dart';
 import 'stats_numbers.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Cards missed again and again, with Reset and Set aside. Behind `Feature.leeches`.
 ///
@@ -69,7 +70,7 @@ class _LeechesPageState extends State<LeechesPage> {
     final reading = language != null && state.isLanguageReading(language);
     return Scaffold(
       appBar: AppBar(
-        title: Text(
+        title: FitTitle(
           name == null ? l10n.leechesTitle : l10n.leechesTitleIn(name),
         ),
       ),

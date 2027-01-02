@@ -308,23 +308,14 @@ class _TypedDrillState extends State<TypedDrill> {
     required bool typing,
   }) {
     final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
     final session = _session;
     final outlined = OutlinedButton.styleFrom(
       minimumSize: const Size(64, AppSizes.primaryButton),
       padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
-      textStyle: theme.textTheme.titleMedium!.copyWith(
-        fontSize: 15,
-        fontWeight: FontWeight.w600,
-      ),
     );
     final filled = FilledButton.styleFrom(
       minimumSize: const Size(64, AppSizes.primaryButton),
       padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
-      textStyle: theme.textTheme.titleMedium!.copyWith(
-        fontSize: 17,
-        fontWeight: FontWeight.w700,
-      ),
     );
 
     if (answer == null) {
@@ -379,14 +370,7 @@ class _TypedDrillState extends State<TypedDrill> {
               Expanded(
                 child: FilledButton(
                   onPressed: () => session.judge(TypoJudgement.knewIt),
-                  style: filled.copyWith(
-                    textStyle: WidgetStatePropertyAll(
-                      theme.textTheme.titleMedium!.copyWith(
-                        fontSize: 15,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                  ),
+                  style: filled,
                   child: Text(l10n.drillKnewIt, textAlign: TextAlign.center),
                 ),
               ),

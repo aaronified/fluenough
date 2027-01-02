@@ -7,6 +7,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import 'private_install_flow.dart';
 import 'private_widgets.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// How many cards of a list the summary shows before Show all.
 const int _previewCards = 3;
@@ -220,7 +221,7 @@ class _PrivateUpdatePageState extends State<PrivateUpdatePage> {
       ),
     ];
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.privateUpdateTitle(name))),
+      appBar: AppBar(title: FitTitle(l10n.privateUpdateTitle(name))),
       body: Column(
         children: <Widget>[
           Expanded(
@@ -379,7 +380,7 @@ class _HowPage extends StatelessWidget {
       ),
     );
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.privateHowTitle)),
+      appBar: AppBar(title: FitTitle(l10n.privateHowTitle)),
       body: Column(
         children: <Widget>[
           Expanded(

@@ -100,11 +100,18 @@ abstract final class AppTheme {
       fontFamily: interfaceFontFamily,
       fontFamilyFallback: const <String>[brailleFontFamily],
     );
-    final text = _textTheme(base.textTheme);
+    // `base.textTheme` has colours and weights and no sizes or line heights:
+    // `Theme.of` adds those to a theme's text theme, never to a component's
+    // style, which is used as it stands and would be drawn at Flutter's own
+    // 14. So the component styles below are made from [text], which has the
+    // type scale's sizes, and the text theme itself is left for `Theme.of` to
+    // size (`test/theme_text_sizes_test.dart`).
+    final unsized = _textTheme(base.textTheme);
+    final text = base.typography.englishLike.merge(unsized);
     const stadium = StadiumBorder();
 
     return base.copyWith(
-      textTheme: text,
+      textTheme: unsized,
       scaffoldBackgroundColor: scheme.surface,
       extensions: <ThemeExtension<dynamic>>[modes],
       appBarTheme: AppBarTheme(
@@ -133,17 +140,17 @@ abstract final class AppTheme {
           color: scheme.inverseSurface,
           borderRadius: BorderRadius.circular(AppRadii.control),
         ),
-        textStyle: text.labelMedium!.copyWith(
-          color: scheme.onInverseSurface,
-          fontSize: 12,
-        ),
+        textStyle: text.labelMedium!.copyWith(color: scheme.onInverseSurface),
       ),
       navigationBarTheme: NavigationBarThemeData(
         height: 80,
         backgroundColor: scheme.surfaceContainer,
         indicatorColor: scheme.secondaryContainer,
+        // 14/20 semibold, the size the bar has always been drawn at and the
+        // owner keeps (2027-01-02), not M3's 12/16.
         labelTextStyle: WidgetStateProperty.resolveWith(
-          (states) => text.labelMedium!.copyWith(
+          (states) => text.bodyMedium!.copyWith(
+            fontWeight: FontWeight.w600,
             color: states.contains(WidgetState.selected)
                 ? scheme.onSurface
                 : scheme.onSurfaceVariant,
@@ -152,12 +159,15 @@ abstract final class AppTheme {
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: ButtonStyle(
-          foregroundBuilder: _wholeWords,
+          foregroundBuilder: _wholeWordsCentred,
           minimumSize: const WidgetStatePropertyAll(
             Size(64, AppSizes.primaryButton),
           ),
+          // The vertical part is for a label that wraps: two lines are as
+          // tall as the button, and keep clear of its edge. It changes
+          // nothing for a label of one line.
           padding: const WidgetStatePropertyAll(
-            EdgeInsetsDirectional.symmetric(horizontal: 24),
+            EdgeInsetsDirectional.symmetric(horizontal: 24, vertical: 8),
           ),
           shape: const WidgetStatePropertyAll(stadium),
           textStyle: WidgetStatePropertyAll(
@@ -167,12 +177,12 @@ abstract final class AppTheme {
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: ButtonStyle(
-          foregroundBuilder: _wholeWords,
+          foregroundBuilder: _wholeWordsCentred,
           minimumSize: const WidgetStatePropertyAll(
             Size(64, AppSizes.primaryButton),
           ),
           padding: const WidgetStatePropertyAll(
-            EdgeInsetsDirectional.symmetric(horizontal: 20),
+            EdgeInsetsDirectional.symmetric(horizontal: 20, vertical: 8),
           ),
           shape: const WidgetStatePropertyAll(stadium),
           side: WidgetStateProperty.resolveWith(
@@ -295,6 +305,23 @@ abstract final class AppTheme {
     Widget? child,
   ) => child == null ? const SizedBox.shrink() : WholeWords(child: child);
 
+  /// The same for a filled or an outlined button, whose label is centred:
+  /// one that wraps has each line centred in the button, where a text's own
+  /// lines start at its edge. A text button keeps that, because the inline
+  /// ones start at the edge of the text they belong to.
+  static Widget _wholeWordsCentred(
+    BuildContext context,
+    Set<WidgetState> states,
+    Widget? child,
+  ) => child == null
+      ? const SizedBox.shrink()
+      : WholeWords(
+          child: DefaultTextStyle.merge(
+            textAlign: TextAlign.center,
+            child: child,
+          ),
+        );
+
   /// M3's type scale with the design's heavier weights: headings at 600
   /// where M3 has 400, labels at 600 where M3 has 500.
   static TextTheme _textTheme(TextTheme t) {
@@ -331,7 +358,9 @@ abstract final class AppTheme {
 /// | 16/24 semibold, a row's title | `titleMedium` |
 /// | 16/24, body copy | `bodyLarge` |
 /// | 14/20, secondary lines | `bodyMedium` |
-/// | 12/16, navigation labels | `labelMedium` |
+/// | 12/16, a tooltip, a badge | `labelMedium` |
+///
+/// The navigation bar's labels are 14/20 semibold: `bodyMedium`'s size.
 extension AppTextStyles on TextTheme {
   /// 72/72, extra bold, tight: the number of words due on Today.
   TextStyle get hero => displayLarge!.copyWith(
@@ -564,11 +593,15 @@ abstract final class AppButtonStyles {
     padding: const WidgetStatePropertyAll(
       EdgeInsetsDirectional.symmetric(horizontal: 14),
     ),
-    textStyle: WidgetStatePropertyAll(
-      Theme.of(context).textTheme.labelLarge!
-          .copyWith(fontWeight: FontWeight.w600),
-    ),
+    textStyle: WidgetStatePropertyAll(rowLabel(context)),
   );
+
+  /// 14 px semibold: the label of a button that shares its row, with text
+  /// or with another button, whatever the button's height. The theme's 16 is
+  /// for a button that has the row to itself.
+  static TextStyle rowLabel(BuildContext context) =>
+      Theme.of(context).textTheme.labelLarge!
+          .copyWith(fontWeight: FontWeight.w600);
 }
 
 /// How large to draw a card's target text, from the design: 96 for one or two

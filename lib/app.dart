@@ -511,17 +511,12 @@ class _ShellDestination extends StatelessWidget {
     builder: (context, constraints) {
       final theme = NavigationBarTheme.of(context);
       final style = theme.labelTextStyle;
-      // The theme's label style has a colour and no size: the size is the one
-      // the label inherits from the bar's Material.
-      final inherited = Theme.of(context).textTheme.bodyMedium!;
       var scale = 1.0;
       if (constraints.maxWidth.isFinite) {
         final painter = TextPainter(
           text: TextSpan(
             text: label,
-            style: inherited.merge(
-              style?.resolve(const <WidgetState>{WidgetState.selected}),
-            ),
+            style: style?.resolve(const <WidgetState>{WidgetState.selected}),
           ),
           textDirection: Directionality.of(context),
           textScaler: MediaQuery.textScalerOf(context)
@@ -538,9 +533,12 @@ class _ShellDestination extends StatelessWidget {
           labelTextStyle: scale == 1
               ? style
               : WidgetStateProperty.resolveWith(
-                  (states) => inherited
-                      .merge(style?.resolve(states))
-                      .apply(fontSizeFactor: scale, letterSpacingFactor: scale),
+                  (states) => style
+                      ?.resolve(states)
+                      ?.apply(
+                        fontSizeFactor: scale,
+                        letterSpacingFactor: scale,
+                      ),
                 ),
         ),
         child: NavigationDestination(

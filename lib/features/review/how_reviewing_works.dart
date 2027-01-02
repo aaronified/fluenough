@@ -8,6 +8,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/segmented.dart';
 import 'questions_per_day.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Opens "How reviewing works" (docs/plans/deck-browser.md, "The reviewer
 /// guide is the onboarding, in the app"): by itself once, at the first
@@ -271,7 +272,10 @@ class _HowReviewingWorksState extends State<HowReviewingWorks> {
           automaticallyImplyLeading: false,
           // In line with the step's text below.
           titleSpacing: 24,
-          title: Semantics(header: true, child: Text(l10n.reviewSettingsHow)),
+          title: Semantics(
+            header: true,
+            child: FitTitle(l10n.reviewSettingsHow),
+          ),
           actions: <Widget>[
             if (!_last)
               TextButton(onPressed: _close, child: Text(l10n.onboardingSkip)),

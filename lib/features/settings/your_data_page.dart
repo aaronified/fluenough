@@ -22,6 +22,7 @@ import '../../ui/widgets/system_bar.dart';
 import 'backup_section.dart';
 import 'settings_controls.dart';
 import 'web_storage_section.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Settings' Your data page, the backup page itself (owner, 2026-10-12):
 /// [BackupSection], then the review log fully expanded, never folded, on
@@ -37,7 +38,7 @@ class YourDataPage extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.settingsRowData)),
+      appBar: AppBar(title: FitTitle(l10n.settingsRowData)),
       body: ListenableBuilder(
         listenable: state.progress,
         builder: (context, _) => _Body(state: state),

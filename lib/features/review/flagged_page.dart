@@ -15,6 +15,7 @@ import 'review_languages_page.dart' show NoReviewLanguages;
 import 'review_loader.dart';
 import 'review_source.dart' show otherChecksOf;
 import 'review_waiting.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// The decks the flagged queue reads for [state]'s reviewer, each with the
 /// other speakers' checks of its cards ([FlaggedSourceDeck.others]): the
@@ -73,7 +74,7 @@ class FlaggedPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reviewFlaggedTitle)),
+      appBar: AppBar(title: FitTitle(l10n.reviewFlaggedTitle)),
       body: const ReviewLoader(child: FlaggedList()),
     );
   }

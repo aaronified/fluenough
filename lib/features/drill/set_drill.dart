@@ -377,8 +377,10 @@ class FullListButton extends StatelessWidget {
         isNew: isNew,
         onPlay: canPlay ? onPlay : null,
       ),
-      style: const ButtonStyle(
-        minimumSize: WidgetStatePropertyAll(Size(48, 48)),
+      // Beside the set's name, in its row.
+      style: ButtonStyle(
+        minimumSize: const WidgetStatePropertyAll(Size(48, 48)),
+        textStyle: WidgetStatePropertyAll(AppButtonStyles.rowLabel(context)),
       ),
       icon: const Icon(Icons.format_list_bulleted),
       label: Text(

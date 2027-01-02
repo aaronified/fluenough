@@ -25,6 +25,7 @@ import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/target_text.dart';
 import 'words_parts.dart';
 import 'words_text.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Which entry of which dictionary to open, and the inflected form the
 /// learner typed to reach it, if any.
@@ -298,7 +299,10 @@ class _EntryViewState extends State<_EntryView> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.wordsEntryTitle, style: theme.textTheme.titleMedium),
+        title: FitTitle(
+          l10n.wordsEntryTitle,
+          style: theme.textTheme.titleMedium,
+        ),
         actions: <Widget>[
           ContentReportButton(
             target: ContentTarget(

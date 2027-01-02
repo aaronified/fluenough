@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../ui/widgets/system_bar.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// A page of Settings, pushed from the tab: its title, the report button,
 /// and the rows of the section in a list. The page's title names the
@@ -47,7 +48,7 @@ class SettingsSectionPage extends StatelessWidget {
     }
 
     return Scaffold(
-      appBar: AppBar(title: Text(title)),
+      appBar: AppBar(title: FitTitle(title)),
       body: listenable == null
           ? Builder(builder: list)
           : ListenableBuilder(

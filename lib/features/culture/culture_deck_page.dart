@@ -16,6 +16,7 @@ import '../../ui/widgets/target_text.dart';
 import '../decks/result_marks.dart';
 import 'creator_sheet.dart';
 import 'culture_parts.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// The full culture deck of a course (approved mockup `culture-in-course`,
 /// screen 8): every culture and proverbs item the course holds with its kind,
@@ -78,7 +79,7 @@ class CultureDeckPage extends StatelessWidget {
     final showPeople = options.creators;
     return Scaffold(
       appBar: AppBar(
-        title: Text(
+        title: FitTitle(
           l10n.cultureDeckTitle(l10n.languageNameOf(info.code, info.name)),
           style: theme.textTheme.titleMedium,
         ),

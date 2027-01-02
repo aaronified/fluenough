@@ -35,6 +35,7 @@ import '../decks/word_sheet.dart';
 import '../situations/situation_page.dart' show SituationRequest;
 import 'learn_first.dart';
 import 'topic_drill_sheet.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// What opens a topic's page: the topic's id and its language's code.
 class TopicRequest {
@@ -155,7 +156,7 @@ class _TopicPageState extends State<TopicPage> {
     final shown = _allCards ? cards : cards.take(topicFirstCards).toList();
     return Scaffold(
       appBar: AppBar(
-        title: Text(name, style: theme.textTheme.titleMedium),
+        title: FitTitle(name, style: theme.textTheme.titleMedium),
         actions: <Widget>[
           ContentReportButton(
             target: ContentTarget(

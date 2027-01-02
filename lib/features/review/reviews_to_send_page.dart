@@ -30,6 +30,7 @@ import 'review_loader.dart';
 import 'review_sheets.dart' show partName, suggestionPartName;
 import 'review_waiting.dart';
 import 'suggestion_lines.dart' show yoursOf;
+import '../../ui/widgets/fit_title.dart';
 
 /// The mail's body, for people only: the files are the record. [decks] are
 /// what the mail carries (their unsent cards), [answers] how many daily
@@ -230,7 +231,7 @@ class _ReviewsToSendPageState extends State<ReviewsToSendPage> {
         final canSend =
             !_sending && (chosenDecks.isNotEmpty || chosenAnswers.isNotEmpty);
         return Scaffold(
-          appBar: AppBar(title: Text(l10n.reviewSettingsToSend)),
+          appBar: AppBar(title: FitTitle(l10n.reviewSettingsToSend)),
           body: !waiting && mails.isEmpty
               ? EmptyState(
                   icon: Icons.mail_outline,

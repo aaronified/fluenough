@@ -12,6 +12,7 @@ import 'review_loader.dart';
 import 'review_sheets.dart' show partName, suggestionPartName;
 import 'review_waiting.dart';
 import 'suggestion_lines.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// "Reviewed and sent" (#471, the reviewer mode mockup, section 1d): each
 /// suggestion the reviewer sent, by deck, with where it stands, and a tally
@@ -38,7 +39,7 @@ class ReviewedSentPage extends StatelessWidget {
     final theme = Theme.of(context);
     final state = AppScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reviewSentTitle)),
+      appBar: AppBar(title: FitTitle(l10n.reviewSentTitle)),
       body: ListenableBuilder(
         listenable: state.settings,
         builder: (context, _) {

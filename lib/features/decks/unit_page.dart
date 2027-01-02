@@ -48,6 +48,7 @@ import '../../ui/card_text_scale.dart';
 import '../../ui/widgets/ipa_line.dart';
 import '../../ui/widgets/whole_words.dart';
 import '../../ui/widgets/word_and_meaning.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// A unit of a course's path (the owner's design): its level and number,
 /// its name and description, how many of its words and rules are known and
@@ -256,7 +257,7 @@ class _UnitPageState extends State<UnitPage> {
             state.courseNativeInfo(language.code) ?? first.deck.native;
         return Scaffold(
           appBar: AppBar(
-            title: Text(
+            title: FitTitle(
               l10n.decksCourseHeading(
                 l10n.languageNameOf(language.code, language.name),
                 l10n.languageNameOf(taughtIn.code, taughtIn.name),
