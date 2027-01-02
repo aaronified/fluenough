@@ -13,6 +13,7 @@ import '../decks/path_parts.dart' show joinParts;
 import 'review_languages_page.dart';
 import 'review_loader.dart';
 import 'review_waiting.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// "Waiting for review" (docs/plans/deck-browser.md, #471): at the top, "Your
 /// reviews", Reviewed, not sent and Reviewed and sent, each with its count
@@ -35,7 +36,7 @@ class WaitingForReviewPage extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reviewSettingsWaiting)),
+      appBar: AppBar(title: FitTitle(l10n.reviewSettingsWaiting)),
       // The reviews and the languages chosen are in the settings. One
       // language at a time, each language's decks are read as the page opens.
       body: ReviewLoader(

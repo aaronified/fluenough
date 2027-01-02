@@ -11,6 +11,7 @@ import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'culture_parts.dart';
 import 'culture_works.dart' show briefingLine;
+import '../../ui/widgets/fit_title.dart';
 
 /// What opens the questions of a completed work.
 class WorkQuestionsRequest {
@@ -82,7 +83,7 @@ class _WorkQuestionsPageState extends State<WorkQuestionsPage> {
     final spoken = cultureSpoken(context, state);
     final questions = state.recommendationProgress.questionsOf(work);
     final appBar = AppBar(
-      title: Text(work.title, style: theme.textTheme.titleMedium),
+      title: FitTitle(work.title, style: theme.textTheme.titleMedium),
     );
     if (questions.isEmpty) {
       return Scaffold(

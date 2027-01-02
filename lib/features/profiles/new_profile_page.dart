@@ -14,6 +14,7 @@ import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/profile_avatar.dart';
 import '../../ui/widgets/snack.dart';
 import 'pin_page.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// A new profile: a shape, a name, the language they speak, the languages
 /// they learn, and an optional PIN. Reached from Add profile, so behind
@@ -115,7 +116,7 @@ class _NewProfilePageState extends State<NewProfilePage> {
     }
 
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.newProfileTitle)),
+      appBar: AppBar(title: FitTitle(l10n.newProfileTitle)),
       body: Column(
         children: <Widget>[
           Expanded(

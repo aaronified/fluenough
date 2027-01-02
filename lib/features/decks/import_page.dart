@@ -15,6 +15,7 @@ import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'import_error_card.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Where a deck to add comes from.
 enum ImportSource {
@@ -287,7 +288,7 @@ class _ImportPageState extends State<ImportPage> {
         ? (_fetching ? l10n.importFetching : l10n.importFetch)
         : l10n.importChoose;
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.importTitle)),
+      appBar: AppBar(title: FitTitle(l10n.importTitle)),
       body: ListView(
         padding: const EdgeInsetsDirectional.fromSTEB(
           16,

@@ -9,6 +9,7 @@ import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'sources_page.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Research and standards (#214, #287): the standards the app follows, the
 /// research behind how it teaches, and the decks' own sources, which are the
@@ -58,7 +59,7 @@ class _ResearchPageState extends State<ResearchPage> {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.settingsResearch)),
+      appBar: AppBar(title: FitTitle(l10n.settingsResearch)),
       body: ListView(
         padding: const EdgeInsetsDirectional.fromSTEB(
           16,

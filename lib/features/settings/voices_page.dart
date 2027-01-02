@@ -23,6 +23,7 @@ import '../../ui/widgets/system_bar.dart';
 import '../downloads/download_text.dart' show formatSize;
 import 'settings_controls.dart';
 import 'speech_test_sheet.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// One card per language, for hearing it and for speaking it, in the order
 /// the learner learns them: the languages the profile learns first.
@@ -406,7 +407,7 @@ class _VoicesPageState extends State<VoicesPage> with WidgetsBindingObserver {
     }
 
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.voicesTitle)),
+      appBar: AppBar(title: FitTitle(l10n.voicesTitle)),
       // The voice chosen, speaking and online leave are settings.
       body: ListenableBuilder(
         listenable: state.settings,

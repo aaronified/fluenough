@@ -9,6 +9,7 @@ import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/card_text_scale.dart';
 import '../../ui/widgets/whole_words.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// The app's own log (#162), a line an entry, oldest at the top and the
 /// newest at the foot, where it opens. The text can be selected. Opened
@@ -43,7 +44,7 @@ class _AppLogPageState extends State<AppLogPage> {
       color: theme.colorScheme.onSurface,
     );
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.appLogTitle)),
+      appBar: AppBar(title: FitTitle(l10n.appLogTitle)),
       bottomNavigationBar: ListenableBuilder(
         listenable: log,
         builder: (context, _) => _ActionBar(

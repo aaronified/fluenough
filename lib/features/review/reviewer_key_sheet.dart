@@ -9,6 +9,7 @@ import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'review_waiting.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Settings > Reviewing > "I have a reviewer key" (ADR-0058, decision 8; the
 /// reviewer-ux mockup, frames 5a to 5c): with no good key, the sheet where
@@ -154,7 +155,7 @@ class ReviewerKeyPage extends StatelessWidget {
     final state = AppScope.of(context);
     final reviewing = state.reviewing;
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reviewKeyTitle)),
+      appBar: AppBar(title: FitTitle(l10n.reviewKeyTitle)),
       body: ListenableBuilder(
         listenable: Listenable.merge(<Listenable>[
           state.settings,

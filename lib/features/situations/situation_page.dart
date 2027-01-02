@@ -12,6 +12,7 @@ import '../../ui/widgets/speaker.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
 import '../../ui/widgets/ipa_line.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Which sheet a situation page or its inspect view shows (#724): a
 /// situation of [language]'s sheets, and for the inspect view the card it
@@ -66,7 +67,7 @@ class SituationPage extends StatelessWidget {
     final theme = Theme.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: Text(
+        title: FitTitle(
           sheet.titleFor(state.settings.spokenLanguages),
           style: theme.textTheme.titleMedium,
         ),

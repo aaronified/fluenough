@@ -10,6 +10,7 @@ import '../../ui/widgets/bottom_actions.dart';
 import '../../ui/widgets/language_unit_loader.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// How a script works, opened from a script deck's Tips (#30, ADR-0016).
 /// The drill shows the same guide once, before the first card in its script,
@@ -97,7 +98,7 @@ class ScriptGuideView extends StatelessWidget {
           tooltip: l10n.commonClose,
           icon: const Icon(Icons.close),
         ),
-        title: Text(guide.name),
+        title: FitTitle(guide.name),
       ),
       body: ListView(
         padding: const EdgeInsetsDirectional.fromSTEB(

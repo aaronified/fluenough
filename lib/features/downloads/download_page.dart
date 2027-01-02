@@ -13,6 +13,7 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'download_text.dart';
 import 'update_escape.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Downloads the first decks of [languages] before they can be learned
 /// (#210, ADR-0037): on first launch after choosing them,
@@ -113,7 +114,7 @@ class _DownloadPageState extends State<DownloadPage> {
     };
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.downloadsTitle),
+        title: FitTitle(l10n.downloadsTitle),
         automaticallyImplyLeading: widget.onReady != null,
         // The theme's 4 px assumes a 56 px back button before the title.
         titleSpacing: widget.onReady != null ? null : AppSizes.gutter,

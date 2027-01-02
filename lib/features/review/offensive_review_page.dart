@@ -23,6 +23,7 @@ import 'review_sheets.dart';
 import 'review_waiting.dart' show hasReviewsToSend;
 import 'review_words.dart';
 import 'review_word_cell.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// A language's "Offensive words" review (docs/plans/deck-browser.md,
 /// "Offensive words are reviewed apart, and only on purpose"; #428).
@@ -89,11 +90,10 @@ class _OffensiveReviewPageState extends State<OffensiveReviewPage> {
         ),
       );
     }
-    final title = Text(
+    final title = FitTitle(
       l10n.reviewOffensivePageTitle(
         l10n.languageNameOf(language.code, language.name),
       ),
-      overflow: TextOverflow.ellipsis,
     );
     return switch (_step) {
       _Step.why => Scaffold(

@@ -19,6 +19,7 @@ import 'language_page.dart';
 import 'language_pick_list.dart';
 import 'language_views.dart';
 import 'read_ask_box.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// "Add a language" (#907): the finder over every language
 /// ([LanguagePickList]). A tap on a course starts learning it and the page
@@ -214,7 +215,7 @@ class _AddLanguagePageState extends State<AddLanguagePage> {
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.languagesAddTitle)),
+      appBar: AppBar(title: FitTitle(l10n.languagesAddTitle)),
       body: SafeArea(
         bottom: false,
         child: ListenableBuilder(

@@ -18,6 +18,7 @@ import 'review_course_actions.dart';
 import 'review_waiting.dart';
 import 'reviewer_key_sheet.dart' show reviewerTierLabel;
 import '../../app/language_directory_loader.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Opens Languages you review.
 Future<void> showReviewLanguages(BuildContext context) =>
@@ -100,7 +101,7 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reviewSettingsLanguages)),
+      appBar: AppBar(title: FitTitle(l10n.reviewSettingsLanguages)),
       body: ListenableBuilder(
         listenable: Listenable.merge(<Listenable>[
           state.settings,

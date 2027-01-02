@@ -14,6 +14,7 @@ import 'review_languages_page.dart' show NoReviewLanguages;
 import 'review_loader.dart';
 import 'review_source.dart';
 import 'review_waiting.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Opens the Reviewing page: the review queue and the flagged cards.
 Future<void> showReviewQueuePage(BuildContext context) =>
@@ -50,7 +51,7 @@ class ReviewQueuePage extends StatelessWidget {
           length: 2,
           child: Scaffold(
             appBar: AppBar(
-              title: Text(l10n.reviewSettingsSwitch),
+              title: FitTitle(l10n.reviewSettingsSwitch),
               bottom: TabBar(
                 // Each tab as wide as its name: the second is too long for
                 // half a phone.

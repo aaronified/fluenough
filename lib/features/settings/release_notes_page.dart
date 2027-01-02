@@ -13,6 +13,7 @@ import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'markdown_view.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// What changed in each release of the app: Settings' "What's new"
 /// (ADR-0031).
@@ -93,7 +94,7 @@ class _ReleaseNotesPageState extends State<ReleaseNotesPage> {
     };
 
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.releaseNotesTitle)),
+      appBar: AppBar(title: FitTitle(l10n.releaseNotesTitle)),
       body: ListView(
         padding: const EdgeInsetsDirectional.fromSTEB(
           16,

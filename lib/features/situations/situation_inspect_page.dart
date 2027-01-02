@@ -7,6 +7,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/bottom_actions.dart';
 import '../decks/word_sheet.dart';
 import 'situation_page.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// A sheet's cards in full, one at a time (#724; mockup
 /// `docs/mockups/situations.html`, screen 3): the card's whole word sheet
@@ -73,7 +74,7 @@ class _SituationInspectPageState extends State<SituationInspectPage> {
     ];
     return Scaffold(
       appBar: AppBar(
-        title: Text(
+        title: FitTitle(
           l10n.situationInspectTitle(
             sheet.titleFor(spoken),
             index + 1,

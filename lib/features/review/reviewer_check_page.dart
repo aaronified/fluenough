@@ -25,6 +25,7 @@ import '../placement/placement_questions.dart' show PlacementFrame;
 import 'review_source.dart' show otherChecksOf;
 import 'review_loader.dart';
 import 'review_waiting.dart' show languageNamesOf;
+import '../../ui/widgets/fit_title.dart';
 
 // The reviewer check's screens (ADR-0058, decision 1; the reviewer-ux mockup,
 // frames 5d and 5e): the list of courses it can be taken for, the questions,
@@ -72,7 +73,7 @@ class ReviewerCheckCoursesPage extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reviewerCheckTitle)),
+      appBar: AppBar(title: FitTitle(l10n.reviewerCheckTitle)),
       body: ListenableBuilder(
         listenable: state.settings,
         builder: (context, _) {
@@ -290,7 +291,7 @@ class _ReviewerCheckPageState extends State<ReviewerCheckPage> {
   Widget _message(BuildContext context, String text) {
     final l10n = AppLocalizations.of(context)!;
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reviewerCheckTitle)),
+      appBar: AppBar(title: FitTitle(l10n.reviewerCheckTitle)),
       body: Center(
         child: Padding(
           padding: const EdgeInsets.all(AppSizes.gutter),
@@ -304,7 +305,7 @@ class _ReviewerCheckPageState extends State<ReviewerCheckPage> {
     final l10n = AppLocalizations.of(context)!;
     final job = AppScope.read(context).placementBanks.jobFor(widget.plan.data);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reviewerCheckTitle)),
+      appBar: AppBar(title: FitTitle(l10n.reviewerCheckTitle)),
       body: Center(
         child: Padding(
           padding: const EdgeInsets.all(AppSizes.gutter),
@@ -422,7 +423,7 @@ class _ReviewerCheckPageState extends State<ReviewerCheckPage> {
         .reviewerCheckOf(widget.code)
         .cooldownDays(state.now());
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.reviewerCheckTitle)),
+      appBar: AppBar(title: FitTitle(l10n.reviewerCheckTitle)),
       body: Padding(
         padding: const EdgeInsets.all(AppSizes.gutter),
         child: Column(

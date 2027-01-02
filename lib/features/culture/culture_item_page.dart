@@ -17,6 +17,7 @@ import '../../ui/widgets/target_text.dart';
 import '../decks/result_marks.dart';
 import 'creator_sheet.dart';
 import 'culture_parts.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// What opens a culture item's page: the language and the item's id.
 class CultureItemRequest {
@@ -85,7 +86,7 @@ class CultureItemPage extends StatelessWidget {
     final canPlay = state.hasVoice(info);
     return Scaffold(
       appBar: AppBar(
-        title: Text(
+        title: FitTitle(
           l10n.cultureItemTitle(item.level.label),
           style: theme.textTheme.titleMedium,
         ),

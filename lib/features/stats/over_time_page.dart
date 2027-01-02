@@ -7,6 +7,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/pace_parts.dart';
 import 'skill_lines.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Where the star leads (#678): two charts over the last twelve weeks, each
 /// with one line per skill. "Mastery over time" is known ÷ the B1 total,
@@ -24,7 +25,7 @@ class OverTimePage extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.progressOverTimeTitle)),
+      appBar: AppBar(title: FitTitle(l10n.progressOverTimeTitle)),
       body: SafeArea(
         top: false,
         child: ListenableBuilder(

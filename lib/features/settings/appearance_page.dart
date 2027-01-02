@@ -20,6 +20,7 @@ import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
 import '../../ui/widgets/whole_words.dart';
 import 'settings_controls.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// "System", "Light" or "Dark".
 String themeModeLabel(AppLocalizations l10n, ThemeMode mode) => switch (mode) {
@@ -75,7 +76,7 @@ class AppearancePage extends StatelessWidget {
     final state = AppScope.of(context);
     final settings = state.settings;
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.appearanceTitle)),
+      appBar: AppBar(title: FitTitle(l10n.appearanceTitle)),
       body: ListenableBuilder(
         listenable: Listenable.merge(<Listenable>[settings, state.wallpaper]),
         builder: (context, _) {

@@ -13,12 +13,8 @@ WidgetStateProperty<TextStyle?>? navLabelStyle(
 ) {
   final themed = NavigationBarTheme.of(context).labelTextStyle;
   if (themed == null) return null;
-  // What the theme's style leaves out, its size among it, comes from the text
-  // around the label: the bar's own Material.
-  final around = Theme.of(context).textTheme.bodyMedium!;
-  TextStyle styleIn(Set<WidgetState> states) =>
-      around.merge(themed.resolve(states));
-  final style = styleIn(<WidgetState>{WidgetState.selected});
+  final style = themed.resolve(const <WidgetState>{WidgetState.selected});
+  if (style == null) return null;
   final media = MediaQuery.of(context);
   // A point to spare on each side, for rounding.
   final room =
@@ -39,8 +35,8 @@ WidgetStateProperty<TextStyle?>? navLabelStyle(
   if (widest <= room || room <= 0) return null;
   final share = room / widest;
   return WidgetStateProperty.resolveWith(
-    (states) =>
-        styleIn(states)
-            .apply(fontSizeFactor: share, letterSpacingFactor: share),
+    (states) => themed
+        .resolve(states)
+        ?.apply(fontSizeFactor: share, letterSpacingFactor: share),
   );
 }

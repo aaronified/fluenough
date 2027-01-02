@@ -16,6 +16,7 @@ import '../../ui/widgets/snack.dart';
 import 'private_install_flow.dart';
 import 'private_update_page.dart';
 import 'private_widgets.dart';
+import '../../ui/widgets/fit_title.dart';
 
 /// Asks for a `.fnzip` and opens the review of it (Plan-Private-Languages,
 /// task 17). Reads the bytes through the app's file chooser
@@ -230,7 +231,7 @@ class _PrivateImportPageState extends State<PrivateImportPage> {
         ? _Checking(fileName: widget.fileName, onCancel: _cancel)
         : _body(context, staging);
     return Scaffold(
-      appBar: AppBar(title: Text(l10n.privateReviewTitle)),
+      appBar: AppBar(title: FitTitle(l10n.privateReviewTitle)),
       body: body,
     );
   }

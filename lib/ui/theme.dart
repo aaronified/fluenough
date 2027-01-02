@@ -100,11 +100,18 @@ abstract final class AppTheme {
       fontFamily: interfaceFontFamily,
       fontFamilyFallback: const <String>[brailleFontFamily],
     );
-    final text = _textTheme(base.textTheme);
+    // `base.textTheme` has colours and weights and no sizes or line heights:
+    // `Theme.of` adds those to a theme's text theme, never to a component's
+    // style, which is used as it stands and would be drawn at Flutter's own
+    // 14. So the component styles below are made from [text], which has the
+    // type scale's sizes, and the text theme itself is left for `Theme.of` to
+    // size (`test/theme_text_sizes_test.dart`).
+    final unsized = _textTheme(base.textTheme);
+    final text = base.typography.englishLike.merge(unsized);
     const stadium = StadiumBorder();
 
     return base.copyWith(
-      textTheme: text,
+      textTheme: unsized,
       scaffoldBackgroundColor: scheme.surface,
       extensions: <ThemeExtension<dynamic>>[modes],
       appBarTheme: AppBarTheme(
@@ -133,17 +140,17 @@ abstract final class AppTheme {
           color: scheme.inverseSurface,
           borderRadius: BorderRadius.circular(AppRadii.control),
         ),
-        textStyle: text.labelMedium!.copyWith(
-          color: scheme.onInverseSurface,
-          fontSize: 12,
-        ),
+        textStyle: text.labelMedium!.copyWith(color: scheme.onInverseSurface),
       ),
       navigationBarTheme: NavigationBarThemeData(
         height: 80,
         backgroundColor: scheme.surfaceContainer,
         indicatorColor: scheme.secondaryContainer,
+        // 14/20 semibold, the size the bar has always been drawn at and the
+        // owner keeps (2027-01-02), not M3's 12/16.
         labelTextStyle: WidgetStateProperty.resolveWith(
-          (states) => text.labelMedium!.copyWith(
+          (states) => text.bodyMedium!.copyWith(
+            fontWeight: FontWeight.w600,
             color: states.contains(WidgetState.selected)
                 ? scheme.onSurface
                 : scheme.onSurfaceVariant,
@@ -331,7 +338,9 @@ abstract final class AppTheme {
 /// | 16/24 semibold, a row's title | `titleMedium` |
 /// | 16/24, body copy | `bodyLarge` |
 /// | 14/20, secondary lines | `bodyMedium` |
-/// | 12/16, navigation labels | `labelMedium` |
+/// | 12/16, a tooltip, a badge | `labelMedium` |
+///
+/// The navigation bar's labels are 14/20 semibold: `bodyMedium`'s size.
 extension AppTextStyles on TextTheme {
   /// 72/72, extra bold, tight: the number of words due on Today.
   TextStyle get hero => displayLarge!.copyWith(
