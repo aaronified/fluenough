@@ -210,12 +210,12 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
     if not engine_pron and not cfg["engines"].get("ipa"):
         del table["e"]
         field_sources = {k: v for k, v in field_sources.items() if v != "e"}
-    fq = cfg["sources"].get("frequency")
-    if fq:
-        table["f"] = {"name": fq["name"], "via": "its ranking of words chose the headwords",
-                      "licence": fq["licence"], "licence_url": fq["licence_url"],
-                      "url": fq["url"], "page_url": fq["page_url"], "dump": fq["dump"],
-                      "adapted": False, "credit": fq["credit"]}
+    for i, x in enumerate((cfg["sources"].get("frequency") or {}).get("lists", [])):
+        table["f" if i == 0 else f"f{i + 1}"] = {
+            "name": x["name"], "via": "its word counts helped choose the headwords",
+            "licence": x["licence"], "licence_url": x["licence_url"],
+            "url": x["files"][0]["url"], "page_url": x["page_url"], "dump": x["dump"],
+            "adapted": False, "credit": x["credit"]}
     if "tatoeba" in cfg["sources"] and tsrc:
         tb = cfg["sources"]["tatoeba"]
         table["t"] = {"name": "Tatoeba", "via": "tatoeba.org exports (per language)",
@@ -238,7 +238,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                       "dump": ls.get("dump_date") or wsrc.get("date"), "adapted": True}
     manifest = {
         "format": dl.FORMAT_VERSION, "language": cfg["language"], "name": cfg["name"],
-        "version": wsrc.get("date"), "state": "complete", "reviewed": False,
+        "version": pack_version(pack_cfg, wsrc.get("date")), "state": "complete", "reviewed": False,
         "licence": pack_cfg["licence"], "licence_url": pack_cfg["licence_url"],
         "min_app": pack_cfg["min_app"],
         "sources": table,
@@ -282,6 +282,16 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
               "links_dropped_not_an_entry": dropped_links, "problems": problems,
               "coverage_entries_with_field": dict(sorted(coverage.items()))}
     return manifest, report
+
+
+def pack_version(pack_cfg: dict, date: str | None) -> str | None:
+    """The pack's version: its Wiktionary dump's date, and `-<pack.revision>`
+    when the pack is built again from the same dump with something else
+    changed, so that a phone holding the earlier pack is offered this one (the
+    app takes the version that sorts later). No dot: the app's store splits
+    its keys there."""
+    rev = pack_cfg.get("revision")
+    return f"{date}-{rev}" if date and rev else date
 
 
 def notice(cfg: dict, m: dict, engine_pron: bool = True) -> str:
@@ -343,12 +353,15 @@ def notice(cfg: dict, m: dict, engine_pron: bool = True) -> str:
                   f"transliteration from a lexeme; its page is `{d['page_url']}` with the entry's `sr` "
                   f"(the lexeme id) for `{{id}}`. They carry no forms or examples from the source (Tatoeba sentences may be linked). "
                   f"Nothing was typed or composed.\n")
-    f = m["sources"].get("f")
-    if f:
-        xtext += (f"* **{f['name']}** ({f['page_url']}), licensed {f['licence']} ({f['licence_url']}). "
-                  f"Which words are in this pack was decided by its ranking of words by frequency "
-                  f"(release of {f['dump']}, {f['url']}); no frequency figure is in the pack. "
-                  f"{f['credit'].strip()}\n")
+    lists = [m["sources"][c] for c in ("f", "f2") if c in m["sources"]]
+    for f in lists:
+        xtext += (f"* **{f['name']}** ({f['page_url']}), licensed {f['licence']} ({f['licence_url']}), "
+                  f"version of {f['dump']}. {f['credit'].strip()}\n")
+    if lists:
+        xtext += (f"* **Which words are in this pack** was decided by ranking words by their counts in "
+                  f"{' and '.join(f['name'] for f in lists)}"
+                  f"{', taken together' if len(lists) > 1 else ''}; the tools count and rank, and no "
+                  f"frequency figure is in the pack.\n")
     return f"""# {cfg['name']} dictionary pack: notice
 
 This pack is published under **{m['licence']}** ({m['licence_url']}). It is a

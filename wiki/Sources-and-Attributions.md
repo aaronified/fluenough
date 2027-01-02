@@ -39,7 +39,8 @@ Fluenough stands on the work of many people who shared theirs freely. Thank you:
 | [Wiktionary translation tables](https://en.wiktionary.org) | Dictionary entries (`src: "x"`) for words that English entries list as translations and that have no page of their own; read from kaikki's raw wiktextract dump | CC BY-SA 4.0 | per entry (the English page's `#Translations`) |
 | [Wikidata lexemes](https://www.wikidata.org/wiki/Wikidata:Lexicographical_data) | Dictionary entries (`src: "d"`) for Sumerian, Egyptian and Toki Pona: lemma, class, English glosses, transliteration | CC0 1.0 | per entry (lexeme id) |
 | [kaikki.org](https://kaikki.org) | The Wiktextract extracts the tools read | the Wiktionary licence | build time only |
-| [wordfreq](https://github.com/rspeer/wordfreq) (Robyn Speer) | Its ranking of words by frequency chose the English dictionary's headwords; no figure is shipped. Its data draws on Google Books Ngrams, the Leeds Internet Corpus, Wikipedia, ParaCrawl, OPUS OpenSubtitles and Marc Brysbaert and colleagues' SUBTLEX lists (freely available data) | CC BY-SA 4.0 (data files) | the English pack's notice |
+| [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (Hermit Dave), counted from OPUS [OpenSubtitles](http://www.opensubtitles.org/) 2018 | With the next row, its ranking of words chose the English dictionary's headwords; no figure is shipped | CC BY-SA 4.0 (content) | the English pack's notice |
+| [Google Books Ngram datasets](https://storage.googleapis.com/books/ngrams/books/datasetsv3.html) (Google), English 1-grams 20200217 | The same, from written English; the years 2000 to 2019 added up and capitals folded | CC BY 3.0 | the English pack's notice |
 
 IndoWordNet is not used (owner, recorded in [ADR-0040](ADR-0040-Decks-Are-Cc-By-Sa)).
 

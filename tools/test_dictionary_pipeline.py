@@ -21,7 +21,6 @@ import sys
 import tarfile
 import tempfile
 import unittest
-import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -3469,18 +3468,6 @@ class Batch13OptionsTest(unittest.TestCase):
             "to Wiktionary, where it is fixed at the\nsource, and to Fluenough through the app's Report a problem.\n"))
 
 
-def msgpack(value) -> bytes:
-    """Just enough MessagePack to write a small wordfreq-like file."""
-    if isinstance(value, int):
-        return bytes([value])
-    if isinstance(value, str):
-        data = value.encode("utf-8")
-        return bytes([0xD9, len(data)]) + data
-    if isinstance(value, dict):
-        return bytes([0x80 | len(value)]) + b"".join(msgpack(k) + msgpack(v) for k, v in value.items())
-    return bytes([0xDC]) + len(value).to_bytes(2, "big") + b"".join(map(msgpack, value))
-
-
 def english_record(word, pos, glosses, examples=(), forms=(), **sense):
     return {"word": word, "pos": pos, "lang_code": "en",
             "forms": [{"form": f, "tags": t} for f, t in forms],
@@ -3494,24 +3481,48 @@ class MonolingualTest(unittest.TestCase):
     def setUp(self):
         self.cfg = dl.load_config("en")
 
-    def wheel(self, root: Path, buckets: list) -> dict:
-        path = root / "words.whl"
-        data = gzip.compress(msgpack([{"format": "cB", "version": 1}, *buckets]))
-        with zipfile.ZipFile(path, "w") as z:
-            z.writestr(self.cfg["sources"]["frequency"]["member"], data)
+    def lists(self, root: Path, subtitles: str, books: str) -> dict:
+        """The config with its two frequency lists replaced by small ones in
+        [root]."""
         cfg = copy.deepcopy(self.cfg)
-        cfg["sources"]["frequency"]["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
-        cfg["sources"]["frequency"]["url"] = str(path)
+        spoken, written = cfg["sources"]["frequency"]["lists"]
+        for spec, name, data in ((spoken, "subtitles.txt", subtitles.encode("utf-8")),
+                                 (written, "books.gz", gzip.compress(books.encode("utf-8")))):
+            (root / name).write_bytes(data)
+            spec["files"] = [{"url": f"https://example.invalid/{name}",
+                              "sha256": hashlib.sha256(data).hexdigest()}]
         return cfg
 
-    def test_the_most_common_words_are_taken_in_order_without_numbers(self):
+    def test_words_are_ranked_by_both_lists_and_the_kept_ones_are_added(self):
+        subtitles = "the 1000\nyou 900\ngo 500\nHouse 300\nhouse 100\n's 5000\nu.s. 800\n42 999\n"
+        books = ("the\t2000,9000,1\n"
+                 "house\t1999,5000,1\t2000,600,1\t2019,100,1\n"
+                 "house_NOUN\t2000,700,1\n"
+                 "abode\t2000,400,1\n"
+                 "rare\t2000,99,1\n"
+                 "old\t1990,9000,1\n")
         with tempfile.TemporaryDirectory() as d:
-            cfg = self.wheel(Path(d), [[], ["the", "2000"], ["House", "house", "go"], ["rare"]])
-            cfg["sources"]["frequency"]["words"] = 3
-            self.assertEqual(df.frequency_words(cfg), ["the", "house", "go"])
-            cfg["sources"]["frequency"]["sha256"] = "0" * 64
+            root = Path(d)
+            cfg = self.lists(root, subtitles, books)
+            fq = cfg["sources"]["frequency"]
+            fq["words"], fq["absent_rank"], fq["also"] = 5, 3, ["Don't", "the"]
+            # the 1000x9000, you 900x400, house 500x700, abode and go 500x400
+            # (a word a list lacks counts as that list's 3rd); a piece cut at
+            # an apostrophe, a number and an abbreviation are not words.
+            self.assertEqual(df.frequency_words(cfg, str(root)),
+                             ["the", "you", "house", "abode", "go", "don't"])
+            fq["lists"][0]["files"][0]["sha256"] = "0" * 64
             with self.assertRaises(OSError):
-                df.frequency_words(cfg)
+                df.frequency_words(cfg, str(root))
+
+    def test_a_pack_built_again_from_one_dump_is_a_later_version(self):
+        again = db.pack_version({"revision": 2}, "2026-10-30")
+        self.assertEqual(again, "2026-10-30-2")
+        # The app takes the version that sorts later, and splits its keys at dots.
+        self.assertGreater(again, "2026-10-30")
+        self.assertLess(again, "2026-10-31")
+        self.assertNotIn(".", again)
+        self.assertEqual(db.pack_version({}, "2026-10-30"), "2026-10-30")
 
     def test_only_listed_words_are_kept_whatever_their_capitals(self):
         wanted = {"english", "house"}
@@ -3626,7 +3637,7 @@ class MonolingualTest(unittest.TestCase):
             dv.check_examples(exs, "entry", {"t"}, err, mono=mono)
             self.assertEqual(err.total == 0, ok, (mono, exs, err.items))
 
-    def test_the_pack_credits_the_word_list_and_claims_no_pronunciation(self):
+    def test_the_pack_credits_the_word_lists_and_claims_no_pronunciation(self):
         with tempfile.TemporaryDirectory() as tmp:
             entries, _ = dc.convert(self.cfg, self.records())
             dx.link(self.cfg, entries, [{"id": 7, "t": "We bought a house.", "by": "ann"}])
@@ -3639,10 +3650,12 @@ class MonolingualTest(unittest.TestCase):
             err, _ = dv.validate_pack(cfg, out)
             notice = (out / "NOTICE.md").read_text(encoding="utf-8")
         self.assertEqual(err.items, [])
-        self.assertEqual(sorted(manifest["sources"]), ["f", "t", "w"])
+        self.assertEqual(sorted(manifest["sources"]), ["f", "f2", "t", "w"])
+        self.assertEqual(manifest["version"], "2026-10-30-2")
         self.assertNotIn("e", manifest["field_sources"].values())
-        self.assertIn("wordfreq", notice)
-        self.assertIn("SUBTLEX", notice)
+        for name in ("FrequencyWords", "Google Books Ngram", "CC BY-SA 4.0", "CC BY 3.0",
+                     "http://www.opensubtitles.org/"):
+            self.assertIn(name, notice)
         self.assertIn("native speakers", notice)
         self.assertNotIn("translation", notice)
         self.assertNotIn("Pronunciation", notice)

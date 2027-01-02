@@ -124,6 +124,13 @@ def build_report(work: Path, pack_dir: Path) -> str:
     e = m["counts"]["entries"]
     tsrc = src.get("sources", {}).get("tatoeba") or {}
     freq = src.get("sources", {}).get("frequency")
+    word_choice = []
+    if freq:
+        word_choice = [f"* Word choice: {freq['words']} words ({freq['ranked']} by rank, the rest from "
+                       f"`sources.frequency.also`), ranked by their counts in:"]
+        word_choice += [f"  * {x['name']}, {x['date']}, licence {x['licence']} ({x['page_url']}), "
+                        f"{len(x['files'])} file(s), first `{x['files'][0]['url']}` (sha256 "
+                        f"`{x['files'][0]['sha256']}`)." for x in freq["lists"]]
     kept = (f"{tsrc['sentences_kept']} short enough and by a self-declared native speaker."
             if "sentences_kept" in tsrc else f"{tsrc.get('pairs_kept')} with a translation and short enough.")
     out = [f"# Build report: {m['name']} dictionary, version {m['version']}", "",
@@ -137,14 +144,15 @@ def build_report(work: Path, pack_dir: Path) -> str:
                  f"{src['sources']['tatoeba'].get('date')}, licence {src['sources']['tatoeba']['licence']}; "
                  f"{src['sources']['tatoeba'].get('sentences_read')} sentences read, {kept}"]
                 if "tatoeba" in src.get("sources", {}) else []) + (
-               [f"* Word choice: the {freq['words']} most common words of `{freq['url']}` (released "
-                f"{freq['date']}, sha256 `{freq['sha256']}`), licence {freq['licence']}."] if freq else []) + [
+               word_choice) + [
            ("* Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); "
             "Wiktionary's own is not read." if "e" in m["sources"] else
             "* Pronunciation: none. No engine of the app's speaks this language, and Wiktionary's own is not read."),
            "", "## Measured", "",
            "| Step | Wall time | Peak memory |", "|---|---|---|"]
-    for name, rep in (("fetch (streams the dump)", src), ("convert", conv), ("link examples", exr), ("normalise", norm),
+    counting = (src.get("measure_by_source") or {}).get("frequency")
+    for name, rep in (("count the word lists", {"measure": counting}),
+                      ("fetch (streams the dump)", src), ("convert", conv), ("link examples", exr), ("normalise", norm),
                       ("validate entries", val), ("build", bld)):
         ms = rep.get("measure")
         if ms:
@@ -200,7 +208,8 @@ def stale(lang: str, root: Path) -> int:
     if idx.is_file():
         have = json.loads(idx.read_text(encoding="utf-8")).get("languages", {}).get(lang, {}).get("version")
     print(f"{lang}: source dump {info['date']}, pack {have}")
-    return 0 if have != info["date"] else 1
+    # A pack built again from one dump is `<date>-<revision>` (`pack.revision`).
+    return 0 if (have or "")[:10] != info["date"] else 1
 
 
 def main(argv: list[str]) -> int:

@@ -157,22 +157,25 @@ Not used: DSAL dictionaries (Kittel's Kannada-English text there is the 1968-71 
 
 Known limits of `x` entries: a translation table pairs a word with the English page's sense, so a few pairs are wrong (kn ಅಂಡಾಶಯ glossed "scrotum"); parts of speech follow the English entry; they have no forms. Native review would help for kn, ne, ps, or.
 
-## English pack (2027-01-01, #2625)
+## English pack (2027-01-01, rebuilt 2027-01-02, #2625)
 
 Owner: "Add an english dictionary as well." and "The dictionary will have english meanings for now." (#2625). For learners of English, who use the app in Hindi or Bengali. No meanings in other languages (#2626, #2627). Config `tools/dictionary_langs/en.yaml`; how it differs from the other packs is in [Dictionary-Pack-Format](Dictionary-Pack-Format), "A monolingual config, and a word list".
 
 | Measure | Value |
 |---|---|
-| Entries | 36,356 (76,297 form rows, 71,205 search keys) |
-| Download | 9,432,554 bytes in 43 files |
-| Words | Records of the 40,000 most common words of wordfreq 3.1.1's `large_en` list (CC BY-SA 4.0); inflected forms fold into their base word |
+| Version | `2026-10-30-2` (`pack.revision`); a phone that has the first pack, `2026-10-30`, is offered it |
+| Entries | 36,584 (77,224 form rows, 72,056 search keys) |
+| Download | 9,526,869 bytes in 43 files |
+| Words | Records of the 38,000 highest ranked words of two lists taken together, [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (film and television subtitles, CC BY-SA 4.0) and the English [Google Books Ngram](https://storage.googleapis.com/books/ngrams/books/datasetsv3.html) 1-grams of 2000 to 2019 (CC BY 3.0), and of the words named in `sources.frequency.also` (contractions and everyday words); inflected forms fold into their base word ([Plan-Dictionary](Plan-Dictionary), "Which words go in") |
 | Meanings | English Wiktionary through kaikki.org, dump of 2026-10-30 (3.4 GB) |
-| Sentences | Tatoeba, dump of 2026-12-26, by self-declared native speakers only; 22,029 entries have some; 26,155 (72%) have a sentence or a usage example |
+| Sentences | Tatoeba, dump of 2026-12-26, by self-declared native speakers only; 22,492 entries have some; 26,582 (73%) have a sentence or a usage example |
 | Pronunciation | none: the app has no English engine, and Wiktionary's is not read |
 
 **Left out:** proper nouns (the month names are kept), multi-word entries, senses tagged archaic, obsolete, rare, offensive, derogatory, pejorative, vulgar, slur, nonstandard, poetic or dialectal, the sexuality topic, names of other alphabets' letters, and a few slur and obscenity headwords whole.
 
-**Checks:** the pipeline's entry and pack gates, 0 errors, 8 test searches answered; `--audit-blocklist`: 0 example sentences hit the block lists. A random sample of 50 entries is in the pack's `SPOTCHECK.md`; no native speaker has reviewed it.
+**Against the first pack** (the word list was replaced, [Plan-Dictionary](Plan-Dictionary)): 23,345 of its 25,426 headwords are kept (92%) and 2,217 are new; of its 36,356 entries 33,770 are kept. Lost are mostly newer and specialist words (desalination, supercomputer, Pleistocene, mariachi); gained are words of speech and stories (scrawny, larder, grown-up, mother-in-law, a.m.). Of 1,450 everyday words checked, one cannot be looked up (seatbelt, which Wiktionary files as two words); in the first pack 25 could not (aubergine, chopstick, lentil, stapler, t-shirt and wifi among them).
+
+**Checks:** the pipeline's entry and pack gates, 0 errors, 11 test searches answered; `--audit-blocklist`: 0 example sentences hit the block lists. A random sample of 50 entries is in the pack's `SPOTCHECK.md`; no native speaker has reviewed it.
 
 **Lookups** (`python3 tools/dictionary_pack.py dictionaries/en <query>`, first result or two): water → water (noun, verb); went → go; children → child; mice → mice (verb), mouse; better → better (noun, verb; good and well follow); January → January; colour → colour, color; teeth → teeth, tooth; happiest → happy; knives → knife; tv → television.
 

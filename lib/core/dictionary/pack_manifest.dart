@@ -217,7 +217,8 @@ class PackManifest {
   final String name;
 
   /// The source dump's date, `YYYY-MM-DD`: a pack is versioned by its
-  /// sources.
+  /// sources. `-N` follows when the pack was built again from the same dump,
+  /// so that it sorts after the pack it replaces.
   final String version;
 
   /// False for a pack marked `partial`: still growing.
