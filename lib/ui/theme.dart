@@ -159,7 +159,7 @@ abstract final class AppTheme {
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: ButtonStyle(
-          foregroundBuilder: _wholeWords,
+          foregroundBuilder: _wholeWordsCentred,
           minimumSize: const WidgetStatePropertyAll(
             Size(64, AppSizes.primaryButton),
           ),
@@ -177,7 +177,7 @@ abstract final class AppTheme {
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: ButtonStyle(
-          foregroundBuilder: _wholeWords,
+          foregroundBuilder: _wholeWordsCentred,
           minimumSize: const WidgetStatePropertyAll(
             Size(64, AppSizes.primaryButton),
           ),
@@ -304,6 +304,23 @@ abstract final class AppTheme {
     Set<WidgetState> states,
     Widget? child,
   ) => child == null ? const SizedBox.shrink() : WholeWords(child: child);
+
+  /// The same for a filled or an outlined button, whose label is centred:
+  /// one that wraps has each line centred in the button, where a text's own
+  /// lines start at its edge. A text button keeps that, because the inline
+  /// ones start at the edge of the text they belong to.
+  static Widget _wholeWordsCentred(
+    BuildContext context,
+    Set<WidgetState> states,
+    Widget? child,
+  ) => child == null
+      ? const SizedBox.shrink()
+      : WholeWords(
+          child: DefaultTextStyle.merge(
+            textAlign: TextAlign.center,
+            child: child,
+          ),
+        );
 
   /// M3's type scale with the design's heavier weights: headings at 600
   /// where M3 has 400, labels at 600 where M3 has 500.

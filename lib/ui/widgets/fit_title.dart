@@ -31,7 +31,11 @@ class FitTitle extends StatelessWidget {
   );
 
   Widget _fitted(BuildContext context, BoxConstraints constraints) {
-    final style = DefaultTextStyle.of(context).style.merge(this.style);
+    var style = DefaultTextStyle.of(context).style.merge(this.style);
+    // A text is drawn bold under the Bold text setting, so it is measured so.
+    if (MediaQuery.boldTextOf(context)) {
+      style = style.copyWith(fontWeight: FontWeight.bold);
+    }
     final size = style.fontSize;
     final room = constraints.maxWidth;
     if (size == null || size <= smallest || !room.isFinite || room <= 0) {

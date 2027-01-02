@@ -160,4 +160,63 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   });
+
+  group('a label that wraps, at 1.4x', () {
+    // Two words, the second on its own line: 14 letters are wider than the
+    // room in any of these buttons, 10 are not. A text button's letters are
+    // smaller, so it is narrower.
+    const label = 'everywhere now';
+    const second = TextSelection(baseOffset: 11, extentOffset: 14);
+
+    Future<void> pumpButton(
+      WidgetTester tester,
+      Widget button, {
+      double width = 300,
+    }) {
+      usePhone(tester, textScale: 1.4);
+      return tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.light(),
+          home: Scaffold(
+            body: Center(
+              child: SizedBox(width: width, child: button),
+            ),
+          ),
+        ),
+      );
+    }
+
+    for (final (name, button) in <(String, Widget)>[
+      ('filled', FilledButton(onPressed: () {}, child: const Text(label))),
+      ('outlined', OutlinedButton(onPressed: () {}, child: const Text(label))),
+    ]) {
+      testWidgets('has each line centred in a $name button', (tester) async {
+        await pumpButton(tester, button);
+        final paragraph = _paragraph(tester, label);
+        final word = paragraph.getBoxesForSelection(second).single.toRect();
+        expect(word.top, greaterThan(0), reason: 'the label wraps');
+        final middle = paragraph.localToGlobal(Offset(word.center.dx, 0)).dx;
+        expect(
+          middle,
+          closeTo(tester.getRect(find.byWidget(button)).center.dx, 0.5),
+        );
+        expect(tester.takeException(), isNull);
+      });
+    }
+
+    testWidgets('starts each line at the text\'s edge in a text button', (
+      tester,
+    ) async {
+      await pumpButton(
+        tester,
+        TextButton(onPressed: () {}, child: const Text(label)),
+        width: 260,
+      );
+      final paragraph = _paragraph(tester, label);
+      final word = paragraph.getBoxesForSelection(second).single.toRect();
+      expect(word.top, greaterThan(0), reason: 'the label wraps');
+      expect(word.left, closeTo(0, 0.001));
+      expect(tester.takeException(), isNull);
+    });
+  });
 }
