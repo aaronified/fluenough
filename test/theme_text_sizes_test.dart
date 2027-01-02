@@ -215,7 +215,8 @@ void main() {
       final paragraph = _paragraph(tester, label);
       final word = paragraph.getBoxesForSelection(second).single.toRect();
       expect(word.top, greaterThan(0), reason: 'the label wraps');
-      expect(word.left, closeTo(0, 0.001));
+      // Half the style's letter spacing (0.1) sits before the first letter.
+      expect(word.left, closeTo(0, 0.1));
       expect(tester.takeException(), isNull);
     });
   });
