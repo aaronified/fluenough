@@ -517,9 +517,13 @@ class ReviewFoot extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final stacked = isLargeText(context);
+    // Side by side, each has half the row: the label of a button in a row.
+    final label = stacked ? null : AppButtonStyles.rowLabel(context);
     final signOff = OutlinedButton(
       style: OutlinedButton.styleFrom(
         minimumSize: const Size(64, AppSizes.primaryButton),
+        textStyle: label,
       ),
       onPressed: onSignOff,
       child: Text(
@@ -534,12 +538,12 @@ class ReviewFoot extends StatelessWidget {
     final send = FilledButton.icon(
       style: FilledButton.styleFrom(
         minimumSize: const Size(64, AppSizes.primaryButton),
+        textStyle: showSignOff ? label : null,
       ),
       onPressed: onSend,
       icon: const Icon(Icons.send_outlined, size: 20),
       label: Text(l10n.reviewSend, textAlign: TextAlign.center),
     );
-    final stacked = isLargeText(context);
     return BottomActions(
       padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 16),
       child: Column(

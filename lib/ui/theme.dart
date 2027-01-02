@@ -163,8 +163,11 @@ abstract final class AppTheme {
           minimumSize: const WidgetStatePropertyAll(
             Size(64, AppSizes.primaryButton),
           ),
+          // The vertical part is for a label that wraps: two lines are as
+          // tall as the button, and keep clear of its edge. It changes
+          // nothing for a label of one line.
           padding: const WidgetStatePropertyAll(
-            EdgeInsetsDirectional.symmetric(horizontal: 24),
+            EdgeInsetsDirectional.symmetric(horizontal: 24, vertical: 8),
           ),
           shape: const WidgetStatePropertyAll(stadium),
           textStyle: WidgetStatePropertyAll(
@@ -179,7 +182,7 @@ abstract final class AppTheme {
             Size(64, AppSizes.primaryButton),
           ),
           padding: const WidgetStatePropertyAll(
-            EdgeInsetsDirectional.symmetric(horizontal: 20),
+            EdgeInsetsDirectional.symmetric(horizontal: 20, vertical: 8),
           ),
           shape: const WidgetStatePropertyAll(stadium),
           side: WidgetStateProperty.resolveWith(
@@ -573,11 +576,15 @@ abstract final class AppButtonStyles {
     padding: const WidgetStatePropertyAll(
       EdgeInsetsDirectional.symmetric(horizontal: 14),
     ),
-    textStyle: WidgetStatePropertyAll(
-      Theme.of(context).textTheme.labelLarge!
-          .copyWith(fontWeight: FontWeight.w600),
-    ),
+    textStyle: WidgetStatePropertyAll(rowLabel(context)),
   );
+
+  /// 14 px semibold: the label of a button that shares its row, with text
+  /// or with another button, whatever the button's height. The theme's 16 is
+  /// for a button that has the row to itself.
+  static TextStyle rowLabel(BuildContext context) =>
+      Theme.of(context).textTheme.labelLarge!
+          .copyWith(fontWeight: FontWeight.w600);
 }
 
 /// How large to draw a card's target text, from the design: 96 for one or two
