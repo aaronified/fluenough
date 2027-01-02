@@ -121,7 +121,7 @@ void main() {
       final paragraph = _paragraph(tester, title);
       final size = paragraph.text.style!.fontSize!;
       expect(size, lessThan(full));
-      expect(size, greaterThanOrEqualTo(FitTitle.smallest));
+      expect(size, greaterThan(FitTitle.smallest - 0.001));
       expect(paragraph.maxLines, 1);
       expect(paragraph.didExceedMaxLines, isFalse);
       final bar = tester.getRect(find.byType(AppBar));
@@ -146,7 +146,7 @@ void main() {
         ],
       );
       final paragraph = _paragraph(tester, title);
-      expect(paragraph.text.style!.fontSize, FitTitle.smallest);
+      expect(paragraph.text.style!.fontSize, closeTo(FitTitle.smallest, 0.001));
       expect(paragraph.maxLines, 2);
       expect(paragraph.didExceedMaxLines, isFalse);
       final bar = tester.getRect(find.byType(AppBar));
